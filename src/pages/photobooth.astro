@@ -83,6 +83,20 @@ import Layout from '../layouts/Layout.astro';
         </div>
       </div>
 
+      <!-- Results Panel (shown after all shots captured) -->
+      <div id="results-panel" class="max-w-[min(26rem,39vh)] mx-auto hidden">
+        <div id="results-strip-container" class="relative max-w-full mb-6 bg-gray-900 rounded-xl overflow-hidden shadow-xl border border-[var(--color-border)]">
+          <canvas id="results-strip-canvas" class="w-full max-h-[60vh] object-contain"></canvas>
+          <button id="download-results-btn" class="absolute top-4 right-4 bg-black/60 text-white px-3 py-2 rounded-lg hover:bg-black/80 transition-colors text-sm font-medium z-30" aria-label="Download photo strip">
+            Download
+          </button>
+        </div>
+        <div class="flex gap-3 justify-center mb-6">
+          <button id="reset-from-results-btn" class="btn btn-ghost w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Start over">Start Over</button>
+          <button id="edit-photos-btn" class="btn btn-primary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Edit photos">Edit &amp; Download</button>
+        </div>
+      </div>
+
       <!-- Capture Button -->
       <button id="capture-btn" class="w-20 h-20 inline-flex items-center justify-center btn btn-primary rounded-full shadow-lg mt-8 focus:outline-none" aria-label="Take photo">
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-white">
@@ -252,6 +266,11 @@ import Layout from '../layouts/Layout.astro';
   const currentShotEl = document.getElementById('current-shot');
   const totalShotsEl = document.getElementById('total-shots');
   const controlsPanel = document.getElementById('controls-panel');
+  const resultsPanel = document.getElementById('results-panel');
+  const resultsStripCanvas = document.getElementById('results-strip-canvas');
+  const downloadResultsBtn = document.getElementById('download-results-btn');
+  const resetFromResultsBtn = document.getElementById('reset-from-results-btn');
+  const editPhotosBtn = document.getElementById('edit-photos-btn');
   const downloadBtn = document.getElementById('download-btn');
   const resetBtn = document.getElementById('reset-btn');
   const layoutSelector = document.getElementById('layout-selector');
@@ -514,6 +533,16 @@ import Layout from '../layouts/Layout.astro';
     downloadBtn?.addEventListener('click', downloadStrip);
     resetBtn?.addEventListener('click', resetPhotobooth);
     
+    // Results panel buttons
+    downloadResultsBtn?.addEventListener('click', downloadStrip);
+    resetFromResultsBtn?.addEventListener('click', resetPhotobooth);
+    editPhotosBtn?.addEventListener('click', () => {
+      resultsPanel.classList.add('hidden');
+      cameraContainer.classList.remove('hidden');
+      controlsPanel.classList.remove('hidden');
+      switchTab('frame');
+    });
+    
     layoutToggleBtn?.addEventListener('click', () => {
       const expanded = layoutToggleBtn.getAttribute('aria-expanded') === 'true';
       layoutToggleBtn.setAttribute('aria-expanded', String(!expanded));
@@ -766,16 +795,12 @@ import Layout from '../layouts/Layout.astro';
       console.log('Continuing capturing, currentShot:', state.currentShot, 'totalShots:', state.totalShots);
       await showCountdown();
     } else {
-      console.log('Finished capturing, showing controls panel. Elements found:', {
-        captureBtn: !!captureBtn,
-        shotCounter: !!shotCounter,
-        controlsPanel: !!controlsPanel
-      });
+      console.log('Finished capturing, rendering results strip');
       captureBtn.classList.add('hidden');
       shotCounter.classList.add('hidden');
-      controlsPanel.classList.remove('hidden');
-      console.log('Controls panel hidden removed:', controlsPanel.classList.contains('hidden'));
-      switchTab('frame');
+      cameraContainer.classList.add('hidden');
+      await renderResultsStrip();
+      resultsPanel.classList.remove('hidden');
     }
   }
 
@@ -888,6 +913,8 @@ import Layout from '../layouts/Layout.astro';
     renderStickerOptions();
     renderDateFormatOptions();
     controlsPanel.classList.add('hidden');
+    resultsPanel.classList.add('hidden');
+    cameraContainer.classList.remove('hidden');
     shotCounter.classList.remove('hidden');
     captureBtn.classList.remove('hidden');
   }
@@ -980,6 +1007,89 @@ import Layout from '../layouts/Layout.astro';
     }
     
     playSound('success');
+  }
+
+  async function renderResultsStrip() {
+    const layoutConfig = layouts[state.layout];
+    const frameConfig = frames[state.frameColor];
+    const frameColor = frameColors[state.frameColor] || '#ffffff';
+    
+    const stripWidth = 1200;
+    const stripHeight = layoutConfig.aspect === '1/1' ? 1200 : layoutConfig.aspect === '16/9' ? 675 : 1600;
+    
+    const stripCanvas = document.createElement('canvas');
+    stripCanvas.width = stripWidth;
+    stripCanvas.height = stripHeight;
+    const ctx = stripCanvas.getContext('2d');
+    
+    ctx.fillStyle = frameColor;
+    ctx.fillRect(0, 0, stripWidth, stripHeight);
+    
+    const grid = layoutConfig.grid;
+    const totalPhotos = state.photos.length;
+    let photoIndex = 0;
+    
+    const cellWidth = stripWidth / Math.max(...grid);
+    const cellHeight = stripHeight / grid.length;
+    const padding = Math.max(frameConfig.border, 8);
+    
+    for (let row = 0; row < grid.length; row++) {
+      const cols = grid[row];
+      for (let col = 0; col < cols; col++) {
+        if (photoIndex >= totalPhotos) break;
+        
+        const x = col * cellWidth + padding;
+        const y = row * cellHeight + padding;
+        const w = cellWidth - padding * 2;
+        const h = cellHeight - padding * 2;
+        
+        const img = new Image();
+        img.src = state.photos[photoIndex];
+        await new Promise(resolve => { img.onload = resolve; });
+        
+        ctx.save();
+        if (frameConfig.radius > 0) {
+          roundRect(ctx, x, y, w, h, frameConfig.radius);
+          ctx.clip();
+        }
+        ctx.drawImage(img, x, y, w, h);
+        ctx.restore();
+        
+        if (state.drawings[photoIndex]) {
+          state.drawings[photoIndex].forEach(sticker => {
+            ctx.save();
+            ctx.translate(x + (sticker.x / 100) * w, y + (sticker.y / 100) * h);
+            ctx.rotate(sticker.rotation * Math.PI / 180);
+            ctx.font = `${sticker.size}px Arial`;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(sticker.emoji, 0, 0);
+            ctx.restore();
+          });
+        }
+        
+        photoIndex++;
+      }
+    }
+    
+    if (state.dateOverlay) {
+      const dateStr = state.dateOverlay.format(new Date());
+      ctx.font = 'bold 32px Arial';
+      ctx.fillStyle = '#1a1a1a';
+      ctx.textAlign = 'right';
+      ctx.fillText(dateStr, stripWidth - 40, stripHeight - 40);
+    }
+    
+    // Render to results canvas (scale to fit container)
+    const resultsCanvas = resultsStripCanvas;
+    const scale = Math.min(1000 / stripWidth, 400 / stripHeight);
+    resultsCanvas.width = stripWidth;
+    resultsCanvas.height = stripHeight;
+    const rCtx = resultsCanvas.getContext('2d');
+    rCtx.drawImage(stripCanvas, 0, 0);
+    
+    // Set CSS max-height to maintain aspect ratio
+    resultsCanvas.style.maxHeight = `${stripHeight * scale * 0.9}px`;
   }
 
   function roundRect(ctx, x, y, width, height, radius) {
