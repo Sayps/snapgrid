@@ -235,7 +235,8 @@ import Layout from '../layouts/Layout.astro';
     totalShots: 4,
     currentShot: 0,
     layout: 'classic',
-    frameColor: 'classic',
+    frameStyle: 'classic',
+    frameColor: 'white',
     filter: 'none',
     isDrawing: false,
     drawingColor: '#000000',
@@ -659,17 +660,17 @@ import Layout from '../layouts/Layout.astro';
 
   function renderFrameOptions() {
     frameOptions.innerHTML = Object.entries(frames).map(([id, config]) => `
-      <button data-frame="${id}" class="flex flex-col items-center gap-1 p-3 rounded-xl border-2 transition-all min-w-[70px] ${state.frameColor === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.frameColor === id}">
+      <button data-frame="${id}" class="flex flex-col items-center gap-1 p-3 rounded-xl border-2 transition-all min-w-[70px] ${state.frameStyle === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.frameStyle === id}">
         <div class="w-12 h-12 rounded-lg border-2 border-[var(--color-border)] flex items-center justify-center bg-[var(--color-bg-secondary)] relative" style="border-width: ${config.border}px; border-radius: ${config.radius}px;">
           ${config.style === 'double' ? '<div class="w-full h-full rounded-lg border-2 border-[var(--color-border)]" style="border-radius: ' + (config.radius - 4) + 'px;"></div>' : ''}
         </div>
-        <span class="text-xs font-medium ${state.frameColor === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+        <span class="text-xs font-medium ${state.frameStyle === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
       </button>
     `).join('');
     
     frameOptions.querySelectorAll('button').forEach(btn => {
       btn.addEventListener('click', () => {
-        state.frameColor = btn.dataset.frame;
+        state.frameStyle = btn.dataset.frame;
         renderFrameOptions();
         renderResultsStrip();
       });
@@ -926,7 +927,7 @@ import Layout from '../layouts/Layout.astro';
 
   async function downloadStrip() {
     const layoutConfig = layouts[state.layout];
-    const frameConfig = frames[state.frameColor];
+    const frameConfig = frames[state.frameStyle];
     const frameColor = frameColors[state.frameColor] || '#ffffff';
     
     const stripWidth = 1200;
@@ -1016,7 +1017,7 @@ import Layout from '../layouts/Layout.astro';
 
   async function renderResultsStrip() {
     const layoutConfig = layouts[state.layout];
-    const frameConfig = frames[state.frameColor];
+    const frameConfig = frames[state.frameStyle];
     const frameColor = frameColors[state.frameColor] || '#ffffff';
     
     const stripWidth = 1200;
