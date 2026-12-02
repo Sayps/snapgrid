@@ -671,6 +671,7 @@ import Layout from '../layouts/Layout.astro';
       btn.addEventListener('click', () => {
         state.frameColor = btn.dataset.frame;
         renderFrameOptions();
+        renderResultsStrip();
       });
     });
   }
@@ -684,6 +685,7 @@ import Layout from '../layouts/Layout.astro';
       btn.addEventListener('click', () => {
         state.frameColor = btn.dataset.color;
         renderFrameColorOptions();
+        renderResultsStrip();
       });
     });
   }
@@ -728,6 +730,7 @@ import Layout from '../layouts/Layout.astro';
       btn.addEventListener('click', () => {
         state.filter = btn.dataset.filter;
         renderFilterOptions();
+        renderResultsStrip();
       });
     });
   }
@@ -760,6 +763,7 @@ import Layout from '../layouts/Layout.astro';
         const fmt = dateFormats.find(f => f.id === btn.dataset.format);
         state.dateOverlay = fmt;
         renderDateFormatOptions();
+        renderResultsStrip();
       });
     });
   }
@@ -888,6 +892,7 @@ import Layout from '../layouts/Layout.astro';
       rotation: 0
     });
     renderPhotoPreview(photoIndex);
+    renderResultsStrip();
   }
 
   function renderPhotoPreview(photoIndex) {
