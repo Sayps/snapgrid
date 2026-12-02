@@ -1089,6 +1089,12 @@ import Layout from '../layouts/Layout.astro';
           ctx.fillStyle = '#000000';
           ctx.fillRect(x, y, w, barHeight); // top bar
           ctx.fillRect(x, y + h - barHeight, w, barHeight); // bottom bar
+        } else if (frameConfig.style === 'double') {
+          ctx.lineWidth = frameConfig.border;
+          ctx.strokeStyle = frameColor;
+          ctx.strokeRect(x, y, w, h); // outer border
+          const inset = frameConfig.border + 2;
+          ctx.strokeRect(x + inset, y + inset, w - inset * 2, h - inset * 2); // inner border
         } else if (frameConfig.style !== 'none' && frameConfig.border > 0) {
           ctx.lineWidth = frameConfig.border;
           if (frameConfig.style === 'dashed') {
@@ -1198,6 +1204,12 @@ import Layout from '../layouts/Layout.astro';
           ctx.fillStyle = '#000000';
           ctx.fillRect(x, y, w, barHeight); // top bar
           ctx.fillRect(x, y + h - barHeight, w, barHeight); // bottom bar
+        } else if (frameConfig.style === 'double') {
+          ctx.lineWidth = frameConfig.border;
+          ctx.strokeStyle = frameColor;
+          ctx.strokeRect(x, y, w, h); // outer border
+          const inset = frameConfig.border + 2;
+          ctx.strokeRect(x + inset, y + inset, w - inset * 2, h - inset * 2); // inner border
         } else if (frameConfig.style !== 'none' && frameConfig.border > 0) {
           ctx.lineWidth = frameConfig.border;
           if (frameConfig.style === 'dashed') {
