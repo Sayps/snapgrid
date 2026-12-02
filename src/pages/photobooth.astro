@@ -123,6 +123,12 @@ import Layout from '../layouts/Layout.astro';
                 <!-- Frame color options injected by JS -->
               </div>
             </div>
+            <div>
+              <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Camera Style</label>
+              <div id="camera-style-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+                <!-- Camera style options injected by JS -->
+              </div>
+            </div>
           </div>
 
           <!-- Filter Panel -->
@@ -232,7 +238,8 @@ import Layout from '../layouts/Layout.astro';
     duoPeerId: null,
     duoConnected: false,
     duoStream: null,
-    stripStyle: 'classic'
+    stripStyle: 'classic',
+    cameraStyle: 'default' // default, cyberpunk, vintage, korean-clean, korean-blush, korean-butter, korean-sky, korean-midnight, polaroid, glass
   };
 
   // DOM Elements
@@ -251,6 +258,7 @@ import Layout from '../layouts/Layout.astro';
   const layoutToggleBtn = document.getElementById('layout-toggle-btn');
   const frameOptions = document.getElementById('frame-options');
   const frameColorOptions = document.getElementById('frame-color-options');
+  const cameraStyleOptions = document.getElementById('camera-style-options');
   const filterOptions = document.getElementById('filter-options');
   const stickerOptions = document.getElementById('sticker-options');
   const dateToggle = document.getElementById('date-toggle');
@@ -323,6 +331,20 @@ import Layout from '../layouts/Layout.astro';
     orange: '#f97316'
   };
 
+  // Camera border styles
+  const cameraStyles = {
+    default: { name: 'Default', icon: '📷', class: '' },
+    cyberpunk: { name: 'Cyberpunk', icon: '🔵', class: 'camera-border-cyberpunk' },
+    vintage: { name: 'Vintage Film', icon: '🎞️', class: 'camera-border-vintage' },
+    'korean-clean': { name: 'Clean White', icon: '⬜', class: 'camera-border-korean-clean' },
+    'korean-blush': { name: 'Blush Hearts', icon: '💗', class: 'camera-border-korean-blush' },
+    'korean-butter': { name: 'Butter Doodles', icon: '🧈', class: 'camera-border-korean-butter' },
+    'korean-sky': { name: 'Sky Sparkle', icon: '✨', class: 'camera-border-korean-sky' },
+    'korean-midnight': { name: 'Midnight Stars', icon: '⭐', class: 'camera-border-korean-midnight' },
+    polaroid: { name: 'Polaroid', icon: '📸', class: 'camera-border-polaroid' },
+    glass: { name: 'Glassmorphism', icon: '🧊', class: 'camera-border-glass' }
+  };
+
   // Filter configurations
   const filters = {
     none: { name: 'None', css: 'none' },
@@ -385,6 +407,7 @@ import Layout from '../layouts/Layout.astro';
     renderLayoutOptions();
     renderFrameOptions();
     renderFrameColorOptions();
+    renderCameraStyleOptions();
     renderFilterOptions();
     renderStickerOptions();
     renderDateFormatOptions();
@@ -636,6 +659,34 @@ import Layout from '../layouts/Layout.astro';
     });
   }
 
+  function renderCameraStyleOptions() {
+    cameraStyleOptions.innerHTML = Object.entries(cameraStyles).map(([id, config]) => `
+      <button data-style="${id}" class="flex flex-col items-center gap-1 p-2 rounded-xl border-2 transition-all min-w-[70px] ${state.cameraStyle === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.cameraStyle === id}" title="${config.name}">
+        <div class="w-10 h-10 flex items-center justify-center text-lg mb-1">${config.icon}</div>
+        <span class="text-xs font-medium ${state.cameraStyle === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+    
+    cameraStyleOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.cameraStyle = btn.dataset.style;
+        renderCameraStyleOptions();
+        applyCameraStyle();
+      });
+    });
+  }
+
+  function applyCameraStyle() {
+    const container = document.getElementById('camera-container');
+    const classes = Object.values(cameraStyles).map(s => s.class).filter(Boolean);
+    container.classList.remove(...classes);
+    
+    const style = cameraStyles[state.cameraStyle];
+    if (style.class) {
+      container.classList.add(style.class);
+    }
+  }
+
   function renderFilterOptions() {
     filterOptions.innerHTML = Object.entries(filters).map(([id, config]) => `
       <button data-filter="${id}" class="flex flex-col items-center gap-1 p-2 rounded-xl border-2 transition-all min-w-[70px] ${state.filter === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.filter === id}">
@@ -825,6 +876,7 @@ import Layout from '../layouts/Layout.astro';
     renderLayoutOptions();
     renderFrameOptions();
     renderFrameColorOptions();
+    renderCameraStyleOptions();
     renderFilterOptions();
     renderStickerOptions();
     renderDateFormatOptions();
