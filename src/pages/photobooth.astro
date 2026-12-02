@@ -84,9 +84,9 @@ import Layout from '../layouts/Layout.astro';
       </div>
 
       <!-- Results Panel (shown after all shots captured) -->
-      <div id="results-panel" class="max-w-[min(26rem,39vh)] mx-auto hidden">
+      <div id="results-panel" class="w-full mx-auto hidden">
         <div id="results-strip-container" class="relative max-w-full mb-6 bg-white rounded-xl shadow-xl overflow-hidden border border-[var(--color-border)]">
-          <canvas id="results-strip-canvas" class="w-full max-h-[60vh] object-contain"></canvas>
+          <canvas id="results-strip-canvas" class="w-full max-h-[80vh] object-contain"></canvas>
           <button id="download-results-btn" class="absolute top-4 right-4 bg-black/60 text-white px-3 py-2 rounded-lg hover:bg-black/80 transition-colors text-sm font-medium z-30" aria-label="Download photo strip">
             Download
           </button>
