@@ -85,7 +85,7 @@ import Layout from '../layouts/Layout.astro';
 
       <!-- Results Panel (shown after all shots captured) -->
       <div id="results-panel" class="max-w-[min(26rem,39vh)] mx-auto hidden">
-        <div id="results-strip-container" class="relative max-w-full mb-6 bg-gray-900 rounded-xl overflow-hidden shadow-xl border border-[var(--color-border)]">
+        <div id="results-strip-container" class="relative max-w-full mb-6 bg-white rounded-xl shadow-xl overflow-hidden border border-[var(--color-border)]">
           <canvas id="results-strip-canvas" class="w-full max-h-[60vh] object-contain"></canvas>
           <button id="download-results-btn" class="absolute top-4 right-4 bg-black/60 text-white px-3 py-2 rounded-lg hover:bg-black/80 transition-colors text-sm font-medium z-30" aria-label="Download photo strip">
             Download
@@ -1077,6 +1077,10 @@ import Layout from '../layouts/Layout.astro';
         if (state.filter && filters[state.filter]?.css) {
           ctx.filter = filters[state.filter].css;
         }
+        // Subtle shadow under each photo cell to match card look
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.25)';
+        ctx.shadowBlur = 12;
+        ctx.shadowOffsetY = 4;
         if (frameConfig.style === 'rounded') {
           const r = Math.min(w, h) / 2;
           const cx = x + w / 2;
@@ -1089,6 +1093,7 @@ import Layout from '../layouts/Layout.astro';
           ctx.clip();
         }
         ctx.drawImage(img, x, y, w, h);
+        ctx.shadowColor = 'transparent';
 
         // Draw frame border or bars around photo cell based on frame style
         if (frameConfig.style === 'bars') {
@@ -1211,6 +1216,10 @@ import Layout from '../layouts/Layout.astro';
         if (state.filter && filters[state.filter]?.css) {
           ctx.filter = filters[state.filter].css;
         }
+        // Subtle shadow under each photo cell to match card look
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.25)';
+        ctx.shadowBlur = 12;
+        ctx.shadowOffsetY = 4;
         if (frameConfig.style === 'rounded') {
           const r = Math.min(w, h) / 2;
           const cx = x + w / 2;
@@ -1223,6 +1232,7 @@ import Layout from '../layouts/Layout.astro';
           ctx.clip();
         }
         ctx.drawImage(img, x, y, w, h);
+        ctx.shadowColor = 'transparent';
 
         // Draw frame border or bars around photo cell based on frame style
         if (frameConfig.style === 'bars') {
