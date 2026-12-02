@@ -93,7 +93,33 @@ import Layout from '../layouts/Layout.astro';
         </div>
         <div class="flex gap-3 justify-center mb-6">
           <button id="reset-from-results-btn" class="btn btn-ghost w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Start over">Start Over</button>
-          <button id="edit-photos-btn" class="btn btn-primary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Edit photos">Edit &amp; Download</button>
+          <button id="edit-photos-btn" class="btn btn-primary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Edit photos">Edit Strip</button>
+        </div>
+
+        <!-- Inline Edit Controls (shown after clicking Edit Strip) -->
+        <div id="results-edit-controls" class="mt-6 pt-6 border-t border-[var(--color-border)] hidden">
+          <div class="space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Frame Style</label>
+              <div id="results-frame-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide"></div>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Frame Color</label>
+              <div id="results-frame-color-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide"></div>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Filter</label>
+              <div id="results-filter-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide"></div>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Date</label>
+              <div id="results-date-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide"></div>
+            </div>
+          </div>
+          <div class="flex gap-3 justify-center mt-4">
+            <button id="done-editing-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Done editing">Done Editing</button>
+            <button id="download-results-strip-btn" class="btn btn-primary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Download strip">Download Strip</button>
+          </div>
         </div>
       </div>
 
@@ -272,6 +298,13 @@ import Layout from '../layouts/Layout.astro';
   const downloadResultsBtn = document.getElementById('download-results-btn');
   const resetFromResultsBtn = document.getElementById('reset-from-results-btn');
   const editPhotosBtn = document.getElementById('edit-photos-btn');
+  const resultsEditControls = document.getElementById('results-edit-controls');
+  const resultsFrameOptions = document.getElementById('results-frame-options');
+  const resultsFrameColorOptions = document.getElementById('results-frame-color-options');
+  const resultsFilterOptions = document.getElementById('results-filter-options');
+  const resultsDateOptions = document.getElementById('results-date-options');
+  const doneEditingBtn = document.getElementById('done-editing-btn');
+  const downloadResultsStripBtn = document.getElementById('download-results-strip-btn');
   const downloadBtn = document.getElementById('download-btn');
   const resetBtn = document.getElementById('reset-btn');
   const layoutSelector = document.getElementById('layout-selector');
@@ -538,13 +571,22 @@ import Layout from '../layouts/Layout.astro';
     downloadResultsBtn?.addEventListener('click', downloadStrip);
     resetFromResultsBtn?.addEventListener('click', resetPhotobooth);
     editPhotosBtn?.addEventListener('click', () => {
-      resultsPanel.classList.add('hidden');
-      cameraContainer.classList.remove('hidden');
-      controlsPanel.classList.remove('hidden');
-      captureBtn.classList.remove('hidden');
-      shotCounter.classList.remove('hidden');
-      switchTab('frame');
+      resultsEditControls.classList.remove('hidden');
+      editPhotosBtn.classList.add('hidden');
+      resetFromResultsBtn.classList.add('hidden');
+      renderResultsFrameOptions();
+      renderResultsFrameColorOptions();
+      renderResultsFilterOptions();
+      renderResultsDateOptions();
     });
+    
+    doneEditingBtn?.addEventListener('click', () => {
+      resultsEditControls.classList.add('hidden');
+      editPhotosBtn.classList.remove('hidden');
+      resetFromResultsBtn.classList.remove('hidden');
+    });
+    
+    downloadResultsStripBtn?.addEventListener('click', downloadStrip);
     
     layoutToggleBtn?.addEventListener('click', () => {
       const expanded = layoutToggleBtn.getAttribute('aria-expanded') === 'true';
@@ -766,6 +808,72 @@ import Layout from '../layouts/Layout.astro';
         const fmt = dateFormats.find(f => f.id === btn.dataset.format);
         state.dateOverlay = fmt;
         renderDateFormatOptions();
+        renderResultsStrip();
+      });
+    });
+  }
+
+  // Results panel inline edit render functions
+  function renderResultsFrameOptions() {
+    resultsFrameOptions.innerHTML = Object.entries(frames).map(([id, config]) => `
+      <button data-frame="${id}" class="flex flex-col items-center gap-1 p-3 rounded-xl border-2 transition-all min-w-[70px] ${state.frameStyle === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.frameStyle === id}">
+        <div class="w-12 h-12 rounded-lg border-2 border-[var(--color-border)] flex items-center justify-center bg-[var(--color-bg-secondary)] relative" style="border-width: ${config.border}px; border-radius: ${config.radius}px;">
+          ${config.style === 'double' ? '<div class="w-full h-full rounded-lg border-2 border-[var(--color-border)]" style="border-radius: ' + (config.radius - 4) + 'px;"></div>' : ''}
+        </div>
+        <span class="text-xs font-medium ${state.frameStyle === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+    
+    resultsFrameOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.frameStyle = btn.dataset.frame;
+        renderResultsFrameOptions();
+        renderResultsStrip();
+      });
+    });
+  }
+
+  function renderResultsFrameColorOptions() {
+    resultsFrameColorOptions.innerHTML = Object.entries(frameColors).map(([id, color]) => `
+      <button data-color="${id}" class="w-12 h-12 rounded-full border-3 transition-all flex-shrink-0 ${state.frameColor === id ? 'border-[var(--color-primary)] scale-110' : 'border-transparent hover:border-[var(--color-text-secondary)]'}" style="background-color: ${color}" aria-pressed="${state.frameColor === id}" aria-label="${id}"></button>
+    `).join('');
+    
+    resultsFrameColorOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.frameColor = btn.dataset.color;
+        renderResultsFrameColorOptions();
+        renderResultsStrip();
+      });
+    });
+  }
+
+  function renderResultsFilterOptions() {
+    resultsFilterOptions.innerHTML = Object.entries(filters).map(([id, config]) => `
+      <button data-filter="${id}" class="flex flex-col items-center gap-1 p-2 rounded-xl border-2 transition-all min-w-[70px] ${state.filter === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.filter === id}">
+        <div class="w-20 h-15 rounded-lg bg-gradient-to-br from-gray-200 to-gray-300" style="filter: ${config.css}"></div>
+        <span class="text-xs font-medium ${state.filter === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+    
+    resultsFilterOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.filter = btn.dataset.filter;
+        renderResultsFilterOptions();
+        renderResultsStrip();
+      });
+    });
+  }
+
+  function renderResultsDateOptions() {
+    resultsDateOptions.innerHTML = dateFormats.map(fmt => `
+      <button data-format="${fmt.id}" class="px-3 py-1.5 text-sm rounded-lg border border-[var(--color-border)] hover:border-[var(--color-primary)] transition-colors ${state.dateOverlay?.id === fmt.id ? 'bg-[var(--color-primary)] text-white border-[var(--color-primary)]' : 'text-[var(--color-text)]'}">${fmt.label}</button>
+    `).join('');
+    
+    resultsDateOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const fmt = dateFormats.find(f => f.id === btn.dataset.format);
+        state.dateOverlay = fmt;
+        renderResultsDateOptions();
         renderResultsStrip();
       });
     });
