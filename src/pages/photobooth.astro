@@ -1083,8 +1083,13 @@ import Layout from '../layouts/Layout.astro';
         }
         ctx.drawImage(img, x, y, w, h);
 
-        // Draw frame border around photo cell based on frame style
-        if (frameConfig.style !== 'none' && frameConfig.border > 0) {
+        // Draw frame border or bars around photo cell based on frame style
+        if (frameConfig.style === 'bars') {
+          const barHeight = Math.round(h * 0.14); // cinematic letterbox bars (~14% of cell height)
+          ctx.fillStyle = '#000000';
+          ctx.fillRect(x, y, w, barHeight); // top bar
+          ctx.fillRect(x, y + h - barHeight, w, barHeight); // bottom bar
+        } else if (frameConfig.style !== 'none' && frameConfig.border > 0) {
           ctx.lineWidth = frameConfig.border;
           if (frameConfig.style === 'dashed') {
             ctx.setLineDash([frameConfig.border * 2, frameConfig.border * 2]);
@@ -1187,8 +1192,13 @@ import Layout from '../layouts/Layout.astro';
         }
         ctx.drawImage(img, x, y, w, h);
 
-        // Draw frame border around photo cell based on frame style
-        if (frameConfig.style !== 'none' && frameConfig.border > 0) {
+        // Draw frame border or bars around photo cell based on frame style
+        if (frameConfig.style === 'bars') {
+          const barHeight = Math.round(h * 0.14); // cinematic letterbox bars (~14% of cell height)
+          ctx.fillStyle = '#000000';
+          ctx.fillRect(x, y, w, barHeight); // top bar
+          ctx.fillRect(x, y + h - barHeight, w, barHeight); // bottom bar
+        } else if (frameConfig.style !== 'none' && frameConfig.border > 0) {
           ctx.lineWidth = frameConfig.border;
           if (frameConfig.style === 'dashed') {
             ctx.setLineDash([frameConfig.border * 2, frameConfig.border * 2]);
