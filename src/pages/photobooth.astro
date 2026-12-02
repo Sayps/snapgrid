@@ -21,9 +21,18 @@ import Layout from '../layouts/Layout.astro';
       <div id="layout-selector-bar" class="w-full max-w-[min(26rem,39vh)] mx-auto mb-6">
         <div class="flex items-center justify-between mb-2">
           <span class="text-xs font-semibold uppercase tracking-wider text-[var(--color-text-secondary)]">Layout</span>
-          <button id="layout-toggle-btn" class="btn-icon" aria-label="Toggle layout selector" aria-expanded="false">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
-          </button>
+          <div class="flex items-center gap-2">
+            <button id="card-mode-toggle-btn" class="btn-icon" aria-label="Toggle card mode" aria-pressed="false" title="Card Mode">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="28" rx="3"></rect>
+                <line x1="6" y1="6" x2="18" y2="6"></line>
+                <line x1="6" y1="12" x2="18" y2="12"></line>
+              </svg>
+            </button>
+            <button id="layout-toggle-btn" class="btn-icon" aria-label="Toggle layout selector" aria-expanded="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+            </button>
+          </div>
         </div>
         <div id="layout-selector" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
           <!-- Layout options injected by JS -->
@@ -99,6 +108,18 @@ import Layout from '../layouts/Layout.astro';
         <!-- Inline Edit Controls (shown after clicking Edit Strip) -->
         <div id="results-edit-controls" class="mt-6 pt-6 border-t border-[var(--color-border)] hidden">
           <div class="space-y-4">
+            <div id="card-size-container" class="hidden">
+              <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Card Size</label>
+              <div id="card-size-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide"></div>
+            </div>
+            <div id="film-look-container" class="hidden">
+              <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Film Look</label>
+              <div id="film-look-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide"></div>
+            </div>
+            <div id="frame-pattern-container" class="hidden">
+              <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Frame Pattern</label>
+              <div id="frame-pattern-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide"></div>
+            </div>
             <div>
               <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Frame Style</label>
               <div id="results-frame-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide"></div>
@@ -110,6 +131,13 @@ import Layout from '../layouts/Layout.astro';
             <div>
               <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Filter</label>
               <div id="results-filter-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide"></div>
+            </div>
+            <div id="zoom-container" class="hidden">
+              <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Photo Zoom</label>
+              <div class="flex items-center gap-3">
+                <input type="range" id="zoom-slider" min="1" max="2.5" step="0.1" value="1" class="flex-1 h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]" aria-label="Photo zoom level">
+                <span id="zoom-value" class="text-xs text-[var(--color-text-secondary)] min-w-[40px] text-right">1.0x</span>
+              </div>
             </div>
             <div>
               <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Date</label>
@@ -280,7 +308,19 @@ import Layout from '../layouts/Layout.astro';
     duoConnected: false,
     duoStream: null,
     stripStyle: 'classic',
-    cameraStyle: 'default' // default, cyberpunk, vintage, korean-clean, korean-blush, korean-butter, korean-sky, korean-midnight, polaroid, glass
+    cameraStyle: 'default', // default, cyberpunk, vintage, korean-clean, korean-blush, korean-butter, korean-sky, korean-midnight, polaroid, glass
+    // Card mode
+    cardMode: false,
+    cardSize: 'classic',
+    // Film looks
+    filmLook: 'original',
+    // Photo pan/zoom per photo
+    photoPan: [],
+    photoZoom: [],
+    // Frame pattern
+    framePattern: 'none',
+    // Currently selected photo index for editing
+    selectedPhotoIndex: 0
   };
 
   // DOM Elements
@@ -309,6 +349,16 @@ import Layout from '../layouts/Layout.astro';
   const resetBtn = document.getElementById('reset-btn');
   const layoutSelector = document.getElementById('layout-selector');
   const layoutToggleBtn = document.getElementById('layout-toggle-btn');
+  const cardModeToggleBtn = document.getElementById('card-mode-toggle-btn');
+  const cardSizeOptions = document.getElementById('card-size-options');
+  const cardSizeContainer = document.getElementById('card-size-container');
+  const filmLookOptions = document.getElementById('film-look-options');
+  const framePatternOptions = document.getElementById('frame-pattern-options');
+  const zoomSlider = document.getElementById('zoom-slider');
+  const zoomValue = document.getElementById('zoom-value');
+  const zoomContainer = document.getElementById('zoom-container');
+  const filmLookContainer = document.getElementById('film-look-container');
+  const framePatternContainer = document.getElementById('frame-pattern-container');
   const frameOptions = document.getElementById('frame-options');
   const frameColorOptions = document.getElementById('frame-color-options');
   const cameraStyleOptions = document.getElementById('camera-style-options');
@@ -414,6 +464,33 @@ import Layout from '../layouts/Layout.astro';
     pastel: { name: 'Pastel', css: 'saturate(0.6) brightness(1.15) contrast(0.9)' }
   };
 
+  // Card size configurations
+  const cardSizes = {
+    classic: { name: 'Classic', width: 340, height: 440, photoWidth: 260, photoHeight: 260, bottomStrip: 80 },
+    wide: { name: 'Wide', width: 440, height: 340, photoWidth: 300, photoHeight: 220, bottomStrip: 60 },
+    mini: { name: 'Mini', width: 220, height: 320, photoWidth: 160, photoHeight: 160, bottomStrip: 60 }
+  };
+
+  // Film look configurations
+  const filmLooks = {
+    original: { name: 'Original', css: 'none' },
+    color: { name: 'Color', css: 'sepia(0.25) contrast(1.05) saturate(1.1) brightness(1.02)' },
+    bw: { name: 'B&W', css: 'grayscale(1) contrast(1.15) brightness(1.05)' },
+    cool: { name: 'Cool', css: 'hue-rotate(170deg) saturate(0.85) contrast(1.1)' },
+    expired: { name: 'Expired', css: 'sepia(0.4) contrast(0.85) brightness(1.1) saturate(0.8)' },
+    blueduo: { name: 'Blue Duo', css: 'grayscale(1) sepia(0.3) hue-rotate(180deg) saturate(3)' },
+    redduo: { name: 'Red Duo', css: 'grayscale(1) sepia(0.8) hue-rotate(320deg) saturate(4)' }
+  };
+
+  // Frame pattern configurations
+  const framePatterns = {
+    none: { name: 'None', draw: null },
+    christmas: { name: 'Christmas', draw: drawChristmasPattern },
+    gingham: { name: 'Gingham', draw: drawGinghamPattern },
+    floral: { name: 'Floral', draw: drawFloralPattern },
+    dots: { name: 'Polka Dots', draw: drawDotsPattern }
+  };
+
   // Sticker configurations
   const stickers = [
     { id: 'heart', emoji: '❤️', name: 'Heart' },
@@ -464,6 +541,9 @@ import Layout from '../layouts/Layout.astro';
     renderFilterOptions();
     renderStickerOptions();
     renderDateFormatOptions();
+    renderCardSizeOptions();
+    renderFilmLookOptions();
+    renderFramePatternOptions();
     updateShotCounter();
     loadSounds();
     // Auto-hide swipe hint after 5 seconds
@@ -574,10 +654,27 @@ import Layout from '../layouts/Layout.astro';
       resultsEditControls.classList.remove('hidden');
       editPhotosBtn.classList.add('hidden');
       resetFromResultsBtn.classList.add('hidden');
+      cardSizeContainer.classList.toggle('hidden', !state.cardMode);
+      filmLookContainer.classList.toggle('hidden', !state.cardMode);
+      framePatternContainer.classList.toggle('hidden', !state.cardMode);
+      zoomContainer.classList.toggle('hidden', !state.cardMode);
       renderResultsFrameOptions();
       renderResultsFrameColorOptions();
       renderResultsFilterOptions();
       renderResultsDateOptions();
+      renderCardSizeOptions();
+      renderFilmLookOptions();
+      renderFramePatternOptions();
+      // Initialize pan/zoom for all photos if not already set
+      while (state.photoPan.length < state.photos.length) {
+        state.photoPan.push({ x: 0, y: 0 });
+        state.photoZoom.push(1.0);
+      }
+      // Set zoom slider to first photo's zoom
+      if (state.photos.length > 0) {
+        zoomSlider.value = state.photoZoom[0];
+        zoomValue.textContent = state.photoZoom[0].toFixed(1) + 'x';
+      }
     });
     
     doneEditingBtn?.addEventListener('click', () => {
@@ -587,6 +684,90 @@ import Layout from '../layouts/Layout.astro';
     });
     
     downloadResultsStripBtn?.addEventListener('click', downloadStrip);
+    
+    // Track which photo is being edited in results panel
+    resultsStripCanvas?.addEventListener('click', (e) => {
+      if (state.cardMode && state.photos.length > 0) {
+        const rect = resultsStripCanvas.getBoundingClientRect();
+        const y = e.clientY - rect.top;
+        const sizeConfig = cardSizes[state.cardSize];
+        const cardWithBottomStrip = sizeConfig.height + sizeConfig.bottomStrip;
+        const scale = resultsStripCanvas.width / rect.width;
+        const cardIndex = Math.floor((y * scale) / cardWithBottomStrip);
+        if (cardIndex >= 0 && cardIndex < state.photos.length) {
+          setSelectedPhotoIndex(cardIndex);
+        }
+      }
+    });
+    
+    // Drag to pan photo
+    let isDragging = false;
+    let dragStart = { x: 0, y: 0 };
+    
+    resultsStripCanvas?.addEventListener('mousedown', (e) => {
+      if (state.cardMode && state.photos.length > 0) {
+        const selectedIdx = getSelectedPhotoIndex();
+        if (selectedIdx >= 0) {
+          isDragging = true;
+          dragStart = { x: e.clientX, y: e.clientY };
+          resultsStripCanvas.style.cursor = 'grabbing';
+        }
+      }
+    });
+    
+    document.addEventListener('mousemove', (e) => {
+      if (isDragging && state.cardMode) {
+        const selectedIdx = getSelectedPhotoIndex();
+        if (selectedIdx >= 0) {
+          const dx = (e.clientX - dragStart.x) / state.photoZoom[selectedIdx];
+          const dy = (e.clientY - dragStart.y) / state.photoZoom[selectedIdx];
+          state.photoPan[selectedIdx].x += dx;
+          state.photoPan[selectedIdx].y += dy;
+          dragStart = { x: e.clientX, y: e.clientY };
+          renderResultsStrip();
+        }
+      }
+    });
+    
+    document.addEventListener('mouseup', () => {
+      if (isDragging) {
+        isDragging = false;
+        resultsStripCanvas.style.cursor = 'default';
+      }
+    });
+    
+    // Touch support for drag
+    resultsStripCanvas?.addEventListener('touchstart', (e) => {
+      if (state.cardMode && state.photos.length > 0) {
+        const selectedIdx = getSelectedPhotoIndex();
+        if (selectedIdx >= 0) {
+          isDragging = true;
+          const touch = e.touches[0];
+          dragStart = { x: touch.clientX, y: touch.clientY };
+        }
+      }
+    }, { passive: true });
+    
+    document.addEventListener('touchmove', (e) => {
+      if (isDragging && state.cardMode) {
+        const selectedIdx = getSelectedPhotoIndex();
+        if (selectedIdx >= 0) {
+          const touch = e.touches[0];
+          const dx = (touch.clientX - dragStart.x) / state.photoZoom[selectedIdx];
+          const dy = (touch.clientY - dragStart.y) / state.photoZoom[selectedIdx];
+          state.photoPan[selectedIdx].x += dx;
+          state.photoPan[selectedIdx].y += dy;
+          dragStart = { x: touch.clientX, y: touch.clientY };
+          renderResultsStrip();
+        }
+      }
+    }, { passive: true });
+    
+    document.addEventListener('touchend', () => {
+      isDragging = false;
+    });
+    
+    cardModeToggleBtn?.addEventListener('click', toggleCardMode);
     
     layoutToggleBtn?.addEventListener('click', () => {
       const expanded = layoutToggleBtn.getAttribute('aria-expanded') === 'true';
@@ -601,6 +782,16 @@ import Layout from '../layouts/Layout.astro';
     
     formatPng?.addEventListener('click', () => setFormat('png'));
     formatPdf?.addEventListener('click', () => setFormat('pdf'));
+    
+    zoomSlider?.addEventListener('input', (e) => {
+      const zoom = parseFloat(e.target.value);
+      const selectedIdx = getSelectedPhotoIndex();
+      if (selectedIdx >= 0) {
+        state.photoZoom[selectedIdx] = zoom;
+        zoomValue.textContent = zoom.toFixed(1) + 'x';
+        renderResultsStrip();
+      }
+    });
     
     dateToggle?.addEventListener('change', (e) => {
       state.dateOverlay = e.target.checked ? dateFormats[0] : null;
@@ -879,6 +1070,314 @@ import Layout from '../layouts/Layout.astro';
     });
   }
 
+  function toggleCardMode() {
+    state.cardMode = !state.cardMode;
+    cardModeToggleBtn?.setAttribute('aria-pressed', String(state.cardMode));
+    cardModeToggleBtn?.classList.toggle('bg-[var(--color-primary)]', state.cardMode);
+    cardModeToggleBtn?.classList.toggle('text-white', state.cardMode);
+    cardModeToggleBtn?.classList.toggle('bg-white/80', !state.cardMode);
+    
+    cardSizeContainer?.classList.toggle('hidden', !state.cardMode);
+    filmLookContainer?.classList.toggle('hidden', !state.cardMode);
+    framePatternContainer?.classList.toggle('hidden', !state.cardMode);
+    zoomContainer?.classList.toggle('hidden', !state.cardMode);
+    renderResultsStrip();
+  }
+
+  function renderCardSizeOptions() {
+    const container = document.getElementById('card-size-options');
+    if (!container) return;
+    
+    container.innerHTML = Object.entries(cardSizes).map(([id, config]) => `
+      <button data-size="${id}" class="flex flex-col items-center gap-1 p-2 rounded-xl border-2 transition-all min-w-[60px] ${state.cardSize === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.cardSize === id}">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-gray-200 to-gray-300"></div>
+        <span class="text-xs font-medium ${state.cardSize === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+    
+    container.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.cardSize = btn.dataset.size;
+        renderCardSizeOptions();
+        if (state.cardMode) {
+          renderResultsStrip();
+        }
+      });
+    });
+  }
+
+  function getSelectedPhotoIndex() {
+    return state.selectedPhotoIndex || 0;
+  }
+
+  function setSelectedPhotoIndex(index) {
+    state.selectedPhotoIndex = index;
+    // Update zoom slider for the newly selected photo
+    if (state.photoZoom[index] !== undefined) {
+      zoomSlider.value = state.photoZoom[index];
+      zoomValue.textContent = state.photoZoom[index].toFixed(1) + 'x';
+    }
+  }
+
+  function renderFilmLookOptions() {
+    const container = document.getElementById('film-look-options');
+    if (!container) return;
+    
+    container.innerHTML = Object.entries(filmLooks).map(([id, config]) => `
+      <button data-look="${id}" class="flex flex-col items-center gap-1 p-2 rounded-xl border-2 transition-all min-w-[70px] ${state.filmLook === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.filmLook === id}">
+        <div class="w-20 h-15 rounded-lg bg-gradient-to-br from-gray-200 to-gray-300" style="filter: ${config.css}"></div>
+        <span class="text-xs font-medium ${state.filmLook === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+    
+    container.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.filmLook = btn.dataset.look;
+        renderFilmLookOptions();
+        renderResultsStrip();
+      });
+    });
+  }
+
+  function renderFramePatternOptions() {
+    const container = document.getElementById('frame-pattern-options');
+    if (!container) return;
+    
+    container.innerHTML = Object.entries(framePatterns).map(([id, config]) => `
+      <button data-pattern="${id}" class="flex flex-col items-center gap-1 p-2 rounded-xl border-2 transition-all min-w-[70px] ${state.framePattern === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.framePattern === id}">
+        <div class="w-20 h-15 rounded-lg bg-gradient-to-br from-gray-200 to-gray-300 pattern-preview" data-pattern="${id}"></div>
+        <span class="text-xs font-medium ${state.framePattern === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+    
+    // Render pattern previews
+    container.querySelectorAll('.pattern-preview').forEach(el => {
+      const patternId = el.dataset.pattern;
+      const previewCanvas = document.createElement('canvas');
+      previewCanvas.width = 80;
+      previewCanvas.height = 60;
+      const pctx = previewCanvas.getContext('2d');
+      if (framePatterns[patternId]?.draw) {
+        framePatterns[patternId].draw(pctx, 80, 60);
+      }
+      el.style.backgroundImage = `url(${previewCanvas.toDataURL()})`;
+    });
+    
+    container.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.framePattern = btn.dataset.pattern;
+        renderFramePatternOptions();
+        renderResultsStrip();
+      });
+    });
+  }
+
+  // Pattern drawing functions
+  function drawChristmasPattern(ctx, width, height) {
+    // Red background
+    ctx.fillStyle = '#dc2626';
+    ctx.fillRect(0, 0, width, height);
+    // White snowflakes/bells pattern
+    ctx.fillStyle = 'rgba(255,255,255,0.9)';
+    for (let x = 10; x < width; x += 25) {
+      for (let y = 10; y < height; y += 25) {
+        ctx.beginPath();
+        ctx.arc(x, y, 3, 0, Math.PI * 2);
+        ctx.fill();
+        // Cross shape for snowflake
+        ctx.fillRect(x - 6, y - 1, 12, 2);
+        ctx.fillRect(x - 1, y - 6, 2, 12);
+      }
+    }
+  }
+
+  function drawGinghamPattern(ctx, width, height) {
+    // Light pink/blue gingham
+    const colors = ['#fce7f3', '#bfdbfe', '#fdf2f8', '#eff6ff'];
+    const squareSize = 15;
+    for (let x = 0; x < width; x += squareSize) {
+      for (let y = 0; y < height; y += squareSize) {
+        const colorIndex = Math.floor(x / squareSize + y / squareSize) % colors.length;
+        ctx.fillStyle = colors[colorIndex];
+        ctx.fillRect(x, y, squareSize, squareSize);
+      }
+    }
+  }
+
+  function drawFloralPattern(ctx, width, height) {
+    // Pastel floral background
+    ctx.fillStyle = '#fef3c7';
+    ctx.fillRect(0, 0, width, height);
+    // Simple flower shapes
+    ctx.fillStyle = 'rgba(244, 114, 182, 0.6)';
+    for (let x = 20; x < width; x += 35) {
+      for (let y = 20; y < height; y += 35) {
+        // Draw a simple 5-petal flower
+        for (let i = 0; i < 5; i++) {
+          const angle = (i * Math.PI * 2) / 5;
+          const px = x + Math.cos(angle) * 6;
+          const py = y + Math.sin(angle) * 6;
+          ctx.beginPath();
+          ctx.arc(px, py, 4, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        // Center
+        ctx.fillStyle = 'rgba(249, 115, 22, 0.8)';
+        ctx.beginPath();
+        ctx.arc(x, y, 3, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = 'rgba(244, 114, 182, 0.6)';
+      }
+    }
+  }
+
+  function drawDotsPattern(ctx, width, height) {
+    // Polka dots
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, width, height);
+    ctx.fillStyle = '#ec4899';
+    const dotRadius = 5;
+    const spacing = 20;
+    for (let x = spacing; x < width; x += spacing) {
+      for (let y = spacing; y < height; y += spacing) {
+        ctx.beginPath();
+        ctx.arc(x, y, dotRadius, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+  }
+
+  // Apply film grain effect
+  function applyFilmGrain(ctx, width, height, intensity = 0.08) {
+    const imageData = ctx.getImageData(0, 0, width, height);
+    const data = imageData.data;
+    for (let i = 0; i < data.length; i += 4) {
+      const grain = (Math.random() - 0.5) * 255 * intensity;
+      data[i] = Math.min(255, Math.max(0, data[i] + grain));     // R
+      data[i + 1] = Math.min(255, Math.max(0, data[i + 1] + grain)); // G
+      data[i + 2] = Math.min(255, Math.max(0, data[i + 2] + grain)); // B
+    }
+    ctx.putImageData(imageData, 0, 0);
+  }
+
+  async function renderCard(photoDataUrl, index) {
+    const sizeConfig = cardSizes[state.cardSize];
+    const cardWidth = sizeConfig.width;
+    const cardHeight = sizeConfig.height;
+    const photoW = sizeConfig.photoWidth;
+    const photoH = sizeConfig.photoHeight;
+    const bottomStripH = sizeConfig.bottomStrip;
+    
+    const cardCanvas = document.createElement('canvas');
+    cardCanvas.width = cardWidth;
+    cardCanvas.height = cardHeight + bottomStripH;
+    const ctx = cardCanvas.getContext('2d');
+    
+    // White card stock background with rounded corners
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, cardWidth, cardHeight + bottomStripH);
+    
+    // Soft shadow on card
+    ctx.shadowColor = 'rgba(0, 0, 0, 0.25)';
+    ctx.shadowBlur = 12;
+    ctx.shadowOffsetX = 0;
+    ctx.shadowOffsetY = 4;
+    
+    const img = new Image();
+    img.src = photoDataUrl;
+    await new Promise(resolve => { img.onload = resolve; });
+    
+    // Photo inset with padding
+    const photoPaddingX = 10;
+    const photoPaddingY = 10;
+    const photoX = photoPaddingX;
+    const photoY = photoPaddingY;
+    const photoWWithPadding = photoW;
+    const photoHWithPadding = photoH;
+    
+    // Apply film look filter if set
+    const filmLookConfig = filmLooks[state.filmLook];
+    if (filmLookConfig && filmLookConfig.css && filmLookConfig.css !== 'none') {
+      ctx.filter = filmLookConfig.css;
+    }
+    
+    // Apply frame pattern as background behind photo if in card mode and pattern is selected
+    if (state.cardMode && state.framePattern !== 'none' && framePatterns[state.framePattern]?.draw) {
+      // Draw pattern in photo area
+      const patternX = photoX - 5;
+      const patternY = photoY - 5;
+      const patternW = photoW + 10;
+      const patternH = photoH + 10;
+      ctx.save();
+      roundRect(ctx, patternX, patternY, patternW, patternH, 8);
+      ctx.clip();
+      framePatterns[state.framePattern].draw(ctx, patternW, patternH);
+      ctx.restore();
+    }
+    
+    // Apply regular filter if set (for strip mode compatibility)
+    if (state.filter && filters[state.filter]?.css && filters[state.filter].css !== 'none') {
+      ctx.filter = filters[state.filter].css;
+    }
+    
+    // Apply pan and zoom
+    const zoom = state.photoZoom[index] || 1.0;
+    const pan = state.photoPan[index] || { x: 0, y: 0 };
+    const drawW = photoW * zoom;
+    const drawH = photoH * zoom;
+    const drawX = photoX + (photoW - drawW) / 2 + pan.x;
+    const drawY = photoY + (photoH - drawH) / 2 + pan.y;
+    
+    // Draw photo with pan/zoom
+    ctx.drawImage(img, drawX, drawY, drawW, drawH);
+    
+    // Reset shadow for frame
+    ctx.shadowColor = 'transparent';
+    
+    // Frame border around photo using frameConfig
+    const frameConfig = frames[state.frameStyle];
+    const frameColor = frameColors[state.frameColor] || '#ffffff';
+    
+    if (frameConfig && frameConfig.style !== 'none') {
+      ctx.save();
+      ctx.lineWidth = Math.max(frameConfig.border, 1);
+      ctx.strokeStyle = frameColor;
+      
+      const radius = Math.min(8, frameConfig.radius);
+      
+      // Draw the frame border around photo
+      const drawX = photoX - Math.max(frameConfig.border / 2, 2);
+      const drawY = photoY - Math.max(frameConfig.border / 2, 2);
+      const drawW = photoW + Math.max(frameConfig.border, 4);
+      const drawH = photoH + Math.max(frameConfig.border, 4);
+      
+      roundRect(ctx, drawX, drawY, drawW, drawH, radius);
+      ctx.stroke();
+      ctx.restore();
+    }
+    
+    // Wide bottom strip (like Polaroid)
+    ctx.filter = 'none';
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, cardHeight, cardWidth, bottomStripH);
+    
+    // Date overlay text on card bottom
+    if (state.dateOverlay) {
+      const dateStr = state.dateOverlay.format(new Date());
+      ctx.font = 'bold 16px Arial';
+      ctx.fillStyle = '#1a1a1a';
+      ctx.textAlign = 'center';
+      ctx.fillText(dateStr, cardWidth / 2, cardHeight + bottomStripH / 2 + 6);
+    }
+    
+    // Apply film grain effect for film looks (except original)
+    if (state.filmLook !== 'original') {
+      applyFilmGrain(ctx, cardWidth, cardHeight + bottomStripH, 0.06);
+    }
+    
+    return cardCanvas;
+  }
+
   async function capturePhoto() {
     if (state.currentShot >= state.totalShots) return;
     
@@ -1018,6 +1517,18 @@ import Layout from '../layouts/Layout.astro';
     state.filter = 'none';
     state.frameColor = 'classic';
     state.cameraEffect = 'none';
+    // Reset card mode state
+    state.cardMode = false;
+    state.cardSize = 'classic';
+    state.filmLook = 'original';
+    state.photoPan = [];
+    state.photoZoom = [];
+    state.framePattern = 'none';
+    state.selectedPhotoIndex = 0;
+    // Reset UI
+    cardModeToggleBtn?.setAttribute('aria-pressed', 'false');
+    cardModeToggleBtn?.classList.remove('bg-[var(--color-primary)]', 'text-white');
+    cardModeToggleBtn?.classList.add('bg-white/80');
     dateToggle.checked = false;
     dateFormatOptions.classList.add('hidden');
     updateShotCounter();
@@ -1028,6 +1539,9 @@ import Layout from '../layouts/Layout.astro';
     renderFilterOptions();
     renderStickerOptions();
     renderDateFormatOptions();
+    renderCardSizeOptions();
+    renderFilmLookOptions();
+    renderFramePatternOptions();
     controlsPanel.classList.add('hidden');
     resultsPanel.classList.add('hidden');
     cameraContainer.classList.remove('hidden');
@@ -1036,6 +1550,12 @@ import Layout from '../layouts/Layout.astro';
   }
 
   async function downloadStrip() {
+    // Card mode: download individual cards
+    if (state.cardMode) {
+      await downloadCards();
+      return;
+    }
+    
     const layoutConfig = layouts[state.layout];
     const frameConfig = frames[state.frameStyle];
     const frameColor = frameColors[state.frameColor] || '#ffffff';
@@ -1155,26 +1675,60 @@ import Layout from '../layouts/Layout.astro';
       ctx.fillText(dateStr, stripWidth - 40, stripHeight - 40);
     }
     
+    downloadResultCanvas(stripCanvas, `snapgrid-${state.layout}-${Date.now()}`);
+  }
+
+  async function downloadCards() {
+    const sizeConfig = cardSizes[state.cardSize];
+    const cardW = sizeConfig.width;
+    const cardH = sizeConfig.height;
+    const cardWithBottomStrip = cardH + sizeConfig.bottomStrip;
+    
+    // Calculate composite height for all cards
+    const totalCards = state.photos.length;
+    const compositeHeight = cardWithBottomStrip * totalCards;
+    const compositeWidth = cardW;
+    
+    const compositeCanvas = document.createElement('canvas');
+    compositeCanvas.width = compositeWidth;
+    compositeCanvas.height = compositeHeight;
+    const ctx = compositeCanvas.getContext('2d');
+    
+    // Render each card
+    for (let i = 0; i < state.photos.length; i++) {
+      const cardCanvas = await renderCard(state.photos[i], i);
+      ctx.drawImage(cardCanvas, 0, i * cardWithBottomStrip);
+    }
+    
+    await downloadResultCanvas(compositeCanvas, `snapgrid-card-${Date.now()}`);
+  }
+
+  async function downloadResultCanvas(canvas, filename) {
     if (state.downloadFormat === 'png') {
       const link = document.createElement('a');
-      link.download = `snapgrid-${state.layout}-${Date.now()}.png`;
-      link.href = stripCanvas.toDataURL('image/png');
+      link.download = filename;
+      link.href = canvas.toDataURL('image/png');
       link.click();
     } else {
       const { jsPDF } = await import('https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js');
       const pdf = new jsPDF({
-        orientation: layoutConfig.aspect === '16/9' ? 'landscape' : 'portrait',
+        orientation: 'portrait',
         unit: 'px',
-        format: [stripWidth, stripHeight]
+        format: [canvas.width, canvas.height]
       });
-      pdf.addImage(stripCanvas.toDataURL('image/png'), 'PNG', 0, 0, stripWidth, stripHeight);
-      pdf.save(`snapgrid-${state.layout}-${Date.now()}.pdf`);
+      pdf.addImage(canvas.toDataURL('image/png'), 'PNG', 0, 0, canvas.width, canvas.height);
+      pdf.save(filename + '.pdf');
     }
-    
     playSound('success');
   }
 
   async function renderResultsStrip() {
+    // Card mode: render individual Polaroid cards
+    if (state.cardMode) {
+      await renderCardsStrip();
+      return;
+    }
+    
     const layoutConfig = layouts[state.layout];
     const frameConfig = frames[state.frameStyle];
     const frameColor = frameColors[state.frameColor] || '#ffffff';
@@ -1292,6 +1846,19 @@ import Layout from '../layouts/Layout.astro';
       ctx.fillStyle = '#1a1a1a';
       ctx.textAlign = 'right';
       ctx.fillText(dateStr, stripWidth - 40, stripHeight - 40);
+    }
+    
+    // Apply film look for strip mode
+    const filmLookConfig = filmLooks[state.filmLook];
+    if (filmLookConfig && filmLookConfig.css && filmLookConfig.css !== 'none') {
+      ctx.filter = filmLookConfig.css;
+      ctx.drawImage(stripCanvas, 0, 0);
+      ctx.filter = 'none';
+    }
+    
+    // Apply film grain for strip mode
+    if (state.filmLook !== 'original') {
+      applyFilmGrain(ctx, stripWidth, stripHeight, 0.06);
     }
     
     // Render to results canvas (scale to fit container)
@@ -1304,6 +1871,40 @@ import Layout from '../layouts/Layout.astro';
     
     // Set CSS max-height to maintain aspect ratio
     resultsCanvas.style.maxHeight = `${stripHeight * scale * 0.9}px`;
+  }
+
+  async function renderCardsStrip() {
+    const sizeConfig = cardSizes[state.cardSize];
+    const cardW = sizeConfig.width;
+    const cardH = sizeConfig.height;
+    const cardWithBottomStrip = cardH + sizeConfig.bottomStrip;
+    
+    // Calculate composite height for all cards
+    const totalCards = state.photos.length;
+    const compositeHeight = cardWithBottomStrip * totalCards;
+    const compositeWidth = cardW;
+    
+    const compositeCanvas = document.createElement('canvas');
+    compositeCanvas.width = compositeWidth;
+    compositeCanvas.height = compositeHeight;
+    const ctx = compositeCanvas.getContext('2d');
+    
+    // Render each card
+    for (let i = 0; i < state.photos.length; i++) {
+      const cardCanvas = await renderCard(state.photos[i], i);
+      ctx.drawImage(cardCanvas, 0, i * cardWithBottomStrip);
+    }
+    
+    // Render to results canvas
+    const resultsCanvas = resultsStripCanvas;
+    const scale = Math.min(800 / compositeWidth, 600 / compositeHeight);
+    resultsCanvas.width = compositeWidth;
+    resultsCanvas.height = compositeHeight;
+    const rCtx = resultsCanvas.getContext('2d');
+    rCtx.drawImage(compositeCanvas, 0, 0);
+    
+    // Set CSS max-height to maintain aspect ratio
+    resultsCanvas.style.maxHeight = `${compositeHeight * scale}px`;
   }
 
   function roundRect(ctx, x, y, width, height, radius) {
