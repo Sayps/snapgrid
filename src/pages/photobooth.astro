@@ -763,12 +763,18 @@ import Layout from '../layouts/Layout.astro';
     updateShotCounter();
     
     if (state.currentShot < state.totalShots) {
+      console.log('Continuing capturing, currentShot:', state.currentShot, 'totalShots:', state.totalShots);
       await showCountdown();
     } else {
-      console.log('Finished capturing, showing controls panel');
+      console.log('Finished capturing, showing controls panel. Elements found:', {
+        captureBtn: !!captureBtn,
+        shotCounter: !!shotCounter,
+        controlsPanel: !!controlsPanel
+      });
       captureBtn.classList.add('hidden');
       shotCounter.classList.add('hidden');
       controlsPanel.classList.remove('hidden');
+      console.log('Controls panel hidden removed:', controlsPanel.classList.contains('hidden'));
       switchTab('frame');
     }
   }
