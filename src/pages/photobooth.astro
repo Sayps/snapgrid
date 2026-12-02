@@ -103,10 +103,10 @@ import Layout from '../layouts/Layout.astro';
         <div class="card p-6">
           <!-- Frame & Filter Tabs -->
           <div class="flex gap-1 mb-6 bg-gray-100 rounded-xl p-1" role="tablist">
-            <button id="tab-frame" class="flex-1 py-2.5 px-4 rounded-lg text-sm font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="true" aria-controls="frame-panel">Frame</button>
-            <button id="tab-filter" class="flex-1 py-2.5 px-4 rounded-lg text-sm font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="filter-panel">Filter</button>
-            <button id="tab-sticker" class="flex-1 py-2.5 px-4 rounded-lg text-sm font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="sticker-panel">Stickers</button>
-            <button id="tab-date" class="flex-1 py-2.5 px-4 rounded-lg text-sm font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="date-panel">Date</button>
+            <button id="tab-frame" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="true" aria-controls="frame-panel">Frame</button>
+            <button id="tab-filter" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="filter-panel">Filter</button>
+            <button id="tab-sticker" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="sticker-panel">Stickers</button>
+            <button id="tab-date" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="date-panel">Date</button>
           </div>
 
           <!-- Frame Panel -->
@@ -132,7 +132,7 @@ import Layout from '../layouts/Layout.astro';
           </div>
 
           <!-- Filter Panel -->
-          <div id="filter-panel" class="space-y-6 hidden" role="tabpanel">
+          <div id="filter-panel" class="space-y-6 pb-8 hidden" role="tabpanel">
             <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Filter</label>
             <div id="filter-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
               <!-- Filter options injected by JS -->
@@ -140,7 +140,7 @@ import Layout from '../layouts/Layout.astro';
           </div>
 
           <!-- Sticker Panel -->
-          <div id="sticker-panel" class="space-y-6 hidden" role="tabpanel">
+          <div id="sticker-panel" class="space-y-6 pb-8 hidden" role="tabpanel">
             <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Stickers</label>
             <div id="sticker-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
               <!-- Sticker options injected by JS -->
@@ -148,7 +148,7 @@ import Layout from '../layouts/Layout.astro';
           </div>
 
           <!-- Date Panel -->
-          <div id="date-panel" class="space-y-6 hidden" role="tabpanel">
+          <div id="date-panel" class="space-y-6 pb-8 hidden" role="tabpanel">
             <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Date Overlay</label>
             <div class="flex items-center gap-3">
               <label class="flex items-center gap-2 cursor-pointer">
