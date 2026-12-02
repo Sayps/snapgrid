@@ -1,0 +1,77 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="Premium - SnapGrid">
+  <div id="app" class="min-h-screen flex flex-col bg-gray-50">
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-sm border-b border-gray-200 px-4 py-3">
+      <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <a href="/" class="flex items-center gap-2 text-xl font-bold text-gray-900">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-cyan-500"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+          <span>SnapGrid</span>
+        </a>
+        <a href="/" class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors rounded-lg hover:bg-gray-100">
+          &larr; Back to Home
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl mx-auto px-4 py-12 w-full">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h1 class="text-4xl font-extrabold text-gray-900 tracking-tight sm:text-5xl mb-4">Completely Free & Ad-Free</h1>
+        <p class="text-lg text-gray-600">100% free forever, with no strings attached</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 mb-12">
+        <div class="text-center mb-6">
+          <span class="inline-block w-16 h-16 bg-cyan-100 text-cyan-600 rounded-full flex items-center justify-center text-3xl">✨</span>
+        </div>
+        <p class="text-gray-600 leading-relaxed mb-6 text-center">
+          SnapGrid is and will always be <strong>completely free and ad-free</strong>. No banners, no pop-ups, no tracking, no subscriptions.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-6 text-center">
+          We built this because we wanted a simple, private photobooth tool for ourselves — and we're sharing it with you.
+        </p>
+
+        <div class="bg-gray-50 rounded-xl p-6">
+          <h3 class="font-semibold text-gray-900 mb-4 text-center">What this means for you:</h3>
+          <ul class="space-y-3 text-gray-600 max-w-md mx-auto">
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Zero ads, zero tracking</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>No email required, no account needed</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Your photos never leave your device</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Works offline after first load</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <a href="/layouts" class="inline-flex items-center gap-2 px-6 py-3 bg-cyan-500 text-white font-semibold rounded-xl hover:bg-cyan-600 transition-colors shadow-lg hover:shadow-xl">
+          Start Creating <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+        </a>
+      </div>
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 px-4 py-12">
+      <div class="max-w-6xl mx-auto text-center">
+        <p class="text-gray-500 mb-4">&copy; 2026 SnapGrid. All rights reserved.</p>
+        <nav class="flex flex-col md:flex-row items-center justify-center gap-6 text-sm text-gray-600">
+          <a href="/layouts" class="hover:text-cyan-600 transition-colors">Layouts</a>
+          <a href="/spotlight" class="hover:text-cyan-600 transition-colors">Gallery</a>
+          <a href="/ad-free" class="hover:text-cyan-600 transition-colors">Premium</a>
+          <a href="/contact" class="hover:text-cyan-600 transition-colors">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+</Layout>

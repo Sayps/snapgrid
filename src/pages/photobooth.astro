@@ -1,0 +1,941 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Photobooth - SnapGrid">
+  <!-- Preload camera permission prompt styles -->
+  <style is:global>
+    .camera-prompt-overlay {
+      animation: fadeIn 0.3s ease-out;
+    }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+
+  <!-- Main Photobooth Content -->
+  <main class="flex-1 flex flex-col min-h-screen relative" style="margin-top: 64px;">
+    
+    <!-- Camera Access Section -->
+    <div id="camera-section" class="flex-1 flex flex-col items-center justify-center pt-24 pb-8 px-4 relative">
+
+      <!-- Layout Selector Bar -->
+      <div id="layout-selector-bar" class="w-full max-w-[min(26rem,39vh)] mx-auto mb-6">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-semibold uppercase tracking-wider text-[var(--color-text-secondary)]">Layout</span>
+          <button id="layout-toggle-btn" class="btn-icon" aria-label="Toggle layout selector" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+          </button>
+        </div>
+        <div id="layout-selector" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+          <!-- Layout options injected by JS -->
+        </div>
+      </div>
+
+      <!-- Camera Container -->
+      <div id="camera-container" class="relative w-full max-w-[min(26rem,39vh)] aspect-[3/4] mx-auto camera-frame bg-gray-900">
+        <!-- Sound toggle button (Tucked inside camera box top-right) -->
+        <button id="sound-toggle-btn" class="absolute top-3 right-3 z-30 btn-icon" aria-label="Toggle sound" aria-pressed="false">
+          <svg id="sound-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <!-- Initial icon: Speaker with sound waves -->
+            <path d="M11 5L6 9H2v6h4l5 4V5zM19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />
+          </svg>
+        </button>
+        <video id="camera-display" class="w-full h-full object-cover" playsinline muted></video>
+        
+        <!-- Camera overlay for effects -->
+        <canvas id="camera-overlay" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+        
+        <!-- Play overlay (shown when camera is ready but not streaming) -->
+        <div id="play-overlay" class="absolute inset-0 bg-black/60 flex items-center justify-center z-10 hidden">
+          <div class="text-white text-center p-8">
+            <div class="w-16 h-16 mx-auto mb-4 bg-cyan-500 rounded-full flex items-center justify-center shadow-lg">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+            </div>
+            <p class="text-lg font-medium mb-2 text-white">Camera access granted</p>
+            <p class="text-sm text-[var(--color-text-secondary)]">Tap to start video feed</p>
+          </div>
+        </div>
+
+        <!-- Countdown overlay -->
+        <div id="countdown-overlay" class="absolute inset-0 flex items-center justify-center z-20 hidden">
+          <div class="text-8xl font-bold text-white" style="text-shadow: 0 0 20px rgba(0,0,0,0.8);">3</div>
+        </div>
+
+        <!-- Captured photo preview overlay -->
+        <div id="photo-preview-overlay" class="absolute inset-0 bg-black/50 flex items-center justify-center z-20 hidden">
+          <div class="relative max-w-full max-h-full p-4">
+            <canvas id="photo-preview-canvas" class="rounded-lg shadow-2xl max-w-full max-h-[80vh]"></canvas>
+            <div class="absolute top-4 right-4 flex gap-2">
+              <button id="retake-btn" class="btn-icon" aria-label="Retake photo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 4v10a2 2 0 0 0 2 2h10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+              </button>
+              <button id="keep-btn" class="btn btn-primary px-6" aria-label="Keep photo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-white"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Capture Button -->
+      <button id="capture-btn" class="w-20 h-20 inline-flex items-center justify-center btn btn-primary rounded-full shadow-lg mt-8 focus:outline-none" aria-label="Take photo">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-white">
+          <circle cx="12" cy="12" r="10"></circle>
+          <circle cx="12" cy="12" r="6"></circle>
+        </svg>
+      </button>
+
+      <!-- Shot Counter -->
+      <div id="shot-counter" class="mt-6 inline-flex items-center justify-center gap-3 rounded-full bg-[var(--color-card)] text-[var(--color-text)] text-sm font-medium px-5 py-3 shadow-xl border border-[var(--color-border)]">
+        <span id="current-shot" class="font-bold">0</span>
+        <span class="text-[var(--color-text-secondary)]">/</span>
+        <span id="total-shots">4</span>
+      </div>
+
+      <!-- Controls Panel (shown after all shots taken) -->
+      <div id="controls-panel" class="w-full max-w-[min(26rem,39vh)] mx-auto mt-8 hidden">
+        <div class="card p-6">
+          <!-- Frame & Filter Tabs -->
+          <div class="flex gap-1 mb-6 bg-gray-100 rounded-xl p-1" role="tablist">
+            <button id="tab-frame" class="flex-1 py-2.5 px-4 rounded-lg text-sm font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="true" aria-controls="frame-panel">Frame</button>
+            <button id="tab-filter" class="flex-1 py-2.5 px-4 rounded-lg text-sm font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="filter-panel">Filter</button>
+            <button id="tab-sticker" class="flex-1 py-2.5 px-4 rounded-lg text-sm font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="sticker-panel">Stickers</button>
+            <button id="tab-date" class="flex-1 py-2.5 px-4 rounded-lg text-sm font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="date-panel">Date</button>
+          </div>
+
+          <!-- Frame Panel -->
+          <div id="frame-panel" class="space-y-6" role="tabpanel">
+            <div>
+              <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Frame Style</label>
+              <div id="frame-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+                <!-- Frame options injected by JS -->
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Frame Color</label>
+              <div id="frame-color-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+                <!-- Frame color options injected by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Filter Panel -->
+          <div id="filter-panel" class="space-y-6 hidden" role="tabpanel">
+            <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Filter</label>
+            <div id="filter-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+              <!-- Filter options injected by JS -->
+            </div>
+          </div>
+
+          <!-- Sticker Panel -->
+          <div id="sticker-panel" class="space-y-6 hidden" role="tabpanel">
+            <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Stickers</label>
+            <div id="sticker-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+              <!-- Sticker options injected by JS -->
+            </div>
+          </div>
+
+          <!-- Date Panel -->
+          <div id="date-panel" class="space-y-6 hidden" role="tabpanel">
+            <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Date Overlay</label>
+            <div class="flex items-center gap-3">
+              <label class="flex items-center gap-2 cursor-pointer">
+                <input type="checkbox" id="date-toggle" class="w-4 h-4 text-[var(--color-primary)] border-[var(--color-border)] rounded focus:ring-[var(--color-primary)]">
+                <span class="text-sm text-[var(--color-text)]">Show date on strip</span>
+              </label>
+            </div>
+            <div id="date-format-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide hidden">
+              <!-- Date format options injected by JS -->
+            </div>
+          </div>
+
+          <!-- Download Section -->
+          <div class="pt-6 border-t border-[var(--color-border)]">
+            <div class="flex items-center justify-between mb-4">
+              <label class="text-sm font-semibold text-[var(--color-text)]">Format</label>
+              <div class="flex gap-2">
+                <button id="format-png" class="btn btn-secondary px-4 py-2 text-sm" data-format="png">PNG</button>
+                <button id="format-pdf" class="btn btn-secondary px-4 py-2 text-sm" data-format="pdf">PDF</button>
+              </div>
+            </div>
+            <button id="download-btn" class="btn btn-primary w-full py-3 text-base font-semibold rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)] focus:ring-offset-2">
+              Download Strip
+            </button>
+            <button id="reset-btn" class="mt-4 w-full py-2.5 btn btn-ghost text-sm font-medium rounded-lg focus:outline-none focus:ring-2 focus-ring-[var(--color-primary)]">
+              Start Over
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Sticker Panel (Modal) -->
+    <div id="sticker-modal" class="fixed inset-0 bg-black/50 flex items-center justify-center z-50 hidden">
+      <div class="bg-[var(--color-card)] rounded-[var(--radius-xl)] max-w-sm w-full mx-4 max-h-[85vh] flex flex-col shadow-xl border border-[var(--color-border)]">
+        <div class="p-5 border-b border-[var(--color-border)] flex items-center justify-between">
+          <h3 class="font-semibold text-lg text-[var(--color-text)]">Choose Sticker</h3>
+          <button id="close-sticker-modal" class="text-[var(--color-text-secondary)] hover:text-[var(--color-text)] text-2xl leading-none">&times;</button>
+        </div>
+        <div class="p-5 border-b border-[var(--color-border)]">
+          <p class="text-xs font-medium uppercase tracking-wider text-[var(--color-text-secondary)] mb-3">Add to photo:</p>
+          <div id="sticker-photo-selector" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+            <!-- Photo thumbnails injected by JS -->
+          </div>
+        </div>
+        <div class="p-5 overflow-y-auto flex-1">
+          <div id="sticker-grid" class="flex flex-wrap gap-2">
+            <!-- Sticker grid injected by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drawing Canvas Overlay -->
+    <canvas id="drawing-canvas" class="absolute inset-0 pointer-events-none hidden"></canvas>
+  </main>
+
+  <!-- Audio context for sound effects -->
+  <div id="audio-container" class="hidden">
+    <audio id="shutter-sound" preload="auto"></audio>
+    <audio id="success-sound" preload="auto"></audio>
+  </div>
+</Layout>
+
+<script is:inline>
+  // Photobooth state
+  const state = {
+    photos: [],
+    totalShots: 4,
+    currentShot: 0,
+    layout: 'classic',
+    frameColor: 'classic',
+    filter: 'none',
+    isDrawing: false,
+    drawingColor: '#000000',
+    drawingCanvas: null,
+    drawings: [],
+    dateOverlay: null,
+    facingMode: 'user',
+    downloadFormat: 'png',
+    soundEnabled: true,
+    // New features
+    cameraEffect: 'none',
+    duoMode: false,
+    duoRoomCode: '',
+    duoPeerId: null,
+    duoConnected: false,
+    duoStream: null,
+    stripStyle: 'classic'
+  };
+
+  // DOM Elements
+  const video = document.getElementById('camera-display');
+  const canvas = document.getElementById('photo-canvas');
+  const captureBtn = document.getElementById('capture-btn');
+  const retakeBtn = document.getElementById('retake-btn');
+  const keepBtn = document.getElementById('keep-btn');
+  const shotCounter = document.getElementById('shot-counter');
+  const currentShotEl = document.getElementById('current-shot');
+  const totalShotsEl = document.getElementById('total-shots');
+  const controlsPanel = document.getElementById('controls-panel');
+  const downloadBtn = document.getElementById('download-btn');
+  const resetBtn = document.getElementById('reset-btn');
+  const layoutSelector = document.getElementById('layout-selector');
+  const layoutToggleBtn = document.getElementById('layout-toggle-btn');
+  const frameOptions = document.getElementById('frame-options');
+  const frameColorOptions = document.getElementById('frame-color-options');
+  const filterOptions = document.getElementById('filter-options');
+  const stickerOptions = document.getElementById('sticker-options');
+  const dateToggle = document.getElementById('date-toggle');
+  const dateFormatOptions = document.getElementById('date-format-options');
+  const formatPng = document.getElementById('format-png');
+  const formatPdf = document.getElementById('format-pdf');
+  const tabFrame = document.getElementById('tab-frame');
+  const tabFilter = document.getElementById('tab-filter');
+  const tabSticker = document.getElementById('tab-sticker');
+  const tabDate = document.getElementById('tab-date');
+  const framePanel = document.getElementById('frame-panel');
+  const filterPanel = document.getElementById('filter-panel');
+  const stickerPanel = document.getElementById('sticker-panel');
+  const datePanel = document.getElementById('date-panel');
+  const stickerModal = document.getElementById('sticker-modal');
+  const closeStickerModal = document.getElementById('close-sticker-modal');
+  const stickerPhotoSelector = document.getElementById('sticker-photo-selector');
+  const stickerGrid = document.getElementById('sticker-grid');
+  const drawingCanvas = document.getElementById('drawing-canvas');
+  const playOverlay = document.getElementById('play-overlay');
+  const countdownOverlay = document.getElementById('countdown-overlay');
+  const photoPreviewOverlay = document.getElementById('photo-preview-overlay');
+  const photoPreviewCanvas = document.getElementById('photo-preview-canvas');
+  const cameraContainer = document.getElementById('camera-container');
+  const cameraOverlay = document.getElementById('camera-overlay');
+  const shutterSound = document.getElementById('shutter-sound');
+  const successSound = document.getElementById('success-sound');
+
+  // Layout configurations
+  const layouts = {
+    classic: { name: 'Classic', shots: 4, aspect: '3/4', grid: [1, 1, 1, 1] },
+    vintage: { name: 'Vintage', shots: 4, aspect: '3/4', grid: [1, 1, 1, 1] },
+    square: { name: 'Square', shots: 4, aspect: '1/1', grid: [2, 2] },
+    booth: { name: 'Booth', shots: 4, aspect: '3/4', grid: [1, 1, 1, 1] },
+    burst: { name: 'Burst', shots: 4, aspect: '3/4', grid: [1, 1, 1, 1] },
+    framed: { name: 'Framed', shots: 4, aspect: '3/4', grid: [1, 1, 1, 1] },
+    polaroid: { name: 'Polaroid', shots: 4, aspect: '3/4', grid: [1, 1, 1, 1] },
+    cinematic: { name: 'Cinematic', shots: 4, aspect: '16/9', grid: [1, 1, 1, 1] },
+    duo: { name: 'Duo', shots: 2, aspect: '1/1', grid: [2] }
+  };
+
+  // Frame configurations
+  const frames = {
+    classic: { name: 'Classic', border: 8, radius: 0, style: 'solid' },
+    vintage: { name: 'Vintage', border: 12, radius: 4, style: 'dashed' },
+    modern: { name: 'Modern', border: 4, radius: 12, style: 'solid' },
+    polaroid: { name: 'Polaroid', border: 16, radius: 4, style: 'solid', bottom: 40 },
+    cinematic: { name: 'Cinematic', border: 0, radius: 0, style: 'bars' },
+    ornate: { name: 'Ornate', border: 20, radius: 8, style: 'double' },
+    minimal: { name: 'Minimal', border: 2, radius: 0, style: 'solid' },
+    rounded: { name: 'Rounded', border: 8, radius: 24, style: 'solid' },
+    film: { name: 'Film', border: 10, radius: 2, style: 'sprockets' },
+    instagram: { name: 'Instagram', border: 12, radius: 16, style: 'solid' },
+    none: { name: 'None', border: 0, radius: 0, style: 'none' }
+  };
+
+  // Frame colors
+  const frameColors = {
+    classic: '#ffffff',
+    white: '#ffffff',
+    black: '#1a1a1a',
+    cyan: '#06b6d4',
+    pink: '#ec4899',
+    gold: '#fbbf24',
+    silver: '#94a3b8',
+    red: '#ef4444',
+    blue: '#3b82f6',
+    green: '#22c55e',
+    purple: '#a855f7',
+    orange: '#f97316'
+  };
+
+  // Filter configurations
+  const filters = {
+    none: { name: 'None', css: 'none' },
+    vintage: { name: 'Vintage', css: 'sepia(0.6) contrast(1.1) brightness(0.95)' },
+    bw: { name: 'B&W', css: 'grayscale(1) contrast(1.15)' },
+    cool: { name: 'Cool', css: 'hue-rotate(180deg) saturate(0.8)' },
+    warm: { name: 'Warm', css: 'sepia(0.3) saturate(1.2) brightness(1.05)' },
+    vivid: { name: 'Vivid', css: 'saturate(1.5) contrast(1.1)' },
+    dramatic: { name: 'Dramatic', css: 'contrast(1.3) brightness(0.9) saturate(1.2)' },
+    fade: { name: 'Fade', css: 'contrast(0.8) brightness(1.1) saturate(0.7)' },
+    noir: { name: 'Noir', css: 'grayscale(1) contrast(1.4) brightness(0.8)' },
+    retro: { name: 'Retro', css: 'sepia(0.4) contrast(0.9) saturate(1.1) hue-rotate(-10deg)' },
+    cyberpunk: { name: 'Cyberpunk', css: 'hue-rotate(90deg) saturate(1.5) contrast(1.2)' },
+    pastel: { name: 'Pastel', css: 'saturate(0.6) brightness(1.15) contrast(0.9)' }
+  };
+
+  // Sticker configurations
+  const stickers = [
+    { id: 'heart', emoji: '❤️', name: 'Heart' },
+    { id: 'star', emoji: '⭐', name: 'Star' },
+    { id: 'sparkles', emoji: '✨', name: 'Sparkles' },
+    { id: 'party', emoji: '🎉', name: 'Party' },
+    { id: 'cake', emoji: '🎂', name: 'Cake' },
+    { id: 'balloon', emoji: '🎈', name: 'Balloon' },
+    { id: 'gift', emoji: '🎁', name: 'Gift' },
+    { id: 'confetti', emoji: '🎊', name: 'Confetti' },
+    { id: 'fire', emoji: '🔥', name: 'Fire' },
+    { id: 'clover', emoji: '🍀', name: 'Clover' },
+    { id: 'sun', emoji: '☀️', name: 'Sun' },
+    { id: 'rainbow', emoji: '🌈', name: 'Rainbow' },
+    { id: 'flower', emoji: '🌸', name: 'Flower' },
+    { id: 'crown', emoji: '👑', name: 'Crown' },
+    { id: 'sunglasses', emoji: '😎', name: 'Cool' },
+    { id: 'kiss', emoji: '💋', name: 'Kiss' },
+    { id: 'thumbs', emoji: '👍', name: 'Thumbs Up' },
+    { id: 'peace', emoji: '✌️', name: 'Peace' },
+    { id: 'music', emoji: '🎵', name: 'Music' },
+    { id: 'camera', emoji: '📷', name: 'Camera' }
+  ];
+
+  // Date formats
+  const dateFormats = [
+    { id: 'short', label: 'MM/DD/YYYY', format: (d) => d.toLocaleDateString('en-US') },
+    { id: 'long', label: 'Month DD, YYYY', format: (d) => d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) },
+    { id: 'iso', label: 'YYYY-MM-DD', format: (d) => d.toISOString().split('T')[0] },
+    { id: 'european', label: 'DD/MM/YYYY', format: (d) => d.toLocaleDateString('en-GB') },
+    { id: 'time', label: 'MM/DD/YYYY HH:mm', format: (d) => d.toLocaleString('en-US', { hour: '2-digit', minute: '2-digit' }) }
+  ];
+
+  // Initialize
+  async function init() {
+    await setupCamera();
+    setupEventListeners();
+    renderLayoutOptions();
+    renderFrameOptions();
+    renderFrameColorOptions();
+    renderFilterOptions();
+    renderStickerOptions();
+    renderDateFormatOptions();
+    updateShotCounter();
+    loadSounds();
+  }
+
+  async function setupCamera() {
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({
+        video: { facingMode: state.facingMode, width: { ideal: 1280 }, height: { ideal: 960 } },
+        audio: false
+      });
+      video.srcObject = stream;
+      await video.play();
+      playOverlay.classList.add('hidden');
+    } catch (err) {
+      console.error('Camera access denied:', err);
+      playOverlay.innerHTML = '<div class="text-white text-center"><p class="text-lg font-medium mb-2">Camera access required</p><p class="text-sm text-[var(--color-text-secondary)]">Please allow camera permissions to use the photobooth</p><button onclick="location.reload()" class="mt-4 px-4 py-2 bg-[var(--color-primary)] text-white rounded-lg hover:bg-[var(--color-primary-hover)]">Retry</button></div>';
+      playOverlay.classList.remove('hidden');
+    }
+  }
+
+  function loadSounds() {
+    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    
+    const shutterOsc = audioCtx.createOscillator();
+    const shutterGain = audioCtx.createGain();
+    shutterOsc.connect(shutterGain);
+    shutterGain.connect(audioCtx.destination);
+    shutterOsc.type = 'square';
+    shutterOsc.frequency.setValueAtTime(800, audioCtx.currentTime);
+    shutterOsc.frequency.exponentialRampToValueAtTime(200, audioCtx.currentTime + 0.1);
+    shutterGain.gain.setValueAtTime(0.1, audioCtx.currentTime);
+    shutterGain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.1);
+    
+    window.playShutterSound = () => {
+      if (!state.soundEnabled) return;
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.type = 'square';
+      osc.frequency.setValueAtTime(800, ctx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(200, ctx.currentTime + 0.1);
+      gain.gain.setValueAtTime(0.1, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.1);
+      osc.start(ctx.currentTime);
+      osc.stop(ctx.currentTime + 0.15);
+    };
+
+    window.playSuccessSound = () => {
+      if (!state.soundEnabled) return;
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(523.25, ctx.currentTime);
+      osc.frequency.setValueAtTime(659.25, ctx.currentTime + 0.1);
+      osc.frequency.setValueAtTime(783.99, ctx.currentTime + 0.2);
+      gain.gain.setValueAtTime(0.1, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.4);
+      osc.start(ctx.currentTime);
+      osc.stop(ctx.currentTime + 0.5);
+    };
+  }
+
+  function playSound(soundName) {
+    if (!state.soundEnabled) return;
+    if (soundName === 'shutter' && window.playShutterSound) {
+      window.playShutterSound();
+    } else if (soundName === 'success' && window.playSuccessSound) {
+      window.playSuccessSound();
+    }
+  }
+
+  function toggleSound() {
+    state.soundEnabled = !state.soundEnabled;
+    const btn = document.getElementById('sound-toggle-btn');
+    const icon = document.getElementById('sound-icon');
+    if (btn && icon) {
+      btn.setAttribute('aria-pressed', String(state.soundEnabled));
+      if (state.soundEnabled) {
+        icon.innerHTML = '<path d="M11 5L6 9H2v6h4l5 4V5zM19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />';
+        btn.classList.remove('bg-white/80');
+        btn.classList.add('bg-[var(--color-primary)]', 'text-white');
+      } else {
+        icon.innerHTML = '<path d="M11 5L6 9H2v6h4l5 4V5zM17 9L7 19" />';
+        btn.classList.remove('bg-[var(--color-primary)]', 'text-white');
+        btn.classList.add('bg-white/80');
+      }
+    }
+  }
+
+  function setupEventListeners() {
+    captureBtn?.addEventListener('click', capturePhoto);
+    retakeBtn?.addEventListener('click', retakePhoto);
+    keepBtn?.addEventListener('click', keepPhoto);
+    downloadBtn?.addEventListener('click', downloadStrip);
+    resetBtn?.addEventListener('click', resetPhotobooth);
+    
+    layoutToggleBtn?.addEventListener('click', () => {
+      const expanded = layoutToggleBtn.getAttribute('aria-expanded') === 'true';
+      layoutToggleBtn.setAttribute('aria-expanded', String(!expanded));
+      layoutSelector.classList.toggle('hidden');
+    });
+    
+    tabFrame?.addEventListener('click', () => switchTab('frame'));
+    tabFilter?.addEventListener('click', () => switchTab('filter'));
+    tabSticker?.addEventListener('click', () => switchTab('sticker'));
+    tabDate?.addEventListener('click', () => switchTab('date'));
+    
+    formatPng?.addEventListener('click', () => setFormat('png'));
+    formatPdf?.addEventListener('click', () => setFormat('pdf'));
+    
+    dateToggle?.addEventListener('change', (e) => {
+      state.dateOverlay = e.target.checked ? dateFormats[0] : null;
+      dateFormatOptions.classList.toggle('hidden', !e.target.checked);
+    });
+    
+    const soundToggleBtn = document.getElementById('sound-toggle-btn');
+    soundToggleBtn?.addEventListener('click', toggleSound);
+    
+    closeStickerModal?.addEventListener('click', () => stickerModal.classList.add('hidden'));
+    stickerModal?.addEventListener('click', (e) => {
+      if (e.target === stickerModal) stickerModal.classList.add('hidden');
+    });
+    
+    playOverlay?.addEventListener('click', setupCamera);
+    
+    document.addEventListener('keydown', (e) => {
+      if (e.code === 'Space' && !controlsPanel.classList.contains('hidden')) {
+        e.preventDefault();
+        capturePhoto();
+      }
+    });
+    
+    const urlParams = new URLSearchParams(window.location.search);
+    const layoutParam = urlParams.get('layout');
+    if (layoutParam && layouts[layoutParam]) {
+      state.layout = layoutParam;
+      state.totalShots = layouts[layoutParam].shots;
+      totalShotsEl.textContent = state.totalShots;
+      updateLayoutSelectorUI();
+    }
+  }
+
+  function switchTab(tab) {
+    const tabs = { frame: tabFrame, filter: tabFilter, sticker: tabSticker, date: tabDate };
+    const panels = { frame: framePanel, filter: filterPanel, sticker: stickerPanel, date: datePanel };
+    
+    Object.keys(tabs).forEach(key => {
+      const isActive = key === tab;
+      tabs[key]?.classList.toggle('text-[var(--color-primary)]', isActive);
+      tabs[key]?.classList.toggle('text-[var(--color-text-secondary)]', !isActive);
+      tabs[key]?.setAttribute('aria-selected', String(isActive));
+      panels[key]?.classList.toggle('hidden', !isActive);
+    });
+  }
+
+  function setFormat(format) {
+    state.downloadFormat = format;
+    formatPng.classList.toggle('bg-[var(--color-primary)]', format === 'png');
+    formatPng.classList.toggle('text-white', format === 'png');
+    formatPng.classList.toggle('bg-[var(--color-bg-secondary)]', format !== 'png');
+    formatPng.classList.toggle('text-[var(--color-text)]', format !== 'png');
+    formatPdf.classList.toggle('bg-[var(--color-primary)]', format === 'pdf');
+    formatPdf.classList.toggle('text-white', format === 'pdf');
+    formatPdf.classList.toggle('bg-[var(--color-bg-secondary)]', format !== 'pdf');
+    formatPdf.classList.toggle('text-[var(--color-text)]', format !== 'pdf');
+  }
+
+  function updateShotCounter() {
+    currentShotEl.textContent = state.currentShot;
+    totalShotsEl.textContent = state.totalShots;
+  }
+
+  function renderLayoutOptions() {
+    layoutSelector.innerHTML = Object.entries(layouts).map(([id, config]) => `
+      <button data-layout="${id}" class="flex flex-col items-center gap-1 p-3 rounded-xl border-2 transition-all min-w-[80px] ${state.layout === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.layout === id}">
+        <span class="text-xs font-medium ${state.layout === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+        <span class="text-[10px] text-[var(--color-text-secondary)]">${config.shots} shots</span>
+      </button>
+    `).join('');
+    
+    layoutSelector.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.layout = btn.dataset.layout;
+        state.totalShots = layouts[state.layout].shots;
+        state.currentShot = 0;
+        state.photos = [];
+        totalShotsEl.textContent = state.totalShots;
+        updateShotCounter();
+        updateLayoutSelectorUI();
+        controlsPanel.classList.add('hidden');
+        shotCounter.classList.remove('hidden');
+        captureBtn.classList.remove('hidden');
+        playOverlay.classList.add('hidden');
+      });
+    });
+  }
+
+  function updateLayoutSelectorUI() {
+    layoutSelector.querySelectorAll('button').forEach(btn => {
+      const isActive = btn.dataset.layout === state.layout;
+      btn.classList.toggle('border-[var(--color-primary)]', isActive);
+      btn.classList.toggle('bg-[var(--color-primary-light)]', isActive);
+      btn.classList.toggle('border-[var(--color-border)]', !isActive);
+      btn.setAttribute('aria-pressed', String(isActive));
+      btn.querySelector('span').classList.toggle('text-[var(--color-primary)]', isActive);
+      btn.querySelector('span').classList.toggle('text-[var(--color-text-secondary)]', !isActive);
+    });
+  }
+
+  function renderFrameOptions() {
+    frameOptions.innerHTML = Object.entries(frames).map(([id, config]) => `
+      <button data-frame="${id}" class="flex flex-col items-center gap-1 p-3 rounded-xl border-2 transition-all min-w-[70px] ${state.frameColor === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.frameColor === id}">
+        <div class="w-12 h-12 rounded-lg border-2 border-[var(--color-border)] flex items-center justify-center bg-[var(--color-bg-secondary)] relative" style="border-width: ${config.border}px; border-radius: ${config.radius}px;">
+          ${config.style === 'double' ? '<div class="w-full h-full rounded-lg border-2 border-[var(--color-border)]" style="border-radius: ' + (config.radius - 4) + 'px;"></div>' : ''}
+        </div>
+        <span class="text-xs font-medium ${state.frameColor === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+    
+    frameOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.frameColor = btn.dataset.frame;
+        renderFrameOptions();
+      });
+    });
+  }
+
+  function renderFrameColorOptions() {
+    frameColorOptions.innerHTML = Object.entries(frameColors).map(([id, color]) => `
+      <button data-color="${id}" class="w-12 h-12 rounded-full border-3 transition-all flex-shrink-0 ${state.frameColor === id ? 'border-[var(--color-primary)] scale-110' : 'border-transparent hover:border-[var(--color-text-secondary)]'}" style="background-color: ${color}" aria-pressed="${state.frameColor === id}" aria-label="${id}"></button>
+    `).join('');
+    
+    frameColorOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.frameColor = btn.dataset.color;
+        renderFrameColorOptions();
+      });
+    });
+  }
+
+  function renderFilterOptions() {
+    filterOptions.innerHTML = Object.entries(filters).map(([id, config]) => `
+      <button data-filter="${id}" class="flex flex-col items-center gap-1 p-2 rounded-xl border-2 transition-all min-w-[70px] ${state.filter === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.filter === id}">
+        <div class="w-20 h-15 rounded-lg bg-gradient-to-br from-gray-200 to-gray-300" style="filter: ${config.css}"></div>
+        <span class="text-xs font-medium ${state.filter === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+    
+    filterOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.filter = btn.dataset.filter;
+        renderFilterOptions();
+      });
+    });
+  }
+
+  function renderStickerOptions() {
+    stickerOptions.innerHTML = stickers.map(sticker => `
+      <button data-sticker="${sticker.id}" class="w-12 h-12 rounded-xl border-2 border-[var(--color-border)] hover:border-[var(--color-primary)] transition-colors flex items-center justify-center text-2xl" aria-label="${sticker.name}">
+        ${sticker.emoji}
+      </button>
+    `).join('');
+    
+    stickerOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const stickerId = btn.dataset.sticker;
+        const sticker = stickers.find(s => s.id === stickerId);
+        if (sticker && state.photos.length > 0) {
+          openStickerModal(sticker);
+        }
+      });
+    });
+  }
+
+  function renderDateFormatOptions() {
+    dateFormatOptions.innerHTML = dateFormats.map(fmt => `
+      <button data-format="${fmt.id}" class="px-3 py-1.5 text-sm rounded-lg border border-[var(--color-border)] hover:border-[var(--color-primary)] transition-colors ${state.dateOverlay?.id === fmt.id ? 'bg-[var(--color-primary)] text-white border-[var(--color-primary)]' : 'text-[var(--color-text)]'}">${fmt.label}</button>
+    `).join('');
+    
+    dateFormatOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const fmt = dateFormats.find(f => f.id === btn.dataset.format);
+        state.dateOverlay = fmt;
+        renderDateFormatOptions();
+      });
+    });
+  }
+
+  async function capturePhoto() {
+    if (state.currentShot >= state.totalShots) return;
+    
+    playSound('shutter');
+    
+    const flash = document.createElement('div');
+    flash.className = 'absolute inset-0 bg-white z-30 pointer-events-none';
+    flash.style.animation = 'flash 0.1s ease-out';
+    cameraContainer.appendChild(flash);
+    setTimeout(() => flash.remove(), 100);
+    
+    const tempCanvas = document.createElement('canvas');
+    tempCanvas.width = video.videoWidth;
+    tempCanvas.height = video.videoHeight;
+    const tempCtx = tempCanvas.getContext('2d');
+    tempCtx.drawImage(video, 0, 0);
+    
+    if (state.filter !== 'none' && filters[state.filter]) {
+      tempCtx.filter = filters[state.filter].css;
+      tempCtx.drawImage(tempCanvas, 0, 0);
+      tempCtx.filter = 'none';
+    }
+    
+    state.photos.push(tempCanvas.toDataURL('image/png'));
+    state.currentShot++;
+    updateShotCounter();
+    
+    if (state.currentShot < state.totalShots) {
+      await showCountdown();
+    } else {
+      captureBtn.classList.add('hidden');
+      shotCounter.classList.add('hidden');
+      controlsPanel.classList.remove('hidden');
+      switchTab('frame');
+    }
+  }
+
+  function showCountdown() {
+    return new Promise(resolve => {
+      let count = 3;
+      const countdownEl = countdownOverlay.querySelector('div');
+      countdownOverlay.classList.remove('hidden');
+      
+      const interval = setInterval(() => {
+        countdownEl.textContent = count;
+        count--;
+        if (count < 0) {
+          clearInterval(interval);
+          countdownOverlay.classList.add('hidden');
+          resolve();
+        }
+      }, 1000);
+    });
+  }
+
+  function retakePhoto() {
+    state.photos.pop();
+    state.currentShot--;
+    updateShotCounter();
+    photoPreviewOverlay.classList.add('hidden');
+    captureBtn.classList.remove('hidden');
+    shotCounter.classList.remove('hidden');
+    controlsPanel.classList.add('hidden');
+  }
+
+  function keepPhoto() {
+    photoPreviewOverlay.classList.add('hidden');
+    if (state.currentShot < state.totalShots) {
+      captureBtn.classList.remove('hidden');
+      shotCounter.classList.remove('hidden');
+    } else {
+      controlsPanel.classList.remove('hidden');
+      switchTab('frame');
+    }
+  }
+
+  function openStickerModal(sticker) {
+    stickerPhotoSelector.innerHTML = state.photos.map((photo, i) => `
+      <button data-photo-index="${i}" class="w-16 h-16 rounded-lg overflow-hidden border-2 ${i === 0 ? 'border-[var(--color-primary)]' : 'border-transparent'} flex-shrink-0" aria-label="Photo ${i + 1}">
+        <img src="${photo}" class="w-full h-full object-cover">
+      </button>
+    `).join('');
+    
+    let selectedPhotoIndex = 0;
+    stickerPhotoSelector.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        selectedPhotoIndex = parseInt(btn.dataset.photoIndex);
+        stickerPhotoSelector.querySelectorAll('button').forEach(b => b.classList.toggle('border-[var(--color-primary)]', b === btn));
+      });
+    });
+    
+    stickerGrid.innerHTML = stickers.map(s => `
+      <button data-sticker="${s.id}" class="w-14 h-14 rounded-xl border-2 border-[var(--color-border)] hover:border-[var(--color-primary)] transition-colors flex items-center justify-center text-3xl" aria-label="${s.name}">
+        ${s.emoji}
+      </button>
+    `).join('');
+    
+    stickerGrid.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const stickerId = btn.dataset.sticker;
+        const stickerData = stickers.find(s => s.id === stickerId);
+        if (stickerData) {
+          addStickerToPhoto(selectedPhotoIndex, stickerData);
+          stickerModal.classList.add('hidden');
+        }
+      });
+    });
+    
+    stickerModal.classList.remove('hidden');
+  }
+
+  function addStickerToPhoto(photoIndex, sticker) {
+    if (!state.drawings[photoIndex]) state.drawings[photoIndex] = [];
+    state.drawings[photoIndex].push({
+      ...sticker,
+      x: 50,
+      y: 50,
+      size: 60,
+      rotation: 0
+    });
+    renderPhotoPreview(photoIndex);
+  }
+
+  function renderPhotoPreview(photoIndex) {
+    // This would re-render the photo with stickers applied
+  }
+
+  function resetPhotobooth() {
+    state.photos = [];
+    state.currentShot = 0;
+    state.drawings = [];
+    state.dateOverlay = null;
+    state.filter = 'none';
+    state.frameColor = 'classic';
+    state.cameraEffect = 'none';
+    dateToggle.checked = false;
+    dateFormatOptions.classList.add('hidden');
+    updateShotCounter();
+    renderLayoutOptions();
+    renderFrameOptions();
+    renderFrameColorOptions();
+    renderFilterOptions();
+    renderStickerOptions();
+    renderDateFormatOptions();
+    controlsPanel.classList.add('hidden');
+    shotCounter.classList.remove('hidden');
+    captureBtn.classList.remove('hidden');
+  }
+
+  async function downloadStrip() {
+    const layoutConfig = layouts[state.layout];
+    const frameConfig = frames[state.frameColor];
+    const frameColor = frameColors[state.frameColor] || '#ffffff';
+    
+    const stripWidth = 1200;
+    const stripHeight = layoutConfig.aspect === '1/1' ? 1200 : layoutConfig.aspect === '16/9' ? 675 : 1600;
+    
+    const stripCanvas = document.createElement('canvas');
+    stripCanvas.width = stripWidth;
+    stripCanvas.height = stripHeight;
+    const ctx = stripCanvas.getContext('2d');
+    
+    ctx.fillStyle = frameColor;
+    ctx.fillRect(0, 0, stripWidth, stripHeight);
+    
+    const grid = layoutConfig.grid;
+    const totalPhotos = state.photos.length;
+    let photoIndex = 0;
+    
+    const cellWidth = stripWidth / Math.max(...grid);
+    const cellHeight = stripHeight / grid.length;
+    const padding = Math.max(frameConfig.border, 8);
+    
+    for (let row = 0; row < grid.length; row++) {
+      const cols = grid[row];
+      for (let col = 0; col < cols; col++) {
+        if (photoIndex >= totalPhotos) break;
+        
+        const x = col * cellWidth + padding;
+        const y = row * cellHeight + padding;
+        const w = cellWidth - padding * 2;
+        const h = cellHeight - padding * 2;
+        
+        const img = new Image();
+        img.src = state.photos[photoIndex];
+        await new Promise(resolve => { img.onload = resolve; });
+        
+        ctx.save();
+        if (frameConfig.radius > 0) {
+          roundRect(ctx, x, y, w, h, frameConfig.radius);
+          ctx.clip();
+        }
+        ctx.drawImage(img, x, y, w, h);
+        ctx.restore();
+        
+        if (state.drawings[photoIndex]) {
+          state.drawings[photoIndex].forEach(sticker => {
+            ctx.save();
+            ctx.translate(x + (sticker.x / 100) * w, y + (sticker.y / 100) * h);
+            ctx.rotate(sticker.rotation * Math.PI / 180);
+            ctx.font = `${sticker.size}px Arial`;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(sticker.emoji, 0, 0);
+            ctx.restore();
+          });
+        }
+        
+        photoIndex++;
+      }
+    }
+    
+    if (state.dateOverlay) {
+      const dateStr = state.dateOverlay.format(new Date());
+      ctx.font = 'bold 32px Arial';
+      ctx.fillStyle = '#1a1a1a';
+      ctx.textAlign = 'right';
+      ctx.fillText(dateStr, stripWidth - 40, stripHeight - 40);
+    }
+    
+    if (state.downloadFormat === 'png') {
+      const link = document.createElement('a');
+      link.download = `snapgrid-${state.layout}-${Date.now()}.png`;
+      link.href = stripCanvas.toDataURL('image/png');
+      link.click();
+    } else {
+      const { jsPDF } = await import('https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js');
+      const pdf = new jsPDF({
+        orientation: layoutConfig.aspect === '16/9' ? 'landscape' : 'portrait',
+        unit: 'px',
+        format: [stripWidth, stripHeight]
+      });
+      pdf.addImage(stripCanvas.toDataURL('image/png'), 'PNG', 0, 0, stripWidth, stripHeight);
+      pdf.save(`snapgrid-${state.layout}-${Date.now()}.pdf`);
+    }
+    
+    playSound('success');
+  }
+
+  function roundRect(ctx, x, y, width, height, radius) {
+    ctx.beginPath();
+    ctx.moveTo(x + radius, y);
+    ctx.lineTo(x + width - radius, y);
+    ctx.quadraticCurveTo(x + width, y, x + width, y + radius);
+    ctx.lineTo(x + width, y + height - radius);
+    ctx.quadraticCurveTo(x + width, y + height, x + width - radius, y + height);
+    ctx.lineTo(x + radius, y + height);
+    ctx.quadraticCurveTo(x, y + height, x, y + height - radius);
+    ctx.lineTo(x, y + radius);
+    ctx.quadraticCurveTo(x, y, x + radius, y);
+    ctx.closePath();
+  }
+
+  init();
+</script>
+
+<style is:global>
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  @keyframes flash {
+    0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+</style>

@@ -1,0 +1,111 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="Privacy Policy - SnapGrid">
+  <div id="app" class="min-h-screen flex flex-col bg-gray-50">
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-sm border-b border-gray-200 px-4 py-3">
+      <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <a href="/" class="flex items-center gap-2 text-xl font-bold text-gray-900">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-cyan-500"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+          <span>SnapGrid</span>
+        </a>
+        <a href="/" class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors rounded-lg hover:bg-gray-100">
+          &larr; Back to Home
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl mx-auto px-4 py-12 w-full">
+      <div class="max-w-3xl mx-auto">
+        <h1 class="text-4xl font-extrabold text-gray-900 tracking-tight sm:text-5xl mb-8">Privacy Policy</h1>
+        
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 mb-8">
+          <p class="text-gray-600 leading-relaxed mb-4">
+            <strong>Last updated:</strong> December 2026
+          </p>
+          
+          <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-0">Your Privacy Matters</h2>
+          
+          <p class="text-gray-600 leading-relaxed mb-4">
+            SnapGrid is a completely offline, browser-based photobooth tool. We believe in your right to privacy, 
+            and we've designed every aspect of this tool to protect your personal information.
+          </p>
+
+          <h2 class="text-2xl font-bold text-gray-900 mb-4">No Data Collection</h2>
+          
+          <p class="text-gray-600 leading-relaxed mb-4">
+            SnapGrid <strong>does not collect, store, or transmit any personal data:</strong>
+          </p>
+          
+          <ul class="space-y-3 text-gray-600 mb-4">
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-green-500 mt-0.5" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>No photo uploads:</strong> Your photos never leave your device</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-green-500 mt-0.5" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>No tracking scripts:</strong> We don't use analytics or advertising</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-green-500 mt-0.5" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>No cookies:</strong> We don't set or read cookies</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-green-500 mt-0.5" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span><strong>No account creation:</strong> You don't need to provide any personal information</span>
+            </li>
+          </ul>
+
+          <h2 class="text-2xl font-bold text-gray-900 mb-4">Local Processing</h2>
+          
+          <p class="text-gray-600 leading-relaxed mb-4">
+            All photo processing happens entirely in your browser:
+          </p>
+          
+          <ul class="space-y-3 text-gray-600 mb-4">
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-green-500 mt-0.5" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Photos are processed in memory, not saved to disk</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-green-500 mt-0.5" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Downloads are generated client-side using JavaScript</span>
+            </li>
+          </ul>
+
+          <h2 class="text-2xl font-bold text-gray-900 mb-4">Camera Permissions</h2>
+          
+          <p class="text-gray-600 leading-relaxed mb-4">
+            Camera access is requested through your browser's built-in permission system. 
+            You can revoke camera permissions at any time through your browser settings.
+          </p>
+
+          <h2 class="text-2xl font-bold text-gray-900 mb-4">Changes to This Policy</h2>
+          
+          <p class="text-gray-600 leading-relaxed mb-4">
+            We may update our privacy policy from time to time. Any changes will be posted on this page 
+            with an updated "Last updated" date.
+          </p>
+
+          <h2 class="text-2xl font-bold text-gray-900 mb-4">Contact Us</h2>
+          
+          <p class="text-gray-600 leading-relaxed mb-4">
+            <a href="/contact" class="text-cyan-600 hover:underline">Contact us</a> with any questions.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 px-4 py-12">
+      <div class="max-w-6xl mx-auto text-center">
+        <p class="text-gray-500 mb-4">&copy; 2026 SnapGrid. All rights reserved.</p>
+        <nav class="flex flex-col md:flex-row items-center justify-center gap-6 text-sm text-gray-600">
+          <a href="/layouts" class="hover:text-cyan-600 transition-colors">Layouts</a>
+          <a href="/spotlight" class="hover:text-cyan-600 transition-colors">Gallery</a>
+          <a href="/ad-free" class="hover:text-cyan-600 transition-colors">Premium</a>
+          <a href="/contact" class="hover:text-cyan-600 transition-colors">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+</Layout>

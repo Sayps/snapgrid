@@ -1,0 +1,26 @@
+npm notice run photobooth-astro@0.0.1 dev
+npm notice run astro dev
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"Generated 2ms","label":"types","level":"info"}
+{"message":"connected.","label":"vite","level":"info"}
+{"message":" astro  v7.4.13 ready in 336 ms\n┃ Local    http://localhost:4321/\n┃ Network  use --host to expose","label":"SKIP_FORMAT","level":"info"}
+{"message":"watching for file changes...","label":null,"level":"info"}
+{"message":"[200] / 56ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 21ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 2ms","label":null,"level":"info"}
+{"message":"[200] / 2ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 3ms","label":null,"level":"info"}
+{"message":"[404] /robots.txt 4ms","label":null,"level":"info"}
+{"message":"[404] /robots.txt 1ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 2ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 5ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 4ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 4ms","label":null,"level":"info"}
+{"message":"[200] / 2ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 2ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 2ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 1ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 1ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 1ms","label":null,"level":"info"}
+{"message":"[200] /photobooth 2ms","label":null,"level":"info"}
+{"message":"[200] /layouts 25ms","label":null,"level":"info"}

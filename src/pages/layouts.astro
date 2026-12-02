@@ -1,0 +1,102 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+interface LayoutItem {
+  id: string;
+  title: string;
+  description: string;
+  shots: number;
+  badge: string;
+  gradient: string;
+  accent: string;
+  icon: string;
+  bgPattern: string;
+}
+
+const layouts: LayoutItem[] = [
+  { id: 'classic', title: 'Classic Strip', description: 'Traditional vertical photo sequence with clean borders.', shots: 4, badge: 'Classic', gradient: 'from-cyan-50 to-blue-50', accent: 'text-blue-600', icon: '📋', bgPattern: 'bg-[radial-gradient(circle_at_30%_30%,_rgba(0,0,0,0.05)_1px,_transparent_1px)' },
+  { id: 'vintage', title: 'Vintage Film', description: 'Sepia tones and grunge texture for timeless memories.', shots: 4, badge: 'Vintage', gradient: 'from-amber-50 to-orange-50', accent: 'text-orange-600', icon: '🎬', bgPattern: 'bg-[radial-gradient(circle_at_20%_20%,_rgba(0,0,0,0.08)_1px,_transparent_1px)' },
+  { id: 'square', title: 'Photo Grid', description: 'Organized 2x2 arrangement for modern display.', shots: 4, badge: 'Modern', gradient: 'from-green-50 to-emerald-50', accent: 'text-emerald-600', icon: '□', bgPattern: 'bg-[linear-gradient(45deg,_rgba(0,0,0,0.03)_25%,_transparent_25%),_linear-gradient(-45deg,_rgba(0,0,0,0.03)_25%,_transparent_25%)]' },
+  { id: 'polaroid', title: 'Polaroid Frame', description: 'Classic Polaroid style with white borders and bottom strip.', shots: 3, badge: 'Retro', gradient: 'from-rose-50 to-pink-50', accent: 'text-rose-600', icon: '🖼️', bgPattern: 'bg-[linear-gradient(45deg,_rgba(255,255,255,0.3)_0%,_rgba(255,255,255,0)_70%)' },
+  { id: 'collage', title: 'Creative Scatter', description: 'Artfully arranged photos with dynamic angles.', shots: 4, badge: 'Artistic', gradient: 'from-lime-50 to-yellow-50', accent: 'text-lime-600', icon: '🎨', bgPattern: 'bg-[radial-gradient(circle_at_50%_50%,_rgba(0,0,0,0.03)_1px,_transparent_1px)' },
+  { id: 'minimal', title: 'Clean Lines', description: 'Minimalist design with generous white space.', shots: 4, badge: 'Clean', gradient: 'from-slate-50 to-gray-50', accent: 'text-slate-600', icon: '✓', bgPattern: 'border-gray-100' },
+  { id: 'burst', title: 'Color Burst', description: 'Vibrant multi-color frame effect.', shots: 4, badge: 'Vibrant', gradient: 'from-fuchsia-50 to-violet-50', accent: 'text-fuchsia-600', icon: '⚡', bgPattern: 'bg-[conic-gradient(from_0deg_at_50%_50%,_rgba(255,0,150,0.1)_0deg,_rgba(0,255,255,0.1)_120deg,_rgba(0,255,0,0.1)_240deg,_rgba(255,0,150,0.1)_360deg)]' },
+  { id: 'framed', title: 'Ornate Border', description: 'Ornamental frame with decorative corners.', shots: 4, badge: 'Elegant', gradient: 'from-amber-50 to-yellow-50', accent: 'text-amber-600', icon: '👑', bgPattern: 'bg-[linear-gradient(45deg,_rgba(0,0,0,0.04)_0%,_transparent_0%),_linear-gradient(-45deg,_rgba(0,0,0,0.04)_0%,_transparent_0%)]' }
+];
+---
+
+<Layout title="Choose Layout - Photobooth">
+  <div id="app" class="min-h-screen flex flex-col bg-gray-50 overflow-x-hidden">
+    <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-sm border-b border-gray-200 px-4 py-3">
+      <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <a href="/" class="flex items-center gap-2 text-xl font-bold text-gray-900">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-cyan-500"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+          <span class="hidden sm:block">SnapGrid</span>
+        </a>
+        <a href="/" class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors rounded-lg hover:bg-gray-100">
+          &larr; Back to Home
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl mx-auto px-4 py-12 w-full relative">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h1 class="text-4xl font-extrabold text-gray-900 tracking-tight sm:text-5xl mb-4">
+          Choose Your Layout
+        </h1>
+        <p class="text-lg text-gray-600">
+          Select a style below to start creating your memories.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="layout-grid">
+        {layouts.map(layout => (
+          <a 
+            href={`/photobooth?layout=${layout.id}`}
+            class="group block bg-white rounded-2xl border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col items-center p-6"
+          >
+            <div class={`w-14 h-14 rounded-xl flex items-center justify-center mb-4 text-2xl shadow-lg ${layout.bgPattern} border ${layout.accent.replace('text-', 'border-').replace('-600', '-300')}`}>
+              <span class="text-xl">{layout.icon}</span>
+            </div>
+            <h2 class="text-md font-bold text-gray-900 text-center mb-2">
+              {layout.title}
+            </h2>
+            <p class="text-xs text-gray-500 text-center mb-4 px-3">
+              {layout.description}
+            </p>
+            <div class={`px-3 py-1 rounded-full text-xs font-semibold border ${layout.accent.replace('text-', 'bg-').replace('-600', '-100')} ${layout.accent.replace('text-', 'border-').replace('-600', '-200')} ${layout.accent} mb-1`}>
+              {layout.badge}
+            </div>
+            <div class="flex items-center justify-between w-full pt-4 border-t border-gray-100">
+              <span class={`text-sm font-medium ${layout.accent}`}>Start</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gray-400 group-hover:text-cyan-500 transition-colors transform group-hover:translate-x-1">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </div>
+          </a>
+        ))}
+      </div>
+    </main>
+
+    <footer class="bg-white/85 backdrop-blur-sm border-t border-gray-200 px-4 py-8 mt-auto">
+      <div class="max-w-6xl mx-auto text-center">
+        <p class="text-gray-500 text-sm mb-4">&copy; 2026 SnapGrid. All rights reserved.</p>
+        <nav class="flex flex-col md:flex-row items-center justify-center gap-6 text-sm text-gray-500">
+          <a href="/" class="hover:text-cyan-600 transition-colors">Home</a>
+          <a href="/layouts" class="hover:text-cyan-600 transition-colors">Layouts</a>
+          <a href="/spotlight" class="hover:text-cyan-600 transition-colors">Gallery</a>
+          <a href="/ad-free" class="hover:text-cyan-600 transition-colors">Premium</a>
+          <a href="/contact" class="hover:text-cyan-600 transition-colors">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+</Layout>
+
+<style is:global>
+  @media (max-width: 640px) {
+    #layout-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

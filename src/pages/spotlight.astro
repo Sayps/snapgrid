@@ -1,0 +1,112 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="Gallery - SnapGrid">
+  <div id="app" class="min-h-screen flex flex-col bg-gray-50">
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-sm border-b border-gray-200 px-4 py-3">
+      <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <a href="/" class="flex items-center gap-2 text-xl font-bold text-gray-900">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-cyan-500"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+          <span>SnapGrid</span>
+        </a>
+        <a href="/" class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors rounded-lg hover:bg-gray-100">
+          &larr; Back to Home
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl mx-auto px-4 py-12 w-full">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h1 class="text-4xl font-extrabold text-gray-900 tracking-tight sm:text-5xl mb-4">Gallery</h1>
+        <p class="text-lg text-gray-600">Featured creations and inspiration from our community</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+        <article class="group bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-shadow">
+          <div class="aspect-square bg-gradient-to-br from-cyan-100 to-blue-100 flex items-center justify-center">
+            <span class="text-6xl">📸</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-gray-900 mb-1">Beach Day</h3>
+            <p class="text-xs text-gray-500 mb-2">classic layout</p>
+            <p class="text-gray-600 text-sm">Sun, sand, and summer memories</p>
+          </div>
+        </article>
+
+        <article class="group bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-shadow">
+          <div class="aspect-square bg-gradient-to-br from-emerald-100 to-teal-100 flex items-center justify-center">
+            <span class="text-6xl">🌅</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-gray-900 mb-1">Mountain View</h3>
+            <p class="text-xs text-gray-500 mb-2">square layout</p>
+            <p class="text-gray-600 text-sm">Peak adventure captured in frames</p>
+          </div>
+        </article>
+
+        <article class="group bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-shadow">
+          <div class="aspect-square bg-gradient-to-br from-amber-100 to-yellow-100 flex items-center justify-center">
+            <span class="text-6xl">🎪</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-gray-900 mb-1">Festival Fun</h3>
+            <p class="text-xs text-gray-500 mb-2">vintage layout</p>
+            <p class="text-gray-600 text-sm">Music, lights, and good times</p>
+          </div>
+        </article>
+
+        <article class="group bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-shadow">
+          <div class="aspect-square bg-gradient-to-br from-violet-100 to-purple-100 flex items-center justify-center">
+            <span class="text-6xl">🎉</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-gray-900 mb-1">Birthday Celebration</h3>
+            <p class="text-xs text-gray-500 mb-2">burst layout</p>
+            <p class="text-gray-600 text-sm">Colorful moments in focus</p>
+          </div>
+        </article>
+
+        <article class="group bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-shadow">
+          <div class="aspect-square bg-gradient-to-br from-rose-100 to-pink-100 flex items-center justify-center">
+            <span class="text-6xl">💘</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-gray-900 mb-1">Romantic Dinner</h3>
+            <p class="text-xs text-gray-500 mb-2">polaroid layout</p>
+            <p class="text-gray-600 text-sm">Candlelight and connection</p>
+          </div>
+        </article>
+
+        <article class="group bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-shadow">
+          <div class="aspect-square bg-gradient-to-br from-slate-100 to-gray-100 flex items-center justify-center">
+            <span class="text-6xl">🏔️</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-gray-900 mb-1">Hiking Adventure</h3>
+            <p class="text-xs text-gray-500 mb-2">framed layout</p>
+            <p class="text-gray-600 text-sm">Trail memories and summit shots</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="text-center">
+        <p class="text-gray-600 mb-6">Create your own strip to be featured!</p>
+        <a href="/layouts" class="inline-flex items-center gap-2 px-6 py-3 bg-cyan-500 text-white font-semibold rounded-xl hover:bg-cyan-600 transition-colors shadow-lg hover:shadow-xl">
+          Start Creating <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+        </a>
+      </div>
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 px-4 py-12">
+      <div class="max-w-6xl mx-auto text-center">
+        <p class="text-gray-500 mb-4">&copy; 2026 SnapGrid. All rights reserved.</p>
+        <nav class="flex flex-col md:flex-row items-center justify-center gap-6 text-sm text-gray-600">
+          <a href="/layouts" class="hover:text-cyan-600 transition-colors">Layouts</a>
+          <a href="/spotlight" class="hover:text-cyan-600 transition-colors">Gallery</a>
+          <a href="/ad-free" class="hover:text-cyan-600 transition-colors">Premium</a>
+          <a href="/contact" class="hover:text-cyan-600 transition-colors">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+</Layout>

@@ -1,0 +1,149 @@
+2026-12-01T10:58:12Z INF Starting tunnel tunnelID=bb6d37b2-866e-48af-9700-296533b8a1dd
+2026-12-01T10:58:12Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-12-01T10:58:12Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-12-01T10:58:12Z INF Settings: map[cred-file:C:\Users\gabri\.cloudflared\bb6d37b2-866e-48af-9700-296533b8a1dd.json credentials-file:C:\Users\gabri\.cloudflared\bb6d37b2-866e-48af-9700-296533b8a1dd.json]
+2026-12-01T10:58:12Z INF cloudflared will not automatically update on Windows systems.
+2026-12-01T10:58:12Z INF Generated Connector ID: 8547dc31-7bae-4146-bf81-358db97e8d82
+2026-12-01T10:58:12Z INF Initial protocol quic
+2026-12-01T10:58:12Z INF ICMP proxy will use 10.129.172.170 as source for IPv4
+2026-12-01T10:58:12Z INF ICMP proxy will use fe80::a9c6:d2b3:b955:117e in zone Wi-Fi as source for IPv6
+2026-12-01T10:58:12Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-12-01T10:58:12Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-12-01T10:58:12Z INF ICMP proxy will use 10.129.172.170 as source for IPv4
+2026-12-01T10:58:12Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-12-01T10:58:12Z INF ICMP proxy will use fe80::a9c6:d2b3:b955:117e in zone Wi-Fi as source for IPv6
+2026-12-01T10:58:12Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-12-01T10:58:13Z INF +-------------------------------------------------------------------------------------+
+2026-12-01T10:58:13Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-12-01T10:58:13Z INF +-------------------------------------------------------------------------------------+
+2026-12-01T10:58:13Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-12-01T10:58:13Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-12-01T10:58:13Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-12-01T10:58:13Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-12-01T10:58:13Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-12-01T10:58:13Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-12-01T10:58:13Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-12-01T10:58:13Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-12-01T10:58:13Z INF |                                                                                     |
+2026-12-01T10:58:13Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-12-01T10:58:13Z INF +-------------------------------------------------------------------------------------+
+2026-12-01T10:58:13Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=32b170c6-b5d1-4797-947f-2460bead4bea status=pass target=region1.v2.argotunnel.com
+2026-12-01T10:58:13Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=32b170c6-b5d1-4797-947f-2460bead4bea status=pass target=region2.v2.argotunnel.com
+2026-12-01T10:58:13Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=32b170c6-b5d1-4797-947f-2460bead4bea status=pass target=region1.v2.argotunnel.com
+2026-12-01T10:58:13Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=32b170c6-b5d1-4797-947f-2460bead4bea status=pass target=region2.v2.argotunnel.com
+2026-12-01T10:58:13Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=32b170c6-b5d1-4797-947f-2460bead4bea status=pass target=region1.v2.argotunnel.com
+2026-12-01T10:58:13Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=32b170c6-b5d1-4797-947f-2460bead4bea status=pass target=region2.v2.argotunnel.com
+2026-12-01T10:58:13Z INF precheck component="Cloudflare API" details="API is reachable" run_id=32b170c6-b5d1-4797-947f-2460bead4bea status=pass target=api.cloudflare.com:443
+2026-12-01T10:58:13Z INF precheck complete hard_fail=false run_id=32b170c6-b5d1-4797-947f-2460bead4bea suggested_protocol=quic
+2026-12-01T10:58:13Z INF Registered tunnel connection connIndex=0 connection=6e7aebfd-a7c7-4108-bac7-aa39aaac047a event=0 ip=198.41.200.53 location=hkg08 protocol=quic
+2026-12-01T10:58:13Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=1 event=0 ip=198.41.192.7
+2026-12-01T10:58:14Z INF Registered tunnel connection connIndex=1 connection=f2c883d9-129d-47dd-a89e-b3879125ed8f event=0 ip=198.41.192.7 location=hkg09 protocol=quic
+2026-12-01T10:58:14Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=2 event=0 ip=198.41.192.77
+2026-12-01T10:58:15Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=3 event=0 ip=198.41.200.233
+2026-12-01T10:58:16Z INF Registered tunnel connection connIndex=2 connection=6d8b88fa-06ea-47a1-b9c0-19b48a73455f event=0 ip=198.41.192.77 location=hkg09 protocol=quic
+2026-12-01T10:58:16Z INF Registered tunnel connection connIndex=3 connection=342d4125-eeed-4490-b3d4-3b8fa7778cf2 event=0 ip=198.41.200.233 location=hkg13 protocol=quic
+2026-12-01T11:00:18Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58179->198.41.200.53:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.53
+2026-12-01T11:00:18Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.53
+2026-12-01T11:00:18Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58204->198.41.192.77:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=2 event=0 ip=198.41.192.77
+2026-12-01T11:00:18Z INF Retrying connection in up to 2s connIndex=2 event=0 ip=198.41.192.77
+2026-12-01T11:00:18Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=1 event=0 ip=198.41.192.7
+2026-12-01T11:00:18Z INF Retrying connection in up to 2s connIndex=1 event=0 ip=198.41.192.7
+2026-12-01T11:00:18Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58207->198.41.200.233:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=3 event=0 ip=198.41.200.233
+2026-12-01T11:00:18Z INF Retrying connection in up to 2s connIndex=3 event=0 ip=198.41.200.233
+2026-12-01T11:00:19Z ERR Connection terminated error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58204->198.41.192.77:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=2
+2026-12-01T11:00:20Z ERR Connection terminated error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=1
+2026-12-01T11:00:20Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-12-01T11:00:20Z ERR Connection terminated error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58207->198.41.200.233:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=3
+2026-12-01T11:00:20Z INF Registered tunnel connection connIndex=0 connection=dd3e67db-607a-4e28-b4ff-607281d764c5 event=0 ip=198.41.200.53 location=hkg08 protocol=quic
+2026-12-01T11:24:39Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=3 event=0 ip=198.41.200.233
+2026-12-01T11:24:39Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=2 event=0 ip=198.41.192.77
+2026-12-01T11:24:39Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=1 event=0 ip=198.41.192.227
+2026-12-01T11:24:39Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58179->198.41.200.53:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.53
+2026-12-01T11:24:39Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.53
+2026-12-01T11:24:39Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:58207->198.41.200.233:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=3 event=0 ip=198.41.200.233
+2026-12-01T11:24:39Z INF Retrying connection in up to 4s connIndex=3 event=0 ip=198.41.200.233
+2026-12-01T11:24:39Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:58204->198.41.192.77:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=2 event=0 ip=198.41.192.77
+2026-12-01T11:24:39Z INF Retrying connection in up to 4s connIndex=2 event=0 ip=198.41.192.77
+2026-12-01T11:24:40Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:58203->198.41.192.227:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=1 event=0 ip=198.41.192.227
+2026-12-01T11:24:40Z INF Retrying connection in up to 4s connIndex=1 event=0 ip=198.41.192.227
+2026-12-01T11:24:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.53
+2026-12-01T11:24:40Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:58179->198.41.200.53:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.53
+2026-12-01T11:24:40Z INF Retrying connection in up to 4s connIndex=0 event=0 ip=198.41.200.53
+2026-12-01T11:24:40Z ERR Connection terminated error="failed to dial to edge with quic: write udp [::]:58207->198.41.200.233:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=3
+2026-12-01T11:24:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.193
+2026-12-01T11:24:40Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:58179->198.41.200.193:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.193
+2026-12-01T11:24:40Z INF Retrying connection in up to 8s connIndex=0 event=0 ip=198.41.200.193
+2026-12-01T11:24:42Z ERR Connection terminated error="failed to dial to edge with quic: write udp [::]:58204->198.41.192.77:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=2
+2026-12-01T11:24:43Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.73
+2026-12-01T11:24:43Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:58179->198.41.200.73:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.73
+2026-12-01T11:24:43Z INF Retrying connection in up to 16s connIndex=0 event=0 ip=198.41.200.73
+2026-12-01T11:24:43Z ERR Connection terminated error="failed to dial to edge with quic: write udp [::]:58203->198.41.192.227:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=1
+2026-12-01T11:24:44Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-12-01T11:24:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=3 event=0 ip=198.41.200.113
+2026-12-01T11:24:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=1 event=0 ip=198.41.192.7
+2026-12-01T11:24:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=2 event=0 ip=198.41.192.27
+2026-12-01T11:24:50Z INF Registered tunnel connection connIndex=2 connection=4fc923ea-7758-48b4-b3b3-38e86a1e953c event=0 ip=198.41.192.27 location=hkg09 protocol=quic
+2026-12-01T11:24:51Z INF Registered tunnel connection connIndex=3 connection=c99aed40-9452-4dad-8153-8b8e5653af9b event=0 ip=198.41.200.113 location=hkg08 protocol=quic
+2026-12-01T11:24:51Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.233
+2026-12-01T11:24:51Z INF Registered tunnel connection connIndex=0 connection=daa2fb06-392a-4ce5-931d-7b27ffde5115 event=0 ip=198.41.200.233 location=hkg13 protocol=quic
+2026-12-01T11:24:51Z INF Registered tunnel connection connIndex=1 connection=b952ef08-a934-46f1-bf74-5262155b83c6 event=0 ip=198.41.192.7 location=hkg01 protocol=quic
+2026-12-01T11:25:18Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58203->198.41.192.7:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=1 event=0 ip=198.41.192.7
+2026-12-01T11:25:18Z INF Retrying connection in up to 2s connIndex=1 event=0 ip=198.41.192.7
+2026-12-01T11:25:18Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58207->198.41.200.113:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=3 event=0 ip=198.41.200.113
+2026-12-01T11:25:18Z INF Retrying connection in up to 2s connIndex=3 event=0 ip=198.41.200.113
+2026-12-01T11:25:19Z WRN Connection terminated error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58207->198.41.200.113:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=3
+2026-12-01T11:25:19Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58204->198.41.192.27:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=2 event=0 ip=198.41.192.27
+2026-12-01T11:25:19Z INF Retrying connection in up to 2s connIndex=2 event=0 ip=198.41.192.27
+2026-12-01T11:25:19Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58179->198.41.200.233:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.233
+2026-12-01T11:25:19Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.233
+2026-12-01T11:25:19Z ERR Connection terminated error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58203->198.41.192.7:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=1
+2026-12-01T11:25:20Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.233
+2026-12-01T11:25:20Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:58179->198.41.200.233:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.233
+2026-12-01T11:25:20Z INF Retrying connection in up to 4s connIndex=0 event=0 ip=198.41.200.233
+2026-12-01T11:25:20Z ERR Connection terminated error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58204->198.41.192.27:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=2
+2026-12-01T11:25:23Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.13
+2026-12-01T11:25:24Z INF Registered tunnel connection connIndex=0 connection=db2e4d6a-ca5a-4615-b325-c44e95f5150a event=0 ip=198.41.200.13 location=hkg13 protocol=quic
+2026-12-01T11:25:28Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=2 event=0 ip=198.41.192.27
+2026-12-01T11:25:28Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=3 event=0 ip=198.41.200.113
+2026-12-01T11:25:28Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=1 event=0 ip=198.41.192.7
+2026-12-01T11:25:28Z INF Registered tunnel connection connIndex=3 connection=fb240fa1-f17a-4fcc-96dc-f702db13ae08 event=0 ip=198.41.200.113 location=hkg11 protocol=quic
+2026-12-01T11:25:28Z INF Registered tunnel connection connIndex=2 connection=a55e7487-e9f9-4d63-ad46-7696054553b7 event=0 ip=198.41.192.27 location=mnl01 protocol=quic
+2026-12-01T11:25:28Z INF Registered tunnel connection connIndex=1 connection=99ae6686-4735-4e6a-aae4-a4c9fdd12b6b event=0 ip=198.41.192.7 location=mnl01 protocol=quic
+2026-12-01T11:29:19Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=1 event=0 ip=198.41.192.7
+2026-12-01T11:29:19Z INF Retrying connection in up to 2s connIndex=1 event=0 ip=198.41.192.7
+2026-12-01T11:29:19Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.13
+2026-12-01T11:29:19Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.13
+2026-12-01T11:29:19Z WRN Serve tunnel error error="datagram manager error: timeout: no recent network activity" connIndex=2 event=0 ip=198.41.192.27
+2026-12-01T11:29:19Z INF Retrying connection in up to 2s connIndex=2 event=0 ip=198.41.192.27
+2026-12-01T11:29:19Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=3 event=0 ip=198.41.200.113
+2026-12-01T11:29:19Z INF Retrying connection in up to 2s connIndex=3 event=0 ip=198.41.200.113
+2026-12-01T11:29:19Z ERR Connection terminated error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=1
+2026-12-01T11:29:20Z ERR Connection terminated error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=3
+2026-12-01T11:29:20Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.193
+2026-12-01T11:29:21Z ERR Connection terminated error="datagram manager error: timeout: no recent network activity" connIndex=2
+2026-12-01T11:29:21Z INF Registered tunnel connection connIndex=0 connection=45ad0ba3-def9-4eea-bdb9-319e98de9d68 event=0 ip=198.41.200.193 location=hkg13 protocol=quic
+2026-12-01T11:29:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=2 event=0 ip=198.41.192.7
+2026-12-01T11:29:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=1 event=0 ip=198.41.192.107
+2026-12-01T11:29:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=3 event=0 ip=198.41.200.73
+2026-12-01T11:29:30Z INF Registered tunnel connection connIndex=3 connection=66356270-8e8f-42cb-9ed9-5bd9813102dc event=0 ip=198.41.200.73 location=hkg08 protocol=quic
+2026-12-01T11:29:31Z INF Registered tunnel connection connIndex=2 connection=759a4302-393b-4aed-95d2-b5b018ede390 event=0 ip=198.41.192.7 location=hkg01 protocol=quic
+2026-12-01T11:29:32Z INF Registered tunnel connection connIndex=1 connection=2cfcff2d-24ec-4a67-a8dd-6af23e8ef52c event=0 ip=198.41.192.107 location=hkg09 protocol=quic
+2026-12-01T11:30:39Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58204->198.41.192.7:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=2 event=0 ip=198.41.192.7
+2026-12-01T11:30:39Z INF Retrying connection in up to 2s connIndex=2 event=0 ip=198.41.192.7
+2026-12-01T11:30:39Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58207->198.41.200.73:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=3 event=0 ip=198.41.200.73
+2026-12-01T11:30:39Z INF Retrying connection in up to 2s connIndex=3 event=0 ip=198.41.200.73
+2026-12-01T11:30:40Z WRN Connection terminated error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58207->198.41.200.73:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=3
+2026-12-01T11:30:41Z WRN Connection terminated error="accept stream listener error: failed to accept QUIC stream: write udp [::]:58204->198.41.192.7:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=2
+2026-12-01T11:30:44Z WRN Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=1 event=0 ip=198.41.192.107
+2026-12-01T11:30:44Z INF Retrying connection in up to 2s connIndex=1 event=0 ip=198.41.192.107
+2026-12-01T11:30:44Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.193
+2026-12-01T11:30:44Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.193
+2026-12-01T11:30:45Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.233
+2026-12-01T11:30:45Z INF Registered tunnel connection connIndex=0 connection=49e98eab-c764-4620-8536-6f9266a79f41 event=0 ip=198.41.200.233 location=hkg13 protocol=quic
+2026-12-01T11:30:46Z WRN Connection terminated error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=1
+2026-12-01T11:30:47Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=3 event=0 ip=198.41.200.73
+2026-12-01T11:30:47Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=2 event=0 ip=198.41.192.7
+2026-12-01T11:30:47Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=1 event=0 ip=198.41.192.47
+2026-12-01T11:30:48Z INF Registered tunnel connection connIndex=1 connection=6ff917c8-e6f3-4b0a-8ab6-73830fa77991 event=0 ip=198.41.192.47 location=mnl01 protocol=quic
+2026-12-01T11:30:48Z INF Registered tunnel connection connIndex=2 connection=60d03ded-ae65-423e-bd84-a6b7eb1850c6 event=0 ip=198.41.192.7 location=mnl01 protocol=quic
+2026-12-01T11:30:48Z INF Registered tunnel connection connIndex=3 connection=08a69a35-b971-4b3a-b516-f358530b699d event=0 ip=198.41.200.73 location=sin07 protocol=quic

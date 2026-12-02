@@ -1,0 +1,238 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="SnapGrid - Free Online Photobooth">
+  <div id="app" class="min-h-screen flex flex-col bg-gray-50 overflow-x-hidden">
+    <header class="fixed top-0 left-0 right-0 z-40 bg-white/90 backdrop-blur-sm border-b border-gray-200 px-4 py-3">
+      <div class="max-w-4xl mx-auto flex items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <a href="/" class="flex items-center gap-2 text-xl font-bold text-gray-900" aria-label="SnapGrid Home">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-cyan-500"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+            <span class="hidden sm:block">SnapGrid</span>
+          </a>
+          <a href="/account" class="px-4 py-1.5 text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors rounded-lg hover:bg-gray-100">
+            Account
+          </a>
+        </div>
+        <nav class="flex items-center gap-2" aria-label="Main navigation">
+          <a href="/layouts" class="px-3 py-1.5 text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors rounded-lg hover:bg-gray-100">Layouts</a>
+          <a href="/spotlight" class="px-3 py-1.5 text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors rounded-lg hover:bg-gray-100">Gallery</a>
+          <a href="/about" class="px-3 py-1.5 text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors rounded-lg hover:bg-gray-100">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 pt-20 pb-16 px-4 overflow-hidden" id="main-content" style="position: relative; z-index: 1;">
+      <section id="landing" class="max-w-4xl mx-auto text-center py-16">
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+          Capture moments,<br>
+          <span class="text-cyan-600">create memories</span>
+        </h1>
+        <p class="text-lg sm:text-xl text-gray-600 mb-10 max-w-2xl mx-auto">
+          Turn poses into photostrips that last. No downloads, no sign-ups, completely free.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+          <a href="/layouts" class="w-full sm:w-auto px-8 py-4 bg-cyan-500 text-white font-semibold rounded-2xl hover:bg-cyan-600 transition-colors shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2">
+            Start Photobooth
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="inline-block ml-2 -rotate-45">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#features" class="w-full sm:w-auto px-8 py-4 border-2 border-gray-300 text-gray-700 font-semibold rounded-2xl hover:border-cyan-500 hover:text-cyan-500 transition-colors focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2">
+            How it works
+          </a>
+        </div>
+        
+        <div class="relative max-w-md mx-auto" aria-hidden="true">
+          <div class="aspect-[3/4] bg-white rounded-2xl shadow-2xl border-4 border-gray-100 p-4 flex flex-col items-center justify-center relative overflow-hidden">
+            <div class="flex gap-2 mb-3">
+              <div class="w-16 h-20 bg-gradient-to-br from-cyan-100 to-blue-100 rounded-lg flex items-center justify-center">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-cyan-400">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                  <circle cx="12" cy="13" r="4"></circle>
+                </svg>
+              </div>
+              <div class="w-16 h-20 bg-gradient-to-br from-emerald-100 to-teal-100 rounded-lg flex items-center justify-center">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-emerald-400">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </div>
+              <div class="w-16 h-20 bg-gradient-to-br from-amber-100 to-orange-100 rounded-lg flex items-center justify-center">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-amber-400">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                </svg>
+              </div>
+            </div>
+            <div class="w-16 h-20 bg-gradient-to-br from-violet-100 to-fuchsia-100 rounded-lg flex items-center justify-center">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-violet-400">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="absolute -top-4 -right-4 w-12 h-12 bg-cyan-100 rounded-full flex items-center justify-center" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-cyan-400"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <div class="absolute -bottom-4 -left-4 w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-amber-400"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="max-w-4xl mx-auto py-16">
+        <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">How it works</h2>
+        <div class="grid md:grid-cols-4 gap-6">
+          <article class="text-center p-6 bg-white rounded-2xl border border-gray-100 hover:border-cyan-200 transition-colors">
+            <div class="w-16 h-16 mx-auto mb-4 bg-cyan-50 rounded-xl flex items-center justify-center">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-cyan-500"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><path d="M4 14h16"></path></svg>
+            </div>
+            <h3 class="font-semibold text-gray-900 mb-2">Choose a layout</h3>
+            <p class="text-gray-600 text-sm">Pick from strips, grids, and creative collages</p>
+          </article>
+          <article class="text-center p-6 bg-white rounded-2xl border border-gray-100 hover:border-cyan-200 transition-colors">
+            <div class="w-16 h-16 mx-auto mb-4 bg-amber-50 rounded-xl flex items-center justify-center">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-amber-500"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+            </div>
+            <h3 class="font-semibold text-gray-900 mb-2">Strike a pose</h3>
+            <p class="text-gray-600 text-sm">3-second countdown for each shot</p>
+          </article>
+          <article class="text-center p-6 bg-white rounded-2xl border border-gray-100 hover:border-cyan-200 transition-colors">
+            <div class="w-16 h-16 mx-auto mb-4 bg-blue-50 rounded-xl flex items-center justify-center">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-500"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+            </div>
+            <h3 class="font-semibold text-gray-900 mb-2">Customize</h3>
+            <p class="text-gray-600 text-sm">Frames, stickers, doodles, date overlay</p>
+          </article>
+          <article class="text-center p-6 bg-white rounded-2xl border border-gray-100 hover:border-cyan-200 transition-colors">
+            <div class="w-16 h-16 mx-auto mb-4 bg-green-50 rounded-xl flex items-center justify-center">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-green-500"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            </div>
+            <h3 class="font-semibold text-gray-900 mb-2">Download</h3>
+            <p class="text-gray-600 text-sm">High-res strip saved instantly, locally</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="layout-teaser" class="max-w-4xl mx-auto py-16">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Pick Your Style</h2>
+          <p class="text-gray-600">10+ layouts &mdash; classic strips, filters, and creative collages</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4" id="layout-grid">
+        </div>
+        <div class="text-center mt-10">
+          <a href="/layouts" class="inline-flex items-center gap-2 px-6 py-3 text-cyan-600 font-semibold hover:text-cyan-700 transition-colors">
+            See all layouts
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+          </a>
+        </div>
+      </section>
+
+      <section id="faq" class="max-w-2xl mx-auto py-16">
+        <h2 class="text-3xl font-bold text-center text-gray-900 mb-10">Got Questions?</h2>
+        <dl class="space-y-4" id="faq-list">
+        </dl>
+      </section>
+    </main>
+
+    <footer class="bg-gray-50 border-t border-gray-200 px-4 py-12">
+      <div class="max-w-4xl mx-auto">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6 mb-8">
+          <a href="/" class="flex items-center gap-2 text-xl font-bold text-gray-900">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-cyan-500"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+            <span>SnapGrid</span>
+          </a>
+          <p class="text-sm text-gray-500">Capture moments, create memories, relive the joy.</p>
+          <div class="flex items-center gap-4">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="text-gray-400 hover:text-cyan-500 transition-colors" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><circle cx="12" cy="12" r="3"></circle><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="text-gray-400 hover:text-cyan-500 transition-colors" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-2.24-1.22 4.48 4.48 0 0 0-4.3 4.48 12.66 12.66 0 0 1-9.13-4.67 4.48 4.48 0 0 0 1.36 5.96A4.48 4.48 0 0 1 0.75 10.5a4.48 4.48 0 0 1-.4 4.48 4.48 4.48 0 0 1-2.02 1.03 4.48 4.48 0 0 1 4.48-2.02 4.48 4.48 0 0 0 4.48 4.48A4.48 4.48 0 0 1 2.3 19.54 4.48 4.48 0 0 1 0 18v.42a4.48 4.48 0 0 0 3.59 4.41 4.48 4.48 0 0 1-2 1.77 4.48 4.48 0 0 0 2 1.76 4.48 4.48 0 0 1 4.48-1.76 4.48 4.48 0 0 0 3.01-2.18"></path></svg></a>
+          </div>
+        </div>
+        <nav class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm text-gray-600 mb-8">
+          <a href="/" class="hover:text-cyan-600 transition-colors">Home</a>
+          <a href="/layouts" class="hover:text-cyan-600 transition-colors">Choose Layout</a>
+          <a href="/spotlight" class="hover:text-cyan-600 transition-colors">Gallery</a>
+          <a href="/ad-free" class="hover:text-cyan-600 transition-colors">Premium</a>
+          <a href="/about" class="hover:text-cyan-600 transition-colors">About</a>
+          <a href="/contact" class="hover:text-cyan-600 transition-colors">Contact</a>
+          <a href="/privacy" class="hover:text-cyan-600 transition-colors">Privacy</a>
+        </nav>
+        <p class="text-center text-sm text-gray-400">&copy; 2026 SnapGrid. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+</Layout>
+
+<script>
+  const layouts = [
+    { id: 'classic', name: 'Classic Strip', icon: '📋', desc: '4-photo vertical strip', color: 'from-cyan-50 to-blue-50' },
+    { id: 'vintage', name: 'Vintage Film', icon: '🎬', desc: 'Retro sepia tones', color: 'from-amber-50 to-orange-50' },
+    { id: 'square', name: 'Photo Grid', icon: '□', desc: '2x2 organized arrangement', color: 'from-emerald-50 to-teal-50' },
+    { id: 'polaroid', name: 'Polaroid Frame', icon: '🖼️', desc: 'Classic instant photo style', color: 'from-rose-50 to-pink-50' },
+    { id: 'burst', name: 'Color Burst', icon: '⚡', desc: 'Multi-color vibrant frames', color: 'from-fuchsia-50 to-violet-50' },
+  ];
+
+  const faqs = [
+    { q: 'How do I use this site?', a: 'Choose your preferred photo layout, allow camera permissions, then pose for each photo. There is a 3-second countdown for each shot. Click Done when ready, or Retake to try again. Customize your strip with frames, stickers, doodles, or date overlay, then click Download to save.' },
+    { q: 'Can I use this on mobile?', a: 'Yes! The app is fully optimized for mobile devices and works in both portrait and landscape mode.' },
+    { q: 'Can I customize the photostrip?', a: 'Absolutely! Personalize your strip with border colors, sticker overlays, date overlays, doodles, and change the logo.' },
+    { q: 'Do you store my photos?', a: 'No! Your photos stay on your device and are never uploaded or stored anywhere. Everything happens locally in your browser.' },
+  ];
+
+  const layoutGrid = document.getElementById('layout-grid');
+  if (layoutGrid) {
+    layoutGrid.innerHTML = layouts.map(l => `
+      <article class="group relative aspect-[3/4] bg-gradient-to-br ${l.color} rounded-2xl overflow-hidden border-2 border-gray-200 hover:border-cyan-200 transition-all cursor-pointer" 
+        data-layout="${l.id}" tabindex="0" role="button" aria-label="${l.name} layout">
+        <div class="absolute inset-0 flex flex-col items-center justify-center p-4">
+          <span class="text-4xl mb-2">${l.icon}</span>
+          <h3 class="font-semibold text-gray-900 text-center">${l.name}</h3>
+          <p class="text-xs text-gray-600 text-center mt-1">${l.desc}</p>
+        </div>
+        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors"></div>
+      </article>
+    `).join('');
+
+    layoutGrid.querySelectorAll('[data-layout]').forEach(el => {
+      el.addEventListener('click', () => window.location.href = `/photobooth?layout=${el.dataset.layout}`);
+      el.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); } });
+    });
+  }
+
+  const faqList = document.getElementById('faq-list');
+  if (faqList) {
+    faqList.innerHTML = faqs.map((f, i) => `
+      <div class="bg-white rounded-xl border border-gray-100 overflow-hidden">
+        <button class="w-full px-6 py-4 text-left flex items-center justify-between font-medium text-gray-900 hover:bg-gray-50 transition-colors focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-inset" 
+          aria-expanded="false" aria-controls="faq-answer-${i}" data-faq="${i}">
+          ${f.q}
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gray-400 transition-transform duration-200" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+        </button>
+        <div id="faq-answer-${i}" class="px-6 pb-4 text-gray-600 hidden" role="region" aria-labelledby="faq-question-${i}">
+          <p>${f.a}</p>
+        </div>
+      </div>
+    `).join('');
+
+    faqList.querySelectorAll('[data-faq]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const idx = btn.dataset.faq;
+        const answer = document.getElementById(`faq-answer-${idx}`);
+        const icon = btn.querySelector('svg');
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', !expanded);
+        answer.classList.toggle('hidden');
+        icon.style.transform = expanded ? 'rotate(0deg)' : 'rotate(180deg)';
+      });
+    });
+  }
+</script>
+
+<style is:global>
+  @media (max-width: 640px) {
+    header { padding: 0.75rem 1rem; }
+    main { padding-top: 5rem; padding-bottom: 3rem; }
+    h1 { font-size: 2.5rem !important; }
+  }
+</style>
