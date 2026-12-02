@@ -1074,6 +1074,9 @@ import Layout from '../layouts/Layout.astro';
         await new Promise(resolve => { img.onload = resolve; });
         
         ctx.save();
+        if (state.filter && filters[state.filter]?.css) {
+          ctx.filter = filters[state.filter].css;
+        }
         if (frameConfig.radius > 0) {
           roundRect(ctx, x, y, w, h, frameConfig.radius);
           ctx.clip();
@@ -1164,6 +1167,9 @@ import Layout from '../layouts/Layout.astro';
         await new Promise(resolve => { img.onload = resolve; });
         
         ctx.save();
+        if (state.filter && filters[state.filter]?.css) {
+          ctx.filter = filters[state.filter].css;
+        }
         if (frameConfig.radius > 0) {
           roundRect(ctx, x, y, w, h, frameConfig.radius);
           ctx.clip();
