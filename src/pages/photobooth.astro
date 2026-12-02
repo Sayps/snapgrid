@@ -1082,6 +1082,17 @@ import Layout from '../layouts/Layout.astro';
           ctx.clip();
         }
         ctx.drawImage(img, x, y, w, h);
+
+        // Draw frame border around photo cell based on frame style
+        if (frameConfig.style !== 'none' && frameConfig.border > 0) {
+          ctx.lineWidth = frameConfig.border;
+          if (frameConfig.style === 'dashed') {
+            ctx.setLineDash([frameConfig.border * 2, frameConfig.border * 2]);
+          }
+          ctx.strokeStyle = frameColor;
+          ctx.strokeRect(x, y, w, h);
+          ctx.setLineDash([]);
+        }
         ctx.restore();
         
         if (state.drawings[photoIndex]) {
@@ -1175,6 +1186,17 @@ import Layout from '../layouts/Layout.astro';
           ctx.clip();
         }
         ctx.drawImage(img, x, y, w, h);
+
+        // Draw frame border around photo cell based on frame style
+        if (frameConfig.style !== 'none' && frameConfig.border > 0) {
+          ctx.lineWidth = frameConfig.border;
+          if (frameConfig.style === 'dashed') {
+            ctx.setLineDash([frameConfig.border * 2, frameConfig.border * 2]);
+          }
+          ctx.strokeStyle = frameColor;
+          ctx.strokeRect(x, y, w, h);
+          ctx.setLineDash([]);
+        }
         ctx.restore();
         
         if (state.drawings[photoIndex]) {
