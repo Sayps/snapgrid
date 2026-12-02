@@ -110,7 +110,7 @@ import Layout from '../layouts/Layout.astro';
           </div>
 
           <!-- Frame Panel -->
-          <div id="frame-panel" class="space-y-6" role="tabpanel">
+          <div id="frame-panel" class="space-y-6 pb-8" role="tabpanel">
             <div>
               <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Frame Style</label>
               <div id="frame-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
@@ -661,9 +661,9 @@ import Layout from '../layouts/Layout.astro';
 
   function renderCameraStyleOptions() {
     cameraStyleOptions.innerHTML = Object.entries(cameraStyles).map(([id, config]) => `
-      <button data-style="${id}" class="flex flex-col items-center gap-1 p-2 rounded-xl border-2 transition-all min-w-[70px] ${state.cameraStyle === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.cameraStyle === id}" title="${config.name}">
+      <button data-style="${id}" class="flex flex-col items-center gap-1 p-2.5 rounded-xl border-2 transition-all min-w-[72px] ${state.cameraStyle === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.cameraStyle === id}" title="${config.name}">
         <div class="w-10 h-10 flex items-center justify-center text-lg mb-1">${config.icon}</div>
-        <span class="text-xs font-medium ${state.cameraStyle === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+        <span class="text-xs font-medium text-center leading-none ${state.cameraStyle === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
       </button>
     `).join('');
     
