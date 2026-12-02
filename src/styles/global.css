@@ -204,4 +204,10 @@
     backdrop-filter: blur(4px);
     z-index: 40;
   }
+
+  /* Pulse animation for swipe hint */
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+  }
 }

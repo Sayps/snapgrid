@@ -28,6 +28,11 @@ import Layout from '../layouts/Layout.astro';
         <div id="layout-selector" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
           <!-- Layout options injected by JS -->
         </div>
+        <!-- Swipe hint for horizontal scrolling -->
+        <div id="layout-swipe-hint" class="mt-2 flex items-center justify-center gap-1 text-xs font-medium text-[var(--color-text-secondary)] opacity-100 transition-opacity duration-300">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="animate-pulse"><line x1="5" y1="12" x2="19" y2="12"/><line x1="12" y1="5" x2="12" y2="19"/></svg>
+          <span class="animate-pulse">Swipe sideways for more layouts</span>
+        </div>
       </div>
 
       <!-- Camera Container -->
@@ -368,6 +373,12 @@ import Layout from '../layouts/Layout.astro';
   ];
 
   // Initialize
+  // Hide swipe hint after user interaction or timeout
+  function hideSwipeHint() {
+    const hint = document.getElementById('layout-swipe-hint');
+    if (hint) hint.style.opacity = '0';
+  }
+
   async function init() {
     await setupCamera();
     setupEventListeners();
@@ -379,6 +390,8 @@ import Layout from '../layouts/Layout.astro';
     renderDateFormatOptions();
     updateShotCounter();
     loadSounds();
+    // Auto-hide swipe hint after 5 seconds
+    setTimeout(hideSwipeHint, 5000);
   }
 
   async function setupCamera() {
@@ -564,6 +577,7 @@ import Layout from '../layouts/Layout.astro';
     
     layoutSelector.querySelectorAll('button').forEach(btn => {
       btn.addEventListener('click', () => {
+        hideSwipeHint();
         state.layout = btn.dataset.layout;
         state.totalShots = layouts[state.layout].shots;
         state.currentShot = 0;
