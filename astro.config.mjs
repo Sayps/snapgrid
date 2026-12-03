@@ -4,7 +4,10 @@ import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 // https://astro.build/config
+// TODO: replace the placeholder `site` with SnapGrid's real production domain
+// before deploying (canonicals, sitemap URLs, and OG images derive from it).
 export default defineConfig({
+  site: 'https://snapgrid.example',
   server: {
     allowedHosts: ['.trycloudflare.com', '.loca.lt', '.serveo.net', '.serveousercontent.com', '.tunnelmole.net', '.lhr.life', '.pinggy.link', '.ts.net']
   },
