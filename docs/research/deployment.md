@@ -60,23 +60,22 @@ backlinks, not content depth. There are zero indexable pages on the domain.
 - `https://snapgrid.app` is the canonical origin everywhere: `astro.config.mjs`,
   every canonical tag, the sitemap, `robots.txt` and `llms.txt`.
 
-## What is blocked, and on what
+## Status after the 2026-12-04 unblock
 
-GitHub Pages refuses to enable on this repo:
+| Step | State |
+|---|---|
+| Repo visibility | **public** (`gh repo edit Sayps/snapgrid --visibility public`) |
+| GitHub Pages | **enabled**, `build_type: workflow` |
+| Deploy workflow | **green** — run `47305716827`, build + 5 checks + deploy |
+| Artifact served | `https://sayps.github.io/snapgrid/` returns 200, sitemap lists 51 URLs |
+| Custom domain | set to `snapgrid.app` in Pages settings |
+| DNS at GoDaddy | **not changed yet — this is the remaining manual step** |
+| HTTPS enforcement | off until DNS verifies, then re-enable |
 
-```
-gh api -X POST repos/Sayps/snapgrid/pages -f build_type=workflow
-422: Your current plan does not support GitHub Pages for this repository.
-```
-
-The repo is private and the account is on the free plan, which only allows Pages
-for public repositories. So one of these has to happen first:
-
-1. **Make the repo public** (`gh repo edit Sayps/snapgrid --visibility public`).
-   The site is public anyway; the source becomes readable. Free, no new account.
-2. **Upgrade the GitHub plan**, keep the repo private.
-3. **Use another host** (Cloudflare Pages, Netlify, Vercel) and give me an API
-   token or a one-off CLI login. Each needs the same DNS step below.
+The Pages URL is not the product: the build uses absolute `/assets/...` paths and
+`https://snapgrid.app` canonicals, so it renders correctly only at the domain
+root. `sayps.github.io/snapgrid/` proves the artifact deployed; it is not a place
+to send anyone.
 
 ## DNS records to add at GoDaddy
 
@@ -100,8 +99,13 @@ Optional IPv6:
 | AAAA | `@` | `2606:50c0:8002::153` |
 | AAAA | `@` | `2606:50c0:8003::153` |
 
-Then, in the repo: Settings → Pages → Custom domain `snapgrid.app`, wait for the
-DNS check, and tick **Enforce HTTPS**.
+Leave any `CNAME` for `www` at `snapgrid.app` replaced by the `sayps.github.io`
+target — the apex CNAME currently in place points at itself and will not resolve
+Pages.
+
+After DNS propagates (minutes to an hour), tick **Enforce HTTPS** in
+Settings → Pages. GitHub issues the certificate automatically once the DNS check
+passes; `https_enforced` is currently `false` for that reason.
 
 ## Verification, once DNS is changed
 
