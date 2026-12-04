@@ -39,12 +39,28 @@ const pages = (() => {
   return m ? Number(m[1]) : null;
 })();
 
+// Deployment state is measured, not assumed, but it is deliberately not fatal:
+// a domain that is not connected yet is a known blocker, not a regression, and
+// making the gate red for it would drown the checks that do catch regressions.
+const live = spawnSync('node', ['scripts/check-live.mjs', '--json'], {
+  cwd: ROOT,
+  encoding: 'utf8',
+  shell: process.platform === 'win32',
+  timeout: 60000,
+});
+let liveState = 'unknown';
+try {
+  liveState = JSON.parse(live.stdout).verdict;
+} catch {
+  liveState = 'unknown';
+}
+
 const stamp = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
 const summary = failed.length
   ? `REGRESSION ${failed.map((f) => f.name).join(', ')}`
   : `ok ${results.length - 1}/${results.length - 1} checks`;
 
-console.log(`${stamp}  ${summary}  pages=${pages ?? '?'}`);
+console.log(`${stamp}  ${summary}  pages=${pages ?? '?'}  live=${liveState}`);
 
 if (failed.length) {
   for (const f of failed) {
@@ -59,6 +75,6 @@ fs.mkdirSync(path.dirname(logFile), { recursive: true });
 if (!fs.existsSync(logFile)) {
   fs.writeFileSync(logFile, '# Maintenance log\n\nOne line per scheduled run. `ok` means build + all five checks passed.\n\n', 'utf8');
 }
-fs.appendFileSync(logFile, `- ${stamp} - ${summary} - pages ${pages ?? '?'}\n`, 'utf8');
+fs.appendFileSync(logFile, `- ${stamp} - ${summary} - pages ${pages ?? '?'} - live ${liveState}\n`, 'utf8');
 
 process.exit(failed.length ? 1 : 0);

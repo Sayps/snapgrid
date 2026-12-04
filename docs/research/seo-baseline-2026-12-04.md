@@ -72,49 +72,87 @@ Corrections to the earlier research (which read only `llms.txt`):
 ## 5. What this baseline can and cannot prove
 
 - **Can:** page/guide inventory, title and description shape, structured data,
-  redirect health, and visibility in Perplexity's index — all reproducible.
-- **Cannot:** Google or Bing positions. Those need a SERP API (DataForSEO,
-  SerpApi) or Search Console, i.e. a credential only the user can supply. Any
-  claim about "ranking higher on Google" without one of those is unsupported.
+  redirect health, visibility in Perplexity's index, and Google positions via
+  Serper.dev (key supplied 2026-12-04) — all reproducible.
+- **Cannot:** anything about a page that is not served. See "The 0/5 has a
+  cause" below: the domain is parked, so no ranking number describes this site
+  yet.
 
 ## 6. Re-measuring
 
 ```bash
-node scripts/maintenance.mjs          # build + 5 checks, appends to maintenance-log.md
+node scripts/maintenance.mjs          # build + 5 checks + live state
 node scripts/competitor-baseline.mjs  # refresh rivals, prints only what changed
+node scripts/check-live.mjs           # does the domain serve this build?
+node scripts/serp-rank.mjs            # Google positions, appends serp-history.json
 ```
 
-Ranking refresh: run the five queries through the `perplexity.search_web` tool and
-append the result set to this file. The weekly automation does both.
+Perplexity rows come from the `perplexity.search_web` tool with the same five
+queries; the weekly report appends them here.
 
-**Known tool gap:** the `camofox-browser` MCP is configured but its server is
-down (`camofox error: fetch failed`), so the browser side uses `chrome-devtools`
-instead.
+**Tooling:** `scripts/serp-rank.mjs` reads a Serper.dev key from
+`~/.config/snapgrid/serp-key.txt` (never in the repo) and records Google
+positions to `docs/research/serp-history.json`. `scripts/check-live.mjs`
+measures whether the domain serves this build at all.
+
+**camofox, for the record:** the `camofox-browser` MCP is a stdio proxy to a REST
+server on `localhost:9377`. The proxy was healthy; the REST server was simply
+not running, which surfaced as `camofox error: fetch failed`. Started, it then
+reported the real error: the Camoufox browser binary was never downloaded
+(`version.json` missing). `node postinstall.js` in the package fixes that. The
+browser side therefore still runs through `chrome-devtools`.
+
+## The 0/5 has a cause, and it is not index lag
+
+Measured 2026-12-04, after the third content batch:
+
+```
+$ node scripts/check-live.mjs
+https://snapgrid.app  parked  200 114b  sitemap local 51 live 1
+  parking marker found: /lander
+```
+
+`snapgrid.app` is a GoDaddy parking page. It returns a 114-byte document that
+redirects to `/lander`, which loads `img1.wsimg.com/parking-lander`. NS records
+are `domaincontrol.com`, the A records are GoDaddy parking IPs, and the live
+`sitemap.xml` lists exactly one URL: `/lander`. Google's `site:snapgrid.app`
+returns nothing because there is nothing to index.
+
+`git push origin master` pushes to GitHub. It has never deployed anything: there
+was no workflow, no host config, no Pages site. The app has only ever been
+reachable through tunnels and a Tailscale Funnel at
+`https://cipes.tail3ba309.ts.net/`.
+
+**So the earlier rows in this file were right about the number and wrong about
+the reason.** No content push could have moved them. Fixing deployment is now
+the first item, ahead of any further guide writing. Details, the exact DNS
+records and the blocked-on-what are in `docs/research/deployment.md`.
 
 ## Ranking history
 
 Rows are appended by the weekly report. "Hit" means `snapgrid.app` appeared in the
-top 10 for that query in Perplexity's index. This is not Google.
+top 10 for that query. Rows marked Perplexity are Perplexity's index; rows marked
+Google are Serper.dev.
 
 | Date | Hits | Which query | Rivals present | Note |
 |---|---|---|---|---|
 | 2026-12-04 (baseline) | 0/5 | — | BopBooth 2, RollBooth 1 | before any content work |
-| 2026-12-04 (after 5 guides) | 0/5 | — | BopBooth 2, RollBooth 1, flashbackbooth.me 1 | 48 pages live after `b0b6e4d`; new pages not indexed yet, and Perplexity is not Google |
-| 2026-12-04 (after 8 guides) | 0/5 | — | BopBooth 2, RollBooth 1, flashbackbooth.me 1 | 51 pages live after `3f13658`; no external links acquired, so no authority signal changed |
+| 2026-12-04 (after 5 guides) | 0/5 | — | BopBooth 2, RollBooth 1, flashbackbooth.me 1 | 48 pages built, not deployed |
+| 2026-12-04 (after 8 guides) | 0/5 | — | BopBooth 2, RollBooth 1, flashbackbooth.me 1 | 51 pages built, not deployed |
+| 2026-12-04 (Google) | 0/5 | all five absent | rollbooth.com #1, polaroidcam.com #2, rollbooth.com #1, rollbooth.com #8, polaroidcam.com #3, rollbooth.com #8 | measured with serper.dev |
 
-**What would move the number:** the new guides target `virtual photobooth
-for parties`, bachelorette, corporate, graduation, phone/webcam, wedding,
-birthday and hen-party queries. Index lag means a same-day re-check cannot show
-a change, and a 23-page site with no external links does not outrank an
-established domain on content alone. The comparison page now publishes a
-repeatable measurement method, which is the only asset here another site has a
+**Until `check-live.mjs` says `serving`, these rows measure a parked domain, not
+this site.** The number cannot move before DNS does. The next meaningful row is
+the first one taken after the domain serves the build.
+
+**Still true regardless of deployment:** a new domain with no external links does
+not outrank an established one on content alone. The comparison page publishes a
+repeatable measurement method, which is the one asset here another site has a
 reason to cite.
 
-**Blocked on the user for backlinks:** acquiring external links needs accounts
-and approval on other people sites (directories, forums, supplier listings,
-partner blogs). I will not create accounts or post on your behalf. If you want
-links, the cheapest legitimate route is: your own social profiles and portfolio,
-a supplier or venue page that lists tools, and one or two community answers
-where the booth is genuinely relevant.
-
+**Backlinks:** consent to acquire them was given on 2026-12-04. What that cannot
+cover is account creation and posting under your name, so the work splits:
+directory and community submissions need you at the keyboard; the pages that
+deserve links, the anchor text and the pitch text I can prepare. Link building
+before the domain resolves would point at a parking page, so it waits for DNS.
 

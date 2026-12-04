@@ -1,0 +1,69 @@
+name: Deploy to GitHub Pages
+
+# The site had no deploy target at all: `git push` only pushed to GitHub, and
+# snapgrid.app served a GoDaddy parking page. This workflow builds the site,
+# runs the same five checks the weekly gate runs, and publishes dist/ to Pages.
+#
+# A custom domain still needs DNS at the registrar. Until those records exist,
+# the deployment is reachable only at the *.github.io project URL, where the
+# absolute /assets paths and snapgrid.app canonicals are wrong — so the domain
+# is the real switch, not this workflow.
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # Pages cannot be enabled on a private repo on the free plan, so this job is
+    # gated on a repo variable that is set once the host exists. Without the
+    # gate, every push would show a red run whose only message is "Pages is not
+    # enabled" — noise that hides real failures. `scripts/check-live.mjs` is the
+    # alarm instead: it records `live=parked` in the weekly log.
+    if: vars.PAGES_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run build
+
+      - name: Validate the build (same five checks as the weekly gate)
+        run: |
+          node scripts/validate-build.mjs
+          node scripts/check-links.mjs
+          node scripts/check-content.mjs
+          node scripts/check-schema.mjs
+          node scripts/check-seo.mjs
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
