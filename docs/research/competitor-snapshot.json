@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-04T08:13:56.199Z",
+  "takenAt": "2026-12-04T08:26:07.281Z",
   "sites": {
     "SnapGrid": {
       "name": "SnapGrid",
@@ -11,7 +11,7 @@
         "Capture moments, create memories"
       ],
       "h2Count": 6,
-      "wordCount": 834,
+      "wordCount": 820,
       "features": [
         "webcam",
         "filters",
@@ -25,8 +25,8 @@
         "privacy",
         "no-signup"
       ],
-      "sitemapUrls": 43,
-      "guideUrls": 15,
+      "sitemapUrls": 48,
+      "guideUrls": 20,
       "hasLlmsTxt": true,
       "llmsChars": 4356,
       "hasRobots": true,
