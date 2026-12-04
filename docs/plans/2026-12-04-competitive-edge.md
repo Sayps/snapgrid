@@ -109,3 +109,19 @@ Console credential.
 **Verification:** 48 pages; 5/5 checks green; Lighthouse mobile 100/100/100/100 on
 the new guide and `/graduation-photobooth`.
 
+## Round 3 (2026-12-04, later): event batch and a comparison correction
+
+**Shipped (`3f13658`, `532fb5f`):**
+- 3 guides, 20 → 23: wedding, birthday (kids/adults/milestone), hen party (UK
+  weekend, not a reworded bachelorette). 51 pages.
+- Comparison page corrected: it claimed 11 layouts / 20 filters for SnapGrid
+  (actual: 9 / 19) and listed LensBooth as a live rival with 48 guides when its
+  homepage is an empty `/lander`. Method section added, Picapica removed as
+  unverified.
+
+**Measured result:** third ranking row, still 0/5. No backlinks acquired.
+
+**Blocked:** external links need user accounts and consent. Google positions
+need a SERP API key or Search Console. camofox still returns `fetch failed`.
+
+
