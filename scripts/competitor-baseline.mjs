@@ -122,6 +122,10 @@ async function probe(site) {
 async function probeUs() {
   // Our own numbers come from the build output, not the network.
   const dist = path.join(ROOT, 'dist');
+  if (!fs.existsSync(path.join(dist, 'index.html'))) {
+    console.error('dist/index.html is missing - run `npm run build` first.');
+    process.exit(1);
+  }
   const html = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
   const sitemapFile = path.join(dist, 'sitemap.xml');
   const locs = fs.existsSync(sitemapFile)
@@ -179,15 +183,21 @@ if (previous) {
   }
 }
 
+// Only rewrite the tracked snapshot when a measured field actually changed, so
+// a weekly run with nothing new leaves the working tree clean. `takenAt` is the
+// last content change; the run itself is recorded in maintenance-log.md.
 fs.mkdirSync(path.dirname(SNAPSHOT), { recursive: true });
-fs.writeFileSync(SNAPSHOT, JSON.stringify(current, null, 2) + '\n', 'utf8');
+const unchanged = previous && changes.length === 0;
+if (!unchanged) {
+  fs.writeFileSync(SNAPSHOT, JSON.stringify(current, null, 2) + '\n', 'utf8');
+}
 
 if (JSON_ONLY) {
   console.log(JSON.stringify(current, null, 2));
   process.exit(0);
 }
 
-console.log(`snapshot ${current.takenAt}`);
+console.log(`checked ${current.takenAt}`);
 for (const [name, s] of Object.entries(current.sites)) {
   console.log(
     [
@@ -201,5 +211,9 @@ for (const [name, s] of Object.entries(current.sites)) {
     ].join(' '),
   );
 }
-console.log(previous ? `\nchanges since ${previous.takenAt}: ${changes.length}` : '\nbaseline created');
+console.log(
+  previous
+    ? `\nchanges since ${previous.takenAt}: ${changes.length}${unchanged ? ' (snapshot untouched)' : ''}`
+    : '\nbaseline created',
+);
 for (const c of changes) console.log('  ' + c);
