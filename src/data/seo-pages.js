@@ -169,7 +169,7 @@ export const seoPages = [
     layout: 'classic',
     cta: 'Make Wedding Strip',
     related: ['birthday-photobooth', 'polaroid-photobooth', 'graduation-photobooth', 'virtual-photobooth'],
-    guides: ['bachelorette-party-photo-booth-ideas', 'photo-booth-pose-ideas'],
+    guides: ['wedding-photo-booth-ideas', 'hen-party-photo-booth-ideas'],
     features: [
       { title: 'Elegant frames', body: 'Ornate double-border frames and classic white borders for a timeless wedding look.' },
       { title: 'Warm film looks', body: 'Vintage, Film, and Golden Hour film looks that give wedding photos a soft, romantic glow.' },
@@ -196,7 +196,7 @@ export const seoPages = [
     layout: 'classic',
     cta: 'Make Birthday Strip',
     related: ['wedding-photobooth', 'graduation-photobooth'],
-    guides: ['virtual-photobooth-for-parties', 'photo-booth-props-and-backdrop-ideas'],
+    guides: ['birthday-party-photo-booth-ideas', 'photo-booth-props-and-backdrop-ideas'],
     features: [
       { title: 'Bright burst frames', body: 'Vibrant multi-color frames perfect for birthday celebrations.' },
       { title: 'Sparkle stickers', body: 'Add heart, sparkle, and celebratory emoji stickers to every strip.' },

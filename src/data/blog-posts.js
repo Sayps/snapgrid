@@ -291,70 +291,79 @@ export const blogPosts = [
     slug: 'best-online-photo-booths-2026',
     title: 'Best Online Photo Booths in 2026, Compared Honestly | SnapGrid',
     description:
-      'A side-by-side comparison of SnapGrid, BopBooth, RollBooth, LensBooth and Picapica on layouts, filters, privacy, exports and price.',
+      'A measured comparison of SnapGrid, BopBooth, RollBooth and LensBooth: layouts, guides, privacy claims and exports, checked on 4 December 2026.',
     h1: 'Best Online Photo Booths in 2026, Compared Honestly',
     category: 'Comparison',
-    readingTime: 9,
+    readingTime: 10,
     date: '2026-12-04',
     intro:
-      'There are now dozens of browser photo booths and most of them do the same four things. The differences that actually matter are how many layouts you get, whether filters survive the download, whether anything is uploaded, and whether a group can shoot together from different places. This comparison covers the five that come up most often.',
+      'Most browser photo booths do the same four things, so the useful comparison is not the feature list. It is how many layouts actually work, how much written guidance exists, whether the privacy claim is verifiable, and whether the site is still alive. This page was rebuilt on 4 December 2026 by fetching each site, counting its published URLs and rendering the homepage in a real browser.',
     keyTakeaways: [
-      'SnapGrid wins on layout clarity and watermark-free PNG/PDF export with zero tracking.',
-      'BopBooth wins on sticker volume and built-in AI background removal.',
-      'RollBooth wins on filter variety and has a remote booth for friends in different places.',
-      'LensBooth wins for long-distance couples and has by far the deepest written guides.',
-      'All five process photos locally in the browser — none of them upload your camera feed.',
+      'SnapGrid has 9 working layouts, 19 filters, watermark-free PNG and PDF export, and no upload.',
+      'BopBooth has the most decoration per strip, and no blog at all.',
+      'RollBooth has the widest filter range and 54 published guides, the largest content library here.',
+      'LensBooth is not usable right now: its homepage serves an empty landing page while its llms.txt still advertises 48 guides.',
+      'Feature counts on every one of these sites change; the method below is what makes the comparison repeatable.',
     ],
     sections: [
       {
         heading: 'At a glance',
         paragraphs: [
-          'Figures below are from each site’s own published documentation in December 2026. Feature counts move; the structural differences do not.',
+          'Figures for the rivals come from each site own sitemap and homepage on 4 December 2026. SnapGrid figures come from its build output, not from marketing copy. Layout counts are the layouts a guest can actually select, not the number of frames advertised.',
         ],
         table: {
-          head: ['Booth', 'Layouts', 'Filters', 'Local processing', 'Watermark', 'Best at'],
+          head: ['Booth', 'Layouts', 'Filters', 'Guides', 'Watermark', 'Best at'],
           rows: [
-            ['SnapGrid', '11', '20', 'Yes', 'None', 'Clean strips, PDF export, no tracking'],
-            ['BopBooth', '17', '27', 'Yes', 'None', 'Stickers (70+) and AI background removal'],
-            ['RollBooth', '23 + 39 frames', '45', 'Yes', 'Optional stamp', 'Filter variety, remote booth, meme strips'],
-            ['LensBooth', '20 strip styles + 4 frames', '—', 'Yes', 'None', 'Duo/Squad synced booths, 3D world, long guides'],
-            ['Picapica', 'Few', 'Basic', 'Yes', 'Reported yes', 'Fastest plain four-shot strip, QR sharing'],
+            ['SnapGrid', '9', '19', '23', 'None', 'Clean strips, real PDF export, no upload'],
+            ['BopBooth', '17', '27', '0', 'None stated', 'Stickers and AI background removal'],
+            ['RollBooth', '23 + 39 frames', '45', '54', 'Optional stamp', 'Filter range, frame builder, remote booth'],
+            ['LensBooth', 'none usable', 'none usable', '0 live', 'n/a', 'Nothing, until the site returns'],
           ],
         },
       },
       {
-        heading: 'SnapGrid — the clean, private choice',
+        heading: 'How this was checked',
         paragraphs: [
-          'SnapGrid is deliberately narrow: eleven layouts, twenty live filters, stickers, doodles, captions, and export as PNG or a real PDF. There is no account, no analytics, no cookie banner, and no watermark. The PDF export is unusual — most browser booths only give you a PNG, which then has to be placed on a page manually if you want to print.',
-          'Where it loses: no AI background removal, no animated GIF export, and no remote multi-person booth. If those are your priority, one of the others fits better.',
+          'Each site was fetched with redirects followed, its sitemap.xml parsed, and its llms.txt and robots.txt read. The homepage of each was then rendered in Chrome so that client-side apps could not hide behind an empty HTML shell. That last step is what caught LensBooth.',
+          'The check is a script, not a one-off audit, so the numbers can be refreshed instead of trusted. If a site changes its layout count next month, the next run shows it.',
+        ],
+        callout:
+          'A sitemap is a claim, not a measurement. LensBooth listed one URL, and rendering it showed an empty document. Counting sitemap entries alone would have scored it as a live competitor with 48 guides.',
+      },
+      {
+        heading: 'SnapGrid: narrow, printable, private',
+        paragraphs: [
+          'SnapGrid ships nine layouts, nineteen filters, stickers, doodles and captions, and exports PNG or a real PDF. There is no account, no analytics and no watermark. Capture, filtering and export happen in the browser, so the camera feed never leaves the device.',
+          'Where it loses: no AI background removal, no GIF or boomerang export, and no remote multi-person capture. The layout count is also smaller than RollBooth, and pretending otherwise would be the kind of claim this page exists to avoid.',
+        ],
+        list: [
+          'Nine layouts: classic, vintage, square, booth, burst, framed, polaroid, cinematic, duo.',
+          'Nineteen filters, applied live and baked into the export.',
+          'PNG for sharing, PDF for printing at a real paper size.',
         ],
       },
       {
-        heading: 'BopBooth — the sticker and effects booth',
+        heading: 'BopBooth: the most decoration per strip',
         paragraphs: [
-          'BopBooth is the most feature-dense of the group: seventeen layouts including Korean four-cut, nine-cut photo dump and a GIF boomerang, twenty-seven filters, seventy-plus draggable stickers, and an in-browser AI background remover that cuts the subject out and replaces the background with a solid colour.',
-          'Its frames lean hard into Y2K and Coquette aesthetics. If you want a strip that looks decorated rather than photographed, this is the closest match.',
+          'BopBooth is the feature-dense option: seventeen layouts including Korean four-cut and a nine-photo dump, twenty-seven filters, a large sticker library and an in-browser background remover that replaces the background with a solid colour.',
+          'It also publishes no blog. Its 19 URLs are app routes, four format landing pages and legal pages. It still appears in search results for two of the five queries we track, which is a useful reminder that content volume is not the only ranking input.',
         ],
       },
       {
-        heading: 'RollBooth — the widest range of looks',
+        heading: 'RollBooth: the widest range of looks',
         paragraphs: [
-          'RollBooth ships forty-five live filters, twenty-three layouts and thirty-nine frames, plus a frame builder that lets you place photo slots anywhere on a 9:16, 4:5, 1:1 or 2:6 canvas. Its Gen Z Blend layout removes the gutters between frames so the images fade into each other, which is a genuinely different look rather than a recolour.',
-          'It also has the only meme booth of the group — the meme appears on the camera before each countdown and the finished strip pairs your photo with it. A remote booth connects two to four people for one shared strip.',
+          'RollBooth publishes 75 URLs, 54 of them guides written as flat /blog-slug addresses. It ships 23 layouts plus 39 frames, 45 filters, a frame builder that places photo slots anywhere on a 9:16, 4:5, 1:1 or 2:6 canvas, and a remote booth that connects two to four people for one shared strip.',
+          'Its guides are the reason it appears for the broadest queries in this category. The URL shape is worth noting if you are auditing competitors: a matcher that only looks for /blog/ undercounts RollBooth by more than half.',
         ],
       },
       {
-        heading: 'LensBooth — for shooting together, apart',
+        heading: 'LensBooth: currently not a competitor',
         paragraphs: [
-          'LensBooth’s differentiator is synchronisation. A Duo Booth pairs two people over WebRTC with a shared six-character room code and fires both shutters on the same countdown; Squad Booth extends that to a group. The result is a single strip with everyone in it, which none of the other four do as cleanly.',
-          'It also publishes forty-eight guides on technique, occasions and printing — the deepest content library in this category, and the reason it ranks for questions the others ignore.',
+          'LensBooth was the most ambitious site in this group: synchronised Duo and Squad booths over WebRTC, a 3D room, and 48 published guides. As of 4 December 2026 the homepage redirects to /lander and serves an empty document with no title, no text and no navigation.',
+          'Its llms.txt still describes the full product and the 48 guides, which is exactly why an audit that reads only that file gets the answer wrong. Until the site returns, it should not be counted as an option.',
         ],
-      },
-      {
-        heading: 'Picapica — the fast path',
-        paragraphs: [
-          'Picapica is the one to reach for when you want a plain four-shot strip in under a minute with no decisions. It has the fewest options and, according to third-party comparisons, a watermark on output. Speed is the whole product.',
-        ],
+        callout:
+          'If a comparison you read lists LensBooth as a working product with 48 guides, it was probably written from the site own llms.txt without loading the page.',
       },
       {
         heading: 'How to choose',
@@ -362,33 +371,37 @@ export const blogPosts = [
           'Decide by the constraint, not the feature list.',
         ],
         list: [
-          'You need a printable file: SnapGrid (PDF) or LensBooth (300 DPI strips).',
+          'You need a printable file: SnapGrid, because the PDF is a real page size rather than a PNG renamed.',
           'You want heavy decoration: BopBooth or RollBooth.',
-          'You want an unusual filter: RollBooth.',
-          'You are two people in different cities: LensBooth or RollBooth.',
-          'You want no tracking and no account pressure: SnapGrid.',
+          'You want an unusual filter or a custom frame: RollBooth.',
+          'You want a large written library before you commit: RollBooth.',
+          'You want no account, no upload and no tracking: SnapGrid.',
         ],
       },
     ],
     faqs: [
       {
         q: 'Which online photo booth is actually free?',
-        a: 'All five compared here are free to use. Picapica and BopBooth have been reported to add a watermark depending on the export path; SnapGrid, RollBooth and LensBooth state that downloads are watermark-free.',
+        a: 'All four compared here are free to use. RollBooth adds an optional stamp on some exports; SnapGrid and BopBooth state that downloads are watermark-free. Free is not the same as unlimited: none of them offer a paid tier in this comparison.',
       },
       {
         q: 'Do online photo booths upload my photos?',
-        a: 'The five compared here all state that photos are processed locally in the browser. That claim is verifiable in the page source — look for canvas operations and the absence of upload requests in the network tab.',
+        a: 'SnapGrid processes capture and export in the browser, so nothing is uploaded. The rivals state local processing too, but that claim is worth verifying in the network tab rather than trusting the marketing page.',
       },
       {
         q: 'Which one has the most layouts?',
-        a: 'RollBooth, with twenty-three layouts plus thirty-nine frames. BopBooth is second at seventeen.',
+        a: 'RollBooth, with 23 layouts plus 39 frames. BopBooth is second at 17. SnapGrid has 9, which is fewer than both and is stated here rather than rounded up.',
       },
       {
         q: 'Can two people use a photo booth from different places?',
-        a: 'Yes — LensBooth Duo and Squad Booth, and RollBooth’s remote booth, both synchronise a countdown across browsers so everyone appears in one strip.',
+        a: 'RollBooth offers a remote booth that synchronises a countdown across browsers. SnapGrid does not: each guest shoots on their own device and the results are combined afterwards. LensBooth used to offer this and is currently offline.',
+      },
+      {
+        q: 'How often is this comparison updated?',
+        a: 'The underlying check runs weekly against each site sitemap and homepage. The written page is revised when a measured number changes, which is why the date at the top matters more than the numbers themselves.',
       },
     ],
-    related: ['how-to-take-better-photo-booth-pictures', '4-cut-korean-photo-strip-guide', 'vintage-film-look-guide', 'photo-booth-on-your-phone'],
+    related: ['photo-booth-on-your-phone', 'browser-photo-booth-vs-app', 'virtual-photobooth-for-parties', '4-cut-korean-photo-strip-guide'],
   },
   {
     slug: 'photo-booth-pose-ideas',
@@ -505,7 +518,7 @@ export const blogPosts = [
         a: 'Nobody in a straight line, one person lower than the rest, and everyone leaning toward the centre. That shape reads clearly even at strip size.',
       },
     ],
-    related: ['how-to-take-better-photo-booth-pictures', 'photo-strip-caption-ideas', '4-cut-korean-photo-strip-guide', 'graduation-photo-booth-ideas'],
+    related: ['how-to-take-better-photo-booth-pictures', 'photo-strip-caption-ideas', '4-cut-korean-photo-strip-guide', 'graduation-photo-booth-ideas', 'birthday-party-photo-booth-ideas'],
   },
   {
     slug: 'instagram-story-photo-strip-sizes',
@@ -1357,7 +1370,7 @@ export const blogPosts = [
         a: 'Yes — hang a sheet from a curtain rail, a door frame or two hooks, and pull it taut. Creases cast shadows, so tension matters more than the fabric.',
       },
     ],
-    related: ['how-to-make-a-photo-booth-at-home', 'photo-booth-pose-ideas', 'photo-booth-lighting-guide', 'bachelorette-party-photo-booth-ideas'],
+    related: ['how-to-make-a-photo-booth-at-home', 'photo-booth-pose-ideas', 'photo-booth-lighting-guide', 'bachelorette-party-photo-booth-ideas', 'wedding-photo-booth-ideas'],
   },
   {
     slug: 'how-to-make-a-photo-collage',
@@ -1701,7 +1714,7 @@ export const blogPosts = [
         a: 'A four-photo strip. Everyone gets a frame, and the sequence of four gives the group something to react to between shots.',
       },
     ],
-    related: ['virtual-photobooth-for-parties', 'photo-booth-props-and-backdrop-ideas', 'photo-booth-pose-ideas'],
+    related: ['virtual-photobooth-for-parties', 'photo-booth-props-and-backdrop-ideas', 'photo-booth-pose-ideas', 'hen-party-photo-booth-ideas'],
   },
   {
     slug: 'corporate-event-photo-booth-guide',
@@ -2032,6 +2045,340 @@ export const blogPosts = [
       },
     ],
     related: ['browser-photo-booth-vs-app', 'how-to-take-better-photo-booth-pictures', 'virtual-photobooth-for-parties'],
+  },
+  {
+    slug: 'wedding-photo-booth-ideas',
+    title: 'Wedding Photo Booth Ideas That Guests Actually Use | SnapGrid',
+    description:
+      'Wedding photo booth ideas that fit a real reception: timing, backdrop, layouts, props that survive formalwear and a print plan guests will keep.',
+    h1: 'Wedding Photo Booth Ideas That Guests Actually Use',
+    category: 'Events',
+    readingTime: 8,
+    date: '2026-12-04',
+    ctaHref: '/wedding-photobooth',
+    ctaLabel: 'Open the wedding booth',
+    intro:
+      'A wedding booth succeeds or fails in the first twenty minutes. If guests understand it during cocktail hour, it runs itself all night. If they meet it after the speeches, when the room is dark and the queue is long, it produces forty photos of the same six people. The difference is planning, not equipment.',
+    keyTakeaways: [
+      'Open the booth during cocktail hour, before the room gets dark and loud.',
+      'Put it beside the guest book, not in a corridor, so people find it without instructions.',
+      'A four-photo strip handles groups; duo handles the couple; polaroid suits a single portrait.',
+      'Print one copy per guest at the booth and keep a second set for the couple.',
+    ],
+    sections: [
+      {
+        heading: 'When to run it',
+        paragraphs: [
+          'Cocktail hour is the best window. Guests are standing, talking and looking for something to do, and the light is usually still good. The booth becomes part of the room instead of an interruption.',
+          'The second-best window is the last hour, when the dance floor thins out and people are willing to pose. Avoid the thirty minutes after speeches: that is when everyone is seated, emotional and unwilling to queue.',
+        ],
+        table: {
+          head: ['Window', 'What happens', 'Layout'],
+          rows: [
+            ['Cocktail hour', 'Guests arrive, mingle, find the booth', 'Strip of four'],
+            ['After dinner', 'Couple portraits, close family', 'Duo and polaroid'],
+            ['Last hour', 'Group photos, looser poses', 'Strip of four'],
+          ],
+        },
+      },
+      {
+        heading: 'Where to put it',
+        paragraphs: [
+          'Put the booth where people already walk, not in a side room. Next to the guest book is ideal: guests are already stopping there, and the book gives them somewhere to put a printed copy.',
+          'The background matters more than the device. A plain wall, a curtain or a hedge reads cleanly at strip size. A window behind the guest turns every face into a silhouette, and no filter fixes a blown-out background.',
+        ],
+        list: [
+          'Good: plain wall, curtain, hedge, a wall of fairy lights at least a metre behind.',
+          'Bad: a window, a mirror, a doorway with people walking through it.',
+          'Good: near the guest book or the bar, where people already gather.',
+          'Bad: a corridor, a stairwell, or anywhere with one overhead bulb.',
+        ],
+      },
+      {
+        heading: 'Layouts for a wedding',
+        paragraphs: [
+          'Use more than one layout, but not more than three. Guests do not want a menu; they want a button. Set the default to a four-photo strip, keep duo available for the couple, and leave it there.',
+          'The framed and cinematic layouts suit a formal wedding because the border reads as intentional. Polaroid suits a single portrait of the couple, especially if you are printing a set for a table.',
+        ],
+        list: [
+          'Four-photo strip: groups of three to six, the default.',
+          'Duo: the couple, or a parent and the bride or groom.',
+          'Polaroid or framed: one portrait, printed and framed.',
+        ],
+      },
+      {
+        heading: 'Props that survive formalwear',
+        paragraphs: [
+          'Guests are wearing clothes they cannot replace. Skip anything that has to be worn on the head, anything with glitter, and anything that requires two hands while holding a drink.',
+          'The props that work at a wedding are the ones already in the room: a bouquet, a sign with the date, a chair, a glass. Add a small chalkboard for messages and let guests write their own prop.',
+        ],
+        list: [
+          'Works: bouquet, date sign, large paper letters, a single chair.',
+          'Works with care: confetti, only if thrown after the shutter.',
+          'Avoid: hats, masks, feather boas, anything that sheds on a suit.',
+        ],
+      },
+      {
+        heading: 'The print plan',
+        paragraphs: [
+          'A wedding booth without a printer still works, but the guest book needs paper. If you are printing, use a dye-sub printer or a home printer with a proper photo paper, and test one strip on the actual paper before the day.',
+          'Print two copies per session: one for the guest, one for the couple album. Guests lose single prints; the second copy is what makes the album complete.',
+        ],
+        callout:
+          'Test the print on the day-before, not the morning of. Home printers crop a few millimetres at the edge, and a strip designed edge to edge loses its border on the first print.',
+      },
+      {
+        heading: 'Rain, delays and other plans',
+        paragraphs: [
+          'Outdoor weddings need an indoor fallback that is already lit. Identify the wall before the day and check it at the hour the booth will run, not at noon.',
+          'If the schedule slips, move the booth window rather than cancelling it. A booth that runs for forty minutes at the right moment beats one that runs for three hours in the wrong room.',
+        ],
+        list: [
+          'Fallback wall chosen and checked in the evening light.',
+          'Booth owner named, with a phone number for the venue.',
+          'Charger, cable and a spare device packed with the booth.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is the best layout for a wedding photo booth?',
+        a: 'A four-photo strip for groups, duo for the couple, and polaroid or framed for a single portrait. Set the strip as the default so guests do not have to choose.',
+      },
+      {
+        q: 'When should the photo booth open at a wedding?',
+        a: 'Cocktail hour. Guests are standing and looking for something to do, the light is still good, and the booth becomes part of the room instead of an interruption after the speeches.',
+      },
+      {
+        q: 'Should we print photos at the wedding?',
+        a: 'If you have a guest book, yes. Print two copies per session, one for the guest and one for the couple, and test the printer on the actual paper the day before.',
+      },
+      {
+        q: 'How do we stop the same guests using it all night?',
+        a: 'Open it early so everyone gets a turn, put it near the guest book rather than the bar, and change the prompt list halfway through the night to give people a reason to come back.',
+      },
+    ],
+    related: ['hen-party-photo-booth-ideas', 'bachelorette-party-photo-booth-ideas', 'photo-booth-props-and-backdrop-ideas', 'photo-booth-pose-ideas'],
+  },
+  {
+    slug: 'birthday-party-photo-booth-ideas',
+    title: 'Birthday Party Photo Booth Ideas for Every Age | SnapGrid',
+    description:
+      'Birthday photo booth ideas for kids, adults and milestone parties: height, safety, prompts, layouts and a timeline that fits around the cake.',
+    h1: 'Birthday Party Photo Booth Ideas for Every Age',
+    category: 'Events',
+    readingTime: 8,
+    date: '2026-12-04',
+    ctaHref: '/birthday-photobooth',
+    ctaLabel: 'Open the birthday booth',
+    intro:
+      'A birthday booth is really three different setups depending on who is coming. A seven-year-old party needs a camera at child height and no trailing cables. A thirtieth needs better light than a rented room provides. A fiftieth needs photos that relatives will actually print. Same booth, three different plans.',
+    keyTakeaways: [
+      'Set the camera at the height of the shortest guest, not the tallest.',
+      'Children will use the booth fifty times; adults need a prompt to use it once.',
+      'Milestone birthdays are the ones where printing matters most.',
+      'Keep cables taped down and the device out of reach when small guests are running.',
+    ],
+    sections: [
+      {
+        heading: 'Kids parties',
+        paragraphs: [
+          'Children treat a booth as a toy, which is good and also the main risk. They will press every button, stand too close, and run in front of the camera. Plan for volume rather than quality.',
+          'Put the device on a shelf above child height, tape the cable to the wall, and set one layout before the party starts. If the booth has a countdown, children will learn it in two rounds and start performing for it.',
+        ],
+        list: [
+          'Camera at child eye level, or slightly above, angled down.',
+          'One layout only. Choices become a queue of children arguing.',
+          'Cable taped down or routed behind furniture.',
+          'An adult nearby for the first ten minutes, then step back.',
+        ],
+        callout:
+          'Do not hand a child the device. A booth on a shelf survives a party; a phone in a seven-year-old hand usually does not.',
+      },
+      {
+        heading: 'Adult birthdays',
+        paragraphs: [
+          'Adults need a reason to step in front of a camera. A prompt list does that better than a prop box, because it gives people a line to perform rather than an object to hold.',
+          'Light is the other problem. Rented rooms and bars are darker than they look, and the booth corner is usually the darkest part of the room. Point the booth at a wall near a lamp, or bring a single floor lamp and bounce it.',
+        ],
+        list: [
+          'Prompt cards, changed halfway through the night.',
+          'One lamp bounced off a wall, not aimed at faces.',
+          'Strip layout for groups, square for portraits.',
+          'A sign with the link if guests want their own copy.',
+        ],
+      },
+      {
+        heading: 'Milestone birthdays',
+        paragraphs: [
+          'A fortieth, fiftieth or seventieth is where the photos become a record. Relatives travel for it, generations are in one room, and the photos are the thing people keep.',
+          'For these, slow down. Take a formal portrait of the birthday person first, then family groups, then the casual strips later. Print a set rather than sending files, and label the back with names and the year.',
+        ],
+        table: {
+          head: ['Party', 'Priority', 'Layout'],
+          rows: [
+            ['Child (under 10)', 'Volume and safety', 'Strip of four'],
+            ['Teen', 'Speed and sharing', 'Square or strip'],
+            ['Adult (20s to 30s)', 'Group photos, low light', 'Strip of four'],
+            ['Milestone (40+)', 'Family groups, printing', 'Polaroid and framed'],
+          ],
+        },
+      },
+      {
+        heading: 'Timing around the cake',
+        paragraphs: [
+          'The cake is the anchor of a birthday party. The booth should be open before it and again after, but not during. Nobody wants to be photographed eating, and the candle moment is already covered by phones.',
+          'For children, open the booth as soon as the first guests arrive, because that is when they need something to do. For adults, open it after the food, when people are standing and talking.',
+        ],
+        list: [
+          'Kids: open on arrival, close for cake, reopen after.',
+          'Adults: open after the meal, keep it running to the end.',
+          'Milestones: formal portraits early, casual strips later.',
+        ],
+      },
+      {
+        heading: 'What to print',
+        paragraphs: [
+          'Print the photos that include the birthday person, not the funniest ones. A strip of four friends is a nice memory; a strip with the guest of honour in it is the one that goes on the fridge.',
+          'If you are printing at home, use a 2 x 6 inch strip for four photos and a 4 x 6 for a two-column grid. Test one print first, because home printers crop at the edge.',
+        ],
+        list: [
+          'One print per guest for kids parties, they like to take something home.',
+          'One framed portrait for milestone birthdays.',
+          'A set of strips for the family album, labelled with names.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What height should a birthday photo booth be?',
+        a: 'At the eye level of the shortest guest you expect. For a children party that means a low shelf; for a mixed-age party, adult chest height works better than adult eye level.',
+      },
+      {
+        q: 'How do I keep kids from breaking the booth?',
+        a: 'Put the device above child height, tape the cable down, set one layout in advance, and keep an adult nearby for the first ten minutes. Do not hand a child the device.',
+      },
+      {
+        q: 'Which layout is best for a birthday?',
+        a: 'A four-photo strip for groups and square for a single portrait. For milestone birthdays, polaroid or framed gives a print that looks deliberate rather than casual.',
+      },
+      {
+        q: 'Do I need a printer at a birthday party?',
+        a: 'No, but printing changes how the photos are used. Children expect to take something home, and milestone birthdays are the ones relatives frame, so both benefit from a printer more than a casual adult party does.',
+      },
+    ],
+    related: ['graduation-photo-booth-ideas', 'virtual-photobooth-for-parties', 'photo-booth-props-and-backdrop-ideas', 'photo-strip-caption-ideas'],
+  },
+  {
+    slug: 'hen-party-photo-booth-ideas',
+    title: 'Hen Party Photo Booth Ideas for a UK Weekend | SnapGrid',
+    description:
+      'Hen party photo booth ideas for a UK weekend: props, prompts, prosecco-proof setups, layouts and a timeline that survives a moving group.',
+    h1: 'Hen Party Photo Booth Ideas for a UK Weekend',
+    category: 'Events',
+    readingTime: 7,
+    date: '2026-12-04',
+    ctaHref: '/photobooth?layout=classic',
+    ctaLabel: 'Open the photo booth',
+    intro:
+      'A hen do moves. Drinks, then dinner, then a bar, then a house at midnight. A booth that needs setting up at each stop will be used once. A booth that lives in a browser tab on one phone travels with the group and works in every venue, which is the only reason it gets used past the first hour.',
+    keyTakeaways: [
+      'Keep the booth on one phone and one link; moving between venues is the norm.',
+      'Props that fold flat survive a weekend bag; rigid props do not.',
+      'Warm, faded filters flatter pub and bar lighting better than high contrast.',
+      'Agree on the posting rule before the first photo, not after the last one.',
+    ],
+    sections: [
+      {
+        heading: 'What makes a hen do different',
+        paragraphs: [
+          'Three things: the group is together for a whole weekend, the venues change, and the photos are usually shared in a group chat the next morning. That makes portability and sharing more important than print quality.',
+          'It also means the booth should be a tab, not a device. One person keeps it open, everyone uses it, and the results are already on the phone that took them.',
+        ],
+      },
+      {
+        heading: 'A setup that travels',
+        paragraphs: [
+          'Pack for a weekend bag. A small tripod or a phone grip, one fold-flat prop, and a link written on the back of the itinerary is enough.',
+          'Load the booth before leaving the house so it works without signal. Pubs and rented houses are exactly where the connection fails, and a page that has already loaded does not need one.',
+        ],
+        list: [
+          'Phone with the booth tab open and the camera permission already granted.',
+          'Fold-flat props: a sash, a paper sign, a veil that packs into a pocket.',
+          'A small tripod or a grip, for group shots without a stranger.',
+          'A shared album or group chat ready for the strips.',
+        ],
+      },
+      {
+        heading: 'Props and prompts for a hen do',
+        paragraphs: [
+          'The best hen do photos are the ones with a reaction, not the ones with the most props. Pick two props and four prompts, and rotate the prompts between venues so the photos do not all look the same.',
+          'Skip anything that needs assembling, anything fragile, and anything that will be lost by the second bar. A veil and a sign with the bride name will carry the weekend.',
+        ],
+        list: [
+          'Props: veil, sash, a two-word sign, a disposable camera for backup.',
+          'Prompts: the album cover pose, everyone look at the bride, the group chat reaction in person, the serious portrait nobody can keep.',
+          'Avoid: feather boas, glitter, anything that sheds on a nice outfit.',
+        ],
+      },
+      {
+        heading: 'Layouts and filters for pub light',
+        paragraphs: [
+          'A four-photo strip is the default because it gives everyone a frame. Duo works for the bride and one guest. Square is the safest for a portrait posted on its own.',
+          'Pub lighting is warm and dim, which is why a faded warm filter looks right and a high-contrast one looks harsh. If the venue mixes warm bulbs with a cold fridge light, black and white is the cleanest escape.',
+        ],
+        table: {
+          head: ['Venue', 'Light', 'Filter'],
+          rows: [
+            ['Rented house, daytime', 'Window light', 'Neutral or faded'],
+            ['Pub, evening', 'Warm and dim', 'Warm, low contrast'],
+            ['Bar with coloured lights', 'Mixed colour', 'Black and white'],
+            ['Outside at night', 'Phone flash or streetlight', 'Black and white or warm'],
+          ],
+        },
+      },
+      {
+        heading: 'A weekend timeline',
+        paragraphs: [
+          'The booth should appear at three moments: getting ready, the first drink, and the last hour. Those are the three points where the group is together and not occupied with something else.',
+          'Between those moments, put the phone away. A booth that runs constantly produces a hundred photos of the same four people and none of the bride with her mum.',
+        ],
+        list: [
+          'Getting ready: square layout, window light, no props.',
+          'First drink: strip layout, veil and sign out.',
+          'Dinner: closed, phones down.',
+          'Last hour: everybody in, four frames, one print for the bride.',
+        ],
+      },
+      {
+        heading: 'The posting rule',
+        paragraphs: [
+          'Agree before the first photo. Some people are happy to appear on a public account; some are not, and a hen do is exactly the situation where that gets assumed rather than asked.',
+          'The simple version: send the strip to the group, let each person post their own copy, and ask before anything goes on a public account. It takes ten seconds and prevents the conversation nobody wants on Sunday.',
+        ],
+        callout:
+          'If the bride is planning to post a recap, ask the group first. A single question in the group chat is enough, and it is easier before the photos exist than after.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'How do you do a photo booth at a hen do?',
+        a: 'Open a browser booth on one phone, keep the tab open for the weekend, and use it at three moments: getting ready, the first drink and the last hour. No app, no printer and no venue setup required.',
+      },
+      {
+        q: 'What props work best for hen party photos?',
+        a: 'A veil, a sash and a two-word sign. They fold flat, read clearly at strip size and do not shed on outfits. Avoid feather boas and glitter, which ruin clothes and photographs.',
+      },
+      {
+        q: 'What if the venue has no wifi?',
+        a: 'Load the booth before you leave. Capture and export happen in the browser, so a page that is already open keeps working without a connection.',
+      },
+      {
+        q: 'Should we print hen party photos?',
+        a: 'One print for the bride is worth it; a full set usually is not. Most hen do photos are shared in a group chat the next morning, so a digital copy reaches more people than paper.',
+      },
+    ],
+    related: ['bachelorette-party-photo-booth-ideas', 'wedding-photo-booth-ideas', 'virtual-photobooth-for-parties', 'photo-booth-pose-ideas'],
   },
 ];
 
