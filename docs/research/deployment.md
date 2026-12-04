@@ -50,7 +50,9 @@ backlinks, not content depth. There are zero indexable pages on the domain.
 
 - `.github/workflows/deploy.yml` builds the site, runs the same five checks as
   the weekly gate, and publishes `dist/` to GitHub Pages on every push to
-  `master`.
+  `master`. It is gated on the repo variable `PAGES_ENABLED`, because a workflow
+  that fails on every push for a reason you already know hides the failures you
+  do not. Once Pages exists: `gh variable set PAGES_ENABLED --body true`.
 - `scripts/check-live.mjs` measures the domain and returns
   `serving | stale | parked | foreign | unreachable`. It is wired into
   `scripts/maintenance.mjs` as a non-fatal `live=` field, so the weekly log
