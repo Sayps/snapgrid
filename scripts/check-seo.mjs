@@ -143,7 +143,6 @@ for (const p of problems) {
 }
 
 // Canonicals must match the sitemap one-for-one, or crawlers see two URL sets.
-const sitemapFile = path.join(DIST, 'sitemap.xml');
 if (fs.existsSync(sitemapFile)) {
   const xml = fs.readFileSync(sitemapFile, 'utf8');
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
