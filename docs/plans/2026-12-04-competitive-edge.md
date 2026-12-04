@@ -83,3 +83,29 @@ node scripts/check-seo.mjs        # per-page title/desc/canonical/OG/JSON-LD + s
 | `/photobooth` | 95 | 100 | 100 | 100 |
 
 `/photobooth` is the only page below 100: its countdown chips are white on `var(--color-primary)` (#22d3ee, 1.8:1). That markup lives in the read-only file, so it is recorded as a known exception in `scripts/check-seo.mjs` and left for whoever owns the engine.
+
+## Round 2 (2026-12-04, later): content against the measured gaps
+
+The first pass added a content surface; the baseline then showed it was still
+invisible. Round 2 targets the two gaps the baseline ranked highest.
+
+**Shipped (`b0b6e4d`, `1fdcfef`):**
+- 5 guides, 15 → 20: `virtual-photobooth-for-parties` (G2: the result set had no
+  browser booth at all), `bachelorette-party-photo-booth-ideas`,
+  `corporate-event-photo-booth-guide`, `graduation-photo-booth-ideas`,
+  `photo-booth-on-your-phone`. New `Events` category, derived by the index.
+- `ctaHref` / `ctaLabel` per post: the closing CTA goes to the landing page that
+  matches the guide instead of the generic `/photobooth`.
+- `guides: []` per landing page: `/virtual-photobooth`, `/wedding-photobooth`,
+  `/graduation-photobooth`, `/birthday-photobooth` name their own guides instead
+  of all rendering the same two newest posts.
+- 4 existing guides gained `related` links to the new ones (no orphans).
+
+**Measured result:** still 0/5 Perplexity queries. Recorded as a ranking-history
+row with the reason (index lag) and the condition for real movement (weeks plus
+backlinks). No Google position is claimed: that needs a SERP API or Search
+Console credential.
+
+**Verification:** 48 pages; 5/5 checks green; Lighthouse mobile 100/100/100/100 on
+the new guide and `/graduation-photobooth`.
+
