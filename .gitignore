@@ -12,6 +12,9 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+# append-only log written by the scheduled maintenance gate
+docs/research/maintenance-log.md
+
 
 # environment variables
 .env

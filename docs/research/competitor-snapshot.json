@@ -1,0 +1,126 @@
+{
+  "takenAt": "2026-12-04T08:13:56.199Z",
+  "sites": {
+    "SnapGrid": {
+      "name": "SnapGrid",
+      "origin": "https://snapgrid.app",
+      "reachable": true,
+      "title": "SnapGrid - Free Online Photobooth",
+      "description": "Take free photo strips online with SnapGrid. No signup, no download, no watermark. Snap with your webcam, add filters and frames, download instantly.",
+      "h1": [
+        "Capture moments, create memories"
+      ],
+      "h2Count": 6,
+      "wordCount": 834,
+      "features": [
+        "webcam",
+        "filters",
+        "stickers",
+        "layouts",
+        "print",
+        "pdf",
+        "png",
+        "story-9-16",
+        "watermark",
+        "privacy",
+        "no-signup"
+      ],
+      "sitemapUrls": 43,
+      "guideUrls": 15,
+      "hasLlmsTxt": true,
+      "llmsChars": 4356,
+      "hasRobots": true,
+      "robotsSitemap": true
+    },
+    "BopBooth": {
+      "name": "BopBooth",
+      "origin": "https://bopbooth.com",
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://bopbooth.com/",
+      "landingPageOnly": false,
+      "title": "Free Online Photo Booth - 4-Cut Strip Maker | BopBooth",
+      "description": "Take Korean 4-cut photo strips online for free. Vintage filters, polaroid frames, instant download. No signup needed.",
+      "h1": [
+        "Your photobooth, in the browser."
+      ],
+      "h2Count": 6,
+      "wordCount": 1092,
+      "features": [
+        "ai-background-removal",
+        "gif",
+        "boomerang",
+        "webcam",
+        "filters",
+        "stickers",
+        "layouts",
+        "print",
+        "png",
+        "story-9-16",
+        "watermark",
+        "privacy",
+        "no-signup"
+      ],
+      "sitemapUrls": 19,
+      "guideUrls": 0,
+      "hasLlmsTxt": true,
+      "llmsChars": 53377,
+      "hasRobots": true,
+      "robotsSitemap": true
+    },
+    "LensBooth": {
+      "name": "LensBooth",
+      "origin": "https://lensbooth.com",
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://lensbooth.com/",
+      "landingPageOnly": true,
+      "title": null,
+      "description": null,
+      "h1": [],
+      "h2Count": 0,
+      "wordCount": 0,
+      "features": [],
+      "sitemapUrls": 1,
+      "guideUrls": 0,
+      "hasLlmsTxt": true,
+      "llmsChars": 65,
+      "hasRobots": true,
+      "robotsSitemap": true
+    },
+    "RollBooth": {
+      "name": "RollBooth",
+      "origin": "https://rollbooth.com",
+      "reachable": true,
+      "status": 200,
+      "finalUrl": "https://rollbooth.com/",
+      "landingPageOnly": false,
+      "title": "Free Online Photobooth — Retro Photo Strips, Vintage Filters & Frames",
+      "description": "RollBooth is a free online photobooth website: snap retro photo strips with your webcam or phone, add vintage filters, frames and stickers, and download instantly. No app, no sign-up.",
+      "h1": [
+        "Your Online Photobooth"
+      ],
+      "h2Count": 3,
+      "wordCount": 1121,
+      "features": [
+        "gif",
+        "video",
+        "webcam",
+        "filters",
+        "stickers",
+        "layouts",
+        "print",
+        "png",
+        "watermark",
+        "privacy",
+        "no-signup"
+      ],
+      "sitemapUrls": 75,
+      "guideUrls": 54,
+      "hasLlmsTxt": true,
+      "llmsChars": 13128,
+      "hasRobots": true,
+      "robotsSitemap": true
+    }
+  }
+}
