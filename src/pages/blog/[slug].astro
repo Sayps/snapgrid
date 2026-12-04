@@ -1,7 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { blogPosts, getPost, relatedPosts } from '../../data/blog-posts';
-
 export function getStaticPaths() {
   return blogPosts.map((post) => ({
     params: { slug: post.slug },
@@ -170,8 +169,8 @@ const breadcrumbLd = {
         <p class="text-gray-300 mb-6 max-w-md mx-auto">
           Nine layouts, nineteen filters, stickers and captions. Free, watermark-free, and nothing leaves your device.
         </p>
-        <a href="/photobooth" class="inline-flex items-center gap-2 px-7 py-3.5 bg-cyan-700 text-white font-semibold rounded-2xl hover:bg-cyan-600 transition-colors">
-          Open the photobooth
+        <a href={post.ctaHref || '/photobooth'} class="inline-flex items-center gap-2 px-7 py-3.5 bg-cyan-700 text-white font-semibold rounded-2xl hover:bg-cyan-600 transition-colors">
+          {post.ctaLabel || 'Open the photobooth'}
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
         </a>
       </section>

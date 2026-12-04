@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { seoPages } from '../data/seo-pages';
-import { blogPosts } from '../data/blog-posts';
+import { blogPosts, relatedPosts } from '../data/blog-posts';
 
 export function getStaticPaths() {
   return seoPages.map(function(page) {
@@ -13,7 +13,10 @@ interface Props {
   page: typeof seoPages[number];
 }
 const { page } = Astro.props;
-const guides = blogPosts.slice(0, 2);
+// Landing pages can name the guides that actually answer their query. Without a
+// list they fall back to the first two in the file, which is rarely relevant.
+const pageGuides = 'guides' in page && Array.isArray(page.guides) ? page.guides : [];
+const guides = pageGuides.length ? relatedPosts(pageGuides) : blogPosts.slice(0, 2);
 
 const siteBase = 'https://snapgrid.app';
 const pageUrl = `${siteBase}${Astro.url.pathname}`;

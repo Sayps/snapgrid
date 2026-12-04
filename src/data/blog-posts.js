@@ -5,6 +5,10 @@
 //   { heading, paragraphs: string[], list?: string[], table?: { head: string[], rows: string[][] },
 //     callout?: string }
 //
+// Optional post fields:
+//   ctaHref / ctaLabel — send the closing button to the landing page that
+//   matches the guide instead of the generic /photobooth.
+//
 // Keep guidance honest: no invented statistics, no fake testimonials.
 
 export const blogPosts = [
@@ -384,7 +388,7 @@ export const blogPosts = [
         a: 'Yes — LensBooth Duo and Squad Booth, and RollBooth’s remote booth, both synchronise a countdown across browsers so everyone appears in one strip.',
       },
     ],
-    related: ['how-to-take-better-photo-booth-pictures', '4-cut-korean-photo-strip-guide', 'vintage-film-look-guide'],
+    related: ['how-to-take-better-photo-booth-pictures', '4-cut-korean-photo-strip-guide', 'vintage-film-look-guide', 'photo-booth-on-your-phone'],
   },
   {
     slug: 'photo-booth-pose-ideas',
@@ -501,7 +505,7 @@ export const blogPosts = [
         a: 'Nobody in a straight line, one person lower than the rest, and everyone leaning toward the centre. That shape reads clearly even at strip size.',
       },
     ],
-    related: ['how-to-take-better-photo-booth-pictures', 'photo-strip-caption-ideas', '4-cut-korean-photo-strip-guide'],
+    related: ['how-to-take-better-photo-booth-pictures', 'photo-strip-caption-ideas', '4-cut-korean-photo-strip-guide', 'graduation-photo-booth-ideas'],
   },
   {
     slug: 'instagram-story-photo-strip-sizes',
@@ -1144,7 +1148,7 @@ export const blogPosts = [
         a: 'A browser booth, because guests can join from their own phones with no install. Use an app only if you need hardware control or a tethered printer.',
       },
     ],
-    related: ['best-online-photo-booths-2026', 'photo-booth-lighting-guide', 'how-to-take-better-photo-booth-pictures'],
+    related: ['best-online-photo-booths-2026', 'photo-booth-lighting-guide', 'how-to-take-better-photo-booth-pictures', 'photo-booth-on-your-phone'],
   },
   {
     slug: 'how-to-make-a-photo-booth-at-home',
@@ -1255,7 +1259,7 @@ export const blogPosts = [
         a: 'Bounce one lamp off the wall nearest the camera rather than lighting the subject directly. If it is still dark, move the booth to a smaller room — less space means less light needed.',
       },
     ],
-    related: ['photo-booth-lighting-guide', 'photo-booth-props-and-backdrop-ideas', 'how-to-take-better-photo-booth-pictures'],
+    related: ['photo-booth-lighting-guide', 'photo-booth-props-and-backdrop-ideas', 'how-to-take-better-photo-booth-pictures', 'virtual-photobooth-for-parties'],
   },
   {
     slug: 'photo-booth-props-and-backdrop-ideas',
@@ -1353,7 +1357,7 @@ export const blogPosts = [
         a: 'Yes — hang a sheet from a curtain rail, a door frame or two hooks, and pull it taut. Creases cast shadows, so tension matters more than the fabric.',
       },
     ],
-    related: ['how-to-make-a-photo-booth-at-home', 'photo-booth-pose-ideas', 'photo-booth-lighting-guide'],
+    related: ['how-to-make-a-photo-booth-at-home', 'photo-booth-pose-ideas', 'photo-booth-lighting-guide', 'bachelorette-party-photo-booth-ideas'],
   },
   {
     slug: 'how-to-make-a-photo-collage',
@@ -1460,6 +1464,574 @@ export const blogPosts = [
       },
     ],
     related: ['photo-strip-sizes-and-dimensions', 'instagram-story-photo-strip-sizes', 'how-to-print-photo-strips-at-home'],
+  },
+  {
+    slug: 'virtual-photobooth-for-parties',
+    title: 'Virtual Photobooth for Parties: How to Run One Free | SnapGrid',
+    description:
+      'Run a virtual photobooth at your party with no app and no downloads. Guests shoot strips on their own phones and nothing is uploaded anywhere.',
+    h1: 'How to Run a Virtual Photobooth at a Party',
+    category: 'Events',
+    readingTime: 8,
+    date: '2026-12-04',
+    ctaHref: '/virtual-photobooth',
+    ctaLabel: 'Open the virtual booth',
+    intro:
+      'A virtual photobooth is a photobooth that lives in a browser tab instead of a rented box. No app to install, no attendant, no upload step. You send one link, guests open it on the phone already in their pocket, and the strip is finished before they put the phone down. That is the whole product, and it is also the part most party guides overcomplicate.',
+    keyTakeaways: [
+      'A virtual booth is a web page, so the only requirement is a browser with camera permission.',
+      'For guests in the room, one device on a stand is still the fastest setup.',
+      'For guests elsewhere, each person shoots their own strip and sends the file back.',
+      'Load the page before the party starts so a weak signal cannot stop the first guest.',
+    ],
+    sections: [
+      {
+        heading: 'Three things people mean by virtual photobooth',
+        paragraphs: [
+          'The phrase covers three different setups, and the right plan depends on which one you are actually hosting. Decide that before you send invitations, because the instructions you give guests change completely.',
+          'The first is a browser booth at a real party: one laptop or tablet, guests walk up to it. The second is a remote party: guests are in different houses and each one shoots on their own device. The third is a hybrid, where a booth runs in the room and a link goes out to everyone who could not come.',
+        ],
+        table: {
+          head: ['Setup', 'What guests do', 'What you need'],
+          rows: [
+            ['Browser booth in the room', 'Walk up to one device on a stand', 'A laptop or tablet, a stand, a charger'],
+            ['Remote party', 'Open a link on their own phone', 'A shared link and a time window'],
+            ['Hybrid', 'Some use the booth, some use the link', 'Both of the above, plus one place to collect strips'],
+          ],
+        },
+      },
+      {
+        heading: 'The five minute setup',
+        paragraphs: [
+          'Open the booth page on the device that will run it, allow the camera when the browser asks, and take one test strip of yourself. If the test looks right, the setup is done. Everything after that is furniture.',
+        ],
+        list: [
+          'Open /photobooth in Chrome, Safari or Edge. No account and no install.',
+          'Allow camera access. The prompt only appears once per site.',
+          'Pick a layout. Four-photo strips suit groups; duo suits couples; square suits single portraits.',
+          'Take one test strip and check the light on a face, not on the wall.',
+          'Set the device at eye level and plug it in. A tablet on a shelf beats a laptop on a coffee table.',
+          'Turn on full screen so the browser toolbar is not the first thing a guest sees.',
+        ],
+        callout:
+          'The test strip matters more than any other step. A booth that looks fine to you at a desk can still put a window behind the guest and turn every face into a silhouette.',
+      },
+      {
+        heading: 'Running it for guests in the room',
+        paragraphs: [
+          'One device is easier than many. Guests queue for thirty seconds, the strip appears, and they photograph it with their own phone if they want a copy. If you would rather they use their own devices, put the link on a card next to the drinks and let them open it themselves.',
+          'Do not make people choose between four apps or three links. One link, one layout, one button. Choice is what turns a thirty second interaction into a two minute one, and the queue is the only thing that ever goes wrong at a party booth.',
+        ],
+        list: [
+          'Put the device where the light is, not where the traffic is.',
+          'Print or write the link once, large, and tape it to the table.',
+          'Leave the layout already selected so the first tap is the capture button.',
+          'Keep a charger connected; a booth that dies at 11pm is worse than no booth.',
+        ],
+      },
+      {
+        heading: 'Running it for guests who are not in the room',
+        paragraphs: [
+          'A remote booth cannot capture several people at once, and pretending otherwise sets the wrong expectation. What it can do is give every guest the same frame, the same filters and the same strip size, so the results look like they came from one event instead of five different phones.',
+          'Send the link with a deadline, not an open invitation. Ask each guest to make one strip and send back the PNG. Collect them in a shared album or a group chat, then show the best ones on a screen during the toast. The constraint is the point: one strip per person keeps the collection coherent.',
+        ],
+        callout:
+          'Be explicit about the deadline in the message. A remote booth with no cutoff produces three strips in the first hour and nothing after, which is the same failure mode as a group chat photo album.',
+      },
+      {
+        heading: 'What to do with the strips afterwards',
+        paragraphs: [
+          'A finished strip is a PNG at print resolution, so the useful options are printing, posting and collage. Print a set for the guest of honour, post one to a story in the 9:16 format, or combine several guests into a grid for a thank you card.',
+          'If you are printing, test one strip on the actual printer first. Home printers crop a few millimetres at the edge, and a strip designed to the edge loses its border on the first try.',
+        ],
+        list: [
+          'Print at 2 x 6 inches for a classic four-photo strip, or 4 x 6 for a two-column grid.',
+          'Post to a story in the 9:16 format so the strip is not cropped by the app.',
+          'Make a thank you collage from four to nine guest strips.',
+        ],
+      },
+      {
+        heading: 'Common mistakes',
+        paragraphs: [
+          'Most virtual booth failures are not software failures. They are a device pointed at a window, a page loaded for the first time on venue wifi, or a guest who cannot find the camera permission setting.',
+          'Fix all three before the first guest arrives: load the page once on the device that will run it, take the test strip, and write the link down somewhere physical. After that the booth is as reliable as the phone it runs on.',
+        ],
+        list: [
+          'Loading the page for the first time in front of a queue.',
+          'Relying on venue wifi for a page that could have been opened at home.',
+          'Front camera in a dark room, which is grainier than the rear camera every time.',
+          'Too many layout choices left to the guest.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is a virtual photobooth really free?',
+        a: 'Yes. The booth runs in the browser, the layouts and filters are included, and the download has no watermark. There is no account requirement and no per-strip charge.',
+      },
+      {
+        q: 'Do guests need to install an app?',
+        a: 'No. They open a link and allow camera access. On iPhone and Android they can also add the page to the home screen so it behaves like an app without going through a store.',
+      },
+      {
+        q: 'Can two people in different houses take a strip together?',
+        a: 'Not in one shared capture. Each guest shoots on their own device, and you combine the results afterwards into a collage or a side by side layout. Live remote capture needs a video call, which is a different tool.',
+      },
+      {
+        q: 'Are the photos uploaded to a server?',
+        a: 'No. Capture, filters and export happen in the browser, so the images stay on the device that took them. The only copy that travels is the one a guest chooses to send.',
+      },
+    ],
+    related: ['bachelorette-party-photo-booth-ideas', 'how-to-make-a-photo-booth-at-home', 'photo-booth-on-your-phone'],
+  },
+  {
+    slug: 'bachelorette-party-photo-booth-ideas',
+    title: 'Bachelorette Party Photo Booth Ideas That Get Used | SnapGrid',
+    description:
+      'Bachelorette photo booth ideas for a rented house or a bar corner: props that photograph well, prompts, layouts and a timeline with no app needed.',
+    h1: 'Bachelorette Party Photo Booth Ideas',
+    category: 'Events',
+    readingTime: 7,
+    date: '2026-12-04',
+    ctaHref: '/photobooth?layout=classic',
+    ctaLabel: 'Open the photo booth',
+    intro:
+      'A bachelorette booth has two jobs: keep a group of dressed-up people entertained for ten minutes, and produce at least one photo everybody is happy to post. Most setups fail the second job because the props are funnier than the photos, or because the booth is in a dark corner of a bar with one overhead bulb.',
+    keyTakeaways: [
+      'Props that read at strip size are big, simple and held at chest height.',
+      'One prompt list on the wall produces better photos than a box of novelty glasses.',
+      'Warm light from one side beats a ring light aimed straight at the face.',
+      'Ask before posting; a booth photo is still a photo of a person.',
+    ],
+    sections: [
+      {
+        heading: 'What makes a bachelorette booth different',
+        paragraphs: [
+          'Three constraints separate this from a birthday booth. Guests are usually dressed up, so they do not want to sit on the floor or lean against a wall. The venue is often small and badly lit. And the group is moving between locations, so the booth has to work in ten minute bursts rather than one long session.',
+          'Plan for those three things and the rest is decoration. A booth that assumes a big bright room will disappoint in a rented apartment at 9pm.',
+        ],
+      },
+      {
+        heading: 'Props that survive a photo strip',
+        paragraphs: [
+          'A strip frame is small. Anything under the size of a hand disappears, and anything shiny reflects the flash back as a white blob. The props that work are the ones with a strong silhouette and one clear colour.',
+          'Skip the plastic moustaches and tiny hats. A veil, a sash, a bouquet, a sign with two words on it, and a bottle of something will carry a whole night of photos.',
+        ],
+        list: [
+          'Works: veil, sash, bouquet, large paper signs, balloons, a single chair as a prop.',
+          'Works with care: confetti, if it is thrown after the shutter and not before.',
+          'Avoid: tiny glasses, sequins near the face, anything that needs two hands to hold up.',
+          'Avoid: props that only work in one photo, because the group will use them once and stop.',
+        ],
+      },
+      {
+        heading: 'Twelve prompts that get a real reaction',
+        paragraphs: [
+          'A prompt list does more work than a prop box because it gives people something to do with their hands and their faces. Write the list on a card next to the booth and change it halfway through the night.',
+        ],
+        list: [
+          'The pose you would use for a album cover.',
+          'Everybody look at the bride, not the camera.',
+          'Recreate the first photo you ever took together.',
+          'The face you make when someone says one more shot.',
+          'Serious portrait, no smiling, take it very seriously.',
+          'Huddle like the photo is going to be cropped to a square.',
+          'One person is the photographer, everyone else is the subject.',
+          'Your best impression of the bride at 8am.',
+          'The group chat reaction, in person.',
+          'Arms up, no explanation.',
+          'Look surprised, as if the camera was not there.',
+          'Final photo of the night, everybody in.',
+        ],
+      },
+      {
+        heading: 'Layout, filter and caption choices',
+        paragraphs: [
+          'Four-photo strips suit groups because everyone gets a frame and the strip reads as a sequence. Duo is better for the bride and one guest. Square is the safest for a single portrait that will be posted on its own.',
+          'For filters, warm and slightly faded flatters a dim room. High-contrast black and white hides mixed lighting, which is what you get when a bar has one warm bulb and one cold fridge light. Avoid heavy grain if the room is already dark, because grain on top of noise looks like a bad phone photo rather than a film look.',
+        ],
+        table: {
+          head: ['Moment', 'Layout', 'Why'],
+          rows: [
+            ['Getting ready', 'Square', 'One or two people, portrait framing'],
+            ['First drinks', 'Strip of four', 'Group of three to five, sequence reads well'],
+            ['Bride and one guest', 'Duo', 'Two frames, no wasted space'],
+            ['End of the night', 'Strip of four', 'Everybody in, chaos is the point'],
+          ],
+        },
+      },
+      {
+        heading: 'A timeline that fits the night',
+        paragraphs: [
+          'Set the booth up before anyone arrives. Testing it while guests watch is the fastest way to make it feel like a chore.',
+          'Run it in three windows: getting ready, the first venue, and the last hour. Between windows the device goes in a bag. A booth left running all night collects fifty photos of the same three people and none of the bride.',
+        ],
+        list: [
+          'One hour before: charge the device, take a test strip, write the link down.',
+          'Getting ready: square layout, window light, no props yet.',
+          'First venue: strip layout, props out, prompt list up.',
+          'Last hour: everybody in, four frames, print one for the bride.',
+        ],
+      },
+      {
+        heading: 'Sharing without regret',
+        paragraphs: [
+          'A bachelorette strip often contains somebody mid-blink, somebody with a drink in hand, and somebody who does not want it on the internet. The polite default is to send the strip to the group and let each person post their own copy.',
+          'If you are printing a set, print one extra for the bride and keep the rest in a envelope rather than handing them out at the table. Photos travel badly when they are wet from a glass.',
+        ],
+        callout:
+          'Ask once, at the start, whether photos can be posted. One question saves an awkward conversation at brunch the next day.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'What props photograph best in a photo booth?',
+        a: 'Large, simple shapes held at chest height: a veil, a sash, a bouquet, a two-word sign. Small shiny props disappear or reflect the light at strip size.',
+      },
+      {
+        q: 'How do I keep bachelorette photos classy?',
+        a: 'Use a prompt list instead of novelty props, keep the camera at eye level, and choose a warm filter. The photos that age badly are usually the ones taken from below with a flash.',
+      },
+      {
+        q: 'What if the venue has no wifi?',
+        a: 'Load the booth page before you leave the house. Once it is open, capture and export work without a connection, because the processing happens in the browser.',
+      },
+      {
+        q: 'Which layout is best for a group of five?',
+        a: 'A four-photo strip. Everyone gets a frame, and the sequence of four gives the group something to react to between shots.',
+      },
+    ],
+    related: ['virtual-photobooth-for-parties', 'photo-booth-props-and-backdrop-ideas', 'photo-booth-pose-ideas'],
+  },
+  {
+    slug: 'corporate-event-photo-booth-guide',
+    title: 'Corporate Event Photo Booth: No-Download Setup Guide | SnapGrid',
+    description:
+      'Plan a corporate event photo booth with no app, no upload and no IT ticket: branding, consent rules, throughput and a setup that survives the venue.',
+    h1: 'Corporate Event Photo Booth: A Practical Setup Guide',
+    category: 'Events',
+    readingTime: 9,
+    date: '2026-12-04',
+    ctaHref: '/photobooth?layout=framed',
+    ctaLabel: 'Open the photo booth',
+    intro:
+      'A corporate booth is judged by three things nobody mentions in the brief: whether it needs IT approval, whether legal is comfortable with the data, and whether the queue blocks the bar. A browser booth solves the first two by doing all the work on the device, which leaves you to plan the third.',
+    keyTakeaways: [
+      'Local processing means no upload, no account and no data processor to review.',
+      'Brand the photo with a printed backdrop and a caption; there is no logo upload in the booth.',
+      'Plan for roughly twenty to thirty guests an hour, and treat that as an estimate, not a promise.',
+      'One attendant and one sign do more for throughput than any setting.',
+    ],
+    sections: [
+      {
+        heading: 'Why local processing matters at a corporate event',
+        paragraphs: [
+          'Most photo booth tools upload every capture to a vendor server. That turns a fun extra into a data processing question: who holds the images, for how long, in which country, and under which agreement. The answer is usually fine, but getting it in writing takes weeks.',
+          'A booth that processes in the browser has no upload step, so the images stay on the device you control. That does not remove every obligation, because publishing a photo of a colleague still needs their consent, but it removes the vendor review from the critical path.',
+        ],
+        callout:
+          'Local processing is a data flow, not a legal opinion. If your organisation requires a privacy assessment, describe the flow accurately: capture and export happen on the device, and nothing is transmitted by the booth.',
+      },
+      {
+        heading: 'Branding without custom code',
+        paragraphs: [
+          'The booth has no logo upload, so plan branding around what it does have: nine layouts, filters, stickers and a caption line. A caption with the event name and date is enough to make a strip feel official, and a printed backdrop carries the logo better than a small mark in the corner of a strip.',
+          'The framed and cinematic layouts leave a border that reads as intentional branding rather than an empty margin. If the company colour is strong, use it on the backdrop and keep the strip neutral, otherwise the strip and the wall fight each other.',
+        ],
+        list: [
+          'Backdrop: printed step-and-repeat or a plain wall in the brand colour.',
+          'Caption: event name and date, short enough to read at strip size.',
+          'Layout: framed or cinematic for a border that looks deliberate.',
+          'Filter: keep it mild so skin tones survive a projector screen.',
+        ],
+      },
+      {
+        heading: 'Throughput, honestly estimated',
+        paragraphs: [
+          'A four-photo strip takes about a minute including the walk up, the pose and the download. That suggests a ceiling of around forty people an hour with no queue, and a realistic figure closer to twenty to thirty once people stop to look at the result.',
+          'Treat those numbers as planning estimates, not benchmarks. The variables that move them most are the number of layouts on offer and whether an attendant is helping. Every extra choice adds seconds to every guest.',
+        ],
+        table: {
+          head: ['Guests', 'Booth windows', 'Plan'],
+          rows: [
+            ['Up to 50', 'One two-hour window', 'One device, one attendant'],
+            ['50 to 150', 'Two windows or two devices', 'One device per room, shared layout'],
+            ['150 and up', 'Two devices minimum', 'Pre-set layout, no choices offered'],
+          ],
+        },
+      },
+      {
+        heading: 'The setup that survives a venue',
+        paragraphs: [
+          'Venues give you a table in a corridor and a power socket that is already in use. Plan for that. A tablet on a stand, a long charging cable and a printed sign is a complete kit that fits in a tote bag.',
+          'Test the page on the venue network if you can, but do not depend on it. Open the booth once before the event and leave the tab open; after that the only network need is the download, which is local.',
+        ],
+        list: [
+          'Device: tablet or laptop, charged and plugged in.',
+          'Stand: a tablet stand or a stack of books. Eye level, not table level.',
+          'Sign: the link, one sentence of instructions, and where to send the strip.',
+          'Backup: a phone with the same page open, in case the tablet misbehaves.',
+        ],
+      },
+      {
+        heading: 'Consent and sharing policy',
+        paragraphs: [
+          'Decide before the event whether strips can be posted publicly, shared internally, or only kept by the guest. Write the answer on the sign. A one-line policy prevents the two failure modes: a guest who did not expect to appear on the company account, and a comms team that cannot use any of the photos because nobody asked.',
+          'If the event has an external photographer or a media policy, align the booth with it. The booth is a camera, and it should follow the same rules as every other camera in the room.',
+        ],
+      },
+      {
+        heading: 'Pre-event checklist',
+        paragraphs: [
+          'Run this the day before, not on the morning of the event. Every item on it is something that has ruined a corporate booth at least once.',
+        ],
+        list: [
+          'Booth page loads and camera permission is granted on the event device.',
+          'Test strip taken, printed if printing, checked on a phone screen.',
+          'Caption text final, spelling checked by a second person.',
+          'Sign printed with the link and the sharing policy.',
+          'Device charged, cable packed, stand packed.',
+          'One person named as the booth owner for the whole window.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is a browser photo booth GDPR friendly?',
+        a: 'It removes the upload, because capture and export happen on the device. You still need a lawful basis to publish a photo of a person, and you should still follow your organisation policy on cameras at events.',
+      },
+      {
+        q: 'Can we add the company logo to the photo?',
+        a: 'Not inside the booth, which has no logo upload. Put the logo on a printed backdrop, or use the caption line for the company or event name. Both read better at strip size than a small logo in a corner.',
+      },
+      {
+        q: 'How many guests can one booth handle per hour?',
+        a: 'Plan for twenty to thirty, based on about a minute per guest once queueing is included. That is an estimate rather than a measured benchmark, and it drops if guests are offered many layout choices.',
+      },
+      {
+        q: 'Do we need wifi at the venue?',
+        a: 'Only to open the page. Once it is loaded, capture, filters and export work without a connection because the processing is local.',
+      },
+    ],
+    related: ['virtual-photobooth-for-parties', 'browser-photo-booth-vs-app', 'how-to-print-photo-strips-at-home'],
+  },
+  {
+    slug: 'graduation-photo-booth-ideas',
+    title: 'Graduation Photo Booth Ideas for Parties and Open Houses | SnapGrid',
+    description:
+      'Graduation photo booth ideas for open houses and parties: cap and gown shots, family groups, portrait layouts and captions that suit the day.',
+    h1: 'Graduation Photo Booth Ideas',
+    category: 'Events',
+    readingTime: 7,
+    date: '2026-12-04',
+    ctaHref: '/graduation-photobooth',
+    ctaLabel: 'Open the graduation booth',
+    intro:
+      'Graduation photos have a short window and a long guest list. The graduate is pulled in six directions, relatives want a photo with them, and the light in a garden at 4pm is either perfect or a hard shadow across half a face. A booth fixes the second problem by making the photo a thirty second stop instead of a five minute production.',
+    keyTakeaways: [
+      'Plan the four shots you actually want before the day, not during it.',
+      'Portrait layouts suit gowns; strips suit groups of friends.',
+      'Shade is better than direct sun, even if it looks darker to the eye.',
+      'Print one framed copy for the graduate and let everyone else take a digital copy.',
+    ],
+    sections: [
+      {
+        heading: 'The four shots worth planning',
+        paragraphs: [
+          'Most graduation albums are the same photo taken with different combinations of relatives. Decide in advance which combinations matter and let the booth handle them in sequence, so nobody has to organise a group in the middle of the party.',
+        ],
+        list: [
+          'Graduate alone, cap on, portrait framing.',
+          'Graduate with parents or guardians.',
+          'Graduate with the group of friends, strip layout.',
+          'The cap toss, taken from low, with the whole group in frame.',
+        ],
+        callout:
+          'For the cap toss, take the photo on the second throw. The first one is always out of frame and the third one has already lost interest.',
+      },
+      {
+        heading: 'Portrait or strip',
+        paragraphs: [
+          'A gown is a vertical shape, so portrait framing flatters it. Square crops the shoulders and the hem at the same time. Strips are better for friends because the sequence gives everyone a turn in the front.',
+          'If you are printing, a strip is cheaper per photo and easier to hand out. If you are framing one image for the graduate, take a single portrait in the square or polaroid layout instead.',
+        ],
+        table: {
+          head: ['Shot', 'Layout', 'Note'],
+          rows: [
+            ['Graduate alone', 'Square or polaroid', 'Portrait crop, cap fully in frame'],
+            ['With family', 'Strip of four', 'Two frames posed, two relaxed'],
+            ['With friends', 'Strip of four', 'Sequence, everyone moves forward once'],
+            ['Cap toss', 'Burst or square', 'Low angle, whole group, second throw'],
+          ],
+        },
+      },
+      {
+        heading: 'Light in a garden and in a hall',
+        paragraphs: [
+          'Outdoors at midday, direct sun makes a hard shadow under the cap brim, which is exactly where the eyes are. Move the booth into open shade, under a tree or against a wall that is not in sun, and let the sky do the lighting. The photo will look darker on the screen and better on the print.',
+          'Indoors, school halls usually have high ceilings and mixed lighting. Point the booth at a wall rather than into the room, so the background is one surface instead of a corridor of people. If the hall has stage lighting in one colour, use black and white and stop fighting it.',
+        ],
+        list: [
+          'Outdoors: open shade, no dappled light through leaves.',
+          'Indoors: one wall as background, no windows behind the subject.',
+          'Avoid: flash straight on a cap, which reflects off the gown and flattens the face.',
+        ],
+      },
+      {
+        heading: 'Timing around the ceremony',
+        paragraphs: [
+          'The graduate is busiest in the first hour after the ceremony and least busy at the end. Set the booth up before guests arrive and take the formal family shots early, while the gown is still straight and the cap is still on.',
+          'Leave the booth running through the whole open house for the casual photos. Friends will use it in the gaps, which is exactly when the best photos happen.',
+        ],
+        list: [
+          'Before: set up, test, print one sample.',
+          'First hour: formal family combinations.',
+          'Middle: friends and casual groups.',
+          'Last hour: cap toss and the group photo nobody planned.',
+        ],
+      },
+      {
+        heading: 'Captions and keepsakes',
+        paragraphs: [
+          'The caption line should carry the year and the school, not a long message. At strip size, four words is the maximum that stays readable, and the date is the part people forget.',
+          'Print one copy for the graduate in a frame, and send the rest as files. Printed strips handed out at a party end up folded in a pocket before the cake is cut.',
+        ],
+        list: [
+          'Caption: class year, school name, and nothing else.',
+          'Print: one framed portrait, plus strips for grandparents.',
+          'Share: a single folder link, not eleven separate messages.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is the best layout for graduation photos?',
+        a: 'Square or polaroid for a portrait of the graduate, and a four-photo strip for family and friends. The gown is a vertical shape, so portrait framing suits it better than a wide crop.',
+      },
+      {
+        q: 'How do I photograph a cap toss?',
+        a: 'Get low, keep the whole group in frame, and shoot on the second throw. The first throw is usually out of frame and the third has lost the group attention.',
+      },
+      {
+        q: 'Can I print graduation photo strips at home?',
+        a: 'Yes. Print at 2 x 6 inches for a four-photo strip and check one print before the event, because home printers crop a few millimetres at the edge.',
+      },
+      {
+        q: 'What if the party is indoors in a dark hall?',
+        a: 'Use one wall as a background, avoid windows behind the subject, and choose black and white if the room has coloured stage lighting. Mixed colour light is the hardest thing to correct later.',
+      },
+    ],
+    related: ['photo-booth-pose-ideas', 'photo-strip-caption-ideas', 'how-to-print-photo-strips-at-home'],
+  },
+  {
+    slug: 'photo-booth-on-your-phone',
+    title: 'How to Use a Photo Booth on Your Phone (No App) | SnapGrid',
+    description:
+      'Use a browser photo booth on iPhone, Android or a laptop webcam: camera permissions, framing, battery, offline use and the settings that matter.',
+    h1: 'How to Use a Photo Booth on Your Phone',
+    category: 'Guides',
+    readingTime: 7,
+    date: '2026-12-04',
+    intro:
+      'A browser photo booth needs three things from a phone: camera permission, a page that stays awake, and enough light. Everything else, including the strip, the filters and the download, happens inside the tab. Here is the setup for each device, and the four settings that decide whether the result looks like a photo booth or a video call screenshot.',
+    keyTakeaways: [
+      'Allow camera access once; the browser remembers it per site.',
+      'The rear camera is sharper than the front one, especially indoors.',
+      'Add the page to the home screen to get a full screen, app-like launch.',
+      'Once loaded, capture and export work without a connection.',
+    ],
+    sections: [
+      {
+        heading: 'What no app actually means',
+        paragraphs: [
+          'The booth is a web page that asks the browser for a camera stream, draws the frames on a canvas, and downloads the result. There is no install, no account and no upload. The practical consequence is that the phone browser is the app, so the browser version and its permission settings matter more than the phone model.',
+          'It also means the booth works on anything with a modern browser: iPhone, Android, a laptop with a webcam, even a tablet that has not been updated in two years.',
+        ],
+      },
+      {
+        heading: 'iPhone and iPad',
+        paragraphs: [
+          'Open the booth in Safari, tap the camera area, and choose Allow when Safari asks for camera access. If the preview stays black, the permission was probably denied earlier: open Settings, find Safari, then Camera, and set it to Ask or Allow.',
+          'Add the page to the home screen from the share menu to launch it full screen. That removes the toolbar and makes the booth feel like an app without going through the App Store.',
+        ],
+        list: [
+          'Safari, not an in-app browser. Links opened inside Instagram or Messenger often cannot reach the camera.',
+          'Allow camera access on the first prompt; a second prompt will not appear.',
+          'Rear camera for sharpness, front camera only when the guest is alone and the light is good.',
+          'Low Power Mode dims the screen and can interrupt a long session; plug in instead.',
+        ],
+      },
+      {
+        heading: 'Android',
+        paragraphs: [
+          'Chrome on Android asks for camera permission the first time the page requests it. If the preview is black, open the site settings from the padlock icon in the address bar and reset the camera permission, then reload.',
+          'Battery saver on some Android builds throttles the camera preview. If the preview stutters, plug the phone in and turn battery saver off for the session.',
+        ],
+        list: [
+          'Chrome or Edge; avoid browsers that block media capture.',
+          'Check the padlock icon for a blocked camera permission.',
+          'Turn off battery saver for the session.',
+          'Use the rear camera and a stand; hand-held strips are rarely level.',
+        ],
+      },
+      {
+        heading: 'Laptop webcam',
+        paragraphs: [
+          'A laptop is the easiest device for a party booth because it is already on a stand and already plugged in. The webcam is usually worse than a phone camera, so light matters more: put a lamp behind the laptop pointing at the guest, not behind the guest pointing at the lens.',
+          'Close other tabs that use the camera. A video call left open in another tab holds the camera and the booth will show a black preview.',
+        ],
+        table: {
+          head: ['Device', 'Camera', 'Best for'],
+          rows: [
+            ['iPhone', 'Rear, 1x', 'Sharpest strips, portable booth'],
+            ['Android', 'Rear, 1x', 'Same, if battery saver is off'],
+            ['Laptop', 'Built-in webcam', 'Fixed booth, plugged in all night'],
+            ['Tablet', 'Front or rear', 'Stand-mounted booth with a large preview'],
+          ],
+        },
+      },
+      {
+        heading: 'Framing and light on a phone',
+        paragraphs: [
+          'Hold the phone at the eye level of the person being photographed, not at your own chest height. At a party, that usually means putting it on a shelf rather than holding it.',
+          'Face a window or a lamp, never a window behind the subject. The phone camera exposes for the bright background and turns the face into a silhouette, and no filter recovers it.',
+        ],
+        list: [
+          'Phone at eye level, on something stable.',
+          'Light in front of the face, not behind it.',
+          'One step back from the frame edge; phone lenses are wider than they look.',
+          'Wipe the lens. It is the most common cause of a soft strip.',
+        ],
+      },
+      {
+        heading: 'Offline use and battery',
+        paragraphs: [
+          'Open the page before you leave the house. The booth loads once, then capture and export run locally, so a venue with no signal is not a problem as long as the tab stays open.',
+          'A capture session uses the camera and the screen at the same time, which is the two most power-hungry parts of a phone. Plug in, and set the screen to stay awake if the device supports it.',
+        ],
+        callout:
+          'If the page reloads, it needs a connection once to fetch the app shell again. Keep the tab open and the phone charged and neither problem appears.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does a browser photo booth work offline?',
+        a: 'Yes, once the page has loaded. Capture, filters and export happen on the device, so no connection is needed after the first load.',
+      },
+      {
+        q: 'Why is the camera preview black?',
+        a: 'Usually a blocked camera permission, or another tab holding the camera. Check the site settings from the padlock icon, close video call tabs, then reload.',
+      },
+      {
+        q: 'Front or rear camera?',
+        a: 'Rear camera. It has a better sensor and less noise indoors, and it does not mirror the image. Use the front camera only for a single person in good light.',
+      },
+      {
+        q: 'Are photos uploaded from my phone?',
+        a: 'No. The booth processes the image in the browser and downloads the file to the device. Nothing is sent to a server.',
+      },
+    ],
+    related: ['browser-photo-booth-vs-app', 'how-to-take-better-photo-booth-pictures', 'virtual-photobooth-for-parties'],
   },
 ];
 

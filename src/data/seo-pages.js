@@ -169,6 +169,7 @@ export const seoPages = [
     layout: 'classic',
     cta: 'Make Wedding Strip',
     related: ['birthday-photobooth', 'polaroid-photobooth', 'graduation-photobooth', 'virtual-photobooth'],
+    guides: ['bachelorette-party-photo-booth-ideas', 'photo-booth-pose-ideas'],
     features: [
       { title: 'Elegant frames', body: 'Ornate double-border frames and classic white borders for a timeless wedding look.' },
       { title: 'Warm film looks', body: 'Vintage, Film, and Golden Hour film looks that give wedding photos a soft, romantic glow.' },
@@ -195,6 +196,7 @@ export const seoPages = [
     layout: 'classic',
     cta: 'Make Birthday Strip',
     related: ['wedding-photobooth', 'graduation-photobooth'],
+    guides: ['virtual-photobooth-for-parties', 'photo-booth-props-and-backdrop-ideas'],
     features: [
       { title: 'Bright burst frames', body: 'Vibrant multi-color frames perfect for birthday celebrations.' },
       { title: 'Sparkle stickers', body: 'Add heart, sparkle, and celebratory emoji stickers to every strip.' },
@@ -221,6 +223,7 @@ export const seoPages = [
     layout: 'classic',
     cta: 'Make Grad Strip',
     related: ['wedding-photobooth', 'birthday-photobooth'],
+    guides: ['graduation-photo-booth-ideas', 'photo-booth-pose-ideas'],
     features: [
       { title: 'Classic frames', body: 'Clean classic frames that keep the focus on your graduation photos.' },
       { title: 'Timeless B&W', body: 'Black & White film looks for classic, elegant graduation portraits.' },
@@ -403,6 +406,7 @@ export const seoPages = [
     layout: 'classic',
     cta: 'Open the Virtual Booth',
     related: ['online-photobooth', 'wedding-photobooth'],
+    guides: ['virtual-photobooth-for-parties', 'how-to-make-a-photo-booth-at-home'],
     features: [
       { title: 'No hardware', body: 'Works on any phone, tablet or laptop with a camera. Nothing to ship or set up.' },
       { title: 'One link, many devices', body: 'Share the URL and each guest shoots on their own device — no queue at one machine.' },
