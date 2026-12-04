@@ -1,7 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
 ---
-<Layout title="Account - SnapGrid">
+<Layout
+  title="Your Account and Saved Photostrips | SnapGrid"
+  description="Sign in on this device to keep your photo strips in one place. Your gallery lives in your browser, not on a server — export or delete it any time."
+>
   <div id="app" class="min-h-screen flex flex-col bg-gradient-to-br from-cyan-50 via-blue-50 to-indigo-50 overflow-x-hidden">
     <header class="fixed top-0 left-0 right-0 z-40 bg-white/90 backdrop-blur-sm border-b border-gray-200 px-4 py-3">
       <div class="max-w-4xl mx-auto flex items-center justify-between gap-4">
@@ -11,7 +14,7 @@ import Layout from '../layouts/Layout.astro';
             <span class="hidden sm:block">SnapGrid</span>
           </a>
         </div>
-        <a href="/layouts" class="px-3 py-1.5 text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors rounded-lg hover:bg-gray-100" aria-label="Back to Layouts">
+        <a href="/layouts" class="px-3 py-1.5 text-sm font-medium text-gray-700 hover:text-cyan-700 transition-colors rounded-lg hover:bg-gray-100" aria-label="Back to Layouts">
           ← Back
         </a>
       </div>
@@ -33,7 +36,7 @@ import Layout from '../layouts/Layout.astro';
             <button id="auth-tab-login" type="button" role="tab" aria-selected="true" class="flex-1 py-2 text-sm font-semibold rounded-lg bg-white text-gray-900 shadow">
               Sign in
             </button>
-            <button id="auth-tab-register" type="button" role="tab" aria-selected="false" class="flex-1 py-2 text-sm font-semibold rounded-lg text-gray-500 hover:text-gray-700">
+            <button id="auth-tab-register" type="button" role="tab" aria-selected="false" class="flex-1 py-2 text-sm font-semibold rounded-lg text-gray-700 hover:text-gray-900">
               Create account
             </button>
           </div>
@@ -59,18 +62,18 @@ import Layout from '../layouts/Layout.astro';
             </div>
             <p id="auth-error" class="hidden text-sm text-red-600 bg-red-50 border border-red-100 rounded-xl px-3 py-2" role="alert"></p>
             <button id="auth-submit" type="submit"
-                    class="w-full py-3 bg-cyan-500 text-white font-semibold rounded-xl hover:bg-cyan-600 transition-colors shadow-lg disabled:opacity-60 disabled:cursor-not-allowed">
+                    class="w-full py-3 bg-cyan-700 text-white font-semibold rounded-xl hover:bg-cyan-800 transition-colors shadow-lg disabled:opacity-60 disabled:cursor-not-allowed">
               Sign in
             </button>
           </form>
-          <p class="text-xs text-gray-400 mt-4 text-center">
+          <p class="text-xs text-gray-500 mt-4 text-center">
             Accounts and photos stay private in this browser. Export your account to move them.
           </p>
         </div>
 
         <div id="auth-signed-in" class="hidden bg-white rounded-2xl shadow-lg border border-gray-100 p-5 flex items-center justify-between gap-4">
           <div class="flex items-center gap-3 min-w-0">
-            <div id="auth-avatar" class="w-11 h-11 shrink-0 rounded-full bg-cyan-100 text-cyan-600 flex items-center justify-center font-bold text-lg">S</div>
+            <div id="auth-avatar" class="w-11 h-11 shrink-0 rounded-full bg-cyan-100 text-cyan-700 flex items-center justify-center font-bold text-lg">S</div>
             <div class="min-w-0">
               <p class="text-xs text-gray-500">Signed in as</p>
               <p id="auth-user-name" class="font-semibold text-gray-900 truncate"></p>
@@ -84,7 +87,7 @@ import Layout from '../layouts/Layout.astro';
       </section>
 
       <div id="account-tools" class="hidden flex flex-wrap items-center justify-center gap-4 mb-8">
-        <button id="export-account-btn" class="px-4 py-2 bg-cyan-500 text-white font-medium rounded-lg hover:bg-cyan-600 transition-colors flex items-center gap-2" aria-label="Export account data">
+        <button id="export-account-btn" class="px-4 py-2 bg-cyan-700 text-white font-medium rounded-lg hover:bg-cyan-800 transition-colors flex items-center gap-2" aria-label="Export account data">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><path d="M12 15v-4" /></svg>
           Export Account
         </button>
@@ -107,9 +110,9 @@ import Layout from '../layouts/Layout.astro';
           <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mb-6">
             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gray-300"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="12" cy="12" r="10"></circle></svg>
           </div>
-          <h3 id="empty-title" class="text-xl font-semibold text-gray-900 mb-2">No photostrips yet</h3>
+          <h2 id="empty-title" class="text-xl font-semibold text-gray-900 mb-2">No photostrips yet</h2>
           <p id="empty-text" class="text-gray-500 text-center mb-6 max-w-sm">Create one in the photobooth and it will appear here</p>
-          <a id="empty-action" href="/layouts" class="px-6 py-3 bg-cyan-500 text-white font-semibold rounded-xl hover:bg-cyan-600 transition-colors shadow-lg">
+          <a id="empty-action" href="/layouts" class="px-6 py-3 bg-cyan-700 text-white font-semibold rounded-xl hover:bg-cyan-800 transition-colors shadow-lg">
             Start Photobooth
           </a>
         </div>
@@ -120,13 +123,13 @@ import Layout from '../layouts/Layout.astro';
 
     <footer class="bg-white/80 backdrop-blur border-t border-gray-200 px-4 py-8 mt-auto">
       <div class="max-w-4xl mx-auto text-center">
-        <p class="text-gray-400 text-sm mb-4">&copy; 2026 SnapGrid. All rights reserved.</p>
+        <p class="text-gray-500 text-sm mb-4">&copy; 2026 SnapGrid. All rights reserved.</p>
         <nav class="flex flex-col md:flex-row items-center justify-center gap-6 text-sm text-gray-500">
-          <a href="/" class="hover:text-cyan-600 transition-colors">Home</a>
-          <a href="/layouts" class="hover:text-cyan-600 transition-colors">Layouts</a>
-          <a href="/account" class="hover:text-cyan-600 transition-colors">Account</a>
-          <a href="/spotlight" class="hover:text-cyan-600 transition-colors">Gallery</a>
-          <a href="/contact" class="hover:text-cyan-600 transition-colors">Contact</a>
+          <a href="/" class="hover:text-cyan-700 transition-colors">Home</a>
+          <a href="/layouts" class="hover:text-cyan-700 transition-colors">Layouts</a>
+          <a href="/account" class="hover:text-cyan-700 transition-colors">Account</a>
+          <a href="/spotlight" class="hover:text-cyan-700 transition-colors">Gallery</a>
+          <a href="/contact" class="hover:text-cyan-700 transition-colors">Contact</a>
         </nav>
       </div>
     </footer>
@@ -291,7 +294,7 @@ import Layout from '../layouts/Layout.astro';
             <button type="button" class="strip-download-btn p-2 text-cyan-500 hover:bg-cyan-50 rounded-lg transition-colors" data-strip-id="${strip.id}" aria-label="Download photostrip">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M12 15v-4"></path></svg>
             </button>
-            <button type="button" class="strip-delete-btn p-2 text-gray-400 hover:text-red-600 hover:bg-red-50 rounded-lg transition-colors" data-strip-id="${strip.id}" aria-label="Delete photostrip">
+            <button type="button" class="strip-delete-btn p-2 text-gray-500 hover:text-red-600 hover:bg-red-50 rounded-lg transition-colors" data-strip-id="${strip.id}" aria-label="Delete photostrip">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path><path d="M10 11v6M14 11v6"></path><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path></svg>
             </button>
           </div>

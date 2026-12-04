@@ -1,0 +1,140 @@
+# SnapGrid Full AI Documentation
+
+## Site Overview
+SnapGrid is a free online photobooth application that runs entirely in the browser. Users capture photos with a webcam (or upload them in the Studio) and combine them into styled strips, grids, collages and Polaroid cards. The application emphasises privacy (local-only processing), accessibility (no account required), and range (9 camera layouts plus 9 Studio formats).
+
+## File Structure
+- `llms.txt` — AI quick reference guide
+- `llms-full.txt` — this file
+- `src/pages/index.astro` — homepage: hero, how it works, layout teaser, Studio teaser, guides, FAQ
+- `src/pages/layouts.astro` — 9 camera layouts, each linking to `/photobooth?layout=<id>`
+- `src/pages/photobooth.astro` — the capture engine (camera, filters, frames, stickers, export). Treat as stable: layout ids here are the source of truth.
+- `src/pages/studio.astro` — upload-based strip composer (separate from the camera engine)
+- `src/pages/blog/index.astro` — guide index
+- `src/pages/blog/[slug].astro` — guide template with Article + FAQPage JSON-LD
+- `src/pages/[slug].astro` — template for the marketing/SEO landing pages
+- `src/data/seo-pages.js` — data for the landing pages
+- `src/data/blog-posts.js` — data for the guides
+- `src/lib/export-tools.js` — client-side PNG/PDF helpers
+- `src/pages/sitemap.xml.ts` — sitemap, generated from the two data files above
+
+## Layout System
+
+### Camera layouts (photobooth engine)
+Defined in `src/pages/photobooth.astro` as the `layouts` map. These are the only valid `?layout=` values:
+
+| id | name | shots | frame aspect |
+|---|---|---|---|
+| `classic` | Classic | 4 | 16/9 |
+| `vintage` | Vintage | 4 | 3/4 |
+| `square` | Square | 4 | 1/1 |
+| `booth` | Booth | 4 | 3/4 |
+| `burst` | Burst | 4 | 3/4 |
+| `framed` | Framed | 4 | 3/4 |
+| `polaroid` | Polaroid | 4 | 3/4 |
+| `cinematic` | Cinematic | 4 | 16/9 |
+| `duo` | Duo | 2 | 1/1 |
+
+Any other value is ignored and the default layout is used. The site advertises these nine on `/layouts` and as nine cards on the homepage.
+
+### Frame styles (independent of layout)
+classic, vintage, modern, polaroid, cinematic, ornate, minimal, rounded, film, instagram, none.
+Frame colours: white, black, cyan, pink, gold, silver, red, blue, green, purple, orange, cream, blush, sky.
+
+### Filters
+19 named filters plus "none": vintage, bw, cool, warm, vivid, dramatic, fade, noir, retro, cyberpunk, pastel, golden, film, vhs, y2k, thermal, nightvision, glitch, cctv.
+
+### Studio formats (upload-based)
+Defined in `src/pages/studio.astro`. Each has fixed canvas dimensions and slot geometry:
+
+| format | photos | canvas |
+|---|---|---|
+| Classic 4-cut | 4 | 900 x 2700 |
+| 3-cut strip | 3 | 900 x 2100 |
+| Duo pair | 2 | 1200 x 900 |
+| 2x2 grid | 4 | 1200 x 1200 |
+| 3x3 photo dump | 9 | 1200 x 1200 |
+| Horizontal 3-cut | 3 | 1500 x 600 |
+| Polaroid card | 1 | 900 x 1200 |
+| Instagram Story | 1-4 | 1080 x 1920 |
+| Instagram post | 1-4 | 1080 x 1080 |
+
+The Studio applies CSS filters through `CanvasRenderingContext2D.filter`, crops each photo to cover its slot, draws an optional caption band, and exports via `canvasToBlob` (PNG) or `buildPdfFromCanvas` (PDF).
+
+## Photobooth System
+Main interface in `src/pages/photobooth.astro`. Features:
+- Camera capture with a 3-second countdown (configurable)
+- Layout selection, driven by the `layouts` map
+- 19 live filters applied to preview and capture
+- Frame styles and frame colours
+- Sticker overlay with drag, resize and rotate
+- Date caption and custom caption with font and colour options
+- Doodle drawing
+- Download as PNG or PDF
+- Polaroid card mode with card sizes (classic, wide, mini), 7 film looks and patterned frames
+
+## SEO Pages
+Generated from `src/data/seo-pages.js` at `/<slug>`. Each entry has: `slug`, `title`, `description`, `h1`, `intro`, `layout`, `cta`, `related`, `features`, `steps`, `faqs`.
+
+Current slugs:
+free-photobooth, online-photobooth, photo-strip-maker, polaroid-photobooth, 4-cut-photobooth, korean-photobooth, wedding-photobooth, birthday-photobooth, graduation-photobooth, halloween-photobooth, christmas-photobooth, y2k-photobooth, duo-photobooth, cinematic-photobooth, photo-grid-maker, virtual-photobooth, booth-photobooth.
+
+The template also renders two guide links so every landing page has an outbound path into the blog.
+
+## Blog
+`src/data/blog-posts.js` holds an array of posts. Each post has: `slug`, `title`, `description`, `h1`, `category`, `readingTime`, `date`, `intro`, `keyTakeaways`, `sections` (heading, paragraphs, optional list, table, callout), `faqs`, `related`.
+
+Fifteen posts ship, grouped by category on `/blog`.
+
+## User Flow
+1. Land on the homepage
+2. Choose "Start Photobooth" (`/layouts` then `/photobooth`) or "Open the Studio"
+3. Camera flow: allow permission, shoot 2-4 frames with a countdown
+4. Studio flow: upload up to 9 files, choose a format
+5. Customise: layout, filter, frame colour, stickers, caption
+6. Download PNG or PDF (generated in the browser)
+
+## Privacy Model
+- All processing happens in the browser using the Canvas API
+- No upload endpoint exists; there is no server-side photo storage
+- No account required
+- No analytics or advertising scripts
+- PWA allows offline use after the first load
+
+## Technical Stack
+- Astro 7.x (static site generator)
+- Tailwind CSS 4.x
+- vite-plugin-pwa (offline support)
+- Vanilla JavaScript for both the photobooth engine and the Studio
+- No runtime dependencies beyond Astro and Tailwind
+
+## How to Add a New Camera Layout
+1. Add the layout to the `layouts` map in `src/pages/photobooth.astro` (id, name, shots, aspect, grid)
+2. Add a matching card to `src/pages/layouts.astro` **and** the list in `src/pages/index.astro`
+3. If the layout should have a landing page, add an entry to `src/data/seo-pages.js`
+Never advertise a layout id that is not in the engine map — the URL parameter silently falls back.
+
+## How to Add a New Studio Format
+1. Add a builder function to `LAYOUTS` in `src/pages/studio.astro` returning `{ width, height, slots, caption }`
+2. Add the option to the `#layout-select` element
+3. Add a row to the format table in the same file
+
+## How to Add a New Guide
+1. Append an object to `blogPosts` in `src/data/blog-posts.js`
+2. Use existing section shapes (`paragraphs`, `list`, `table`, `callout`) — the template renders all four
+3. Reference valid slugs in `related`; unresolved slugs are dropped
+
+## Validation
+- `npm run build` must pass; every route is prerendered
+- `dist/sitemap.xml` should contain every static route, every SEO slug and every blog slug
+
+## Related Pages
+- /layouts — browse all layouts
+- /photobooth — take photos
+- /studio — compose from uploaded photos
+- /blog — guides
+- /about — company information
+- /contact — contact
+- /privacy — privacy policy
+- /spotlight — gallery
+- /ad-free — no ads, no tracking statement

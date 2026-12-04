@@ -1,0 +1,511 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Photo Strip Studio — Upload Photos, Pick a Layout | SnapGrid"
+  description="Upload photos and compose a photo strip in nine formats, including Instagram Story 9:16 and feed 1:1. Free, local-only, export as PNG or print-ready PDF."
+  canonical="/studio"
+>
+  <main class="pt-24 pb-16 px-4 bg-gray-50 min-h-screen">
+    <section class="max-w-3xl mx-auto text-center py-8">
+      <p class="text-sm font-semibold uppercase tracking-widest text-cyan-700 mb-3">SnapGrid Studio</p>
+      <h1 class="text-4xl sm:text-5xl font-extrabold text-gray-900 tracking-tight mb-4">
+        Turn camera roll photos into a strip
+      </h1>
+      <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+        No webcam needed. Upload photos, pick a format, choose a film look and a border colour,
+        then export PNG or PDF. Everything is composited in your browser.
+      </p>
+    </section>
+
+    <div class="max-w-5xl mx-auto grid lg:grid-cols-[minmax(0,1fr)_360px] gap-8 items-start">
+      <!-- Preview -->
+      <div class="bg-white rounded-3xl border border-gray-200 shadow-sm p-5">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-sm font-semibold uppercase tracking-wider text-gray-500">Preview</h2>
+          <span id="shot-status" class="text-xs text-gray-500">0 photos</span>
+        </div>
+        <div class="flex items-center justify-center bg-gray-100 rounded-2xl p-4 min-h-[320px]">
+          <canvas
+            id="preview"
+            width="900"
+            height="2700"
+            class="max-w-full max-h-[70vh] rounded-lg shadow-md bg-white"
+          ></canvas>
+        </div>
+        <p id="empty-hint" class="text-center text-sm text-gray-500 mt-4">
+          Add photos to see the strip build itself.
+        </p>
+      </div>
+
+      <!-- Controls -->
+      <div class="bg-white rounded-3xl border border-gray-200 shadow-sm p-5 space-y-6">
+        <div>
+          <label for="file-input" class="block text-sm font-semibold text-gray-900 mb-2">1. Add photos</label>
+          <input
+            id="file-input"
+            type="file"
+            accept="image/*"
+            multiple
+            class="block w-full text-sm text-gray-600 file:mr-3 file:px-4 file:py-2 file:rounded-lg file:border-0 file:bg-cyan-700 file:text-white file:font-medium hover:file:bg-cyan-700 file:cursor-pointer cursor-pointer"
+          />
+          <div class="flex items-center justify-between mt-2">
+            <p class="text-xs text-gray-500">JPG, PNG or WebP. Up to 9 photos.</p>
+            <button id="clear-btn" type="button" class="text-xs font-medium text-gray-500 hover:text-red-600 transition-colors">Remove all</button>
+          </div>
+        </div>
+
+        <div>
+          <label for="layout-select" class="block text-sm font-semibold text-gray-900 mb-2">2. Format</label>
+          <select id="layout-select" class="w-full rounded-lg border border-gray-200 px-3 py-2 text-sm text-gray-800 bg-white">
+            <option value="strip4">Classic 4-cut strip (2 × 6)</option>
+            <option value="strip3">3-cut strip</option>
+            <option value="duo">Duo pair (2 shots)</option>
+            <option value="grid2">2 × 2 grid</option>
+            <option value="dump9">3 × 3 photo dump</option>
+            <option value="horizontal3">Horizontal 3-cut</option>
+            <option value="polaroid">Polaroid card</option>
+            <option value="story">Instagram Story (9:16)</option>
+            <option value="post">Instagram post (1:1)</option>
+          </select>
+        </div>
+
+        <div>
+          <span class="block text-sm font-semibold text-gray-900 mb-2">3. Border colour</span>
+          <div id="color-row" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div>
+          <label for="filter-select" class="block text-sm font-semibold text-gray-900 mb-2">4. Film look</label>
+          <select id="filter-select" class="w-full rounded-lg border border-gray-200 px-3 py-2 text-sm text-gray-800 bg-white">
+            <option value="none">Original</option>
+            <option value="vintage">Vintage</option>
+            <option value="bw">B&amp;W</option>
+            <option value="cool">Cool</option>
+            <option value="warm">Warm</option>
+            <option value="vivid">Vivid</option>
+            <option value="dramatic">Dramatic</option>
+            <option value="fade">Fade</option>
+            <option value="noir">Noir</option>
+            <option value="retro">Retro</option>
+            <option value="pastel">Pastel</option>
+            <option value="golden">Golden Hour</option>
+            <option value="film">Film</option>
+            <option value="y2k">Y2K Chrome</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="caption-input" class="block text-sm font-semibold text-gray-900 mb-2">5. Caption (optional)</label>
+          <input
+            id="caption-input"
+            type="text"
+            maxlength="40"
+            placeholder="e.g. Summer, 2026"
+            class="w-full rounded-lg border border-gray-200 px-3 py-2 text-sm text-gray-800"
+          />
+          <div class="flex items-center gap-3 mt-2">
+            <span class="text-xs text-gray-500">Size</span>
+            <input id="caption-size" type="range" min="0.6" max="1.6" step="0.1" value="1" aria-label="Caption size" class="flex-1 accent-cyan-500" />
+          </div>
+        </div>
+
+        <div class="pt-2 space-y-3">
+          <button id="download-png" type="button" disabled class="w-full px-5 py-3 bg-cyan-700 text-white font-semibold rounded-2xl hover:bg-cyan-800 transition-colors disabled:opacity-40 disabled:cursor-not-allowed">
+            Download PNG
+          </button>
+          <button id="download-pdf" type="button" disabled class="w-full px-5 py-3 border-2 border-gray-200 text-gray-800 font-semibold rounded-2xl hover:border-cyan-400 hover:text-cyan-700 transition-colors disabled:opacity-40 disabled:cursor-not-allowed">
+            Download PDF (print size)
+          </button>
+          <p id="export-status" class="text-xs text-center text-gray-500 h-4" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+
+    <section class="max-w-3xl mx-auto mt-16">
+      <h2 class="text-2xl font-bold text-gray-900 mb-4">How the formats differ</h2>
+      <div class="overflow-x-auto rounded-2xl border border-gray-200 bg-white">
+        <table class="w-full text-sm text-left">
+          <thead class="bg-gray-50">
+            <tr>
+              <th class="px-4 py-3 font-semibold text-gray-900">Format</th>
+              <th class="px-4 py-3 font-semibold text-gray-900">Photos</th>
+              <th class="px-4 py-3 font-semibold text-gray-900">Pixel size</th>
+              <th class="px-4 py-3 font-semibold text-gray-900">Use it for</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-100">
+            <tr><td class="px-4 py-2.5 text-gray-700">Classic 4-cut</td><td class="px-4 py-2.5 text-gray-700">4</td><td class="px-4 py-2.5 text-gray-700">900 × 2700</td><td class="px-4 py-2.5 text-gray-700">Printing at 2 × 6 in</td></tr>
+            <tr><td class="px-4 py-2.5 text-gray-700">3-cut strip</td><td class="px-4 py-2.5 text-gray-700">3</td><td class="px-4 py-2.5 text-gray-700">900 × 2100</td><td class="px-4 py-2.5 text-gray-700">Tall frames, fewer poses</td></tr>
+            <tr><td class="px-4 py-2.5 text-gray-700">Duo pair</td><td class="px-4 py-2.5 text-gray-700">2</td><td class="px-4 py-2.5 text-gray-700">1200 × 900</td><td class="px-4 py-2.5 text-gray-700">Couples, before / after</td></tr>
+            <tr><td class="px-4 py-2.5 text-gray-700">2 × 2 grid</td><td class="px-4 py-2.5 text-gray-700">4</td><td class="px-4 py-2.5 text-gray-700">1200 × 1200</td><td class="px-4 py-2.5 text-gray-700">Feed posts, mood boards</td></tr>
+            <tr><td class="px-4 py-2.5 text-gray-700">3 × 3 dump</td><td class="px-4 py-2.5 text-gray-700">9</td><td class="px-4 py-2.5 text-gray-700">1200 × 1200</td><td class="px-4 py-2.5 text-gray-700">Photo dump carousels</td></tr>
+            <tr><td class="px-4 py-2.5 text-gray-700">Horizontal 3-cut</td><td class="px-4 py-2.5 text-gray-700">3</td><td class="px-4 py-2.5 text-gray-700">1500 × 600</td><td class="px-4 py-2.5 text-gray-700">Banners, wide strips</td></tr>
+            <tr><td class="px-4 py-2.5 text-gray-700">Polaroid card</td><td class="px-4 py-2.5 text-gray-700">1</td><td class="px-4 py-2.5 text-gray-700">900 × 1200</td><td class="px-4 py-2.5 text-gray-700">Single instant print</td></tr>
+            <tr><td class="px-4 py-2.5 text-gray-700">Story 9:16</td><td class="px-4 py-2.5 text-gray-700">4</td><td class="px-4 py-2.5 text-gray-700">1080 × 1920</td><td class="px-4 py-2.5 text-gray-700">Instagram / TikTok Stories</td></tr>
+            <tr><td class="px-4 py-2.5 text-gray-700">Post 1:1</td><td class="px-4 py-2.5 text-gray-700">4</td><td class="px-4 py-2.5 text-gray-700">1080 × 1080</td><td class="px-4 py-2.5 text-gray-700">Feed posts, profiles</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-sm text-gray-500 mt-4">
+        Need a print size guide? Read <a href="/blog/photo-strip-sizes-and-dimensions" class="text-cyan-700 hover:underline">photo strip sizes and dimensions</a>
+        or <a href="/blog/how-to-print-photo-strips-at-home" class="text-cyan-700 hover:underline">how to print strips at home</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="bg-gray-50 border-t border-gray-200 px-4 py-12">
+    <div class="max-w-5xl mx-auto">
+      <nav class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm text-gray-600 mb-8" aria-label="Footer">
+        <a href="/" class="hover:text-cyan-700 transition-colors">Home</a>
+        <a href="/photobooth" class="hover:text-cyan-700 transition-colors">Photobooth</a>
+        <a href="/layouts" class="hover:text-cyan-700 transition-colors">Layouts</a>
+        <a href="/studio" class="hover:text-cyan-700 transition-colors">Studio</a>
+        <a href="/blog" class="hover:text-cyan-700 transition-colors">Guides</a>
+        <a href="/spotlight" class="hover:text-cyan-700 transition-colors">Gallery</a>
+        <a href="/privacy" class="hover:text-cyan-700 transition-colors">Privacy</a>
+        <a href="/contact" class="hover:text-cyan-700 transition-colors">Contact</a>
+      </nav>
+      <p class="text-center text-sm text-gray-500">&copy; 2026 SnapGrid. All rights reserved.</p>
+    </div>
+  </footer>
+</Layout>
+
+<script>
+  import { canvasToBlob, buildPdfFromCanvas, triggerDownload } from '../lib/export-tools.js';
+
+  const MAX_PHOTOS = 9;
+
+  const FILTERS = {
+    none: 'none',
+    vintage: 'sepia(0.6) contrast(1.1) brightness(0.95)',
+    bw: 'grayscale(1) contrast(1.15)',
+    cool: 'hue-rotate(180deg) saturate(0.8)',
+    warm: 'sepia(0.3) saturate(1.2) brightness(1.05)',
+    vivid: 'saturate(1.5) contrast(1.1)',
+    dramatic: 'contrast(1.3) brightness(0.9) saturate(1.2)',
+    fade: 'contrast(0.8) brightness(1.1) saturate(0.7)',
+    noir: 'grayscale(1) contrast(1.4) brightness(0.8)',
+    retro: 'sepia(0.4) contrast(0.9) saturate(1.1) hue-rotate(-10deg)',
+    pastel: 'saturate(0.6) brightness(1.15) contrast(0.9)',
+    golden: 'sepia(0.35) saturate(1.3) brightness(1.05) hue-rotate(-10deg)',
+    film: 'contrast(1.1) saturate(0.9) sepia(0.15) brightness(1.03)',
+    y2k: 'saturate(1.6) contrast(1.25) brightness(1.1) hue-rotate(5deg)'
+  };
+
+  const COLORS = ['#ffffff', '#f7f0e4', '#f6dfe6', '#dfeaf6', '#1a1a1a', '#06b6d4', '#ec4899', '#fbbf24'];
+
+  // Each layout returns canvas dimensions, photo slots and an optional caption band.
+  // Slots are laid out with fixed padding and gutters so nothing depends on photo count.
+  const LAYOUTS = {
+    strip4: () => buildGrid({ width: 900, height: 2700, cols: 1, rows: 4, pad: 60, gutter: 40, caption: 200 }),
+    strip3: () => buildGrid({ width: 900, height: 2100, cols: 1, rows: 3, pad: 60, gutter: 40, caption: 200 }),
+    duo: () => buildGrid({ width: 1200, height: 900, cols: 2, rows: 1, pad: 50, gutter: 40, caption: 120 }),
+    grid2: () => buildGrid({ width: 1200, height: 1200, cols: 2, rows: 2, pad: 50, gutter: 40, caption: 0 }),
+    dump9: () => buildGrid({ width: 1200, height: 1200, cols: 3, rows: 3, pad: 40, gutter: 24, caption: 0 }),
+    horizontal3: () => buildGrid({ width: 1500, height: 600, cols: 3, rows: 1, pad: 40, gutter: 30, caption: 90 }),
+    polaroid: () => {
+      const width = 900;
+      const height = 1200;
+      const pad = 60;
+      const caption = 200;
+      return {
+        width,
+        height,
+        slots: [{ x: pad, y: pad, w: width - pad * 2, h: height - pad * 2 - caption }],
+        caption: { x: 0, y: height - caption + 30, w: width, h: caption - 40 }
+      };
+    },
+    story: () => buildCenteredStack({ width: 1080, height: 1920, count: 4, stackWidth: 520, gutter: 18, top: 360 }),
+    post: () => buildCenteredGrid({ width: 1080, height: 1080, cols: 2, rows: 2, cell: 430, gutter: 24 })
+  };
+
+  function buildGrid({ width, height, cols, rows, pad, gutter, caption }) {
+    const usableW = width - pad * 2 - gutter * (cols - 1);
+    const usableH = height - pad * 2 - caption - gutter * (rows - 1);
+    const cellW = usableW / cols;
+    const cellH = usableH / rows;
+    const slots = [];
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        slots.push({
+          x: pad + c * (cellW + gutter),
+          y: pad + r * (cellH + gutter),
+          w: cellW,
+          h: cellH
+        });
+      }
+    }
+    return {
+      width,
+      height,
+      slots,
+      caption: caption ? { x: 0, y: height - caption + 20, w: width, h: caption - 30 } : null
+    };
+  }
+
+  function buildCenteredStack({ width, height, count, stackWidth, gutter, top }) {
+    const slots = [];
+    const available = height - top - 220;
+    const cellH = Math.min((available - gutter * (count - 1)) / count, stackWidth);
+    const x = (width - stackWidth) / 2;
+    let y = top;
+    for (let i = 0; i < count; i++) {
+      slots.push({ x, y, w: stackWidth, h: cellH });
+      y += cellH + gutter;
+    }
+    return { width, height, slots, caption: { x: 0, y: y + 10, w: width, h: 120 } };
+  }
+
+  function buildCenteredGrid({ width, height, cols, rows, cell, gutter }) {
+    const totalW = cols * cell + gutter * (cols - 1);
+    const totalH = rows * cell + gutter * (rows - 1);
+    const startX = (width - totalW) / 2;
+    const startY = (height - totalH) / 2;
+    const slots = [];
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        slots.push({ x: startX + c * (cell + gutter), y: startY + r * (cell + gutter), w: cell, h: cell });
+      }
+    }
+    return { width, height, slots, caption: null };
+  }
+
+  const state = {
+    photos: [],
+    layout: 'strip4',
+    color: '#ffffff',
+    filter: 'none',
+    caption: '',
+    captionScale: 1
+  };
+
+  const canvas = document.getElementById('preview');
+  const ctx = canvas.getContext('2d');
+  const fileInput = document.getElementById('file-input');
+  const layoutSelect = document.getElementById('layout-select');
+  const filterSelect = document.getElementById('filter-select');
+  const captionInput = document.getElementById('caption-input');
+  const captionSize = document.getElementById('caption-size');
+  const colorRow = document.getElementById('color-row');
+  const statusEl = document.getElementById('shot-status');
+  const emptyHint = document.getElementById('empty-hint');
+  const exportStatus = document.getElementById('export-status');
+  const pngBtn = document.getElementById('download-png');
+  const pdfBtn = document.getElementById('download-pdf');
+  const clearBtn = document.getElementById('clear-btn');
+
+  COLORS.forEach((hex, index) => {
+    const swatch = document.createElement('button');
+    swatch.type = 'button';
+    swatch.className = 'w-8 h-8 rounded-full border border-gray-300 ring-offset-2 transition-all';
+    swatch.style.backgroundColor = hex;
+    swatch.setAttribute('aria-label', `Border colour ${hex}`);
+    swatch.dataset.color = hex;
+    if (index === 0) swatch.classList.add('ring-2', 'ring-cyan-500');
+    if (hex === '#1a1a1a') swatch.classList.add('border-gray-500');
+    swatch.addEventListener('click', () => {
+      state.color = hex;
+      colorRow.querySelectorAll('button').forEach((b) => b.classList.remove('ring-2', 'ring-cyan-500'));
+      swatch.classList.add('ring-2', 'ring-cyan-500');
+      render();
+    });
+    colorRow.appendChild(swatch);
+  });
+
+  function spec() {
+    const factory = LAYOUTS[state.layout];
+    return factory();
+  }
+
+  function slotsNeeded() {
+    return spec().slots.length;
+  }
+
+  function drawCover(image, slot) {
+    const iw = image.width;
+    const ih = image.height;
+    if (!iw || !ih) return;
+    const scale = Math.max(slot.w / iw, slot.h / ih);
+    const w = iw * scale;
+    const h = ih * scale;
+    const dx = slot.x + (slot.w - w) / 2;
+    const dy = slot.y + (slot.h - h) / 2;
+    ctx.save();
+    ctx.beginPath();
+    if (typeof ctx.roundRect === 'function') {
+      ctx.roundRect(slot.x, slot.y, slot.w, slot.h, 10);
+    } else {
+      ctx.rect(slot.x, slot.y, slot.w, slot.h);
+    }
+    ctx.clip();
+    ctx.filter = FILTERS[state.filter] || 'none';
+    ctx.drawImage(image, dx, dy, w, h);
+    ctx.restore();
+  }
+
+  function drawPlaceholder(slot) {
+    ctx.save();
+    ctx.strokeStyle = 'rgba(0,0,0,0.15)';
+    ctx.setLineDash([12, 10]);
+    ctx.lineWidth = 3;
+    ctx.strokeRect(slot.x, slot.y, slot.w, slot.h);
+    ctx.restore();
+  }
+
+  function drawCaption(specDims) {
+    if (!specDims.caption || !state.caption.trim()) return;
+    const base = Math.max(24, Math.round(specDims.width * 0.038 * state.captionScale));
+    const dark = state.color === '#1a1a1a';
+    ctx.save();
+    ctx.fillStyle = dark ? 'rgba(255,255,255,0.92)' : 'rgba(26,26,26,0.86)';
+    ctx.font = `600 ${base}px Inter, system-ui, -apple-system, "Segoe UI", sans-serif`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    const cx = specDims.caption.x + specDims.caption.w / 2;
+    const cy = specDims.caption.y + specDims.caption.h / 2;
+    ctx.fillText(state.caption.trim(), cx, cy, specDims.width * 0.9);
+    ctx.restore();
+  }
+
+  function render() {
+    const dims = spec();
+    canvas.width = dims.width;
+    canvas.height = dims.height;
+
+    ctx.save();
+    ctx.fillStyle = state.color;
+    ctx.fillRect(0, 0, dims.width, dims.height);
+    ctx.restore();
+
+    dims.slots.forEach((slot, index) => {
+      const photo = state.photos[index];
+      if (photo) {
+        drawCover(photo, slot);
+      } else {
+        drawPlaceholder(slot);
+      }
+    });
+
+    drawCaption(dims);
+
+    const ready = state.photos.length >= slotsNeeded();
+    pngBtn.disabled = !ready;
+    pdfBtn.disabled = !ready;
+    const used = Math.min(state.photos.length, slotsNeeded());
+    statusEl.textContent = `${used} / ${slotsNeeded()} photos`;
+    const missing = slotsNeeded() - used;
+    emptyHint.textContent = ready
+      ? 'Looks complete. Download it, or swap photos to change the strip.'
+      : `Add ${missing} more photo${missing === 1 ? '' : 's'} for this format.`;
+  }
+
+  async function loadImage(file) {
+    if (typeof createImageBitmap === 'function') {
+      try {
+        return await createImageBitmap(file, { imageOrientation: 'from-image' });
+      } catch {
+        // Fall through to the <img> path below.
+      }
+    }
+    return await new Promise((resolve, reject) => {
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => {
+        URL.revokeObjectURL(url);
+        resolve(img);
+      };
+      img.onerror = () => {
+        URL.revokeObjectURL(url);
+        reject(new Error('Could not read that image.'));
+      };
+      img.src = url;
+    });
+  }
+
+  function resetPhotos() {
+    state.photos.forEach((photo) => {
+      if (photo && typeof photo.close === 'function') photo.close();
+    });
+    state.photos = [];
+  }
+
+  fileInput.addEventListener('change', async () => {
+    const files = Array.from(fileInput.files || []).filter((f) => f.type.startsWith('image/'));
+    if (!files.length) return;
+    exportStatus.textContent = '';
+
+    const room = MAX_PHOTOS - state.photos.length;
+    const accepted = files.slice(0, Math.max(0, room));
+    if (files.length > accepted.length) {
+      exportStatus.textContent = `Only the first ${accepted.length} added — ${MAX_PHOTOS} is the limit.`;
+    }
+
+    for (const file of accepted) {
+      try {
+        const image = await loadImage(file);
+        state.photos.push(image);
+      } catch {
+        exportStatus.textContent = 'One image could not be read and was skipped.';
+      }
+    }
+
+    fileInput.value = '';
+    render();
+  });
+
+  clearBtn.addEventListener('click', () => {
+    resetPhotos();
+    exportStatus.textContent = '';
+    render();
+  });
+
+  layoutSelect.addEventListener('change', () => {
+    state.layout = layoutSelect.value;
+    render();
+  });
+
+  filterSelect.addEventListener('change', () => {
+    state.filter = filterSelect.value;
+    render();
+  });
+
+  captionInput.addEventListener('input', () => {
+    state.caption = captionInput.value;
+    render();
+  });
+
+  captionSize.addEventListener('input', () => {
+    state.captionScale = Number(captionSize.value) || 1;
+    render();
+  });
+
+  function fileStem() {
+    return `snapgrid-${state.layout}-${new Date().toISOString().slice(0, 10)}`;
+  }
+
+  pngBtn.addEventListener('click', async () => {
+    try {
+      exportStatus.textContent = 'Rendering PNG…';
+      const blob = await canvasToBlob(canvas, 'image/png');
+      triggerDownload(blob, `${fileStem()}.png`);
+      exportStatus.textContent = 'PNG saved.';
+    } catch (error) {
+      exportStatus.textContent = error && error.message ? error.message : 'Could not export the PNG.';
+    }
+  });
+
+  pdfBtn.addEventListener('click', () => {
+    try {
+      exportStatus.textContent = 'Rendering PDF…';
+      const bytes = buildPdfFromCanvas(canvas);
+      triggerDownload(new Blob([bytes], { type: 'application/pdf' }), `${fileStem()}.pdf`);
+      exportStatus.textContent = 'PDF saved.';
+    } catch (error) {
+      exportStatus.textContent = error && error.message ? error.message : 'Could not export the PDF.';
+    }
+  });
+
+  render();
+</script>

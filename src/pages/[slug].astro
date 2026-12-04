@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { seoPages } from '../data/seo-pages';
+import { blogPosts } from '../data/blog-posts';
 
 export function getStaticPaths() {
   return seoPages.map(function(page) {
@@ -12,6 +13,37 @@ interface Props {
   page: typeof seoPages[number];
 }
 const { page } = Astro.props;
+const guides = blogPosts.slice(0, 2);
+
+const siteBase = 'https://snapgrid.app';
+const pageUrl = `${siteBase}${Astro.url.pathname}`;
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: page.title,
+  description: page.description,
+  url: pageUrl,
+  isPartOf: { '@type': 'WebSite', name: 'SnapGrid', url: siteBase },
+  mainEntity: {
+    '@type': 'WebApplication',
+    name: 'SnapGrid',
+    applicationCategory: 'MultimediaApplication',
+    operatingSystem: 'Any',
+    url: `${siteBase}/photobooth?layout=${page.layout}`,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  },
+};
+const faqSchema = page.faqs && page.faqs.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: page.faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    }
+  : null;
 
 ---
 
@@ -21,6 +53,10 @@ const { page } = Astro.props;
   canonical={Astro.url.pathname}
   image={page.image ?? undefined}
 >
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(pageSchema)} />
+    {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
+  </Fragment>
   <div id="app" class="min-h-screen flex flex-col bg-gray-50 overflow-x-hidden">
     <header class="fixed top-0 left-0 right-0 z-40 bg-[var(--color-card)]/95 backdrop-blur-md border-b border-[var(--color-border)] px-4 py-3">
       <div class="max-w-6xl mx-auto flex items-center justify-between gap-4">
@@ -29,14 +65,14 @@ const { page } = Astro.props;
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-cyan-500"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
             <span class="hidden sm:block">SnapGrid</span>
           </a>
-          <a href="/account" class="px-4 py-2 bg-cyan-600 text-white text-sm font-medium rounded-full hover:bg-cyan-700 transition-colors flex items-center gap-2" aria-label="My Account">
+          <a href="/account" class="px-4 py-2 bg-cyan-700 text-white text-sm font-medium rounded-full hover:bg-cyan-700 transition-colors flex items-center gap-2" aria-label="My Account">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-white"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
             Account
           </a>
         </div>
         <div class="hidden md:flex items-center gap-6">
-          <a href="/" class="text-sm font-medium text-[var(--color-text-secondary)] hover:text-cyan-600 transition-colors">Home</a>
-          <a href="/layouts" class="text-sm font-medium text-[var(--color-text-secondary)] hover:text-cyan-600 transition-colors">Layouts</a>
+          <a href="/" class="text-sm font-medium text-[var(--color-text-secondary)] hover:text-cyan-700 transition-colors">Home</a>
+          <a href="/layouts" class="text-sm font-medium text-[var(--color-text-secondary)] hover:text-cyan-700 transition-colors">Layouts</a>
         </div>
       </div>
     </header>
@@ -46,7 +82,7 @@ const { page } = Astro.props;
       <section class="max-w-3xl mx-auto text-center py-8">
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">{page.h1}</h1>
         <p class="text-lg sm:text-xl text-gray-600 mb-10 max-w-2xl mx-auto">{page.intro}</p>
-        <a href={`/photobooth?layout=${page.layout}`} class="inline-flex items-center justify-center px-8 py-4 bg-cyan-500 text-white font-semibold rounded-2xl hover:bg-cyan-600 transition-colors shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2">
+        <a href={`/photobooth?layout=${page.layout}`} class="inline-flex items-center justify-center px-8 py-4 bg-cyan-700 text-white font-semibold rounded-2xl hover:bg-cyan-800 transition-colors shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2">
           {page.cta}
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="inline-block ml-2 -rotate-45"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
         </a>
@@ -77,7 +113,7 @@ const { page } = Astro.props;
         <div class="grid md:grid-cols-3 gap-8 px-4">
           {page.steps.map((s) => (
             <div class="text-center">
-              <div class="w-12 h-12 mx-auto mb-4 bg-cyan-600 text-white rounded-full flex items-center justify-center font-bold text-lg">{s.num}</div>
+              <div class="w-12 h-12 mx-auto mb-4 bg-cyan-700 text-white rounded-full flex items-center justify-center font-bold text-lg">{s.num}</div>
               <h3 class="font-semibold text-gray-900 mb-2">{s.title}</h3>
               <p class="text-gray-600 text-sm leading-relaxed">{s.body}</p>
             </div>
@@ -90,13 +126,13 @@ const { page } = Astro.props;
         <div class="text-center mb-10">
           <h2 class="text-3xl font-bold text-gray-900 mb-4">Got Questions?</h2>
         </div>
-        <dl class="space-y-3">
+        <div class="space-y-3">
           {page.faqs.map((f, i) => (
             <div class="bg-white rounded-xl border border-gray-100 overflow-hidden">
               <details class="group" open>
                 <summary class="w-full px-6 py-4 text-left font-medium text-gray-900 hover:bg-gray-50 transition-colors list-none focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-inset cursor-pointer">
                   {f.q}
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gray-400 transition-transform duration-200 float-right"><path d="M6 9l6 6 6-6"></path></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gray-500 transition-transform duration-200 float-right"><path d="M6 9l6 6 6-6"></path></svg>
                 </summary>
                 <div class="px-6 pb-4 text-gray-600">
                   <p>{f.a}</p>
@@ -104,7 +140,7 @@ const { page } = Astro.props;
               </details>
             </div>
           ))}
-        </dl>
+        </div>
       </section>
 
       <!-- Related -->
@@ -126,10 +162,27 @@ const { page } = Astro.props;
           })}
         </div>
         <div class="text-center mt-8">
-          <a href="/photobooth" class="inline-flex items-center gap-2 px-6 py-3 bg-cyan-600 text-white font-semibold rounded-2xl hover:bg-cyan-700 transition-colors shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+          <a href="/photobooth" class="inline-flex items-center gap-2 px-6 py-3 bg-cyan-700 text-white font-semibold rounded-2xl hover:bg-cyan-700 transition-colors shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
             Start Photobooth
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
           </a>
+        </div>
+      </section>
+
+      <!-- Guides -->
+      <section id="guides" class="max-w-3xl mx-auto py-12 border-t border-gray-200">
+        <h3 class="text-xl font-bold text-gray-900 text-center mb-8">Read before you shoot</h3>
+        <div class="grid md:grid-cols-2 gap-4">
+          {guides.map((g) => (
+            <a href={`/blog/${g.slug}`} class="block p-5 bg-white rounded-xl border border-gray-100 hover:border-cyan-200 hover:bg-gray-50 transition-colors">
+              <span class="text-xs font-semibold text-cyan-700 uppercase tracking-wider">{g.category}</span>
+              <h4 class="font-semibold text-gray-900 mt-1 mb-1.5">{g.h1}</h4>
+              <p class="text-sm text-gray-600 leading-relaxed">{g.description}</p>
+            </a>
+          ))}
+        </div>
+        <div class="text-center mt-6">
+          <a href="/blog" class="text-sm font-semibold text-cyan-700 hover:text-cyan-800 hover:underline">All guides</a>
         </div>
       </section>
     </main>
@@ -144,14 +197,16 @@ const { page } = Astro.props;
           <p class="text-sm text-gray-500">Capture moments, create memories, relive the joy.</p>
         </div>
         <nav class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm text-gray-600 mb-8">
-          <a href="/" class="hover:text-cyan-600 transition-colors">Home</a>
-          <a href="/layouts" class="hover:text-cyan-600 transition-colors">Choose Layout</a>
-          <a href="/spotlight" class="hover:text-cyan-600 transition-colors">Gallery</a>
-          <a href="/about" class="hover:text-cyan-600 transition-colors">About</a>
-          <a href="/contact" class="hover:text-cyan-600 transition-colors">Contact</a>
-          <a href="/privacy" class="hover:text-cyan-600 transition-colors">Privacy</a>
+          <a href="/" class="hover:text-cyan-700 transition-colors">Home</a>
+          <a href="/layouts" class="hover:text-cyan-700 transition-colors">Choose Layout</a>
+          <a href="/studio" class="hover:text-cyan-700 transition-colors">Studio</a>
+          <a href="/blog" class="hover:text-cyan-700 transition-colors">Guides</a>
+          <a href="/spotlight" class="hover:text-cyan-700 transition-colors">Gallery</a>
+          <a href="/about" class="hover:text-cyan-700 transition-colors">About</a>
+          <a href="/contact" class="hover:text-cyan-700 transition-colors">Contact</a>
+          <a href="/privacy" class="hover:text-cyan-700 transition-colors">Privacy</a>
         </nav>
-        <p class="text-center text-sm text-gray-400">&copy; 2026 SnapGrid. All rights reserved.</p>
+        <p class="text-center text-sm text-gray-500">&copy; 2026 SnapGrid. All rights reserved.</p>
       </div>
     </footer>
   </div>

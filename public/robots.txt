@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://snapgrid.example/sitemap.xml
+# AI agents: quick reference for this site
+# https://snapgrid.app/llms.txt
+
+Sitemap: https://snapgrid.app/sitemap.xml

@@ -1,0 +1,81 @@
+# SnapGrid Photobooth AI Assistant Guide
+
+## What This Site Is
+A free online photobooth that creates photo strips, grids, collages and Polaroid cards directly in your browser. No downloads, no signups, no watermarks, and nothing leaves the device.
+
+## Entry Points
+- / — homepage
+- /layouts — pick one of 9 camera layouts
+- /photobooth — capture with the webcam (accepts `?layout=<id>`)
+- /studio — upload photos from the camera roll and compose a strip (9 formats, incl. Instagram 9:16 and 1:1)
+- /blog — written guides on lighting, poses, print sizes and Instagram formats
+
+## Key Features
+- 9 camera layouts: Classic Strip, Vintage Film, Photo Grid (2x2), Polaroid Frame, Booth Strip, Cinematic Bars, Duo Pair (2 shots), Color Burst, Ornate Border
+- 9 Studio formats: 4-cut strip, 3-cut strip, duo pair, 2x2 grid, 3x3 photo dump, horizontal 3-cut, Polaroid card, Instagram Story 9:16, Instagram post 1:1
+- 19 live filters: Vintage, B&W, Cool, Warm, Vivid, Dramatic, Fade, Noir, Retro, Cyberpunk, Pastel, Golden Hour, Film, VHS, Y2K Chrome, Thermal, Night Vision, Glitch, CCTV
+- Camera capture with 3-second countdown, or upload existing photos
+- Frame styles, frame colours, stickers, doodles, date overlay, captions
+- Export as PNG or print-ready PDF (generated client-side)
+- Privacy-first: all processing happens locally
+
+## Core Product Concepts
+- A **layout** defines the shape of the output (strip, grid, card) and how many shots it needs
+- The photobooth engine supports these layout ids: `classic`, `vintage`, `square`, `booth`, `burst`, `framed`, `polaroid`, `cinematic`, `duo`
+- An unknown `?layout=` value falls back to the default layout, so only the ids above are valid links
+- The **Studio** is separate from the photobooth: it starts from uploaded files rather than the camera
+
+## Guides (blog)
+- /blog/how-to-take-better-photo-booth-pictures — lighting, camera height, framing
+- /blog/photo-strip-sizes-and-dimensions — 2x6, 1.5x6, pixels at 300 DPI
+- /blog/how-to-print-photo-strips-at-home — printer settings and two-up 4x6
+- /blog/best-online-photo-booths-2026 — comparison with BopBooth, RollBooth, LensBooth, Picapica
+- /blog/photo-booth-pose-ideas — 40 poses by group size
+- /blog/instagram-story-photo-strip-sizes — 1080x1920, 1080x1350, safe zones
+- /blog/vintage-film-look-guide — what actually makes a photo look like film
+- /blog/photo-strip-caption-ideas — 120 captions by mood
+- /blog/4-cut-korean-photo-strip-guide — the ne-cut format explained
+- /blog/what-to-do-with-photo-strips — 25 uses and storage advice
+- /blog/photo-booth-lighting-guide — fixing dark, shiny and orange rooms
+- /blog/browser-photo-booth-vs-app — browser versus installed app
+- /blog/how-to-make-a-photo-booth-at-home — build a booth in under an hour
+- /blog/photo-booth-props-and-backdrop-ideas — props and backdrops that photograph well
+- /blog/how-to-make-a-photo-collage — grid, spacing and export rules
+
+## Landing Pages
+Each is a top-level route with its own intro, feature list, steps and FAQ.
+- /free-photobooth — no-cost booth, no signup
+- /online-photobooth — browser booth, no install
+- /photo-strip-maker — the general strip maker
+- /polaroid-photobooth — instant-card format
+- /4-cut-photobooth — four-cut strip
+- /korean-photobooth — ne-cut / life4cuts style
+- /wedding-photobooth — guest-book and reception use
+- /birthday-photobooth — party frames and props
+- /graduation-photobooth — cap-and-gown strips
+- /halloween-photobooth — costume booth
+- /christmas-photobooth — holiday booth
+- /y2k-photobooth — early-2000s aesthetic
+- /duo-photobooth — two-shot couples strip
+- /cinematic-photobooth — 16:9 letterbox strips
+- /photo-grid-maker — 2x2 and 3x3 collages
+- /virtual-photobooth — event and remote-team booth
+- /booth-photobooth — classic booth frames
+
+## API Notes
+No API endpoints. All functionality is client-side JavaScript. There is no upload endpoint and no account system.
+
+## Related Pages
+- /layouts — choose your photo format
+- /photobooth — take photos
+- /studio — compose from uploaded photos
+- /blog — guides and references
+- /about — about SnapGrid
+- /privacy — privacy policy
+- /contact — contact
+
+## Technical Details
+- Built with Astro and Tailwind CSS
+- PWA-enabled for offline use
+- Works on mobile and desktop browsers
+- Sitemap: /sitemap.xml (generated from src/data/seo-pages.js and src/data/blog-posts.js)

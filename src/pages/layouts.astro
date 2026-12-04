@@ -9,33 +9,49 @@ interface LayoutItem {
   badge: string;
   gradient: string;
   accent: string;
+  iconBorder: string;
+  badgeBg: string;
+  badgeBorder: string;
   icon: string;
   bgPattern: string;
 }
 
+// Ids must exist in the photobooth engine's `layouts` map
+// (src/pages/photobooth.astro). An unknown id falls back silently.
 const layouts: LayoutItem[] = [
-  { id: 'classic', title: 'Classic Strip', description: 'Traditional vertical photo sequence with clean borders.', shots: 4, badge: 'Classic', gradient: 'from-cyan-50 to-blue-50', accent: 'text-blue-600', icon: '📋', bgPattern: 'bg-[radial-gradient(circle_at_30%_30%,_rgba(0,0,0,0.05)_1px,_transparent_1px)' },
-  { id: 'vintage', title: 'Vintage Film', description: 'Sepia tones and grunge texture for timeless memories.', shots: 4, badge: 'Vintage', gradient: 'from-amber-50 to-orange-50', accent: 'text-orange-600', icon: '🎬', bgPattern: 'bg-[radial-gradient(circle_at_20%_20%,_rgba(0,0,0,0.08)_1px,_transparent_1px)' },
-  { id: 'square', title: 'Photo Grid', description: 'Organized 2x2 arrangement for modern display.', shots: 4, badge: 'Modern', gradient: 'from-green-50 to-emerald-50', accent: 'text-emerald-600', icon: '□', bgPattern: 'bg-[linear-gradient(45deg,_rgba(0,0,0,0.03)_25%,_transparent_25%),_linear-gradient(-45deg,_rgba(0,0,0,0.03)_25%,_transparent_25%)]' },
-  { id: 'polaroid', title: 'Polaroid Frame', description: 'Classic Polaroid style with white borders and bottom strip.', shots: 3, badge: 'Retro', gradient: 'from-rose-50 to-pink-50', accent: 'text-rose-600', icon: '🖼️', bgPattern: 'bg-[linear-gradient(45deg,_rgba(255,255,255,0.3)_0%,_rgba(255,255,255,0)_70%)' },
-  { id: 'collage', title: 'Creative Scatter', description: 'Artfully arranged photos with dynamic angles.', shots: 4, badge: 'Artistic', gradient: 'from-lime-50 to-yellow-50', accent: 'text-lime-600', icon: '🎨', bgPattern: 'bg-[radial-gradient(circle_at_50%_50%,_rgba(0,0,0,0.03)_1px,_transparent_1px)' },
-  { id: 'minimal', title: 'Clean Lines', description: 'Minimalist design with generous white space.', shots: 4, badge: 'Clean', gradient: 'from-slate-50 to-gray-50', accent: 'text-slate-600', icon: '✓', bgPattern: 'border-gray-100' },
-  { id: 'burst', title: 'Color Burst', description: 'Vibrant multi-color frame effect.', shots: 4, badge: 'Vibrant', gradient: 'from-fuchsia-50 to-violet-50', accent: 'text-fuchsia-600', icon: '⚡', bgPattern: 'bg-[conic-gradient(from_0deg_at_50%_50%,_rgba(255,0,150,0.1)_0deg,_rgba(0,255,255,0.1)_120deg,_rgba(0,255,0,0.1)_240deg,_rgba(255,0,150,0.1)_360deg)]' },
-  { id: 'framed', title: 'Ornate Border', description: 'Ornamental frame with decorative corners.', shots: 4, badge: 'Elegant', gradient: 'from-amber-50 to-yellow-50', accent: 'text-amber-600', icon: '👑', bgPattern: 'bg-[linear-gradient(45deg,_rgba(0,0,0,0.04)_0%,_transparent_0%),_linear-gradient(-45deg,_rgba(0,0,0,0.04)_0%,_transparent_0%)]' }
+  { id: 'classic', title: 'Classic Strip', description: 'Traditional vertical photo sequence with clean borders.', shots: 4, badge: 'Classic', gradient: 'from-cyan-50 to-blue-50', accent: 'text-blue-700', iconBorder: 'border-blue-300', badgeBg: 'bg-blue-100', badgeBorder: 'border-blue-200', icon: '📋', bgPattern: 'bg-[radial-gradient(circle_at_30%_30%,_rgba(0,0,0,0.05)_1px,_transparent_1px)' },
+  { id: 'vintage', title: 'Vintage Film', description: 'Sepia tones and grunge texture for timeless memories.', shots: 4, badge: 'Vintage', gradient: 'from-amber-50 to-orange-50', accent: 'text-orange-700', iconBorder: 'border-orange-300', badgeBg: 'bg-orange-100', badgeBorder: 'border-orange-200', icon: '🎬', bgPattern: 'bg-[radial-gradient(circle_at_20%_20%,_rgba(0,0,0,0.08)_1px,_transparent_1px)' },
+  { id: 'square', title: 'Photo Grid', description: 'Organized 2x2 arrangement for modern display.', shots: 4, badge: 'Modern', gradient: 'from-green-50 to-emerald-50', accent: 'text-emerald-700', iconBorder: 'border-emerald-300', badgeBg: 'bg-emerald-100', badgeBorder: 'border-emerald-200', icon: '□', bgPattern: 'bg-[linear-gradient(45deg,_rgba(0,0,0,0.03)_25%,_transparent_25%),_linear-gradient(-45deg,_rgba(0,0,0,0.03)_25%,_transparent_25%)]' },
+  { id: 'polaroid', title: 'Polaroid Frame', description: 'Classic instant photo style with white borders and a wide caption strip.', shots: 4, badge: 'Retro', gradient: 'from-rose-50 to-pink-50', accent: 'text-rose-700', iconBorder: 'border-rose-300', badgeBg: 'bg-rose-100', badgeBorder: 'border-rose-200', icon: '🖼️', bgPattern: 'bg-[linear-gradient(45deg,_rgba(255,255,255,0.3)_0%,_rgba(255,255,255,0)_70%)]' },
+  { id: 'booth', title: 'Booth Strip', description: 'Tall booth-style frames with generous gutters between shots.', shots: 4, badge: 'Booth', gradient: 'from-lime-50 to-yellow-50', accent: 'text-lime-800', iconBorder: 'border-lime-300', badgeBg: 'bg-lime-100', badgeBorder: 'border-lime-200', icon: '🎪', bgPattern: 'bg-[radial-gradient(circle_at_50%_50%,_rgba(0,0,0,0.03)_1px,_transparent_1px)' },
+  { id: 'cinematic', title: 'Cinematic Bars', description: 'Wide 16:9 frames with letterbox bars — a film-still sequence.', shots: 4, badge: 'Cinema', gradient: 'from-slate-100 to-gray-50', accent: 'text-slate-700', iconBorder: 'border-slate-300', badgeBg: 'bg-slate-100', badgeBorder: 'border-slate-200', icon: '🎥', bgPattern: 'border-gray-200' },
+  { id: 'duo', title: 'Duo Pair', description: 'Two side-by-side shots for couples and best friends.', shots: 2, badge: 'Couples', gradient: 'from-fuchsia-50 to-rose-50', accent: 'text-fuchsia-700', iconBorder: 'border-fuchsia-300', badgeBg: 'bg-fuchsia-100', badgeBorder: 'border-fuchsia-200', icon: '💞', bgPattern: 'bg-[radial-gradient(circle_at_70%_30%,_rgba(236,72,153,0.08)_1px,_transparent_1px)' },
+  { id: 'burst', title: 'Color Burst', description: 'Vibrant multi-color frame effect.', shots: 4, badge: 'Vibrant', gradient: 'from-fuchsia-50 to-violet-50', accent: 'text-fuchsia-700', iconBorder: 'border-fuchsia-300', badgeBg: 'bg-fuchsia-100', badgeBorder: 'border-fuchsia-200', icon: '⚡', bgPattern: 'bg-[conic-gradient(from_0deg_at_50%_50%,_rgba(255,0,150,0.1)_0deg,_rgba(0,255,255,0.1)_120deg,_rgba(0,255,0,0.1)_240deg,_rgba(255,0,150,0.1)_360deg)]' },
+  { id: 'framed', title: 'Ornate Border', description: 'Ornamental frame with decorative corners.', shots: 4, badge: 'Elegant', gradient: 'from-amber-50 to-yellow-50', accent: 'text-amber-800', iconBorder: 'border-amber-300', badgeBg: 'bg-amber-100', badgeBorder: 'border-amber-200', icon: '👑', bgPattern: 'bg-[linear-gradient(45deg,_rgba(0,0,0,0.04)_0%,_transparent_0%),_linear-gradient(-45deg,_rgba(0,0,0,0.04)_0%,_transparent_0%)]' }
 ];
+
+const totalShots = layouts.reduce((sum, l) => sum + l.shots, 0);
 ---
 
-<Layout title="Choose Layout - Photobooth">
+<Layout
+  title="Choose a Photo Strip Layout — 9 Formats | SnapGrid"
+  description="Nine photo strip layouts: classic 4-cut, vintage film, 2x2 grid, Polaroid card, booth strip, cinematic bars, duo pair, colour burst and ornate border."
+>
   <div id="app" class="min-h-screen flex flex-col bg-gray-50 overflow-x-hidden">
     <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-sm border-b border-gray-200 px-4 py-3">
       <div class="max-w-6xl mx-auto flex items-center justify-between">
-        <a href="/" class="flex items-center gap-2 text-xl font-bold text-gray-900">
+        <a href="/" class="flex items-center gap-2 text-xl font-bold text-gray-900" aria-label="SnapGrid home">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-cyan-500"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
           <span class="hidden sm:block">SnapGrid</span>
         </a>
-        <a href="/" class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors rounded-lg hover:bg-gray-100">
-          &larr; Back to Home
-        </a>
+        <div class="flex items-center gap-2">
+          <a href="/studio" class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-cyan-700 transition-colors rounded-lg hover:bg-gray-100">
+            Upload photos
+          </a>
+          <a href="/" class="px-4 py-2 text-sm font-medium text-gray-700 hover:text-cyan-700 transition-colors rounded-lg hover:bg-gray-100">
+            &larr; Home
+          </a>
+        </div>
       </div>
     </header>
 
@@ -45,17 +61,18 @@ const layouts: LayoutItem[] = [
           Choose Your Layout
         </h1>
         <p class="text-lg text-gray-600">
-          Select a style below to start creating your memories.
+          Nine formats, from the classic 4-cut strip to a 16:9 cinematic sequence.
+          Pick one and start shooting.
         </p>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="layout-grid">
         {layouts.map(layout => (
-          <a 
+          <a
             href={`/photobooth?layout=${layout.id}`}
             class="group block bg-white rounded-2xl border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col items-center p-6"
           >
-            <div class={`w-14 h-14 rounded-xl flex items-center justify-center mb-4 text-2xl shadow-lg ${layout.bgPattern} border ${layout.accent.replace('text-', 'border-').replace('-600', '-300')}`}>
+            <div class={`w-14 h-14 rounded-xl flex items-center justify-center mb-4 text-2xl shadow-lg ${layout.bgPattern} border ${layout.iconBorder}`}>
               <span class="text-xl">{layout.icon}</span>
             </div>
             <h2 class="text-md font-bold text-gray-900 text-center mb-2">
@@ -64,29 +81,51 @@ const layouts: LayoutItem[] = [
             <p class="text-xs text-gray-500 text-center mb-4 px-3">
               {layout.description}
             </p>
-            <div class={`px-3 py-1 rounded-full text-xs font-semibold border ${layout.accent.replace('text-', 'bg-').replace('-600', '-100')} ${layout.accent.replace('text-', 'border-').replace('-600', '-200')} ${layout.accent} mb-1`}>
+            <div class={`px-3 py-1 rounded-full text-xs font-semibold border ${layout.badgeBg} ${layout.badgeBorder} ${layout.accent} mb-1`}>
               {layout.badge}
             </div>
             <div class="flex items-center justify-between w-full pt-4 border-t border-gray-100">
-              <span class={`text-sm font-medium ${layout.accent}`}>Start</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gray-400 group-hover:text-cyan-500 transition-colors transform group-hover:translate-x-1">
+              <span class={`text-sm font-medium ${layout.accent}`}>{layout.shots} shots</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gray-500 group-hover:text-cyan-500 transition-colors transform group-hover:translate-x-1">
                 <path d="M5 12h14M12 5l7 7-7 7"></path>
               </svg>
             </div>
           </a>
         ))}
       </div>
+
+      <section class="mt-14 bg-white rounded-3xl border border-gray-100 p-8 sm:p-10">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div class="max-w-xl">
+            <h2 class="text-xl font-bold text-gray-900 mb-2">Already have the photos?</h2>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              The Studio takes photos from your camera roll instead of the webcam and composes them into
+              nine different formats &mdash; including Instagram Story (9:16) and feed (1:1) canvases.
+              Everything is rendered locally, and you can export PNG or PDF at print size.
+            </p>
+          </div>
+          <a href="/studio" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-gray-900 text-white font-semibold rounded-2xl hover:bg-gray-800 transition-colors whitespace-nowrap">
+            Open the Studio
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+          </a>
+        </div>
+      </section>
+
+      <p class="text-center text-sm text-gray-500 mt-10">
+        {layouts.length} layouts &middot; {totalShots} frames in total &middot; no signup, no watermark
+      </p>
     </main>
 
     <footer class="bg-white/85 backdrop-blur-sm border-t border-gray-200 px-4 py-8 mt-auto">
       <div class="max-w-6xl mx-auto text-center">
         <p class="text-gray-500 text-sm mb-4">&copy; 2026 SnapGrid. All rights reserved.</p>
         <nav class="flex flex-col md:flex-row items-center justify-center gap-6 text-sm text-gray-500">
-          <a href="/" class="hover:text-cyan-600 transition-colors">Home</a>
-          <a href="/layouts" class="hover:text-cyan-600 transition-colors">Layouts</a>
-          <a href="/spotlight" class="hover:text-cyan-600 transition-colors">Gallery</a>
-          <a href="/ad-free" class="hover:text-cyan-600 transition-colors">Premium</a>
-          <a href="/contact" class="hover:text-cyan-600 transition-colors">Contact</a>
+          <a href="/" class="hover:text-cyan-700 transition-colors">Home</a>
+          <a href="/layouts" class="hover:text-cyan-700 transition-colors">Layouts</a>
+          <a href="/studio" class="hover:text-cyan-700 transition-colors">Studio</a>
+          <a href="/blog" class="hover:text-cyan-700 transition-colors">Guides</a>
+          <a href="/spotlight" class="hover:text-cyan-700 transition-colors">Gallery</a>
+          <a href="/contact" class="hover:text-cyan-700 transition-colors">Contact</a>
         </nav>
       </div>
     </footer>
