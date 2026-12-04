@@ -100,10 +100,21 @@ top 10 for that query in Perplexity's index. This is not Google.
 |---|---|---|---|---|
 | 2026-12-04 (baseline) | 0/5 | — | BopBooth 2, RollBooth 1 | before any content work |
 | 2026-12-04 (after 5 guides) | 0/5 | — | BopBooth 2, RollBooth 1, flashbackbooth.me 1 | 48 pages live after `b0b6e4d`; new pages not indexed yet, and Perplexity is not Google |
+| 2026-12-04 (after 8 guides) | 0/5 | — | BopBooth 2, RollBooth 1, flashbackbooth.me 1 | 51 pages live after `3f13658`; no external links acquired, so no authority signal changed |
 
-**What would move the number:** the five new guides target `virtual photobooth
-for parties`, bachelorette, corporate, graduation and phone/webcam queries. Index
-lag means a same-day re-check cannot show a change. The honest test is the weekly
-row, four to six weeks out, with backlinks — a 20-page site with no external
-links does not outrank an established domain on content alone.
+**What would move the number:** the new guides target `virtual photobooth
+for parties`, bachelorette, corporate, graduation, phone/webcam, wedding,
+birthday and hen-party queries. Index lag means a same-day re-check cannot show
+a change, and a 23-page site with no external links does not outrank an
+established domain on content alone. The comparison page now publishes a
+repeatable measurement method, which is the only asset here another site has a
+reason to cite.
+
+**Blocked on the user for backlinks:** acquiring external links needs accounts
+and approval on other people sites (directories, forums, supplier listings,
+partner blogs). I will not create accounts or post on your behalf. If you want
+links, the cheapest legitimate route is: your own social profiles and portfolio,
+a supplier or venue page that lists tools, and one or two community answers
+where the booth is genuinely relevant.
+
 
