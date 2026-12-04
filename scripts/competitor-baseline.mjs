@@ -146,11 +146,13 @@ async function probeUs() {
       .map(([k]) => k),
     sitemapUrls: locs.length,
     guideUrls: locs.filter((u) => /\/blog\//i.test(u)).length,
-    hasLlmsTxt: fs.existsSync(path.join(ROOT, 'llms.txt')),
-    llmsChars: fs.existsSync(path.join(ROOT, 'llms.txt')) ? fs.readFileSync(path.join(ROOT, 'llms.txt'), 'utf8').length : 0,
-    hasRobots: fs.existsSync(path.join(ROOT, 'public/robots.txt')),
-    robotsSitemap: fs.existsSync(path.join(ROOT, 'public/robots.txt'))
-      ? /sitemap:/i.test(fs.readFileSync(path.join(ROOT, 'public/robots.txt'), 'utf8'))
+    // Measure the files the site actually serves, not the repo layout: llms.txt
+    // lived at the repo root for weeks without ever being deployed.
+    hasLlmsTxt: fs.existsSync(path.join(ROOT, 'dist/llms.txt')),
+    llmsChars: fs.existsSync(path.join(ROOT, 'dist/llms.txt')) ? fs.readFileSync(path.join(ROOT, 'dist/llms.txt'), 'utf8').length : 0,
+    hasRobots: fs.existsSync(path.join(ROOT, 'dist/robots.txt')),
+    robotsSitemap: fs.existsSync(path.join(ROOT, 'dist/robots.txt'))
+      ? /sitemap:/i.test(fs.readFileSync(path.join(ROOT, 'dist/robots.txt'), 'utf8'))
       : false,
   };
 }

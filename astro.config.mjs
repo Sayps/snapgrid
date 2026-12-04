@@ -4,9 +4,13 @@ import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 // https://astro.build/config
-// Production domain configured for SEO and sitemap generation
+// Production domain configured for SEO and sitemap generation.
+// SITE_ORIGIN lets the same source deploy to a free host (sayps.github.io) with
+// correct canonicals, instead of shipping canonicals that point somewhere else.
+const siteOrigin = process.env.SITE_ORIGIN || 'https://snapgrid.app';
+
 export default defineConfig({
-  site: 'https://snapgrid.app',
+  site: siteOrigin,
   server: {
     allowedHosts: ['.trycloudflare.com', '.loca.lt', '.serveo.net', '.serveousercontent.com', '.tunnelmole.net', '.lhr.life', '.pinggy.link', '.ts.net']
   },

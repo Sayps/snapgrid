@@ -5,6 +5,7 @@ import { blogPosts, blogCategories } from '../../data/blog-posts';
 const sorted = [...blogPosts].reverse().sort((a, b) => b.date.localeCompare(a.date));
 const featured = sorted[0];
 const rest = sorted.slice(1);
+const siteBase = import.meta.env.SITE || 'https://snapgrid.app';
 
 const categorySlug = (name: string) =>
   name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -14,13 +15,13 @@ const jsonLd = {
   '@type': 'Blog',
   name: 'SnapGrid Photo Booth Guides',
   description: 'Practical guides to photo strips: lighting, poses, print sizes, Instagram formats and photo booth culture.',
-  url: 'https://snapgrid.app/blog',
+  url: `${siteBase}/blog`,
   blogPost: sorted.map((p) => ({
     '@type': 'BlogPosting',
     headline: p.h1,
     description: p.description,
     datePublished: p.date,
-    url: `https://snapgrid.app/blog/${p.slug}`,
+    url: `${siteBase}/blog/${p.slug}`,
   })),
 };
 ---

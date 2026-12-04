@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-
-# AI agents: quick reference for this site
-# https://snapgrid.app/llms.txt
-
-Sitemap: https://snapgrid.app/sitemap.xml

@@ -5,7 +5,20 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const DIST = 'dist';
-const SITE = 'https://snapgrid.app';
+
+// Derive the expected site from the sitemap (source of truth), not from an
+// env var that may be wrong or missing in different CI environments.
+// Falls back to snapgrid.app if sitemap is missing or empty.
+let SITE = 'https://snapgrid.app';
+const sitemapFile = path.join(DIST, 'sitemap.xml');
+if (fs.existsSync(sitemapFile)) {
+  const xml = fs.readFileSync(sitemapFile, 'utf8');
+  const firstLoc = xml.match(/<loc>([^<]+)<\/loc>/);
+  if (firstLoc) {
+    const url = new URL(firstLoc[1]);
+    SITE = `${url.protocol}//${url.host}`.replace(/\/$/, '');
+  }
+}
 
 const files = [];
 (function walk(dir) {
