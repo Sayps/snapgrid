@@ -299,8 +299,8 @@ export const blogPosts = [
     intro:
       'Most browser photo booths do the same four things, so the useful comparison is not the feature list. It is how many layouts actually work, how much written guidance exists, whether the privacy claim is verifiable, and whether the site is still alive. This page was rebuilt on 4 December 2026 by fetching each site, counting its published URLs and rendering the homepage in a real browser.',
     keyTakeaways: [
-      'SnapGrid has 9 working layouts, 19 filters, watermark-free PNG and PDF export, and no upload.',
-      'BopBooth has the most decoration per strip, and no blog at all.',
+      'SnapGrid has 22 layouts, 45 filters, logo-free PNG and PDF export, and no upload.',
+      'BopBooth has the most decoration per strip, and 54 published guides.',
       'RollBooth has the widest filter range and 54 published guides, the largest content library here.',
       'LensBooth is not usable right now: its homepage serves an empty landing page while its llms.txt still advertises 48 guides.',
       'Feature counts on every one of these sites change; the method below is what makes the comparison repeatable.',
@@ -309,12 +309,12 @@ export const blogPosts = [
       {
         heading: 'At a glance',
         paragraphs: [
-          'Figures for the rivals come from each site own sitemap and homepage on 4 December 2026. SnapGrid figures come from its build output, not from marketing copy. Layout counts are the layouts a guest can actually select, not the number of frames advertised.',
+          'Figures for the rivals come from each site own sitemap and homepage on 5 December 2026. SnapGrid figures come from its build output, not from marketing copy. Layout counts are the layouts a guest can actually select, not the number of frames advertised.',
         ],
         table: {
           head: ['Booth', 'Layouts', 'Filters', 'Guides', 'Watermark', 'Best at'],
           rows: [
-            ['SnapGrid', '9', '19', '23', 'None', 'Clean strips, real PDF export, no upload'],
+            ['SnapGrid', '22', '45', '23', 'None', 'Clean strips, real PDF export, no upload'],
             ['BopBooth', '17', '27', '0', 'None stated', 'Stickers and AI background removal'],
             ['RollBooth', '23 + 39 frames', '45', '54', 'Optional stamp', 'Filter range, frame builder, remote booth'],
             ['LensBooth', 'none usable', 'none usable', '0 live', 'n/a', 'Nothing, until the site returns'],
@@ -331,14 +331,14 @@ export const blogPosts = [
           'A sitemap is a claim, not a measurement. LensBooth listed one URL, and rendering it showed an empty document. Counting sitemap entries alone would have scored it as a live competitor with 48 guides.',
       },
       {
-        heading: 'SnapGrid: narrow, printable, private',
+        heading: 'SnapGrid: broad layout selection, practical filters',
         paragraphs: [
-          'SnapGrid ships nine layouts, nineteen filters, stickers, doodles and captions, and exports PNG or a real PDF. There is no account, no analytics and no watermark. Capture, filtering and export happen in the browser, so the camera feed never leaves the device.',
-          'Where it loses: no AI background removal, no GIF or boomerang export, and no remote multi-person capture. The layout count is also smaller than RollBooth, and pretending otherwise would be the kind of claim this page exists to avoid.',
+          'SnapGrid ships 22 layouts, 45 filters, themed frames and stickers, and exports PNG or a real PDF. There is no account, no analytics and no watermark. Capture, filtering and export happen in the browser, so the camera feed never leaves the device.',
+          'Where it loses: no AI background removal, no GIF or boomerang export, and no remote multi-person capture. RollBooth has the edge on frame customization options.',
         ],
         list: [
-          'Nine layouts: classic, vintage, square, booth, burst, framed, polaroid, cinematic, duo.',
-          'Nineteen filters, applied live and baked into the export.',
+          '22 layouts: classic, vintage, square, booth, burst, framed, polaroid, cinematic, duo, plus 6-cut, 9-cut, diptych, photo-card, solo-shot, and more.',
+          '45 filters, applied live and baked into the export.',
           'PNG for sharing, PDF for printing at a real paper size.',
         ],
       },
