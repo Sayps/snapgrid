@@ -2949,6 +2949,149 @@ export const blogPosts = [
     ],
     related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-strip-caption-ideas'],
   },
+  {
+    slug: 'korean-4-cut-photobooth',
+    title: 'Korean 4-Cut Photobooth: Life-Style Style Photo Strips Online | SnapGrid',
+    description:
+      'Create Korean-style 4-cut photo strips with SnapGrid. Puri-style layout, cute frames, and stickers inspired by Korean photobooth culture.',
+    h1: 'Korean 4-Cut Photobooth',
+    category: 'Layouts',
+    readingTime: 6,
+    date: '2026-12-05',
+    ctaHref: '/photobooth?layout=puri-4-cut',
+    ctaLabel: 'Make Puri 4-Cut',
+    intro:
+      'The Korean 4-cut photobooth style (also called Life-Style or Puricrate) features cute borders, heart stickers, and a wide bottom strip for captions. Popular on Instagram and among K-pop fans worldwide.',
+    keyTakeaways: [
+      'Popular Korean photobooth style with cute aesthetic',
+      'Perfect for Instagram posts and K-pop fan content',
+      'Wide bottom strip for names, dates, or messages',
+      'Device-local processing keeps your photos private',
+    ],
+    sections: [
+      {
+        heading: 'What is Korean 4-cut style?',
+        paragraphs: [
+          'Korean 4-cut photobooths are popular in Korea and Asia, featuring four photos in a 2x2 grid with decorative borders, heart stickers, and a wide bottom strip for captions. The style is known for its cute, youthful aesthetic that is perfect for social media.',
+          'Unlike traditional photo strips, Korean 4-cut adds decorative elements like sparkle stickers, heart frames, and custom captions that make each photo feel like a mini art piece.',
+        ],
+      },
+      {
+        heading: 'Why it is popular on Instagram',
+        paragraphs: [
+          'The square format and decorative borders match Instagram feed aesthetic perfectly. The wide bottom strip can hold usernames or messages, making it ideal for fan accounts and personal profiles.',
+          'K-pop fans particularly love this style for creating photocards and fan calendar content that stands out in feeds.',
+        ],
+        list: [
+          'Perfect for fan club content',
+          'Great for personal Instagram feeds',
+          'Easy to customize with stickers',
+        ],
+      },
+      {
+        heading: 'How to create Korean 4-cut photos',
+        paragraphs: [
+          'Open SnapGrid, select Puri 4-Cut from the layout options, take four photos with the countdown, choose cute filters like Pastel or Y2K Chrome, and add heart and sparkle stickers from the sticker panel.',
+          'Position each person facing the same light source for consistent results across all four photos.',
+        ],
+      },
+      {
+        heading: 'Tips for the perfect look',
+        paragraphs: [
+          'Use soft lighting for the most flattering results. Ring lights or natural window light work best.',
+          'Heart stickers look best placed at the corners of each photo. Do not overcrowd - the cute aesthetic works best with 2-3 stickers per photo.',
+          'Pastel and Y2K Chrome filters are the most popular choices for Korean 4-cut style.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What size is the Korean 4-cut output?',
+        a: 'Puri 4-Cut outputs at 1080x1080 pixels in a square format, ideal for Instagram posts and printing at 3.5x3.5 inches.',
+      },
+      {
+        q: 'Can I use this for K-pop fan content?',
+        a: 'Yes! Korean 4-cut is perfect for K-pop fan clubs, lightstick photos, and fan calendar content.',
+      },
+      {
+        q: 'How do I make it look authentic?',
+        a: 'Use pastel filters, heart stickers, and add your group name in the bottom caption strip.',
+      },
+    ],
+    related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-card-photobooth', 'photo-booth-pose-ideas'],
+  },
+  {
+    slug: 'photo-strip-sizes-dimensions',
+    title: 'Photo Strip Sizes and Dimensions: Print at Home Guide | SnapGrid',
+    description:
+      'Learn the standard photo strip sizes for 4-cut, 6-cut, and 8-cut prints. Print at home without cropping or resizing.',
+    h1: 'Photo Strip Sizes and Dimensions',
+    category: 'Guides',
+    readingTime: 5,
+    date: '2026-12-05',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try SnapGrid',
+    intro:
+      'Not all photo strips are the same size. Whether you want to print at home, share on social media, or create a scrapbook, knowing the right dimensions makes all the difference.',
+    keyTakeaways: [
+      'Standard 4-cut: 2x6 inches, perfect for albums',
+      'Standard 6-cut: 3x4 inches, great for collages',
+      'Square formats fit Instagram without cropping',
+      'PDF export preserves real paper sizes',
+    ],
+    sections: [
+      {
+        heading: 'Standard Photo Strip Sizes',
+        paragraphs: [
+          'Understanding the standard sizes ensures your photos print correctly without white borders or cropping. Here are the most common sizes:',
+          '4-cut strip: 2 inches wide by 6 inches tall (2x6) - the classic photo booth souvenir size',
+          '6-cut strip: 3 inches wide by 4 inches tall (3x4) - great for collages and scrapbooking',
+          'Square strips: 1:1 ratio - perfect for Instagram without any cropping needed',
+        ],
+      },
+      {
+        heading: 'Export Options from SnapGrid',
+        paragraphs: [
+          'SnapGrid gives you two export choices that preserve dimensions:',
+          'PNG files at original canvas size - use the layout\'s native dimensions',
+          'PDF export - prints at real paper sizes (2x6, 3x4, 4x6) without any scaling',
+        ],
+        list: [
+          'Choose PNG for digital sharing and social media',
+          'Choose PDF for home printing at exact dimensions',
+          'Both formats are watermark-free and device-local',
+        ],
+      },
+      {
+        heading: 'Printing at Home Tips',
+        paragraphs: [
+          'For 4-cut strips: Set your printer to actual size (100%), no scaling. Use 2x6 inch photo paper or cardstock.',
+          'For 6-cut strips: Use 3x4 inch photo paper or trim standard 4x6 paper to size.',
+          'PDF export is recommended for home printing because it preserves the exact dimensions.',
+        ],
+        list: [
+          'Always select "actual size" or "100% scale" in printer settings',
+          'Use cardstock (160-200 gsm) for best results',
+          'Print a test page first to check dimensions',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can I print 4-cut strips at home?',
+        a: 'Yes! Download PNG or PDF from SnapGrid and print at home. PDF preserves real paper sizes best.',
+      },
+      {
+        q: 'What paper size do I need for 6-cut?',
+        a: 'Use 3x4 inch photo paper, or trim standard 4x6 paper. PDF export handles the sizing automatically.',
+      },
+      {
+        q: 'Does SnapGrid crop photos for printing?',
+        a: 'No. SnapGrid\'s PDF export preserves real paper sizes. PNG exports maintain the canvas dimensions you choose.',
+      },
+    ],
+    related: ['photo-strip-sizes-and-dimensions', 'how-to-print-photo-strips-at-home', '6-cut-grid-photobooth', 'solo-shot-guide'],
+  },
 ];
 
 export const blogCategories = Array.from(new Set(blogPosts.map((p) => p.category)));
