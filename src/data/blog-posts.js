@@ -2877,6 +2877,78 @@ export const blogPosts = [
     ],
     related: ['photo-booth-pose-ideas', 'photo-strip-caption-ideas', 'photo-booth-on-your-phone', 'how-to-take-better-photo-booth-pictures'],
   },
+  {
+    slug: 'photo-card-photobooth',
+    title: 'Photo Card Photobooth: Professional Group Photos Online | SnapGrid',
+    description:
+      'Create professional photo cards with SnapGrid. Perfect for schools, events, and corporate groups. 4-photo layout with clean borders.',
+    h1: 'Photo Card Photobooth',
+    category: 'Layouts',
+    readingTime: 5,
+    date: '2026-12-05',
+    ctaHref: '/photobooth?layout=photo-card',
+    ctaLabel: 'Make Photo Card',
+    intro:
+      'A photo card layout arranges 4 photos in a clean bordered frame, perfect for professional groups, school portraits, and corporate events. Each photo has a consistent border that creates a polished, frame-like appearance.',
+    keyTakeaways: [
+      'Perfect for school portraits, corporate groups, and professional headshots',
+      'Each photo has a clean border for a polished, framed look',
+      'Square 1080x1080 output is ideal for sharing and printing',
+      'Device-local processing keeps your photos private',
+    ],
+    sections: [
+      {
+        heading: 'What is a photo card layout?',
+        paragraphs: [
+          'A photo card arranges four photos in a neat grid with consistent borders around each image, creating the look of individual photos in a frame. Unlike a contact sheet, each cell has breathing room.',
+          'The photo card layout is particularly popular for school portraits, corporate headshots, and family groups where you want each person clearly separated and visible.',
+        ],
+      },
+      {
+        heading: 'Why choose photo card for your group',
+        paragraphs: [
+          'The photo card format gives each person their own visual space while showing the whole group together. This makes it ideal for school portraits, team photos, or family gatherings.',
+          'The border effect makes the photos look like they could be printed and displayed, which is why it works well for official uses like school directories or team sheets.',
+        ],
+        list: [
+          'Great for school portraits and yearbook photos',
+          'Perfect for corporate team photos',
+          'Each person has clear separation',
+          'Professional, framed appearance',
+        ],
+      },
+      {
+        heading: 'How to use photo card',
+        paragraphs: [
+          'Open SnapGrid, select Photo Card from the layout options, take four photos with a short countdown, choose a subtle filter, and download your high-resolution image.',
+          'The 4-photo arrangement works well for small groups of 2-4 people. For larger groups, consider the 6-cut grid or 9-cut layouts.',
+        ],
+      },
+      {
+        heading: 'Tips for perfect photo cards',
+        paragraphs: [
+          'Position all subjects facing the same light source for consistent results across all four photos. Mixed lighting will make each cell look different.',
+          'Use a neutral background so all photos match. Busy backgrounds become visual noise when divided into four cells.',
+          'Hold the camera steady for all four shots. Since they appear together, any camera shake is more noticeable.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What size is the photo card output?',
+        a: 'Photo cards output at 1080x1080 pixels in a square format, ideal for Instagram posts and printing at 4x4 inches.',
+      },
+      {
+        q: 'Can I use this for school portraits?',
+        a: 'Yes! Photo cards are perfect for school portraits, yearbooks, and class directories.',
+      },
+      {
+        q: 'How do I make it look professional?',
+        a: 'Use a plain background, ensure consistent lighting, and choose subtle filters like Vintage or Neutral.',
+      },
+    ],
+    related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-strip-caption-ideas'],
+  },
 ];
 
 export const blogCategories = Array.from(new Set(blogPosts.map((p) => p.category)));
