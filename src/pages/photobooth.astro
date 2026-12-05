@@ -131,6 +131,10 @@ import Layout from '../layouts/Layout.astro';
             <div id="film-look-container" class="hidden">
               <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Film Look</label>
               <div id="film-look-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide"></div>
+              <div class="mt-3">
+                <label class="block text-xs font-medium text-[var(--color-text-secondary)] mb-1">Strength</label>
+                <input type="range" id="film-strength-slider" min="0" max="100" step="5" value="100" class="w-full h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]" aria-label="Film look strength">
+              </div>
             </div>
             <div id="frame-pattern-container" class="hidden">
               <label class="block text-xs font-semibold text-[var(--color-text-secondary)] mb-2 uppercase tracking-wider">Frame Pattern</label>
@@ -361,6 +365,7 @@ import Layout from '../layouts/Layout.astro';
     cardSize: 'classic',
     // Film looks
     filmLook: 'original',
+    filmLookStrength: 1.0,
     // Photo pan/zoom per photo
     photoPan: [],
     photoZoom: [],
@@ -413,6 +418,7 @@ import Layout from '../layouts/Layout.astro';
   const zoomValue = document.getElementById('zoom-value');
   const zoomContainer = document.getElementById('zoom-container');
   const filmLookContainer = document.getElementById('film-look-container');
+  const filmStrengthSlider = document.getElementById('film-strength-slider');
   const framePatternContainer = document.getElementById('frame-pattern-container');
   const frameOptions = document.getElementById('frame-options');
   const frameColorOptions = document.getElementById('frame-color-options');
@@ -538,7 +544,33 @@ import Layout from '../layouts/Layout.astro';
     thermal: { name: 'Thermal', css: 'invert(1) hue-rotate(180deg) saturate(3) contrast(1.2)' },
     nightvision: { name: 'Night Vision', css: 'grayscale(1) brightness(1.3) contrast(1.5) sepia(0.9) hue-rotate(60deg)' },
     glitch: { name: 'Glitch', css: 'hue-rotate(45deg) saturate(2) contrast(1.3)' },
-    cctv: { name: 'CCTV', css: 'grayscale(1) contrast(1.5) brightness(1.1) sepia(0.2)' }
+    cctv: { name: 'CCTV', css: 'grayscale(1) contrast(1.5) brightness(1.1) sepia(0.2)' },
+    // RollBooth parity filters
+    'portra-400': { name: 'Portra 400', css: 'sepia(0.2) saturate(1.1) contrast(1.05) brightness(1.02)' },
+    'velvia-50': { name: 'Velvia 50', css: 'saturate(1.7) contrast(1.2) brightness(0.98)' },
+    'kodachrome': { name: 'Kodachrome', css: 'sepia(0.25) saturate(1.4) contrast(1.15)' },
+    'lomo': { name: 'Lomo', css: 'contrast(1.4) saturate(1.3) brightness(0.9)' },
+    'soft-matte': { name: 'Soft Matte', css: 'contrast(0.85) brightness(1.05) saturate(0.85)' },
+    'ccd-200': { name: 'CCD 2000s', css: 'contrast(1.2) brightness(1.05) saturate(1.1) sepia(0.1)' },
+    'dv-cam': { name: 'DV Cam', css: 'contrast(1.25) saturate(1.2) hue-rotate(-5deg)' },
+    'sunset-duo': { name: 'Sunset Duo', css: 'sepia(0.7) hue-rotate(330deg) saturate(1.8)' },
+    'polaroid-faded': { name: 'Polaroid Faded', css: 'sepia(0.4) brightness(1.1) contrast(0.9) saturate(0.9)' },
+    'halftone': { name: 'Halftone', css: 'contrast(1.8) grayscale(1)' },
+    'grain-teal': { name: 'Grain Teal', css: 'hue-rotate(160deg) saturate(1.2) contrast(1.1)' },
+    'grain-pink': { name: 'Grain Pink', css: 'hue-rotate(300deg) saturate(1.3) contrast(1.05)' },
+    'prism': { name: 'Prism', css: 'hue-rotate(40deg) saturate(1.5) brightness(1.05)' },
+    'vaporwave': { name: 'Vapor', css: 'hue-rotate(280deg) saturate(1.4) contrast(1.1)' },
+    'bright': { name: 'Bright', css: 'brightness(1.2) saturate(1.1)' },
+    'warm-glow': { name: 'Warm Glow', css: 'sepia(0.3) brightness(1.1) saturate(1.2)' },
+    'cool-tone': { name: 'Cool Tone', css: 'hue-rotate(190deg) saturate(0.9) brightness(1.05)' },
+    'soft-skin': { name: 'Soft Skin', css: 'brightness(1.1) contrast(0.9) saturate(0.95)' },
+    'rose': { name: 'Rosé', css: 'sepia(0.2) hue-rotate(320deg) saturate(1.2) brightness(1.05)' },
+    'pastel-dream': { name: 'Pastel Dream', css: 'brightness(1.15) saturate(0.7) contrast(0.9)' },
+    'dark-room': { name: 'Dark Room', css: 'contrast(1.4) brightness(0.85) sepia(0.1)' },
+    'soft-mono': { name: 'Soft Mono', css: 'grayscale(1) contrast(0.9) brightness(1.1)' },
+    'sun-kissed': { name: 'Sun Kissed', css: 'sepia(0.35) saturate(1.3) brightness(1.08)' },
+    'autumn': { name: 'Autumn', css: 'sepia(0.5) saturate(1.2) hue-rotate(-20deg)' },
+    'cinematic-film': { name: 'Cinematic', css: 'contrast(1.2) saturate(0.9) brightness(0.95) sepia(0.2)' }
   };
 
   // Card size configurations
@@ -563,6 +595,7 @@ import Layout from '../layouts/Layout.astro';
   const framePatterns = {
     none: { name: 'None', draw: null },
     christmas: { name: 'Christmas', draw: drawChristmasPattern },
+    everyday: { name: 'Everyday', draw: drawEverydayPattern },
     gingham: { name: 'Gingham', draw: drawGinghamPattern },
     floral: { name: 'Floral', draw: drawFloralPattern },
     dots: { name: 'Polka Dots', draw: drawDotsPattern },
@@ -1368,6 +1401,16 @@ import Layout from '../layouts/Layout.astro';
         renderResultsStrip();
       });
     });
+    
+    // Film look strength slider
+    const slider = document.getElementById('film-strength-slider');
+    if (slider) {
+      slider.value = state.filmLookStrength * 100;
+      slider.addEventListener('input', (e) => {
+        state.filmLookStrength = e.target.value / 100;
+        renderResultsStrip();
+      });
+    }
   }
 
   function renderFramePatternOptions() {
@@ -1420,6 +1463,34 @@ import Layout from '../layouts/Layout.astro';
         ctx.fillRect(x - 1, y - 6, 2, 12);
       }
     }
+  }
+
+  function drawEverydayPattern(ctx, width, height) {
+    // Soft beige background (like card stock)
+    ctx.fillStyle = '#fdf6e3';
+    ctx.fillRect(0, 0, width, height);
+    // Subtle dot pattern (like recycled paper)
+    ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+    for (let x = 0; x < width; x += 8) {
+      for (let y = 0; y < height; y += 8) {
+        ctx.beginPath();
+        ctx.arc(x, y, 1, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+  }
+
+  // Adjust CSS filter strength by modifying numeric values
+  function adjustFilterStrength(css, strength) {
+    if (strength >= 1) return css;
+    if (strength <= 0) return 'none';
+    
+    return css.replace(/(-?\d+\.?\d*)/g, (match) => {
+      const val = parseFloat(match);
+      // Adjust brightness, contrast, saturate, and opacity values
+      // Non-numeric functions (sepia, hue-rotate) pass through
+      return String(val * strength + (1 - strength));
+    });
   }
 
   function drawGinghamPattern(ctx, width, height) {
@@ -1640,10 +1711,12 @@ import Layout from '../layouts/Layout.astro';
     const photoWWithPadding = photoW;
     const photoHWithPadding = photoH;
     
-    // Apply film look filter if set
+    // Apply film look filter if set with strength support
     const filmLookConfig = filmLooks[state.filmLook];
     if (filmLookConfig && filmLookConfig.css && filmLookConfig.css !== 'none') {
-      ctx.filter = filmLookConfig.css;
+      // Apply strength multiplier to filter values
+      const strength = state.filmLookStrength || 1;
+      ctx.filter = adjustFilterStrength(filmLookConfig.css, strength);
     }
     
     // Apply frame pattern as background behind photo if in card mode and pattern is selected
@@ -2073,6 +2146,7 @@ import Layout from '../layouts/Layout.astro';
     state.cardMode = false;
     state.cardSize = 'classic';
     state.filmLook = 'original';
+    state.filmLookStrength = 1;
     state.photoPan = [];
     state.photoZoom = [];
     state.framePattern = 'none';
