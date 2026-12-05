@@ -2403,40 +2403,51 @@ export const blogPosts = [
       {
         heading: 'The quick comparison table',
         paragraphs: [
-          'Before we dive into details, here is how the two sites stack up on the most important criteria.',
+          'Before we dive into details, here is how the two sites stack up on the most important criteria. Both are free, both run in the browser, and both keep your photos on your device.',
         ],
         table: {
-          head: ['Feature', 'SnapGrid', 'RollBooth', 'Winner'],
+          head: ['Feature', 'SnapGrid', 'BopBooth', 'Winner'],
           rows: [
-            ['Approach', 'Layout variety', 'Vintage filters', 'Different priorities'],
-            ['Filters', '40+', '45+', 'Both deep, organized differently'],
-            ['Community', 'No wall', 'Community board', 'UGC sharing feature'],
-            ['Gift Video', 'No', 'Yes', 'RollBooth exclusive'],
-            ['Build Frame', 'No', 'Yes', 'Custom frame editor'],
-            ['Privacy', 'Device-local', 'Device-local', 'Both privacy-focused'],
+            ['Layouts', '22 total', '17 plus GIF boomerang', 'SnapGrid for variety'],
+            ['Filters', '45 organized by look', '27 grouped by mood', 'SnapGrid in count'],
+            ['GIF boomerang', 'Yes', 'Yes', 'Tie'],
+            ['AI background removal', 'No', 'Yes', 'BopBooth'],
+            ['Themed frames', 'Yes, 90 plus', 'Yes, 9 themed', 'SnapGrid'],
+            ['Instagram export', 'Multiple sizes', '9:16 and 1:1 presets', 'BopBooth for Stories'],
+            ['Privacy', 'Device-local', 'Device-local', 'Tie'],
           ],
         },
       },
       {
-        heading: 'Head-to-head comparison',
+        heading: 'Layout variety compared',
         paragraphs: [
-          'The differences come down to personality. RollBooth leans into retro aesthetics with film grain, light leaks, and vintage effects. SnapGrid leans into utility with many layout options and direct export control.',
-          'If you prefer a specific aesthetic, RollBooth has the edge with its vintage filter collection. If you need versatility, SnapGrid wins with more layouts and export sizes.',
+          'BopBooth offers 17 layout types including some SnapGrid has not matched: GIF boomerang, 9-cut grid, and several single-photo styles. SnapGrid compensates with more total layout combinations and a wider range from classic strips to modern grids.',
+          'If you need an animated result, BopBooth has the edge with its GIF boomerang feature. For static photos, both cover the essentials: 4-cut strips, polaroids, photo cards, and grid layouts.',
+          'The key difference is in approach: BopBooth provides Instagram-optimized export sizes, while SnapGrid gives you more canvas size options to choose from.',
         ],
       },
       {
-        heading: 'Who should use which?',
+        heading: 'Filters and decoration',
         paragraphs: [
-          'Use SnapGrid when you want many layout choices or need to export to a specific size for printing or social media.',
-          'Use RollBooth when you want strong vintage effects, film-style filters, or want to see your strip on a community wall.',
+          'BopBooth groups its 27 filters by mood: film and faded looks, warm and golden tones, cool and clean looks, and bright and playful styles. That grouping helps beginners pick a filter that fits their lighting without understanding color theory.',
+          'SnapGrid offers 45 filters organized by look instead, covering vintage, film, y2k, cinematic, and novelty effects like thermal and night vision. Power users who want a specific effect will find more options here.',
+          'Both sites add stickers and captions, so decoration is not a differentiator anymore. The difference is in how the filters are organized and what each look does to your photo.',
         ],
       },
       {
-        heading: 'Making the final choice',
+        heading: 'Which should you use?',
         paragraphs: [
+          'Choose BopBooth if you want Instagram-optimized 9:16 export sizes or AI background removal that swaps your background for a solid color in the browser.',
+          'Choose SnapGrid if you want more layout types, more filters, or direct control over export dimensions for printing and multiple platforms.',
           'Both are excellent free tools that prioritize user privacy and device-local processing. Your choice should depend on which features you use most and which interface feels more intuitive to you.',
-          'SnapGrid excels when you need different output formats for various social platforms or want maximum layout variety. RollBooth shines when you want film-style aesthetics and community sharing.',
-          'Neither requires signups, watermarks your photos, or uploads to servers. Close the tab and your session disappears - that\'s the key advantage both share.',
+        ],
+      },
+      {
+        heading: 'Privacy and trust',
+        paragraphs: [
+          'Both BopBooth and SnapGrid process everything locally in your browser. No photos are uploaded to a server, no accounts are required, and closing the tab ends the session completely.',
+          'This privacy-first approach means you do not have to worry about terms of service, data retention, or corporate IT policies. Your photos stay on your device.',
+          'For privacy-conscious users or those in regulated industries, this privacy-only approach is essential. Neither site stores your images in a database.',
         ],
       },
     ],
@@ -2447,18 +2458,18 @@ export const blogPosts = [
       },
       {
         q: 'Can I make a GIF boomerang on SnapGrid?',
-        a: 'Not yet. GIF boomerang is exclusive to BopBooth at this time.',
+        a: 'Yes. Both sites offer a GIF boomerang layout that loops frames forward and backward.',
       },
       {
         q: 'Which is better for Instagram Stories?',
-        a: 'BopBooth directly exports to 9:16 for Stories. SnapGrid requires manual cropping from 16:9 landscape.',
+        a: 'BopBooth directly exports to 9:16 for Stories. SnapGrid offers multiple canvas sizes that you can crop to 9:16.',
       },
       {
         q: 'Are my photos shared with anyone?',
         a: 'No. Both sites process photos on your device only. Nothing leaves your computer or phone.',
       },
     ],
-    related: ['best-online-photo-booths-2026', 'photo-booth-on-your-phone', 'how-to-take-better-photo-booth-pictures', 'snapgrid-vs-bopbooth'],
+    related: ['best-online-photo-booths-2026', 'photo-booth-on-your-phone', 'how-to-take-better-photo-booth-pictures', 'gif-boomerang-photobooth'],
   },
   {
     slug: 'snapgrid-vs-rollbooth',
@@ -2519,6 +2530,15 @@ export const blogPosts = [
           'Both are excellent free tools that prioritize user privacy and device-local processing. Close the tab and your session disappears - that is the key advantage both share.',
           'SnapGrid excels when you need different output formats for various social platforms or want many layout options for various events, with 22 specialized layouts covering everything from classic strips to modern grids.',
           'RollBooth shines when you want film-style aesthetics, community sharing on a wall, or gift video features for special occasions like birthdays and anniversaries.',
+          'If you are choosing for a specific event like a wedding or graduation, think about how many people will use the booth. RollBooth\'s remote booth feature lets multiple people join one strip, which works well for parties. SnapGrid is better for individuals or small groups who each want their own layout.',
+        ],
+      },
+      {
+        heading: 'Content and written guides',
+        paragraphs: [
+          'RollBooth publishes a large library of written guides covering everything from K-pop photocards to Y2K aesthetics. That content library is a big reason it ranks so well in search results for long-tail keywords like "korean photobooth online".',
+          'SnapGrid has grown its blog faster over the last few months, adding guides for 6-cut grids, photo cards, solo shots, and layout comparisons. The guide count is still smaller than RollBooth\'s, but the coverage of practical topics like printing, lighting, and caption ideas is strong.',
+          'If you want to learn how to make your strip look professional, both sites have good written material. RollBooth leans aesthetic; SnapGrid leans practical.',
         ],
       },
     ],
@@ -2776,6 +2796,14 @@ export const blogPosts = [
           'Save to camera roll for future use',
         ],
       },
+      {
+        heading: 'Best boomerang ideas',
+        paragraphs: [
+          'The best boomerangs are small movements that read clearly in reverse. A wave, a hair flip, a slow blink, or a smile that grows all loop beautifully because the difference between frame one and frame six is obvious.',
+          'For groups, try a relay: each person holds a pose, then the next person takes over, so the loop shows the whole group in sequence. This works especially well for friend groups and party snapshots.',
+          'Avoid large body movements like jumping or walking. The reverse playback looks unnatural when the start and end positions are far apart.',
+        ],
+      },
     ],
     faqs: [
       {
@@ -2932,6 +2960,20 @@ export const blogPosts = [
           'Hold the camera steady for all four shots. Since they appear together, any camera shake is more noticeable.',
         ],
       },
+      {
+        heading: 'When to use photo cards',
+        paragraphs: [
+          'Photo cards shine in situations where each individual needs to be clearly identified. School portraits, staff directories, and event signage all benefit from the clean separation that borders provide.',
+          'For personal use, photo cards make excellent gifts. Add a caption with the event name and date in the bottom strip, print on cardstock, and you have a keepsake that looks professional.',
+          'Event planners use photo cards as party favors, with each guest getting a card with their name. The wide bottom strip gives you room for captions that make the card feel personalized.',
+        ],
+        list: [
+          'School and class portraits',
+          'Corporate team photos',
+          'Event party favors with names',
+          'Family scrapbook pages',
+        ],
+      },
     ],
     faqs: [
       {
@@ -2961,7 +3003,7 @@ export const blogPosts = [
     ctaHref: '/photobooth?layout=puri-4-cut',
     ctaLabel: 'Make Puri 4-Cut',
     intro:
-      'The Korean 4-cut photobooth style (also called Life-Style or Puricrate) features cute borders, heart stickers, and a wide bottom strip for captions. Popular on Instagram and among K-pop fans worldwide.',
+      'The Korean 4-cut photobooth style (also called Life-Style or Puricrate) features cute borders, heart stickers, and a wide bottom strip for captions. Popular on Instagram and among K-pop fans worldwide. Try it free in your browser with no signup.',
     keyTakeaways: [
       'Popular Korean photobooth style with cute aesthetic',
       'Perfect for Instagram posts and K-pop fan content',
@@ -3001,6 +3043,14 @@ export const blogPosts = [
           'Use soft lighting for the most flattering results. Ring lights or natural window light work best.',
           'Heart stickers look best placed at the corners of each photo. Do not overcrowd - the cute aesthetic works best with 2-3 stickers per photo.',
           'Pastel and Y2K Chrome filters are the most popular choices for Korean 4-cut style.',
+        ],
+      },
+      {
+        heading: 'Captions and the bottom strip',
+        paragraphs: [
+          'The wide bottom strip is what makes the Korean 4-cut format so popular. Use it for your group name, a date, or a short message like "best day ever". Keep captions short - 3 to 5 words fit best without looking cluttered.',
+          'The caption strip also makes the format ideal for gifting. Add a name and a message, print the card, and you have a personalized souvenir that looks like it came from a real photobooth.',
+          'For K-pop content, many fans use the caption strip for member names or anniversary dates, which helps the post read as intentional fan art rather than just a photo.',
         ],
       },
     ],
@@ -3074,6 +3124,22 @@ export const blogPosts = [
           'Use cardstock (160-200 gsm) for best results',
           'Print a test page first to check dimensions',
         ],
+      },
+      {
+        heading: 'Choosing the right size for your use',
+        paragraphs: [
+          'Pick the size based on where the photo will live, not just how it looks on screen.',
+          'Each format has a sweet spot: 2x6 inches is the classic booth strip that fits in a wallet; square strips match Instagram perfectly; the 3x4 collage is great for desks and small frames.',
+          'If you are sending the file to a print shop, always send the PDF — it preserves the exact layout and dimensions so the shop can scale it to any paper size without distortion.',
+        ],
+        list: [
+          'Scrapbook and journal: 4-cut at 2x6 inches, or square strips cut to fit your page',
+          'Framing: square 1:1 formats sized to your frame opening, or PDF printed at 4x6',
+          'Social media: square strips at 1:1 fit feeds without cropping; 9:16 crops fit stories',
+          'Event souvenirs: 4-cut 2x6 prints cheapest per strip at home or at a print shop',
+          'Wall display: print PDF at 4x6 or larger - the real page size scales cleanly',
+        ],
+        callout: 'When in doubt, export the PDF version. It holds the real dimensions, so a print shop can scale to any paper size without distorting your layout.',
       },
     ],
     faqs: [
