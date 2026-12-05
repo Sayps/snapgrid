@@ -3508,6 +3508,282 @@ export const blogPosts = [
     ],
     related: ['instagram-story-photo-strip-sizes', 'photo-booth-on-your-phone', 'how-to-take-better-photo-booth-pictures', 'solo-shot-guide'],
   },
+  {
+    slug: 'birthday-party-photo-booth-ideas',
+    title: 'Birthday Party Photo Booth Ideas: Creative Strips for Every Age | SnapGrid',
+    description:
+      'Planning a birthday party photo booth? SnapGrid offers layouts, filters, and sticker options for kids, teens, and adult parties. Fun alternatives to rented booths.',
+    h1: 'Birthday Party Photo Booth Ideas',
+    category: 'Event Planning',
+    readingTime: 7,
+    date: '2026-12-05',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Party Layout',
+    intro:
+      'A DIY birthday photo booth with SnapGrid is more flexible than renting equipment. Set up anywhere, customize for any age group, and let guests control the fun.',
+    keyTakeaways: [
+      'No rental fees or setup hassles',
+      'Custom layouts for kids, teens, adults',
+      'Themed filters and stickers match party decor',
+      'Instant digital sharing after the party',
+    ],
+    sections: [
+      {
+        heading: 'Photo booth setup for birthday parties',
+        paragraphs: [
+          'Choose a wall or backdrop with 2-3 feet of clear space. Hang a banner or string lights behind the device.',
+          'Create a simple sign: "Photo Booth - Check your camera, take 4 photos, enjoy!" Tape it to a tripod.',
+          'Set device volume to 50% so the countdown is heard but not too loud for conversations.',
+        ],
+        list: [
+          '2-3 feet of clear space',
+          'Simple sign with instructions',
+          'Background banner or lights',
+          'Volume set to 50%',
+        ],
+      },
+      {
+        heading: 'Best layouts for different age groups',
+        paragraphs: [
+          'Kids (3-8): Use 2-Cut Strip or Solo Shot. Fast, simple, and kids naturally smile for single photos. Perfect for quick captures at busy parties.',
+          'Teens (9-18): Use 6-Cut Grid or Photo Card. They love the creative aspect and multiple poses. Great for group shots with friends.',
+          'Adults (18+): Use 9-Cut Photo Dump or Story Strip. Perfect for group shots and party sequences. Shows all guests properly.',
+          'Multi-generational: Use Photo Card to mix kids, teens, and adults in one frame. Each age group gets their own cell.',
+        ],
+      },
+      {
+        heading: 'Themed filters and stickers for parties',
+        paragraphs: [
+          'Birthday: Use bright filters like Vivid or Pastel. Add balloon, cake, and number stickers.',
+          'Graduation: Use Portra 400 for warm tones. Add cap, tassel, and graduation year stickers.',
+          'Halloween: Use Y2K Chrome or VHS for spooky vibes. Add pumpkin, bat, and ghost stickers.',
+          'Christmas: Use Holiday filter with snowflakes, gift boxes, and Christmas tree stickers.',
+        ],
+      },
+      {
+        heading: 'How to share photos after the party',
+        paragraphs: [
+          'Upload all strips to a Google Photos shared album. Email the link to all guests after the event ends so they can relive the memories later.',
+          'Create a WhatsApp group and share one strip per message for instant reactions from friends and family who were there that night.',
+          'Print favorite strips on cardstock and mail them to guests who could not attend. This creates a physical keepsake for absent friends.',
+          'For corporate parties, compile the best strips into a PDF and share with the team. This makes everyone feel included in the celebration.',
+          'The PNG export works perfectly for social media shares, while PDF is better for printing at home or professional labs.',
+          'Post to Instagram with relevant hashtags so friends who were not at the party can enjoy the memories.',
+          'Create a shared album on Facebook and tag all attendees for easy photo finding later.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What layout works best for kids?',
+        a: 'Solo Shot or 2-Cut Strip. Kids smile naturally for single photos, and the quick capture keeps their attention.',
+      },
+      {
+        q: 'Can I add the birthday person caption?',
+        a: 'Yes. Use the caption band on Polaroid, Photo Card, or Story Strip layouts. Write the name and age.',
+      },
+      {
+        q: 'How do I make it look festive?',
+        a: 'Use party-themed stickers: balloons, cake, gifts, confetti. The sticker panel is your decoration station.',
+      },
+    ],
+    related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-booth-on-your-phone'],
+  },
+  {
+    slug: 'graduation-photo-booth-ideas',
+    title: 'Graduation Photo Booth Ideas: Tassel Strips and Tribute Collages | SnapGrid',
+    description:
+      'Celebrate graduation with SnapGrid photo strips. Best layouts, filters, and caption ideas for graduation photos. Perfect for tassels and caps.',
+    h1: 'Graduation Photo Booth Ideas',
+    category: 'Event Planning',
+    readingTime: 7,
+    date: '2026-12-05',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Graduation Layout',
+    intro:
+      'Graduation calls for special photos: tassel strips, cap ceremonies, and group tributes. SnapGrid gives you layout options that make the moment memorable.',
+    keyTakeaways: [
+      'Best layouts for graduation ceremonies',
+      'Tassel and cap photo ideas',
+      'Candid and posed shot combinations',
+      'Perfect for sharing with family and friends online',
+    ],
+    sections: [
+      {
+        heading: 'The tassel tradition photo setup',
+        paragraphs: [
+          'Position the device so graduation caps fill the frame. Tassels turn sideways when the graduate moves from tassel to cap.',
+          'Use the countdown timer to capture the exact moment. Three seconds is usually enough to move the tassel.',
+          'Take multiple shots if needed. Save the best angle for your memory book.',
+        ],
+        list: [
+          'Frame the graduate with caps visible',
+          'Use 3-second countdown',
+          'Capture tassel-to-cap moment',
+          'Save best angle for keepsake',
+        ],
+      },
+      {
+        heading: 'Best layouts for graduation photos',
+        paragraphs: [
+          'Photo Card: Four photos in clean frame—ideal for yearbook submissions or family keepsakes. The bordered look feels professional and timeless.',
+          '6-Cut Grid: Six photos capture the cap, tassel, gown, and group shots in one strip. Perfect for families with multiple graduates.',
+          'Polaroid: Single photo with caption band for signatures and messages from classmates. Great for yearbook dedication pages.',
+          'Diptych: Two photos side by side for before-and-after graduation poses. Shows the transformation from casual to formal.',
+          '9-Cut Photo Dump: Nine photos capture the full day—prep, ceremony, portraits, reception, and send-off. The complete celebration album.',
+        ],
+      },
+      {
+        heading: 'Filters that enhance graduation photos',
+        paragraphs: [
+          'Portra 400: Warm skin tones and gentle highlight roll-off. Classic look for graduation portraits that feels professional.',
+          'Golden Hour: Enhances the glow of late afternoon ceremonies at outdoor venues. Perfect for sunset graduation photos.',
+          'Vintage: Gives nostalgic feel when mixed with modern shots for before/after comparison of the graduate growing up.',
+          'Soft Skin: Flatters all skin tones in flash photography. Ideal for indoor graduation venues.',
+          'Try Portra 400 + grain-teal combination for authentic film-grain vintage look.',
+        ],
+      },
+      {
+        heading: 'Caption ideas for graduation strips',
+        paragraphs: [
+          'Class of [YEAR]: Keep it simple and timeless for keepsake photos that never go out of style for future reference and framing.',
+          '[Name] graduates!: Personalize for family and friends to make the photo feel unique and special for everyone.',
+          'Finally made it!: Shareable for social media brag posts and milestone celebration moments on your timeline.',
+          '[School Name] Class of [YEAR]: For school publications and yearbooks as official documentation of the achievement.',
+          'Add the date: Many graduates want "June 15, 2026" in the caption for temporal context and memory.',
+        ],
+      },
+      {
+        heading: 'Group graduation strip ideas',
+        paragraphs: [
+          'Capture friends in caps: Use 6-Cut to get the full ceremony experience—arrival, cap toss, group photos.',
+          'Class photos: The 9-Cut Grid shows 9 students in a perfect contact sheet for class directories.',
+          'Candid moments: Capture the confetti throw and celebration reactions in sequence.',
+          'Before and after: Use Diptych to show the graduate in cap and gown versus casual clothes.',
+        ],
+        list: [
+          'Arrival and cap photos',
+          'Group toss sequences',
+          'Candid reactions',
+          'Before/after comparisons',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What layout works best for cap photos?',
+        a: 'Photo Card for clean presentation, or 6-Cut to capture the full ceremony: cap, tassel, gown, and congratulations.',
+      },
+      {
+        q: 'How do I capture the tassel moment?',
+        a: 'Use 6-cut or 9-cut layout. Position tassel in frame, start countdown, move tassel from right to left.',
+      },
+      {
+        q: 'Can I make a graduation collage?',
+        a: 'Yes! 9-Cut Grid shows 9 photos: class photo, cap shot, tassel move, group shot, and more.',
+      },
+    ],
+    related: ['6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-card-photobooth', 'solo-shot-guide'],
+  },
+  {
+    slug: 'halloween-photobooth-ideas',
+    title: 'Halloween Photo Booth Ideas: Spooky Strips for Costumes and Parties | SnapGrid',
+    description:
+      'Capture scary or silly Halloween moments with SnapGrid. Best layouts, filters, and spooky stickers for Halloween parties.',
+    h1: 'Halloween Photo Booth Ideas',
+    category: 'Event Planning',
+    readingTime: 6,
+    date: '2026-12-05',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Halloween Layout',
+    intro:
+      'Halloween photo booths need dark, dramatic layouts and spooky filters that make costumes pop. SnapGrid stickers add the perfect creepy touches.',
+    keyTakeaways: [
+      'Best filters for dark lighting and costumes',
+      'Spooky stickers and caption ideas',
+      'Group costume layouts that show full outfits',
+      'Perfect for party walls and social media',
+    ],
+    sections: [
+      {
+        heading: 'Setting up for Halloween lighting',
+        paragraphs: [
+          'Use ambient dark lighting or stage lights to make filters pop. Flash photography washes out costume details and creates harsh shadows.',
+          'Position subjects 3-4 feet from the backdrop so costumes are fully visible. Closer positioning causes vignetting.',
+          'Black or dark gray backdrops make colorful costumes stand out. White backdrops work better for horror makeup and pale costumes.',
+          'For spooky atmosphere, use colored LED strips behind the backdrop. Blue, red, and purple create supernatural vibes.',
+        ],
+      },
+      {
+        heading: 'Best layouts for costume photos',
+        paragraphs: [
+          'Photo Card: Four photos in a bordered frame show costume details and group coordination. Perfect for showing full outfit plus accessories.',
+          '6-Cut Grid: Capture pre-costume dressing, posed shot, action photo, and reactions—all in one strip for party walls.',
+          'Solo Shot: Perfect for detailed makeup application or solo costume reveals that show off craftsmanship.',
+          'Square Collage: Instagram-ready 1:1 format for sharing costume inspiration and DIY ideas.',
+          '9-Cut Photo Dump: Nine frames capture the full costume journey from arrival to reveal to dancing.',
+        ],
+      },
+      {
+        heading: 'Filters for spooky effect',
+        paragraphs: [
+          'Y2K Chrome: Gives iridescent highlights that look like supernatural glow and otherworldly energy.',
+          'Grain Teal: Adds cinematic texture with blue shadows for horror film feel and dramatic atmosphere.',
+          'VHS: Static and scan lines make vintage horror effects and retro creepypasta aesthetics.',
+          'Noir: Deep contrasts with lifted blacks are perfect for vampire and monster themes with dramatic lighting.',
+          'Try combining Noir + Grain Teal for maximum horror movie atmosphere and cinematic dread in every frame.',
+        ],
+      },
+      {
+        heading: 'Sticker ideas for Halloween',
+        paragraphs: [
+          'Bats and bats in flight for vampire themes and Gothic atmospheres.',
+          'Graveyard icons: tombstones, crosses, skulls, and coffins for horror setups.',
+          'Spiders and webs for creepy-crawly inspiration and creepy-crawly aesthetics.',
+          'Ghost emojis and mist for ghost stories and supernatural vibes.',
+        ],
+      },
+      {
+        heading: 'Group costume photo booth ideas',
+        paragraphs: [
+          'Zombie groups: Use Photo Card layout to show before-and-after transformation shots.',
+          'Superhero teams: Use Photo Card with each member in costume, then group shot.',
+          '80s horror: Use VHS filter with neon stickers for retro slasher vibes.',
+          'Witches coven: Position in circle, use Polaroid with moon and star stickers.',
+        ],
+        list: [
+          'Zombies: before/after splits',
+          'Superheroes: team formations',
+          '80s: VHS + neon filters',
+          'Witches: circle poses',
+        ],
+      },
+      {
+        heading: 'Sharing Halloween photos',
+        paragraphs: [
+          'Instagram Stories: Use the 9:16 Story Strip layout for vertical format posts.',
+          'Facebook parties: Create an album and invite costume participants to tag themselves.',
+          'Group chats: Send individual strips for instant reaction memes.',
+          'Print as cards: Cut strips into individual photos for party favors.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What filter makes makeup pop?',
+        a: 'Vivid or Y2K Chrome. Both enhance color saturation in costume and makeup details.',
+      },
+      {
+        q: 'Best layout for group costumes?',
+        a: 'Photo Card or Square Collage. Shows all costumes side by side for coordination.',
+      },
+      {
+        q: 'How do I avoid flash glare?',
+        a: 'Use natural or ambient lighting. Position subjects away from direct light sources.',
+      },
+    ],
+    related: ['6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-booth-on-your-phone', 'solo-shot-guide'],
+  },
 ];
 
 export const blogCategories = Array.from(new Set(blogPosts.map((p) => p.category)));
