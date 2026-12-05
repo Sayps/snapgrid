@@ -3158,6 +3158,356 @@ export const blogPosts = [
     ],
     related: ['photo-strip-sizes-and-dimensions', 'how-to-print-photo-strips-at-home', '6-cut-grid-photobooth', 'solo-shot-guide'],
   },
+  {
+    slug: 'y2k-photobooth-guide',
+    title: 'Y2K Photobooth Guide: Early 2000s Aesthetic Photo Strips | SnapGrid',
+    description:
+      'Create Y2K aesthetic photo strips with SnapGrid. Chrome filters, cyberpunk neon, disposable flash looks, and nostalgic early 2000s vibes.',
+    h1: 'Y2K Photobooth Guide',
+    category: 'Layouts',
+    readingTime: 6,
+    date: '2026-12-05',
+    ctaHref: '/photobooth?filter=y2k-chrome',
+    ctaLabel: 'Try Y2K Filter',
+    intro:
+      'The Y2K aesthetic is back — chrome effects, cyberpunk neon, disposable camera flash, and early 2000s internet culture. Learn how to capture that nostalgic look with SnapGrid Y2K filters and layouts.',
+    keyTakeaways: [
+      'Y2K Chrome filter adds metallic saturation and cool highlights',
+      'Cyberpunk Neon creates electric pink and blue glows',
+      'Disposable Flash mimics early 2000s point-and-shoot camera look',
+      'Square and 6-cut layouts work best for the Y2K vibe',
+    ],
+    sections: [
+      {
+        heading: 'What makes a photo look Y2K?',
+        paragraphs: [
+          'Y2K photography is defined by oversaturation, cool color casts, chrome reflections, and the distinctive look of early digital cameras and disposable film cameras from 1998-2005.',
+          'Key visual markers include: metallic silver and chrome tones, electric blue and hot pink neons, blown-out highlights from direct flash, and the slightly grainy, contrasty look of early consumer digital sensors.',
+        ],
+      },
+      {
+        heading: 'Best SnapGrid filters for Y2K',
+        paragraphs: [
+          'Y2K Chrome: The signature look — high saturation, cool temperature, metallic highlights. Perfect for selfies and group shots where you want that magazine-cover sheen.',
+          'Cyberpunk Neon: Electric pink and cyan color splits, deep shadows with colored light leaks. Best for night shoots or when you want a futuristic club vibe.',
+          'Disposable Flash: Mimics the harsh direct flash of a 2000s disposable camera. Adds hard shadows, warm skin tones, and a slightly overexposed center.',
+          'Vivid: General saturation boost that works as a base layer before applying more specific Y2K filters.',
+        ],
+        list: [
+          'Y2K Chrome for the classic look',
+          'Cyberpunk Neon for club/night vibes',
+          'Disposable Flash for candid feel',
+        ],
+      },
+      {
+        heading: 'Layouts that match the era',
+        paragraphs: [
+          'The Y2K era loved collages and multi-image layouts. The 6-cut grid and square collage layouts mimic the early MySpace profile pic arrangements and digital photo frames of the time.',
+          'For a more print-style look, the classic 4-cut strip works well — it echoes the film strips people scanned and posted on early blogs and forums.',
+        ],
+      },
+      {
+        heading: 'Stickers and captions for the full effect',
+        paragraphs: [
+          'Add era-appropriate stickers: flip phones, CD players, butterfly clips, chunky highlights, AIM away messages. Keep captions short and lowercase with era slang: "so random", "omg", "besties 4eva", "00s baby".',
+          'The bottom caption strip on polaroid and photo-card layouts is perfect for AOL screen names or early 2000s song lyrics.',
+        ],
+      },
+      {
+        heading: 'Shooting tips for authentic Y2K',
+        paragraphs: [
+          'Use direct on-camera flash for that harsh, blown-out center with rapid falloff — the signature disposable camera look. Avoid diffusers; the hard shadows are the point.',
+          'Shoot at night or in dim interiors. The Y2K aesthetic lives in the contrast between flash-lit subjects and pitch-black backgrounds. Daylight Y2K shots read as just "oversaturated" rather than era-specific.',
+          'Position subjects close to the camera (2-3 feet). The wide-angle distortion of early digital cameras exaggerated features in a way that became the selfie aesthetic we know today.',
+        ],
+        list: [
+          'Direct flash, no diffuser',
+          'Night or dim interior only',
+          'Close range for wide-angle distortion',
+          'Overexpose slightly (+0.3 to +0.7 EV)',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Which filter is most authentic Y2K?',
+        a: 'Y2K Chrome is the closest to the era. Combine with Disposable Flash for candid shots.',
+      },
+      {
+        q: 'Can I make Y2K collages?',
+        a: 'Yes! Use the 6-cut grid or square collage layout for that MySpace-era multi-photo look.',
+      },
+      {
+        q: 'What caption style fits Y2K?',
+        a: 'Lowercase, slang-heavy, early internet speak. Think AIM away messages and MySpace profiles.',
+      },
+    ],
+    related: ['vintage-film-look-guide', '6-cut-grid-photobooth', 'how-to-take-better-photo-booth-pictures', 'photo-booth-pose-ideas'],
+  },
+  {
+    slug: 'vintage-film-photobooth-guide',
+    title: 'Vintage Film Photobooth Guide: Analog Looks in Your Browser | SnapGrid',
+    description:
+      'Get authentic film looks with SnapGrid vintage filters. Portra 400, Velvia 50, Kodachrome, Lomo, and more — no darkroom required.',
+    h1: 'Vintage Film Photobooth Guide',
+    category: 'Guides',
+    readingTime: 7,
+    date: '2026-12-05',
+    ctaHref: '/photobooth?filter=portra-400',
+    ctaLabel: 'Try Portra 400',
+    intro:
+      'Real film has distinct characteristics — lifted blacks, halation, grain, split toning, and softness. SnapGrid vintage filters approximate these looks in the browser. Learn which filter matches which film stock.',
+    keyTakeaways: [
+      'Portra 400 for warm, natural skin tones and highlight retention',
+      'Velvia 50 for saturated landscapes and high contrast',
+      'Kodachrome for nostalgic warm tones and fine grain',
+      'Lomo for high contrast, vignetting, and saturated colors',
+    ],
+    sections: [
+      {
+        heading: 'What makes a photo look like film?',
+        paragraphs: [
+          'Real film has five separable characteristics that digital filters approximate: lifted blacks (shadow detail without crushing), halation (halo glow around highlights), grain (organic texture), split toning (warm highlights, cool shadows), and softness (gentle highlight roll-off).',
+          'A sepia filter is not a film look. Real film has depth that comes from how silver halide crystals react to light differently across the tonal range.',
+        ],
+      },
+      {
+        heading: 'Film stock filters in SnapGrid',
+        paragraphs: [
+          'Portra 400: Warm midtones, gentle highlight roll-off, natural skin tones. Best all-around portrait film look. The go-to for wedding and lifestyle photography.',
+          'Velvia 50: Deep saturation, high contrast, cool shadows. Landscape film that makes greens pop and skies dramatic. Avoid for portraits — skin turns orange.',
+          'Kodachrome: Warm golden tones, fine grain, distinct color palette. The classic "memory color" look of family photos from the 70s through 2000s.',
+          'Lomo: High contrast, heavy vignetting, cross-processed color shifts. The Lomography aesthetic — lo-fi, saturated, imperfect on purpose.',
+          'Soft Matte: Lifted blacks, low contrast, muted colors. Mimics expired film or prints scanned without proper black point.',
+        ],
+        list: [
+          'Portra 400 for people',
+          'Velvia 50 for places',
+          'Kodachrome for memories',
+          'Lomo for attitude',
+        ],
+      },
+      {
+        heading: 'How to combine filters for depth',
+        paragraphs: [
+          'Layer a base film look with a subtle grain filter for texture. The grain-teal and grain-pink filters add chromatic noise that mimics film grain better than simple contrast.',
+          'Start with a film stock filter (Portra 400, Kodachrome), then add grain-teal at low intensity. The combination creates more convincing film emulation than any single filter.',
+          'Avoid stacking multiple strong film filters — they fight each other and flatten the image. Pick one stock, add grain, adjust exposure.',
+        ],
+      },
+      {
+        heading: 'Shooting for the film look',
+        paragraphs: [
+          'Film looks are easier to reach from a slightly flat, slightly overexposed original. If your source is contrasty with crushed shadows, a fade filter cannot bring the detail back.',
+          'Shoot in even, soft light. Harsh mixed lighting (warm bulbs plus cold window light) creates color casts that no single film filter can fix cleanly.',
+          'For black and white film looks, use the B&W Enhanced or Noir Enhanced filters, then add grain-teal for texture. Soft Mono mimics orthochromatic film sensitivity.',
+          'The key insight is that digital sensors capture differently than film. Film clips highlights gradually, while digital clips abruptly. A slightly soft, slightly overexposed raw image gives the filter something to work with that looks like the lifted blacks of real film.',
+        ],
+      },
+      {
+        heading: 'Advanced film combinations',
+        paragraphs: [
+          'For wedding photography emulation, combine Portra 400 with grain-teal. The warm skin tones and gentle texture recreate the feel of a professional wedding album.',
+          'Travel photography in the 70s-90s relied on Kodachrome slides. The filter gives that distinctive golden warmth and subtle oversaturation that defined travel legacies from that era.',
+          'Lomo and cross-processing are not opposites. The Lomo filter adds vignetting and saturation that mimics the intentional imperfections of experimental slide film processing.',
+        ],
+        list: [
+          'Portra 400 + grain-teal for weddings',
+          'Kodachrome + faded for nostalgia',
+          'Lomo + grain-pink for attitude',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Which filter is best for a vintage look?',
+        a: 'SnapGrid\'s Vintage filter for warm prints, Retro for cool expired film, and Fade for the disposable-camera look.',
+      },
+      {
+        q: 'Can I get real grain?',
+        a: 'The grain-teal and grain-pink filters add chromatic noise that mimics film grain. Not true grain, but the closest CSS can do.',
+      },
+      {
+        q: 'What about halation?',
+        a: 'Halation (highlight halos) requires WebGL shaders. CSS filters approximate it with bloom-like brightness adjustments.',
+      },
+    ],
+    related: ['vintage-film-look-guide', 'how-to-take-better-photo-booth-pictures', 'photo-booth-pose-ideas', 'photo-booth-lighting-guide'],
+  },
+  {
+    slug: '9-cut-photo-dump-guide',
+    title: '9-Cut Photo Dump Guide: 3x3 Grid Collages for Events | SnapGrid',
+    description:
+      'Create 9-cut photo dumps with SnapGrid. 3x3 grid layout for parties, weddings, and group events. No signup, instant download.',
+    h1: '9-Cut Photo Dump Guide',
+    category: 'Layouts',
+    readingTime: 6,
+    date: '2026-12-05',
+    ctaHref: '/photobooth?layout=9-cut',
+    ctaLabel: 'Make 9-Cut Dump',
+    intro:
+      'The 9-cut photo dump captures nine photos in a 3x3 square grid — the ultimate layout for event documentation, group gatherings, and Instagram carousel posts. Perfect for when 4 or 6 photos are not enough.',
+    keyTakeaways: [
+      '3x3 grid fits exactly 9 photos with no cropping',
+      'Square 1080x1080 output is perfect for Instagram posts',
+      'Best for groups of 6-9 people or event sequences',
+      'Device-local processing keeps your photos private',
+    ],
+    sections: [
+      {
+        heading: 'What is a 9-cut photo dump?',
+        paragraphs: [
+          'A 9-cut photo dump arranges nine photos in a perfect 3x3 square grid. Each photo has equal space, creating a contact sheet that tells a complete visual story of an event or gathering.',
+          'The format originated from "photo dump" Instagram trends where users post unedited sequences of 9+ images. The grid layout makes it shareable as a single post instead of a carousel.',
+        ],
+      },
+      {
+        heading: 'When to use 9-cut over 6-cut',
+        paragraphs: [
+          'Use 9-cut when you have more people or more moments than 6 slots can hold. Weddings, birthday parties, graduations, and group trips all generate enough content for 9 frames.',
+          'The 3x3 grid also works better for sequential storytelling — you can arrange 9 photos in chronological order to show the arc of an event from start to finish.',
+        ],
+        list: [
+          'Groups of 6-9 people where everyone gets a slot',
+          'Event sequences: arrival, activities, group, departure',
+          'Instagram single-post dumps instead of carousels',
+        ],
+      },
+      {
+        heading: 'Tips for perfect 9-cut dumps',
+        paragraphs: [
+          'Consistent lighting across all 9 frames is critical — the grid format makes any exposure shift obvious. Take all shots in the same location within a short time window.',
+          'Vary your framing: mix wide group shots with individual portraits, action shots with posed moments. The grid rewards visual variety.',
+          'Use a subtle, consistent filter across all 9 photos. High-contrast or heavily saturated filters make some cells pop and others recede in the grid.',
+          'For the best visual rhythm, arrange photos in a pattern: 3 group shots, 3 portraits, 3 details — or alternate poses. The 3x3 arrangement gives you room for composition variety.',
+        ],
+      },
+      {
+        heading: 'Post-processing beyond SnapGrid',
+        paragraphs: [
+          'After downloading the 9-cut PNG, you can add text or stickers in Instagram native tools. The caption band at the bottom works well for event names, dates, or hashtag campaigns.',
+          'For more control, import into Canva or Photoshop and add your own graphic elements. The grid is already sized for Instagram but can be re-exported to any social platform.',
+          'A4 print: The 1080x1080 at 300 DPI prints as 3.6x3.6 inches. For wall-sized prints, upscale the PNG before printing or request a PDF export at higher resolution.',
+        ],
+        list: [
+          'Instagram native stickers and text',
+          'Canva import for custom graphics',
+          'A4 print at 300 DPI',
+        ],
+        callout: 'The 9-cut arrangement looks best with a consistent theme—same filter, same lighting, different moments. Random shots create visual noise in the grid.',
+      },
+      {
+        heading: 'Export and sharing',
+        paragraphs: [
+          'The 1080x1080 square output is the exact dimensions for an Instagram feed post. No cropping needed — just download and upload.',
+          'For printing, the PDF export at 4x4 inches gives you a physical contact sheet. The 3x3 layout prints cleanly on standard photo paper sizes.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What size is the 9-cut output?',
+        a: 'Square 1080x1080 pixels, perfect for Instagram posts without cropping.',
+      },
+      {
+        q: 'Can I use this for a wedding?',
+        a: 'Yes. 9-cut is ideal for capturing the full wedding day arc: prep, ceremony, portraits, reception, send-off.',
+      },
+      {
+        q: 'How do I fit 9 photos in the grid?',
+        a: 'The layout is already sized for a 3x3 arrangement. Just take 9 shots with the countdown timer between each.',
+      },
+    ],
+    related: ['6-cut-grid-photobooth', 'virtual-photobooth-for-parties', 'wedding-photo-booth-ideas', 'photo-booth-props-and-backdrop-ideas'],
+  },
+  {
+    slug: 'instagram-story-photo-booth-guide',
+    title: 'Instagram Story Photo Booth: 9:16 Vertical Strips | SnapGrid',
+    description:
+      'Create Instagram Story photo strips with SnapGrid. 9:16 vertical format, no cropping, filters, stickers, and instant download.',
+    h1: 'Instagram Story Photo Booth Guide',
+    category: 'Guides',
+    readingTime: 5,
+    date: '2026-12-05',
+    ctaHref: '/photobooth?layout=story-strip',
+    ctaLabel: 'Make Story Strip',
+    intro:
+      'Instagram Stories use a 9:16 vertical format. Standard photo strips crop poorly to this ratio. SnapGrid story strip layouts are built for the vertical canvas — no manual cropping, no lost edges.',
+    keyTakeaways: [
+      'Story strip layout fits 9:16 perfectly without cropping',
+      'Vertical format shows full body or tall group shots',
+      'Add text, stickers, and date overlays in the canvas',
+      'Download PNG or MP4 for direct Story upload',
+    ],
+    sections: [
+      {
+        heading: 'Why vertical layout matters for Stories',
+        paragraphs: [
+          'A standard 4-cut strip is 3:4 or 2:3. When uploaded to a 9:16 Story, you lose the top and bottom or get black bars. A native 9:16 layout uses every pixel of the Story canvas.',
+          'The vertical format also changes how you pose. Tall frames fit full-body shots, architectural backgrounds, and group stacks (people sitting on each other shoulders) that horizontal strips cannot.',
+        ],
+      },
+      {
+        heading: 'Best layouts for Stories',
+        paragraphs: [
+          'Story Strip: 3 photos stacked vertically with generous gutters. Each frame is tall enough for a full-body shot.',
+          '9-Cut vertical: 3x3 grid rotated to vertical, or use the 6-cut in portrait mode for a 2x3 vertical arrangement.',
+          'Solo Shot in 9:16: Single vertical frame with caption space at top or bottom — perfect for OOTD posts and mirror selfies.',
+        ],
+        list: [
+          'Story Strip for 3-photo sequences',
+          'Solo Shot 9:16 for OOTD and portraits',
+          '6-cut portrait for group vertical grids',
+        ],
+      },
+      {
+        heading: 'Stickers and text for Stories',
+        paragraphs: [
+          'Story strips work best with interactive stickers: polls, questions, location tags, music. Place these in the gutters between frames or in the caption bands.',
+          'Use the date overlay for "day 1", "day 2" travel sequences. The timestamp adds context without eating frame space.',
+          'Music stickers in SnapGrid sync with the actual track if you download as MP4 (where supported). For PNG, the sticker is decorative only.',
+        ],
+      },
+      {
+        heading: 'Upload tips for maximum reach',
+        paragraphs: [
+          'Upload in the morning (8-10 AM) or early evening (6-8 PM) when Story completion rates are highest.',
+          'Add a poll or question sticker — Stories with interactions get 15-20% more completion rates.',
+          'Save to Highlights if the strip documents an event, trip, or milestone. Highlights live on your profile permanently.',
+          'Use the \"Add to Archive\" feature so the Story persists beyond 24 hours. This increases long-term engagement and makes the content discoverable later.',
+        ],
+        list: [
+          'Post 8-10 AM or 6-8 PM for best reach',
+          'Add polls and questions for interaction',
+          'Save to Highlights for permanence',
+          'Add to Archive for long-term views',
+        ],
+      },
+      {
+        heading: 'Using the MP4 alternative',
+        paragraphs: [
+          'While SnapGrid does not generate MP4 directly, you can create a video from your Story Strip using free tools. Upload the PNG to Instagram, tap the sticker icon, select \"Add Video\", and record 2-3 seconds of the Story being displayed. Instagram will generate an MP4 that plays your strip as a video.',
+          'For more control, use CapCut on mobile: import the PNG, add music from the library, apply transitions, and export as MP4. The 9:16 dimensions mean no cropping is needed for Stories.',
+          'Desktop users can use FFmpeg: ffmpeg -i input.png -c:v libx264 -vf scale=1080:1920 -r 30 output.mp4. This creates a 30fps video of your static strip.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does SnapGrid export MP4 for Stories?',
+        a: 'SnapGrid exports PNG and PDF. For MP4, use a screen recorder or convert the PNG to video with music in Instagram native tools.',
+      },
+      {
+        q: 'What is the Story Strip aspect ratio?',
+        a: 'Exactly 9:16 — matches Instagram Stories canvas perfectly with no cropping.',
+      },
+      {
+        q: 'Can I add clickable link stickers?',
+        a: 'SnapGrid stickers are decorative only. Add clickable links in Instagram native tools after upload.',
+      },
+    ],
+    related: ['instagram-story-photo-strip-sizes', 'photo-booth-on-your-phone', 'how-to-take-better-photo-booth-pictures', 'solo-shot-guide'],
+  },
 ];
 
 export const blogCategories = Array.from(new Set(blogPosts.map((p) => p.category)));
