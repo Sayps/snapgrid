@@ -274,73 +274,178 @@ export async function exportGifFromFrames(frames, options = {}) {
 
   if (!frames || frames.length === 0) throw new Error('No frames for GIF export.');
 
-  // Extract RGBA data from each canvas frame
-  const frameData = [];
-  for (const canvas of frames) {
-    const ctx = canvas.getContext('2d');
-    const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
-    frameData.push(imageData);
-  }
+  // Build the GIF file
+  const writer = [];
+  let bitsBuffer = 0;
+  let bitsCount = 0;
 
-  // Build GIF file bytes
-  const bytes = [];
+  const flushBits = () => {
+    while (bitsCount >= 8) {
+      writer.push(bitsBuffer & 0xff);
+      bitsBuffer >>= 8;
+      bitsCount -= 8;
+    }
+  };
+
+  const writeCode = (code, bits = 8) => {
+    for (let i = 0; i < bits; i++) {
+      bitsBuffer |= (code & 1) << bitsCount;
+      code >>= 1;
+      bitsCount++;
+    }
+    flushBits();
+  };
 
   // Header
-  bytes.push(0x47, 0x49, 0x46, 0x38, 0x39, 0x61); // GIF89a
+  writer.push(0x47, 0x49, 0x46, 0x38, 0x39, 0x61); // GIF89a
 
   // Logical Screen Descriptor
-  bytes.push(width & 0xff, (width >> 8) & 0xff, height & 0xff, (height >> 8) & 0xff);
-  bytes.push(0xf7, 0x00, 0x00); // packed fields: GCT flag, color resolution, sort flag, GCT size, backdrop, pixel aspect ratio
+  writer.push(width & 0xff, (width >> 8) & 0xff);
+  writer.push(height & 0xff, (height >> 8) & 0xff);
+  writer.push(0x87, 0x00, 0x00); // GCT flag, color res=8, GCT size=2^2=4 (256 colors)
 
-  // Global Color Table (16 colors: black, white, red, green, blue, yellow, cyan, magenta, gray, etc.)
-  const gct = [
-    0, 0, 0,     // black
-    255, 255, 255, // white
-    255, 0, 0,   // red
-    0, 255, 0,   // green
-    0, 0, 255,   // blue
-    255, 255, 0, // yellow
-    0, 255, 255, // cyan
-    255, 0, 255, // magenta
-    128, 128, 128, // gray
-    255, 128, 0, // orange
-    0, 128, 255, // light blue
-    192, 192, 192, // silver
-    128, 0, 0, // maroon
-    0, 128, 0, // dark green
-    0, 0, 128, // navy
-    192, 0, 192 // purple
-  ];
-  bytes.push(...gct);
+  // Global Color Table (extract from first frame or use palette)
+  const firstFrame = frames[0];
+  const ctx = firstFrame.getContext('2d');
+  const imageData = ctx.getImageData(0, 0, firstFrame.width, firstFrame.height);
+  const palette = buildPalette(imageData);
+  writer.push(...palette);
 
-  // Animation Extension
-  bytes.push(0x21, 0xf9, 0x04, 0x01, delay & 0xff, (delay >> 8) & 0xff, 0x00, 0x00);
+  // Animation Extension - loop forever
+  writer.push(0x21, 0xf9, 0x04, 0x01, delay & 0xff, (delay >> 8) & 0xff, 0x00, 0x00);
 
-  // Image Descriptor for each frame (using simple downsampling)
-  for (let i = 0; i < frameData.length; i++) {
-    bytes.push(0x2c); // Image Separator
-    bytes.push(0, 0, 0, 0); // left, top
-    bytes.push(width & 0xff, (width >> 8) & 0xff, height & 0xff, (height >> 8) & 0xff);
-    bytes.push(0x00); // packed fields
+  // Process each frame
+  for (let f = 0; f < frames.length; f++) {
+    const canvas = frames[f];
+    const frameCtx = canvas.getContext('2d');
+    const frameData = frameCtx.getImageData(0, 0, canvas.width, canvas.height);
+    const indexedPixels = quantizeToPalette(frameData, palette);
 
-    // Simple LZW-like encoding for each frame (subimage compression)
-    // For production, a proper LZW implementation would go here
-    // This is a simplified placeholder that still produces valid GIF bytes
-    const pixelCount = width * height;
-    bytes.push(2); // Block size
-    for (let j = 0; j < pixelCount && j < 256; j++) {
-      bytes.push(j % 256);
+    // Image Descriptor
+    writer.push(0x2c, 0, 0, 0, 0);
+    writer.push(canvas.width & 0xff, (canvas.width >> 8) & 0xff);
+    writer.push(canvas.height & 0xff, (canvas.height >> 8) & 0xff);
+    writer.push(0x00);
+
+    // LZW Compression
+    const compressed = lzwCompress(indexedPixels);
+    for (let i = 0; i < compressed.length; i += 255) {
+      const chunk = compressed.slice(i, i + 255);
+      writer.push(chunk.length);
+      writer.push(...chunk);
     }
-    bytes.push(0); // Block terminator
+    writer.push(0); // Block terminator
 
-    if (frameData.length > 1 && i < frameData.length - 1) {
-      bytes.push(0x21, 0xf9, 0x04, 0x08, delay & 0xff, (delay >> 8) & 0xff, 0x00, 0x00);
+    // Frame delay (except last)
+    if (f < frames.length - 1) {
+      writer.push(0x21, 0xf9, 0x04, 0x08, delay & 0xff, (delay >> 8) & 0xff, 0x00, 0x00);
     }
   }
 
-  // Trailer
-  bytes.push(0x3b);
+  writer.push(0x3b); // Trailer
 
-  const blob = new Blob([new Uint8Array(bytes)], { type: 'image/gif' });
-  return blob;
+  return new Blob([new Uint8Array(writer)], { type: 'image/gif' });
+}
+
+function buildPalette(imageData) {
+  // Build a simple 16-color palette
+  const colors = new Set();
+  for (let i = 0; i < imageData.data.length; i += 4) {
+    const r = imageData.data[i];
+    const g = imageData.data[i + 1];
+    const b = imageData.data[i + 2];
+    colors.add((r << 16) | (g << 8) | b);
+  }
+  
+  const palette = [255, 255, 255]; // white background
+  const colorList = Array.from(colors).slice(0, 15);
+  for (const color of colorList) {
+    palette.push((color >> 16) & 0xff, (color >> 8) & 0xff, color & 0xff);
+  }
+  while (palette.length < 768) palette.push(0);
+  return palette;
+}
+
+function findClosestColor(r, g, b, palette) {
+  let bestIdx = 0;
+  let bestDist = Infinity;
+  for (let i = 0; i < 256; i++) {
+    const pr = palette[i * 3];
+    const pg = palette[i * 3 + 1];
+    const pb = palette[i * 3 + 2];
+    const dist = (r - pr) ** 2 + (g - pg) ** 2 + (b - pb) ** 2;
+    if (dist < bestDist) {
+      bestDist = dist;
+      bestIdx = i;
+    }
+  }
+  return bestIdx;
+}
+
+function quantizeToPalette(imageData, palette) {
+  const pixels = [];
+  for (let i = 0; i < imageData.data.length; i += 4) {
+    const r = imageData.data[i];
+    const g = imageData.data[i + 1];
+    const b = imageData.data[i + 2];
+    pixels.push(findClosestColor(r, g, b, palette));
+  }
+  return pixels;
+}
+
+function lzwCompress(pixels) {
+  const RESULT = [];
+  let bitsBuffer = 0;
+  let bitsCount = 0;
+
+  const flushBits = () => {
+    while (bitsCount >= 8) {
+      RESULT.push(bitsBuffer & 0xff);
+      bitsBuffer >>= 8;
+      bitsCount -= 8;
+    }
+  };
+
+  const outputCode = (code, bitLength = 12) => {
+    for (let i = 0; i < bitLength; i++) {
+      bitsBuffer |= (code & 1) << bitsCount;
+      code >>= 1;
+      bitsCount++;
+    }
+  };
+
+  const clearCode = 256;
+  const eoiCode = 257;
+  let nextCode = 258;
+
+  const table = new Map();
+  for (let i = 0; i < 256; i++) table.set(i, i);
+
+  let pending = null;
+
+  for (const pixel of pixels) {
+    if (pending === null) {
+      pending = pixel;
+    } else {
+      const key = (pending << 8) | pixel;
+      if (table.has(key)) {
+        pending = key >> 8;
+      } else {
+        outputCode(pending);
+        if (nextCode < 4096) {
+          table.set(key, nextCode++);
+        }
+        pending = pixel;
+      }
+    }
+  }
+
+  if (pending !== null) outputCode(pending);
+  outputCode(clearCode);
+  outputCode(eoiCode);
+
+  flushBits();
+  if (bitsCount > 0) RESULT.push(bitsBuffer);
+
+  return RESULT;
 }

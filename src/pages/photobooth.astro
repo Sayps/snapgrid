@@ -287,6 +287,7 @@ import Layout from '../layouts/Layout.astro';
               <div class="flex gap-2">
                 <button id="format-png" class="btn btn-secondary px-4 py-2 text-sm" data-format="png">PNG</button>
                 <button id="format-pdf" class="btn btn-secondary px-4 py-2 text-sm" data-format="pdf">PDF</button>
+                <button id="format-gif" class="btn btn-secondary px-4 py-2 text-sm" data-format="gif">GIF</button>
               </div>
             </div>
             <button id="download-btn" class="btn btn-primary w-full py-3 text-base font-semibold rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)] focus:ring-offset-2">
@@ -429,6 +430,7 @@ import Layout from '../layouts/Layout.astro';
   const dateFormatOptions = document.getElementById('date-format-options');
   const formatPng = document.getElementById('format-png');
   const formatPdf = document.getElementById('format-pdf');
+  const formatGif = document.getElementById('format-gif');
   const tabFrame = document.getElementById('tab-frame');
   const tabFilter = document.getElementById('tab-filter');
   const tabSticker = document.getElementById('tab-sticker');
@@ -946,6 +948,7 @@ import Layout from '../layouts/Layout.astro';
     
     formatPng?.addEventListener('click', () => setFormat('png'));
     formatPdf?.addEventListener('click', () => setFormat('pdf'));
+    formatGif?.addEventListener('click', () => setFormat('gif'));
     
     zoomSlider?.addEventListener('input', (e) => {
       const zoom = parseFloat(e.target.value);
@@ -1012,6 +1015,10 @@ import Layout from '../layouts/Layout.astro';
     formatPdf.classList.toggle('text-white', format === 'pdf');
     formatPdf.classList.toggle('bg-[var(--color-bg-secondary)]', format !== 'pdf');
     formatPdf.classList.toggle('text-[var(--color-text)]', format !== 'pdf');
+    formatGif.classList.toggle('bg-[var(--color-primary)]', format === 'gif');
+    formatGif.classList.toggle('text-white', format === 'gif');
+    formatGif.classList.toggle('bg-[var(--color-bg-secondary)]', format !== 'gif');
+    formatGif.classList.toggle('text-[var(--color-text)]', format !== 'gif');
   }
 
   function updateShotCounter() {
@@ -2380,6 +2387,8 @@ import Layout from '../layouts/Layout.astro';
   async function downloadResultCanvas(canvas, filename) {
     if (state.downloadFormat === 'png') {
       downloadCanvasAsPng(canvas, filename);
+    } else if (state.downloadFormat === 'gif') {
+      await downloadAsGif(canvas, filename);
     } else {
       const { jsPDF } = await import('https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js');
       const pdf = new jsPDF({
@@ -2391,6 +2400,44 @@ import Layout from '../layouts/Layout.astro';
       pdf.save(filename + '.pdf');
     }
     playSound('success');
+  }
+
+  async function downloadAsGif(canvas, filename) {
+    if (!window.SnapGridExport?.exportGifFromFrames) {
+      alert('GIF export not available in this browser');
+      return;
+    }
+    // Create frames for animation (bounce effect)
+    const frames = [];
+    const frameCount = 6;
+    const photos = state.cardMode ? state.photos : state.photos;
+    
+    for (let i = 0; i < frameCount; i++) {
+      const frameCanvas = document.createElement('canvas');
+      frameCanvas.width = canvas.width;
+      frameCanvas.height = canvas.height;
+      const ctx = frameCanvas.getContext('2d');
+      
+      // Bounce animation: flip horizontally on alternate frames
+      ctx.save();
+      if (i % 2 === 1) ctx.scale(-1, 1);
+      ctx.drawImage(canvas, i % 2 === 1 ? -canvas.width : 0, 0);
+      ctx.restore();
+      
+      frames.push(frameCanvas);
+    }
+    
+    const blob = await exportGifFromFrames(frames, {
+      width: canvas.width,
+      height: canvas.height,
+      delay: 50
+    });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename + '.gif';
+    a.click();
+    URL.revokeObjectURL(url);
   }
 
   function downloadCanvasAsPng(canvas, filename) {
