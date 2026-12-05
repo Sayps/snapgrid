@@ -474,7 +474,13 @@ import Layout from '../layouts/Layout.astro';
     framed: { name: 'Framed', shots: 4, aspect: '3/4', grid: [1, 1, 1, 1] },
     polaroid: { name: 'Polaroid', shots: 4, aspect: '3/4', grid: [1, 1, 1, 1] },
     cinematic: { name: 'Cinematic', shots: 4, aspect: '16/9', grid: [1, 1, 1, 1] },
-    duo: { name: 'Duo', shots: 2, aspect: '1/1', grid: [2] }
+    duo: { name: 'Duo', shots: 2, aspect: '1/1', grid: [2] },
+    // BopBooth parity layouts
+    '6-cut': { name: '6-Cut Grid', shots: 6, aspect: '16/9', grid: [3, 3] },
+    '9-cut': { name: '9-Cut Photo Dump', shots: 9, aspect: '16/9', grid: [3, 3, 3] },
+    'photo-card': { name: 'Photo Card', shots: 4, aspect: '3/4', grid: [1, 1, 1, 1] },
+    'puri-4-cut': { name: 'Puri 4-Cut', shots: 4, aspect: '3/4', grid: [2, 2] },
+    diptych: { name: 'Diptych', shots: 2, aspect: '1/1', grid: [1, 1] }
   };
 
   // Frame configurations
