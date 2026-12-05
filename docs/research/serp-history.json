@@ -202,5 +202,107 @@
         ]
       }
     ]
+  },
+  {
+    "takenAt": "2026-12-05T05:24:30Z",
+    "hits": 0,
+    "of": 5,
+    "rows": [
+      {
+        "query": "free online photobooth no signup",
+        "total": 9,
+        "snapgrid": null,
+        "rivals": {
+          "bopbooth.com": null,
+          "lensbooth.com": null,
+          "rollbooth.com": 1,
+          "polaroidcam.com": 2,
+          "tryphotobooth.com": null
+        },
+        "top": [
+          "1. rollbooth.com",
+          "2. polaroidcam.com",
+          "3. collagephotoapp.com",
+          "4. photo.freehihi.com",
+          "5. lensbooth.app"
+        ]
+      },
+      {
+        "query": "photo strip maker online free",
+        "total": 9,
+        "snapgrid": null,
+        "rivals": {
+          "bopbooth.com": null,
+          "lensbooth.com": null,
+          "rollbooth.com": 1,
+          "polaroidcam.com": null,
+          "tryphotobooth.com": null
+        },
+        "top": [
+          "1. rollbooth.com",
+          "2. lensbooth.app",
+          "3. cutiora.com",
+          "4. fotostrip.online",
+          "5. photobooth-io.cc"
+        ]
+      },
+      {
+        "query": "korean photobooth 4 cut online",
+        "total": 8,
+        "snapgrid": null,
+        "rivals": {
+          "bopbooth.com": null,
+          "lensbooth.com": null,
+          "rollbooth.com": null,
+          "polaroidcam.com": 3,
+          "tryphotobooth.com": null
+        },
+        "top": [
+          "1. life4cuts.co.uk",
+          "2. photo.freehihi.com",
+          "3. polaroidcam.com",
+          "4. fofobooth.cc",
+          "5. life4cutsusa.com"
+        ]
+      },
+      {
+        "query": "virtual photobooth for parties",
+        "total": 9,
+        "snapgrid": null,
+        "rivals": {
+          "bopbooth.com": null,
+          "lensbooth.com": null,
+          "rollbooth.com": null,
+          "polaroidcam.com": null,
+          "tryphotobooth.com": null
+        },
+        "top": [
+          "1. virtualbooth.me",
+          "2. snapbar.com",
+          "3. snappic.com",
+          "4. photoboothsupplyco.com",
+          "5. giggleandriot.com"
+        ]
+      },
+      {
+        "query": "best online photo booth 2026",
+        "total": 8,
+        "snapgrid": null,
+        "rivals": {
+          "bopbooth.com": null,
+          "lensbooth.com": null,
+          "rollbooth.com": 4,
+          "polaroidcam.com": null,
+          "tryphotobooth.com": null
+        },
+        "top": [
+          "1. snappic.com",
+          "2. pictor.pro",
+          "3. photobooth-online.com",
+          "4. rollbooth.com",
+          "5. reservety.com"
+        ]
+      }
+    ]
   }
 ]

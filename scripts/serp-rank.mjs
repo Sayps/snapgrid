@@ -89,7 +89,7 @@ async function rankOnce(query) {
   return {
     query,
     total: organic.length,
-    snapgrid: find('snapgrid.app'),
+    snapgrid: find('sayps.github.io'),
     rivals: Object.fromEntries(RIVALS.map((d) => [d, find(d)?.position ?? null])),
     top: organic.slice(0, 5).map((o) => `${o.position}. ${o.host}`),
   };
