@@ -1,6 +1,6 @@
 # Competitor Crawl Summary - 2026-12-06
 
-**Crawled at:** 2026-12-06T11:09:53.407Z
+**Crawled at:** 2026-12-06T15:41:52.365Z
 **Sites crawled:** 4
 
 ## Summary by Competitor
@@ -9,7 +9,7 @@
 |------------|---------------|-------------------|---------------|------------|--------|
 | RollBooth | 15 | 20 | 259 | 0 | 0 |
 | BopBooth | 13 | 19 | 242 | 0 | 0 |
-| LensBooth | 14 | 16 | 89 | 62 | 0 |
+| LensBooth | 14 | 17 | 105 | 82 | 0 |
 | Photobooth-Online | 15 | 17 | 274 | 1 | 0 |
 
 ## Detailed Findings
@@ -156,8 +156,9 @@
 - ✅ hasVideoExport
 - ✅ hasOfflineSupport
 - 📊 blogPostCount: 48
+- ✅ hasWhiteLabel
 
-**Layouts Found (89):**
+**Layouts Found (105):**
 - 4-cut
 - Polaroid
 - Instant
@@ -177,6 +178,7 @@
 - Halloween
 - Pink
 - Dream
+- Y2k
 - Square
 - Golden
 - Sepia
@@ -185,7 +187,7 @@
 - Puri
 - Graduation
 
-**Recent Blog Posts (62):**
+**Recent Blog Posts (82):**
 - Photo strip size guide →
 - Read Article →
 - standard 2×6 inch photobooth strip sizes and dimensions

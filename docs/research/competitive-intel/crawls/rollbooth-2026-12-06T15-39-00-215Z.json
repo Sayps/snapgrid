@@ -1,0 +1,6683 @@
+{
+  "siteId": "rollbooth",
+  "siteName": "RollBooth",
+  "baseUrl": "https://rollbooth.com",
+  "crawledAt": "2026-12-06T15:37:32.405Z",
+  "pages": {
+    "/": {
+      "url": "https://rollbooth.com/",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": false,
+        "hasPhotoShapes": true,
+        "hasWatermark": true,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": true,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": true,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 4,
+        "filterCount": 20,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Gen z",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Eye cuts",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Christmas",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Wedding",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Graduation",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Doll",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Golden",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#c24b18",
+          "#ffffff",
+          "#f7f1e8",
+          "#1d1613",
+          "#241d1a",
+          "#191310",
+          "#fffdf7",
+          "#f4ecdd",
+          "#6d5c52",
+          "#5c4c44",
+          "#f09433",
+          "#e6683c",
+          "#dc2743",
+          "#cc2366",
+          "#bc1888",
+          "#2e7d43",
+          "#f7f0e3",
+          "#ded6ca",
+          "#3a2f2a",
+          "#efe6da"
+        ],
+        "fonts": [
+          "'Gaegu', 'Gaegu Fallback', cursive",
+          "'Instrument Serif', 'Instrument Serif Fallback', serif",
+          "'DM Sans', 'DM Sans Fallback', sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations",
+          "Framer Motion"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Free Online Photobooth — Retro Photo Strips, Vintage Filters &amp; Frames",
+        "description": "RollBooth is a free online photobooth website: snap retro photo strips with your webcam or phone, add vintage filters, frames and stickers, and download instantly. No app, no sign-up.",
+        "h1": "",
+        "h2s": [
+          "Pick your booth",
+          "Developing your memories",
+          "The Best Free Online Photo Booth for Aesthetic Edits"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Organization",
+                "@id": "https://rollbooth.com/#org",
+                "name": "Roll Booth",
+                "alternateName": [
+                  "RollBooth",
+                  "rollbooth.com",
+                  "PolaroidBooth"
+                ],
+                "url": "https://rollbooth.com/",
+                "logo": {
+                  "@type": "ImageObject",
+                  "url": "https://rollbooth.com/android-chrome-512x512.png",
+                  "width": 512,
+                  "height": 512
+                },
+                "sameAs": [
+                  "https://instagram.com/rollbooth.co",
+                  "https://www.pinterest.com/rollboothapp/"
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://rollbooth.com/#website",
+                "name": "Roll Booth",
+                "url": "https://rollbooth.com/",
+                "publisher": {
+                  "@id": "https://rollbooth.com/#org"
+                }
+              },
+              {
+                "@type": "WebApplication",
+                "@id": "https://rollbooth.com/#app",
+                "name": "Roll Booth Online Photo Booth",
+                "url": "https://rollbooth.com/",
+                "description": "Free online retro photo booth. Take photos, apply vintage and aesthetic filters, create photo strips. No download or signup required.",
+                "image": "https://rollbooth.com/og-image.jpg",
+                "applicationCategory": "MultimediaApplication",
+                "operatingSystem": "Any (web browser)",
+                "browserRequirements": "Requires a modern browser with camera access",
+                "isAccessibleForFree": true,
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "USD"
+                },
+                "featureList": [
+                  "Retro photo strips",
+                  "Vintage filters",
+                  "Frames and stickers",
+                  "No signup",
+                  "On-device processing"
+                ],
+                "publisher": {
+                  "@id": "https://rollbooth.com/#org"
+                }
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Is the online photo booth free?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Roll Booth is 100% free with no account, no signup, and no download. Open the site and start taking photos instantly."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do I need to download an app?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. It's a web-based photobooth that runs in any browser on iPhone, Android, iPad, and desktop — nothing to install."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How do I make a retro photo or photo strip online?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Open the booth, pick a look (a photostrip, a single shot or a frame), snap or upload your photos, add a vintage filter, then download your high-res result."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I make Polaroid-style photos with the booth?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Roll Booth includes a free online Polaroid booth that adds the classic white Polaroid-style border to any photo. No real Polaroid camera is needed — just upload or snap a picture and download it instantly."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Are my photos private?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Everything is processed locally in your browser. Your photos are never stored on our servers."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I use Roll Booth on my phone?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Absolutely. The photobooth works on all mobile devices and uses your phone's front or back camera directly."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://rollbooth.com/",
+        "ogTags": {
+          "type": "website",
+          "url": "https://rollbooth.com/",
+          "title": "Free Online Photobooth — Retro Photo Strips &amp; Vintage Filters",
+          "description": "RollBooth is a free online photobooth website: snap retro photo strips with your webcam or phone, add vintage filters, frames and stickers, and download instantly. No app, no sign-up.",
+          "image": "https://rollbooth.com/og-image.jpg",
+          "site_name": "Roll Booth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Roll Booth — Free Online Photobooth &amp; Vintage Photo Maker",
+          "description": "Take a vintage instant photo online in seconds — no download needed. Works on any device, 100% free.",
+          "image": "https://rollbooth.com/og-image.jpg"
+        }
+      },
+      "textLength": 6741
+    },
+    "/layout": {
+      "url": "https://rollbooth.com/layout",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": false,
+        "hasPhotoShapes": true,
+        "hasWatermark": true,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": true,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 45,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Photo card",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Cinema",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Contact sheet",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Quad",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Gen z",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Eye cuts",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Red light",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Low freq",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Star cuts",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Ciao",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Christmas",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Thanksgiving",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Halloween",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Golden",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#c24b18",
+          "#ffffff",
+          "#ff3b30",
+          "#fbf6ef",
+          "#ffece4",
+          "#fffaf3",
+          "#2a211d",
+          "#6b5d55",
+          "#eadfd4",
+          "#1d1a18",
+          "#f6c9b8",
+          "#bfd8e6",
+          "#d7e5bf",
+          "#eadcf2",
+          "#e6e6e6",
+          "#8ace00",
+          "#1b1916",
+          "#f3ede2",
+          "#ff7a5c",
+          "#b9ae9f"
+        ],
+        "fonts": [
+          "'DM Sans', 'DM Sans Fallback', system-ui, sans-serif",
+          "'DM Sans', 'DM Sans Fallback', sans-serif",
+          "'Gaegu', 'Gaegu Fallback', cursive",
+          "'Instrument Serif', 'Instrument Serif Fallback', serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations",
+          "Framer Motion"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Choose Your Layout - Roll Booth",
+        "description": "Select your perfect photo layout: Classic, Photostrip, or Grid. Create aesthetic photos with vintage filters and cute stickers.",
+        "h1": "",
+        "h2s": [
+          "What's new ✨",
+          "Meme Booth 😂"
+        ],
+        "structuredData": [],
+        "canonicalUrl": "https://rollbooth.com/layout",
+        "ogTags": {
+          "url": "https://rollbooth.com/layout"
+        },
+        "twitterCard": {}
+      },
+      "textLength": 933
+    },
+    "/filter-cam": {
+      "url": "https://rollbooth.com/filter-cam",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": true,
+        "hasWatermark": true,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Cinema",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Quad",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Christmas",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Golden",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Sepia",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#ffffff",
+          "#c24b18",
+          "#6b5f57",
+          "#fffaf3",
+          "#1a1310",
+          "#3a2a22",
+          "#2a1f24",
+          "#d4541c",
+          "#ffd1dc",
+          "#ffe7d4",
+          "#c1185b",
+          "#000000"
+        ],
+        "fonts": [
+          "'DM Sans', 'DM Sans Fallback', system-ui, sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Filter Booth — 4-Photo Webcam Grid with Live Filters | Roll Booth",
+        "description": "Shoot the 4-photo webcam grid with 45 photo booth filters live on your camera: film, Polaroid-style, Y2K digicam, black-and-white booth and more. Four poses, one tap, then add stickers. Free, no app, nothing uploaded.",
+        "h1": "Filter Booth: the 4-photo webcam grid, with filters live on your camera",
+        "h2s": [
+          "How to use it",
+          "Every filter",
+          "Questions",
+          "Make",
+          "Explore",
+          "Community",
+          "Legal"
+        ],
+        "structuredData": [],
+        "canonicalUrl": "https://rollbooth.com/filter-cam",
+        "ogTags": {
+          "title": "Filter Booth — 4-Photo Webcam Grid | Roll Booth",
+          "description": "Four poses, one filter, one 2x2 grid: 45 photo booth filters live on your camera. Free, in your browser.",
+          "type": "website",
+          "url": "https://rollbooth.com/filter-cam",
+          "image": "https://rollbooth.com/og-image.jpg"
+        },
+        "twitterCard": {}
+      },
+      "textLength": 2426
+    },
+    "/polaroid-booth": {
+      "url": "https://rollbooth.com/polaroid-booth",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": true,
+        "hasWatermark": true,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 2026,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Photo card",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Quad",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Christmas",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#ffffff",
+          "#8b3a3a",
+          "#f4f1ec",
+          "#76675e",
+          "#a8231f",
+          "#ece7df",
+          "#e4ded5",
+          "#1a1714",
+          "#c4532d",
+          "#fdf3ee",
+          "#6f6a62",
+          "#efe9e1",
+          "#2b2622",
+          "#f7f2ea",
+          "#c24b18",
+          "#6d5c52",
+          "#b8501f",
+          "#241d1a",
+          "#fffaf3",
+          "#fffdf9"
+        ],
+        "fonts": [
+          "'Instrument Serif', 'Instrument Serif Fallback', serif",
+          "'DM Sans', 'DM Sans Fallback', sans-serif",
+          "'Gaegu', 'Gaegu Fallback', cursive",
+          "inherit"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "Framer Motion"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Instant Booth: Polaroid-Style Photo Booth Online, Free | Roll Booth",
+        "description": "Instant Booth is Roll Booth",
+        "h1": "",
+        "h2s": [
+          "Send it as a gift 💌",
+          "Want a strip instead?",
+          "The Free Online Polaroid Booth",
+          "How to Make a Polaroid Card Online",
+          "Send Your Polaroids as a Gift",
+          "Three Card Sizes",
+          "Film Looks",
+          "What to Do With Your Polaroid Cards",
+          "Polaroid Booth or Photo Strip?",
+          "Frequently Asked Questions",
+          "More free tools"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebApplication",
+                "@id": "https://rollbooth.com/polaroid-booth#app",
+                "name": "Roll Booth Instant Booth",
+                "alternateName": "Polaroid-style photo booth",
+                "url": "https://rollbooth.com/polaroid-booth",
+                "description": "The free online Polaroid booth, formerly PolaroidBooth.com. Upload a photo or snap one, pick a film and a frame, from plain white to gingham and cherries, and download a Polaroid-style card that looks like a real print. No app, no signup.",
+                "applicationCategory": "MultimediaApplication",
+                "operatingSystem": "Any (web browser)",
+                "browserRequirements": "Requires a modern browser with camera access",
+                "isAccessibleForFree": true,
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "USD"
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "@id": "https://rollbooth.com/#org",
+                  "name": "Roll Booth",
+                  "url": "https://rollbooth.com/",
+                  "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://rollbooth.com/android-chrome-512x512.png"
+                  }
+                }
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://rollbooth.com/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Instant Booth",
+                    "item": "https://rollbooth.com/polaroid-booth"
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Is the online Polaroid booth free?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. It is free with no account, no signup, no watermark and no download. It works in any modern browser on iPhone, Android, iPad, Mac and Windows."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Was Roll Booth called PolaroidBooth.com?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Roll Booth was PolaroidBooth.com before it changed its name. The photo booth, strips, frames and Polaroid booth all moved to rollbooth.com. The PolaroidBooth.com domain is no longer ours, so a site at that address today is not run by Roll Booth."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Are my photos uploaded anywhere?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. Your photos are read and drawn into the card on your own device. They never leave your phone or computer unless you share the finished card yourself."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do I need a Polaroid camera?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. Any photo works, from your camera roll or taken with the camera button on this page. The tool recreates the instant-photo card digitally."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I use a patterned Polaroid frame?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Besides plain white, cream, black, blush and sky card, there are printed frames: lilac, blue, peach and berry gingham, leopard, cherries, bows, hearts, daisies, oranges, polka dots and a scalloped flower edge."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I make several Polaroid cards at once?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Select several photos when you upload. Each becomes its own card with its own crop; the size, film and frame apply to all of them, and Download all saves every card."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "What size should I print a Polaroid card?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Print at 100% scale. A classic card is 88 × 107 mm and fits on a standard 4 × 6 inch photo print, which you can trim along the edge of the card."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I send a Polaroid card as a gift?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Tap Make it a gift video, add who it is for, who it is from and a note, and Roll Booth makes a short video of an envelope opening, your Polaroids developing and your note unfolding. Save it or send it straight to WhatsApp or Instagram. It is made on your device; nothing is uploaded."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is Roll Booth affiliated with Polaroid?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. Polaroid is a trademark of its owner, and Roll Booth is an independent free photo booth that makes Polaroid-style cards. We are not connected to or endorsed by Polaroid."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://rollbooth.com/polaroid-booth",
+        "ogTags": {
+          "type": "website",
+          "url": "https://rollbooth.com/polaroid-booth",
+          "title": "Instant Booth: Polaroid-Style Photo Booth Online, Free",
+          "description": "Upload or snap a photo, pick a film and a patterned frame, and download a Polaroid-style card that looks like a real print. Free, formerly PolaroidBooth.com.",
+          "image": "https://rollbooth.com/og-image.jpg",
+          "site_name": "Roll Booth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Instant Booth: Polaroid-Style Photo Booth Online, Free",
+          "description": "Upload or snap a photo, pick a film and a patterned frame, and download a Polaroid-style card that looks like a real print. Free, no app, no signup.",
+          "image": "https://rollbooth.com/og-image.jpg"
+        }
+      },
+      "textLength": 7932
+    },
+    "/community-board": {
+      "url": "https://rollbooth.com/community-board",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": true,
+        "hasWatermark": false,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": true,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Barbie",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#c24b18",
+          "#241d1a",
+          "#191310",
+          "#f7f1e8",
+          "#1d1613",
+          "#c98b4d",
+          "#a86a33",
+          "#8a5326",
+          "#3a2412",
+          "#f0d3ac",
+          "#7a4a20",
+          "#262a2e",
+          "#1b1e21",
+          "#8d9398",
+          "#b7bcc1",
+          "#e9ecee",
+          "#c3c7cb",
+          "#eef0f2",
+          "#aeb3b8",
+          "#121212"
+        ],
+        "fonts": [
+          "'Instrument Serif', 'Instrument Serif Fallback', serif",
+          "'Gaegu', 'Gaegu Fallback', cursive"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "Framer Motion"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Community Board — Photos From the Roll Booth",
+        "description": "The Roll Booth community board: real photo strips, polaroids and grids made by real people in the booth, pinned up one by one. Take one, tag us, and get your own on the wall.",
+        "h1": "",
+        "h2s": [
+          "Your turn",
+          "Your turn"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": "Roll Booth Community Board",
+            "url": "https://rollbooth.com/community-board",
+            "description": "Photo strips, polaroids and grids made by the Roll Booth community and pinned to a shared board.",
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "Roll Booth",
+              "url": "https://rollbooth.com/"
+            }
+          }
+        ],
+        "canonicalUrl": "https://rollbooth.com/community-board",
+        "ogTags": {
+          "type": "website",
+          "url": "https://rollbooth.com/community-board",
+          "title": "The Roll Booth Community Board",
+          "description": "Real photo strips made by real people in the booth, pinned up one by one. Tag us to get yours on the wall.",
+          "image": "https://rollbooth.com/og-image.jpg",
+          "site_name": "Roll Booth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "The Roll Booth Community Board",
+          "description": "Real photo strips made by real people in the booth, pinned up one by one.",
+          "image": "https://rollbooth.com/og-image.jpg"
+        }
+      },
+      "textLength": 6067
+    },
+    "/blog": {
+      "url": "https://rollbooth.com/blog",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": true,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": true,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 23,
+        "filterCount": 18,
+        "stickerCount": 0,
+        "blogPostCount": 2025
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Quad",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Gen z",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Christmas",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Wedding",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Graduation",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Halloween",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Golden",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#f2ede6",
+          "#ffffff",
+          "#1a1714",
+          "#8a857d",
+          "#c8a84b",
+          "#f5ead8",
+          "#c24b18",
+          "#f2ead8",
+          "#d8c08a",
+          "#e8eef0",
+          "#a9c3c9",
+          "#f5e6ee",
+          "#d9a9bf",
+          "#e9e1ff",
+          "#b79cff",
+          "#ffd9ec",
+          "#ff8cc2",
+          "#efe6da",
+          "#c8b39a",
+          "#fde2ec"
+        ],
+        "fonts": [
+          "'DM Sans', 'DM Sans Fallback', sans-serif",
+          "'Instrument Serif', 'Instrument Serif Fallback', serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "Framer Motion"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Photo Booth Ideas, Filters &amp; Strip Guides — Roll Booth Blog",
+        "description": "Free guides: set up a photo booth, pick the best vintage filters, create photo strips for parties, hen dos, graduations and more. Read and try it free.",
+        "h1": "Photo Booth Blog — Tips, Ideas &amp; Guides",
+        "h2s": [
+          "Photo Booth Poses: 42 Ideas to Try, With Pictures",
+          "How to Start a Photo Booth Business: A Practical Guide",
+          "Photo Booth Business Website: What It Needs to Get Bookings",
+          "Instagram and Pinterest Marketing for Photo Booth Businesses",
+          "The Best Gen Z Photobooth Online in 2026 (5 Booths, Compared Honestly)",
+          "What Is a Gen Z Photobooth? The Looks, the Strips and How to Shoot One Free",
+          "How to Make a Blended Photo Strip (No Cuts) Free Online",
+          "K-pop Photobooth Online Free: 4-Cut Strips and Photocards on Your Webcam",
+          "Polaroid Camera Online: Take Instant-Style Photos Free in Your Browser",
+          "Webcam Photobooth Ideas: 15 Ways to Get Cute Booth Photos on Your Laptop Camera",
+          "Picapica Alternative: A Free Online Photo Booth With More Looks",
+          "MySketchBooth Alternative: Vintage Black-and-White Photo Strips, Free",
+          "PhotoBooth-IO Alternative: A Free Online Photo Booth With More Looks",
+          "The 5 Best Online Photo Booth Websites in 2026 (Compared Honestly)",
+          "How to Make an Aesthetic Photo Strip Online (Free, No App)",
+          "How to Use a Photo Booth on a Laptop or PC (No App, No Software)",
+          "Aesthetic PFP for Instagram",
+          "WhatsApp DP for Girls",
+          "Free PNG Stickers for Instagram Stories",
+          "Instagram Stories as Photo Booths"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://rollbooth.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://rollbooth.com/blog"
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://rollbooth.com/blog",
+        "ogTags": {
+          "url": "https://rollbooth.com/blog"
+        },
+        "twitterCard": {}
+      },
+      "textLength": 13846
+    },
+    "/photobooth-online": {
+      "url": "https://rollbooth.com/photobooth-online",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#c24b18",
+          "#ffffff",
+          "#241d1a",
+          "#b8501f"
+        ],
+        "fonts": [
+          "'Instrument Serif', 'Instrument Serif Fallback', serif",
+          "'DM Sans', 'DM Sans Fallback', sans-serif",
+          "inherit"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Webcam Photo Booth Online — Free Photobooth for Laptop &amp; PC | Roll Booth",
+        "description": "A free webcam photo booth in your browser: turn your laptop or PC webcam (or phone camera) into a retro photobooth and snap aesthetic photo strips in seconds. No app, no signup; photos stay on your device.",
+        "h1": "",
+        "h2s": [
+          "Why use a webcam photo booth?",
+          "Webcam not working?",
+          "More free tools"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebApplication",
+                "@id": "https://rollbooth.com/photobooth-online#app",
+                "name": "Roll Booth Photobooth Online",
+                "url": "https://rollbooth.com/photobooth-online",
+                "description": "A free webcam photo booth in your browser: turn your laptop or PC webcam (or phone camera) into a retro photobooth and snap aesthetic photo strips in seconds. No app, no signup; photos stay on your device.",
+                "applicationCategory": "MultimediaApplication",
+                "operatingSystem": "Any (web browser)",
+                "browserRequirements": "Requires a modern browser with camera access",
+                "isAccessibleForFree": true,
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "USD"
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "@id": "https://rollbooth.com/#org",
+                  "name": "Roll Booth",
+                  "url": "https://rollbooth.com/",
+                  "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://rollbooth.com/android-chrome-512x512.png"
+                  }
+                }
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://rollbooth.com/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Photobooth Online",
+                    "item": "https://rollbooth.com/photobooth-online"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://rollbooth.com/photobooth-online",
+        "ogTags": {
+          "title": "Webcam Photo Booth Online — Free Photobooth for Laptop &amp; PC | Roll Booth",
+          "description": "Turn your laptop or PC webcam into a retro photo booth and snap aesthetic photo strips in your browser. Free, no app, no signup, processed on your device.",
+          "type": "website",
+          "url": "https://rollbooth.com/photobooth-online",
+          "image": "https://rollbooth.com/og-image.jpg"
+        },
+        "twitterCard": {}
+      },
+      "textLength": 5570
+    },
+    "/gen-z-photobooth": {
+      "url": "https://rollbooth.com/gen-z-photobooth",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": true,
+        "hasWatermark": true,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": true,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": true,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 4,
+        "filterCount": 45,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Gen z",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Eye cuts",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Sepia",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#7b3ff2",
+          "#ffffff",
+          "#f7f1e8",
+          "#1d1613",
+          "#241d1a",
+          "#191310",
+          "#fffdf7",
+          "#f4ecdd",
+          "#6d5c52",
+          "#5c4c44",
+          "#f09433",
+          "#e6683c",
+          "#dc2743",
+          "#cc2366",
+          "#bc1888",
+          "#2e7d43",
+          "#f7f0e3",
+          "#ded6ca",
+          "#3a2f2a",
+          "#efe6da"
+        ],
+        "fonts": [
+          "'Gaegu', 'Gaegu Fallback', cursive",
+          "'Instrument Serif', 'Instrument Serif Fallback', serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations",
+          "Framer Motion"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Gen Z Photobooth Online — Blended Strips, Y2K Cams &amp; K-pop 4-Cuts | Roll Booth",
+        "description": "The Gen Z photobooth, free in your browser: blended photo strips, Y2K digicam looks, Eye Cuts, K-pop 4-cuts and 45 live filters. No app, no account, nothing uploaded.",
+        "h1": "",
+        "h2s": [
+          "Pick your look",
+          "A Photobooth Built for Gen Z"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebApplication",
+                "@id": "https://rollbooth.com/gen-z-photobooth#app",
+                "name": "Roll Booth Gen Z Photobooth",
+                "url": "https://rollbooth.com/gen-z-photobooth",
+                "description": "The Gen Z photobooth, free in your browser: blended photo strips, Y2K digicam looks, Eye Cuts, K-pop 4-cuts and 45 live filters. No app, no account, nothing uploaded.",
+                "applicationCategory": "MultimediaApplication",
+                "operatingSystem": "Any (web browser)",
+                "browserRequirements": "Requires a modern browser with camera access",
+                "isAccessibleForFree": true,
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "USD"
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "@id": "https://rollbooth.com/#org",
+                  "name": "Roll Booth",
+                  "url": "https://rollbooth.com/",
+                  "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://rollbooth.com/android-chrome-512x512.png"
+                  }
+                }
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://rollbooth.com/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Gen Z Photobooth",
+                    "item": "https://rollbooth.com/gen-z-photobooth"
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What is a Gen Z photobooth?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "It is a photo booth built around the looks Gen Z actually posts: blended strips, Y2K digicam colour, eye-crop strips, K-pop 4-cuts and live filters, rather than a single vintage black-and-white grade. Roll Booth runs one free in your browser."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How do I make a blended photo strip?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Open the Gen Z Blend strip, take four shots, and the booth fades each one into the next automatically. There is no cut between the frames in the preview or in the download."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is the Gen Z photobooth free?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every strip, filter and sticker is free, with no account and no app to install."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does it work on my phone?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. It works in the browser on iPhone and Android with the front or back camera, and on any laptop webcam."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Are my photos uploaded anywhere?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. Photos are processed on your device and never stored on our servers. Only a photo you choose to pin to the booth wall is shared."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://rollbooth.com/gen-z-photobooth",
+        "ogTags": {
+          "type": "website",
+          "url": "https://rollbooth.com/gen-z-photobooth",
+          "title": "The Gen Z Photobooth — Blended Strips, Y2K Cams &amp; 4-Cuts",
+          "description": "Blended strips, Y2K digicam looks, Eye Cuts and K-pop 4-cuts. Free in your browser, no app, nothing uploaded.",
+          "image": "https://rollbooth.com/og-image.jpg",
+          "site_name": "Roll Booth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "The Gen Z Photobooth — Roll Booth",
+          "description": "Blended strips, Y2K cams, Eye Cuts and K-pop 4-cuts. Free, no app, nothing uploaded.",
+          "image": "https://rollbooth.com/og-image.jpg"
+        }
+      },
+      "textLength": 3556
+    },
+    "/vintage-photobooth": {
+      "url": "https://rollbooth.com/vintage-photobooth",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Photo card",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Golden",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Sepia",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#c24b18",
+          "#ffffff",
+          "#f2ede6",
+          "#f4efe7",
+          "#b8501f"
+        ],
+        "fonts": [
+          "'Instrument Serif', 'Instrument Serif Fallback', serif",
+          "'DM Sans', 'DM Sans Fallback', sans-serif",
+          "inherit"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Vintage Photo Booth Online — Free Retro Photo Strips &amp; Film Filters | Roll Booth",
+        "description": "A free vintage and retro photo booth in your browser: shoot classic black-and-white, sepia and film-look photo strips with your webcam or phone, add old-school frames and download. No app, no sign-up.",
+        "h1": "",
+        "h2s": [
+          "A Vintage Photo Booth With the Magic of Film",
+          "Retro looks to try",
+          "How to make a vintage photo strip",
+          "Vintage photo booth questions",
+          "More free tools"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebApplication",
+                "@id": "https://rollbooth.com/vintage-photobooth#app",
+                "name": "Roll Booth Vintage Photobooth",
+                "url": "https://rollbooth.com/vintage-photobooth",
+                "description": "A free vintage and retro photo booth in your browser: shoot classic black-and-white, sepia and film-look photo strips with your webcam or phone, add old-school frames and download. No app, no sign-up.",
+                "applicationCategory": "MultimediaApplication",
+                "operatingSystem": "Any (web browser)",
+                "browserRequirements": "Requires a modern browser with camera access",
+                "isAccessibleForFree": true,
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "USD"
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "@id": "https://rollbooth.com/#org",
+                  "name": "Roll Booth",
+                  "url": "https://rollbooth.com/",
+                  "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://rollbooth.com/android-chrome-512x512.png"
+                  }
+                }
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://rollbooth.com/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Vintage Photobooth",
+                    "item": "https://rollbooth.com/vintage-photobooth"
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Is the vintage photo booth free?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every filter, strip and frame is free, with no account and no app to install."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Are my photos uploaded?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The filters run in your browser, on your own device. Your camera and your photos never leave it."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Which filter looks most like an old photo booth strip?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Dark Room, for the classic high-contrast black and white. If your room is dim, Soft Mono keeps faces lighter."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does it work on a phone?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes, on iPhone and Android in Safari or Chrome, and on any laptop or PC with a webcam."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://rollbooth.com/vintage-photobooth",
+        "ogTags": {
+          "url": "https://rollbooth.com/vintage-photobooth"
+        },
+        "twitterCard": {}
+      },
+      "textLength": 3754
+    },
+    "/photostrip-maker": {
+      "url": "https://rollbooth.com/photostrip-maker",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 2,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Wedding",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Graduation",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#1a1a1a",
+          "#fdfdfd",
+          "#fff200",
+          "#ff2e2e",
+          "#c24b18",
+          "#ffffff",
+          "#b8501f",
+          "#241d1a",
+          "#76675e",
+          "#b03d16"
+        ],
+        "fonts": [
+          "'Gaegu', 'Gaegu Fallback', cursive",
+          "inherit",
+          "'DM Sans', 'DM Sans Fallback', sans-serif",
+          "'Instrument Serif', 'Instrument Serif Fallback', serif",
+          "'DM Sans', 'DM Sans Fallback', sans-serif !important",
+          "sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations",
+          "Framer Motion"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Free Photo Strip Maker — Make 4-Cut &amp; Retro Strips Online (No App)",
+        "description": "Make photo strips free online in seconds — 4-cut, photostrip, grid or single retro layouts. Vintage filters, stickers, instant download. No signup required.",
+        "h1": "Free Online Photostrip Maker",
+        "h2s": [
+          "Make Photo Booth Strips Online, Free",
+          "More free tools"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebApplication",
+                "@id": "https://rollbooth.com/photostrip-maker#app",
+                "name": "Roll Booth Photo Strip Maker",
+                "url": "https://rollbooth.com/photostrip-maker",
+                "description": "Make photo strips free online in seconds — 4-cut, photostrip, grid or single retro layouts. Vintage filters, stickers, instant download. No signup required.",
+                "applicationCategory": "MultimediaApplication",
+                "operatingSystem": "Any (web browser)",
+                "browserRequirements": "Requires a modern browser with camera access",
+                "isAccessibleForFree": true,
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "USD"
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "@id": "https://rollbooth.com/#org",
+                  "name": "Roll Booth",
+                  "url": "https://rollbooth.com/",
+                  "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://rollbooth.com/android-chrome-512x512.png"
+                  }
+                }
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://rollbooth.com/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Photo Strip Maker",
+                    "item": "https://rollbooth.com/photostrip-maker"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://rollbooth.com/photostrip-maker",
+        "ogTags": {
+          "url": "https://rollbooth.com/photostrip-maker"
+        },
+        "twitterCard": {}
+      },
+      "textLength": 2733
+    },
+    "/build-frame": {
+      "url": "https://rollbooth.com/build-frame",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": false,
+        "hasPhotoShapes": true,
+        "hasWatermark": true,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": true,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 16
+      },
+      "layouts": [
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Contact sheet",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Quad",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Christmas",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Halloween",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Golden",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Sepia",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#c24b18",
+          "#ffffff",
+          "#fff4ec",
+          "#ffe7d6",
+          "#f7f1e8",
+          "#f0c14b",
+          "#6ad4a0",
+          "#4aa3e8",
+          "#a56ad4",
+          "#e86aa6",
+          "#241d1a",
+          "#fffdf7",
+          "#f4ecdd",
+          "#ff8a5c",
+          "#8f3210",
+          "#b03d16",
+          "#6d2409",
+          "#f1e9dc",
+          "#fffdf9",
+          "#fdf8f1"
+        ],
+        "fonts": [
+          "'DM Sans', 'DM Sans Fallback', sans-serif",
+          "'Gaegu', 'Gaegu Fallback', cursive",
+          "'DM Sans', 'DM Sans Fallback', system-ui, sans-serif",
+          "ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace",
+          "'Instrument Serif', 'Instrument Serif Fallback', serif",
+          "'DM Sans', 'DM Sans Fallback', sans-serif !important",
+          "inherit",
+          "&quot",
+          "ui-monospace, &quot",
+          "Italiana, serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations",
+          "Framer Motion"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Build Your Own Frame — Free Custom Photo Layout Maker | Roll Booth",
+        "description": "Design your own photo frame from scratch. Add photo slots anywhere, upload or snap pictures into them, decorate with stickers and filters, then download — free, no signup.",
+        "h1": "Build your own frame",
+        "h2s": [
+          "Saved ✨",
+          "Are you sure?",
+          "Publish your frame",
+          "Sent to Roll Booth",
+          "More free tools"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebApplication",
+                "@id": "https://rollbooth.com/build-frame#app",
+                "name": "Roll Booth Frame Builder",
+                "url": "https://rollbooth.com/build-frame",
+                "description": "Design your own photo frame from scratch. Add photo slots anywhere, upload or snap pictures into them, decorate with stickers and filters, then download — free, no signup.",
+                "applicationCategory": "MultimediaApplication",
+                "operatingSystem": "Any (web browser)",
+                "browserRequirements": "Requires a modern browser",
+                "isAccessibleForFree": true,
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "USD"
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "@id": "https://rollbooth.com/#org",
+                  "name": "Roll Booth",
+                  "url": "https://rollbooth.com/",
+                  "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://rollbooth.com/android-chrome-512x512.png"
+                  }
+                }
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://rollbooth.com/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Build Your Own Frame",
+                    "item": "https://rollbooth.com/build-frame"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://rollbooth.com/build-frame",
+        "ogTags": {
+          "type": "website",
+          "url": "https://rollbooth.com/build-frame",
+          "title": "Build Your Own Frame — Free Custom Photo Layout Maker",
+          "description": "Design your own photo frame from scratch. Add photo slots anywhere, upload or snap pictures, decorate with stickers and filters, then download.",
+          "image": "https://rollbooth.com/og-image.jpg",
+          "site_name": "Roll Booth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Build Your Own Frame — Roll Booth",
+          "description": "Design your own photo frame from scratch — add slots anywhere, upload or snap photos, decorate with stickers and filters, then download. 100% free.",
+          "image": "https://rollbooth.com/og-image.jpg"
+        }
+      },
+      "textLength": 5915
+    },
+    "/about": {
+      "url": "https://rollbooth.com/about",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#c24b18",
+          "#ffffff",
+          "#fff0f5",
+          "#fce4ec"
+        ],
+        "fonts": [
+          "'Instrument Serif', 'Instrument Serif Fallback', serif",
+          "'DM Sans', 'DM Sans Fallback', sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "About Roll Booth — The Quest for Aesthetic Memories",
+        "description": "Learn the story behind Roll Booth. We",
+        "h1": "",
+        "h2s": [
+          "Welcome",
+          "Formerly PolaroidBooth.com",
+          "What We Do",
+          "Features",
+          "Perfect For",
+          "Why Roll Booth?",
+          "Get Started"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://rollbooth.com/#org",
+            "name": "Roll Booth",
+            "alternateName": [
+              "RollBooth",
+              "PolaroidBooth"
+            ],
+            "url": "https://rollbooth.com/",
+            "logo": "https://rollbooth.com/android-chrome-512x512.png",
+            "description": "A free online photobooth and vintage photo editor.",
+            "sameAs": [
+              "https://instagram.com/rollbooth.co",
+              "https://www.pinterest.com/rollboothapp/"
+            ]
+          }
+        ],
+        "canonicalUrl": "https://rollbooth.com/about",
+        "ogTags": {
+          "url": "https://rollbooth.com/about"
+        },
+        "twitterCard": {}
+      },
+      "textLength": 2751
+    },
+    "/contact": {
+      "url": "https://rollbooth.com/contact",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": true,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#c24b18",
+          "#ffffff"
+        ],
+        "fonts": [
+          "'Instrument Serif', 'Instrument Serif Fallback', serif",
+          "'DM Sans', 'DM Sans Fallback', sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Contact Roll Booth — Questions &amp; Feedback",
+        "description": "Have a question or feedback about our online photobooth? Reach out to the Roll Booth team. We love hearing from our community of vintage photo creators.",
+        "h1": "",
+        "h2s": [
+          "Connect With Us",
+          "Run a Photo Booth Business?",
+          "Support",
+          "Quick Links"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "ContactPage",
+            "name": "Contact Roll Booth",
+            "mainEntity": {
+              "@type": "Organization",
+              "name": "Roll Booth",
+              "email": "hello@rollbooth.com",
+              "url": "https://rollbooth.com/"
+            }
+          }
+        ],
+        "canonicalUrl": "https://rollbooth.com/contact",
+        "ogTags": {
+          "url": "https://rollbooth.com/contact"
+        },
+        "twitterCard": {}
+      },
+      "textLength": 1325
+    },
+    "/privacy": {
+      "url": "https://rollbooth.com/privacy",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#c24b18",
+          "#ffffff",
+          "#fff0f5",
+          "#fce4ec"
+        ],
+        "fonts": [
+          "'Instrument Serif', 'Instrument Serif Fallback', serif",
+          "'DM Sans', 'DM Sans Fallback', sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Privacy Policy — Roll Booth",
+        "description": "Privacy policy for Roll Booth — your free online photo booth. We don",
+        "h1": "",
+        "h2s": [
+          "Our Privacy Promise",
+          "What We DON'T Do",
+          "How It Works",
+          "Frames you publish",
+          "Camera Access",
+          "Downloaded Photos",
+          "Analytics and Tracking",
+          "Advertising",
+          "Third-Party Services",
+          "Your Rights",
+          "Children's Privacy",
+          "Changes to This Policy",
+          "Contact Us",
+          "Mediavine Advertising Privacy Notice v. 1.2"
+        ],
+        "structuredData": [],
+        "canonicalUrl": "https://rollbooth.com/privacy",
+        "ogTags": {
+          "url": "https://rollbooth.com/privacy"
+        },
+        "twitterCard": {}
+      },
+      "textLength": 13856
+    },
+    "/terms": {
+      "url": "https://rollbooth.com/terms",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": false,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#c24b18",
+          "#ffffff",
+          "#fff0f5",
+          "#fce4ec"
+        ],
+        "fonts": [
+          "'Instrument Serif', 'Instrument Serif Fallback', serif",
+          "'DM Sans', 'DM Sans Fallback', sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Terms of Service — Roll Booth",
+        "description": "Terms of service for Roll Booth. Free to use, no account needed. Read our simple terms before using the online retro photo booth.",
+        "h1": "",
+        "h2s": [
+          "1. Acceptance of Terms",
+          "2. Description of Service",
+          "3. User Responsibilities",
+          "4. Your Content",
+          "5. Service Availability",
+          "6. Limitation of Liability",
+          "7. Analytics and Advertising",
+          "8. Browser Requirements",
+          "9. Intellectual Property",
+          "9.1 Content Attribution",
+          "10. Third-Party Services",
+          "11. Modifications to Terms",
+          "12. Termination",
+          "13. Governing Law",
+          "14. Contact",
+          "15. Severability"
+        ],
+        "structuredData": [],
+        "canonicalUrl": "https://rollbooth.com/terms",
+        "ogTags": {
+          "url": "https://rollbooth.com/terms"
+        },
+        "twitterCard": {}
+      },
+      "textLength": 4801
+    }
+  },
+  "errors": [],
+  "aggregatedFeatures": {
+    "hasVideoExport": true,
+    "hasCommunityGallery": true,
+    "hasDoodleMode": true,
+    "hasPoseChallenges": true,
+    "hasPhotoShapes": true,
+    "hasWatermark": true,
+    "hasInstagramExports": true,
+    "hasPrintFeature": true,
+    "hasPwa": true,
+    "hasMultiLanguage": true,
+    "hasAccessibility": true,
+    "hasFaceFilters": true,
+    "hasStickersDragDrop": true,
+    "hasSubscription": true,
+    "hasApiAccess": true,
+    "hasWhiteLabel": true,
+    "hasAnalyticsDashboard": true,
+    "layoutCount": 2026,
+    "filterCount": 45,
+    "hasMultiplayer": true,
+    "hasOfflineSupport": true,
+    "hasCustomStickers": true,
+    "blogPostCount": 2025
+  },
+  "aggregatedLayouts": [
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Gen z",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Eye cuts",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Christmas",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Wedding",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Graduation",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Doll",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Golden",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Photo card",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Cinema",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Contact sheet",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Quad",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Gen z",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Eye cuts",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Red light",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Low freq",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Star cuts",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Ciao",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Christmas",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Thanksgiving",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Halloween",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Golden",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Cinema",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Quad",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Christmas",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Golden",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Sepia",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Photo card",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Quad",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Christmas",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Barbie",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Quad",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Gen z",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Christmas",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Wedding",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Graduation",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Halloween",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Golden",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Gen z",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Eye cuts",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Sepia",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Photo card",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Golden",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Sepia",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Wedding",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Graduation",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Contact sheet",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Quad",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Christmas",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Halloween",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Golden",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Sepia",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    }
+  ],
+  "aggregatedBlogPosts": []
+}

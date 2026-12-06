@@ -17,8 +17,8 @@
 | gif-boomerang | Export | high | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | instagram-exports | Export | high | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | mobile-app | Platform | low | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| multi-language | UX | medium | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| multiplayer-remote | Social | medium | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| multi-language | UX | medium | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| multiplayer-remote | Social | medium | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | no-signup | UX | high | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
 | offline-support | Platform | medium | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | offline_support | Unknown | medium | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
@@ -65,13 +65,10 @@ No high-priority gaps detected! 🎉
 
 ## Changes Since Last Run
 
-- BopBooth: NEW features: pwa, offline_support
-- LensBooth: NEW features: offline_support
-- Picapica: NEW features: pwa, offline_support
+No significant changes detected.
 
 ## Suggested Implementation Queue
 
-- [ ] **multiplayer-remote** (medium priority, high effort) - Competitors (RollBooth, LensBooth) have this
 
 ## Design Trends Observed
 

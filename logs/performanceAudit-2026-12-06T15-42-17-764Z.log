@@ -1,0 +1,33 @@
+=== Lighthouse Performance Audit started at 2026-12-06T15:42:17.765Z ===
+[STDOUT] 🏎️  Lighthouse Performance Audit
+[STDOUT] =================================
+[STDOUT] 📅 2026-12-06T15:42:17.826Z
+[STDOUT] 🎯 Testing 5 URLs
+
+[STDOUT] 🔍 Auditing Homepage: https://sayps.github.io/
+[STDERR] (node:17352) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[STDOUT]    ✅ Homepage: P:98 A:100 BP:100 SEO:100 PWA:undefined
+[STDOUT]       ❌ Failed: pwa
+[STDOUT] 🔍 Auditing Photobooth: https://sayps.github.io/photobooth/
+[STDOUT]    ✅ Photobooth: P:98 A:95 BP:96 SEO:100 PWA:undefined
+[STDOUT]       ❌ Failed: pwa
+[STDOUT] 🔍 Auditing Blog Index: https://sayps.github.io/blog/
+[STDOUT]    ✅ Blog Index: P:98 A:100 BP:100 SEO:100 PWA:undefined
+[STDOUT]       ❌ Failed: pwa
+[STDOUT] 🔍 Auditing Layouts: https://sayps.github.io/layouts/
+[STDOUT]    ✅ Layouts: P:89 A:100 BP:100 SEO:100 PWA:undefined
+[STDOUT]       ❌ Failed: pwa
+      ⚠️  Warnings: performance
+[STDOUT] 🔍 Auditing Features: https://sayps.github.io/features/
+[STDOUT]    Trying lighthouse-ci...
+[STDOUT]    ✅ Features: P:undefined A:undefined BP:undefined SEO:undefined PWA:undefined
+      ❌ Failed: performance, accessibility, best-practices, seo, pwa
+[STDOUT] 
+📈 Changes since last audit:
+[STDOUT] 
+📋 Report saved: C:\Users\gabri\Documents\photobooth-astro\docs\research\lighthouse\lighthouse-report-2026-12-06.md
+[STDOUT] 
+❌ Audit complete: 9 failures, 1 warnings
+
+=== Completed in 126448ms with exit code 1 ===

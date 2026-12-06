@@ -1,7 +1,7 @@
 {
   "taskId": "contentGapAnalysis",
-  "lastRun": "2026-12-06T11:10:04.254Z",
-  "duration": 77,
+  "lastRun": "2026-12-06T15:42:00.857Z",
+  "duration": 104,
   "success": true,
   "exitCode": 0,
   "stdout": "📝 Generating content ideas...\n✅ 39 new content ideas written to C:\\Users\\gabri\\Documents\\photobooth-astro\\docs\\research\\content-ideas.md\n   High priority: 1\n   Medium priority: 38\n",

@@ -1,11 +1,12 @@
 {
-  "takenAt": "2026-12-06T04:34:19.079Z",
+  "takenAt": "2026-12-06T11:54:49.226Z",
   "sites": {
     "SnapGrid": {
       "name": "SnapGrid",
       "origin": "https://sayps.github.io",
       "reachable": true,
       "features": {
+        "ai-background-removal": true,
         "stickes-drag-drop": true,
         "community-gallery": true,
         "doodle-mode": true,
@@ -15,28 +16,29 @@
         "no-signup": true,
         "privacy-first": true,
         "templates-themes": true,
+        "api-access": true,
         "subscription": true,
-        "ai-background-removal": true,
         "gif-boomerang": true,
         "video-export": true,
+        "dual-camera": true,
         "pose-challenges": true,
         "ai-theme-generation": true,
         "photo-shapes": true,
         "reposition-crop": true,
-        "api-access": true,
+        "multiplayer-remote": true,
+        "multi-language": true,
         "face-filters": true,
         "white-label": true,
         "offline-support": true,
-        "dual-camera": true,
         "pwa": true,
         "offline_support": true
       },
       "pages": {
         "/": {
           "url": "https://sayps.github.io",
-          "wordCount": 1032,
+          "wordCount": 1073,
           "features": {
-            "ai-background-removal": false,
+            "ai-background-removal": true,
             "gif-boomerang": false,
             "video-export": false,
             "dual-camera": false,
@@ -58,7 +60,7 @@
             "multiplayer-remote": false,
             "templates-themes": true,
             "analytics-dashboard": false,
-            "api-access": false,
+            "api-access": true,
             "white-label": false,
             "subscription": true,
             "mobile-app": false,
@@ -70,12 +72,12 @@
         },
         "/photobooth": {
           "url": "https://sayps.github.io/photobooth",
-          "wordCount": 318,
+          "wordCount": 471,
           "features": {
             "ai-background-removal": true,
             "gif-boomerang": true,
             "video-export": true,
-            "dual-camera": false,
+            "dual-camera": true,
             "face-filters": false,
             "stickes-drag-drop": true,
             "custom-stickers": false,
@@ -91,7 +93,7 @@
             "print-feature": true,
             "no-signup": false,
             "privacy-first": false,
-            "multiplayer-remote": false,
+            "multiplayer-remote": true,
             "templates-themes": true,
             "analytics-dashboard": false,
             "api-access": true,
@@ -101,17 +103,17 @@
             "pwa": false,
             "offline-support": false,
             "accessibility": false,
-            "multi-language": false
+            "multi-language": true
           }
         },
         "/blog/.": {
           "url": "https://sayps.github.io/blog/.",
-          "wordCount": 1737,
+          "wordCount": 1966,
           "features": {
-            "ai-background-removal": false,
+            "ai-background-removal": true,
             "gif-boomerang": true,
             "video-export": false,
-            "dual-camera": false,
+            "dual-camera": true,
             "face-filters": true,
             "stickes-drag-drop": false,
             "custom-stickers": false,
@@ -142,7 +144,7 @@
         },
         "/blog/4-cut-korean-photo-strip-guide": {
           "url": "https://sayps.github.io/blog/4-cut-korean-photo-strip-guide",
-          "wordCount": 800,
+          "wordCount": 804,
           "features": {
             "ai-background-removal": false,
             "gif-boomerang": false,
@@ -178,7 +180,7 @@
         },
         "/blog/6-cut-grid-photobooth": {
           "url": "https://sayps.github.io/blog/6-cut-grid-photobooth",
-          "wordCount": 782,
+          "wordCount": 786,
           "features": {
             "ai-background-removal": false,
             "gif-boomerang": false,
@@ -214,7 +216,7 @@
         },
         "/blog/9-cut-photo-dump-guide": {
           "url": "https://sayps.github.io/blog/9-cut-photo-dump-guide",
-          "wordCount": 799,
+          "wordCount": 803,
           "features": {
             "ai-background-removal": false,
             "gif-boomerang": false,
@@ -248,18 +250,18 @@
             "multi-language": false
           }
         },
-        "/blog/bachelorette-party-photo-booth-ideas": {
-          "url": "https://sayps.github.io/blog/bachelorette-party-photo-booth-ideas",
-          "wordCount": 1236,
+        "/blog/ai-photobooth-background-removal": {
+          "url": "https://sayps.github.io/blog/ai-photobooth-background-removal",
+          "wordCount": 530,
           "features": {
-            "ai-background-removal": false,
-            "gif-boomerang": false,
-            "video-export": false,
-            "dual-camera": false,
-            "face-filters": false,
+            "ai-background-removal": true,
+            "gif-boomerang": true,
+            "video-export": true,
+            "dual-camera": true,
+            "face-filters": true,
             "stickes-drag-drop": false,
             "custom-stickers": false,
-            "community-gallery": false,
+            "community-gallery": true,
             "shared-albums": false,
             "pose-challenges": true,
             "doodle-mode": false,
@@ -269,12 +271,12 @@
             "reposition-crop": false,
             "instagram-exports": false,
             "print-feature": true,
-            "no-signup": false,
+            "no-signup": true,
             "privacy-first": true,
             "multiplayer-remote": false,
             "templates-themes": false,
             "analytics-dashboard": false,
-            "api-access": false,
+            "api-access": true,
             "white-label": false,
             "subscription": false,
             "mobile-app": false,
@@ -538,7 +540,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#235056"
+            "#e09395"
           ],
           "fonts": []
         },
@@ -547,7 +549,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#324147"
+            "#cebdbb"
           ],
           "fonts": []
         },
@@ -556,7 +558,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#077472"
+            "#d0a3a5"
           ],
           "fonts": []
         },
@@ -565,7 +567,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#dcafa9"
+            "#e59690"
           ],
           "fonts": []
         },
@@ -574,7 +576,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#bbc8ce"
+            "#067573"
           ],
           "fonts": []
         },
@@ -583,7 +585,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#b6c5c3"
+            "#6f1c1a"
           ],
           "fonts": []
         }

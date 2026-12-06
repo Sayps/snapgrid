@@ -401,6 +401,7 @@ import Layout from '../layouts/Layout.astro';
           <!-- Frame & Filter Tabs -->
           <div class="flex gap-1 mb-6 bg-gray-100 rounded-xl p-1 overflow-x-auto scrollbar-hide" role="tablist">
             <button id="tab-frame" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="true" aria-controls="frame-panel">Frame</button>
+            <button id="tab-frame-builder" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="frame-builder-panel">🛠️ Frame Builder</button>
             <button id="tab-filter" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="filter-panel">Filter</button>
             <button id="tab-sticker" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="sticker-panel">Stickers</button>
             <button id="tab-doodle" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="doodle-panel">Doodle</button>
@@ -429,6 +430,118 @@ import Layout from '../layouts/Layout.astro';
               <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Camera Style</label>
               <div id="camera-style-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
                 <!-- Camera style options injected by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Frame Builder Panel -->
+          <div id="frame-builder-panel" class="space-y-6 pb-8 hidden" role="tabpanel">
+            <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)] mb-4">
+              <h4 class="font-semibold text-[var(--color-text)] mb-2">Custom Frame Builder</h4>
+              <p class="text-sm text-[var(--color-text-secondary)] mb-4">Design your own frame and share with the community!</p>
+              <div class="flex gap-2 mb-4">
+                <button id="fb-save-frame" class="btn btn-primary text-sm py-2 px-4" aria-label="Save custom frame to community">Save Frame</button>
+                <button id="fb-load-community" class="btn btn-secondary text-sm py-2 px-4" aria-label="Browse community frames">Browse Community</button>
+              </div>
+            </div>
+            
+            <div>
+              <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Base Frame Style</label>
+              <div id="fb-frame-style-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+                <!-- Frame style options injected by JS -->
+              </div>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-4 mb-6">
+              <div>
+                <label class="block text-sm font-semibold text-[var(--color-text)] mb-2">Border Width: <span id="fb-border-width-value">10</span>px</label>
+                <input type="range" id="fb-border-width" min="0" max="40" value="10" class="w-full h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]" aria-label="Frame border width">
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-[var(--color-text)] mb-2">Border Radius: <span id="fb-border-radius-value">0</span>px</label>
+                <input type="range" id="fb-border-radius" min="0" max="50" value="0" class="w-full h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]" aria-label="Frame border radius">
+              </div>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-4 mb-6">
+              <div>
+                <label class="block text-sm font-semibold text-[var(--color-text)] mb-2">Border Style</label>
+                <select id="fb-border-style" class="w-full px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]" aria-label="Frame border style">
+                  <option value="solid">Solid</option>
+                  <option value="dashed">Dashed</option>
+                  <option value="dotted">Dotted</option>
+                  <option value="double">Double</option>
+                  <option value="groove">Groove</option>
+                  <option value="ridge">Ridge</option>
+                  <option value="inset">Inset</option>
+                  <option value="outset">Outset</option>
+                  <option value="none">None</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-[var(--color-text)] mb-2">Bottom Extension (Polaroid)</label>
+                <input type="range" id="fb-bottom-ext" min="0" max="100" value="0" class="w-full h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]" aria-label="Polaroid bottom extension">
+                <span class="text-xs text-[var(--color-text-secondary)]" id="fb-bottom-ext-value">0px</span>
+              </div>
+            </div>
+            
+            <div class="mb-6">
+              <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Frame Pattern</label>
+              <div id="fb-pattern-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+                <!-- Pattern options injected by JS -->
+              </div>
+              <div class="mt-2 flex items-center gap-2">
+                <label class="text-sm text-[var(--color-text-secondary)]">Pattern Opacity</label>
+                <input type="range" id="fb-pattern-opacity" min="0" max="100" value="50" class="flex-1 h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]" aria-label="Frame pattern opacity">
+                <span class="text-xs text-[var(--color-text-secondary)]" id="fb-pattern-opacity-value">50%</span>
+              </div>
+            </div>
+            
+            <div class="mb-6">
+              <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Custom Text Area</label>
+              <div class="space-y-2">
+                <div>
+                  <label class="text-sm text-[var(--color-text-secondary)]">Top Text (e.g., Event Name)</label>
+                  <input type="text" id="fb-top-text" placeholder="My Wedding 2026" class="w-full px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]" aria-label="Frame top text">
+                </div>
+                <div>
+                  <label class="text-sm text-[var(--color-text-secondary)]">Bottom Text (e.g., Date/Location)</label>
+                  <input type="text" id="fb-bottom-text" placeholder="December 15, 2026 • New York" class="w-full px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]" aria-label="Frame bottom text">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label class="text-sm text-[var(--color-text-secondary)]">Text Color</label>
+                    <input type="color" id="fb-text-color" value="#111111" class="w-full h-10 rounded-lg border border-[var(--color-border)] cursor-pointer" aria-label="Frame text color">
+                  </div>
+                  <div>
+                    <label class="text-sm text-[var(--color-text-secondary)]">Font</label>
+                    <select id="fb-text-font" class="w-full px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]" aria-label="Frame text font">
+                      <option value="Inter">Inter</option>
+                      <option value="Patrick Hand">Patrick Hand</option>
+                      <option value="Georgia">Georgia</option>
+                      <option value="Courier New">Courier New</option>
+                      <option value="Arial">Arial</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="mb-6">
+              <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Live Preview</label>
+              <div class="relative bg-[var(--color-bg-secondary)] rounded-xl border border-[var(--color-border)] p-4 min-h-[200px] flex items-center justify-center">
+                <canvas id="fb-preview-canvas" class="max-w-full max-h-[300px] mx-auto"></canvas>
+              </div>
+            </div>
+            
+            <!-- Community Frame Gallery -->
+            <div id="fb-community-gallery" class="hidden">
+              <div class="flex items-center justify-between mb-4">
+                <h4 class="font-semibold text-[var(--color-text)]">Community Frames</h4>
+                <button id="fb-close-community" class="btn btn-ghost text-sm" aria-label="Close community gallery">Done</button>
+              </div>
+              <div id="fb-community-grid" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+                <!-- Community frames injected by JS -->
               </div>
             </div>
           </div>
@@ -1596,7 +1709,7 @@ import Layout from '../layouts/Layout.astro';
       shareDownload: 'Descargar',
       shareGif: 'Descargar GIF',
       poseChallenges: 'Retos de Poses',
-      poseCategories: { solo: 'Solo', couple: 'Pareja', group: 'Grupo', fun: 'Diversión' },
+      poseCategories: { solo: 'Solo', couple: 'Pareja', group: 'Grupo', fun: 'Diversión', meme: 'Meme' },
       remoteBoothTitle: 'Cabina Fotográfica Remota',
       createRoom: 'Crear Sala',
       joinRoom: 'Unirse a Sala',
@@ -1753,7 +1866,7 @@ import Layout from '../layouts/Layout.astro';
       shareDownload: 'Télécharger',
       shareGif: 'Télécharger GIF',
       poseChallenges: 'Défis Poses',
-      poseCategories: { solo: 'Solo', couple: 'Couple', group: 'Groupe', fun: 'Fun' },
+      poseCategories: { solo: 'Solo', couple: 'Couple', group: 'Groupe', fun: 'Fun', meme: 'Mème' },
       remoteBoothTitle: 'Cabine Photo Remote',
       createRoom: 'Créer Salle',
       joinRoom: 'Rejoindre Salle',
@@ -1910,7 +2023,7 @@ import Layout from '../layouts/Layout.astro';
       shareDownload: 'Herunterladen',
       shareGif: 'GIF laden',
       poseChallenges: 'Pose-Challenges',
-      poseCategories: { solo: 'Solo', couple: 'Paar', group: 'Gruppe', fun: 'Spaß' },
+      poseCategories: { solo: 'Solo', couple: 'Paar', group: 'Gruppe', fun: 'Spaß', meme: 'Meme' },
       remoteBoothTitle: 'Remote Fotobox',
       createRoom: 'Raum erstellen',
       joinRoom: 'Raum beitreten',
@@ -2067,7 +2180,7 @@ import Layout from '../layouts/Layout.astro';
       shareDownload: 'Baixar',
       shareGif: 'Baixar GIF',
       poseChallenges: 'Desafios de Poses',
-      poseCategories: { solo: 'Solo', couple: 'Casal', group: 'Grupo', fun: 'Diversão' },
+      poseCategories: { solo: 'Solo', couple: 'Casal', group: 'Grupo', fun: 'Diversão', meme: 'Meme' },
       remoteBoothTitle: 'Cabine Fotográfica Remota',
       createRoom: 'Criar Sala',
       joinRoom: 'Entrar na Sala',
@@ -2224,7 +2337,7 @@ import Layout from '../layouts/Layout.astro';
       shareDownload: 'Scarica',
       shareGif: 'Scarica GIF',
       poseChallenges: 'Sfide Pose',
-      poseCategories: { solo: 'Solo', couple: 'Coppia', group: 'Gruppo', fun: 'Divertimento' },
+      poseCategories: { solo: 'Solo', couple: 'Coppia', group: 'Gruppo', fun: 'Divertimento', meme: 'Meme' },
       remoteBoothTitle: 'Cabina Foto Remota',
       createRoom: 'Crea Stanza',
       joinRoom: 'Unisciti Stanza',
@@ -2381,7 +2494,7 @@ import Layout from '../layouts/Layout.astro';
       shareDownload: 'ダウンロード',
       shareGif: 'GIF保存',
       poseChallenges: 'ポーズチャレンジ',
-      poseCategories: { solo: 'ソロ', couple: 'カップル', group: 'グループ', fun: 'おもしろ' },
+      poseCategories: { solo: 'ソロ', couple: 'カップル', group: 'グループ', fun: 'おもしろ', meme: 'ミーム' },
       remoteBoothTitle: 'リモートフォトブース',
       createRoom: 'ルーム作成',
       joinRoom: 'ルーム参加',
@@ -2538,7 +2651,7 @@ import Layout from '../layouts/Layout.astro';
       shareDownload: '다운로드',
       shareGif: 'GIF 저장',
       poseChallenges: '포즈 챌린지',
-      poseCategories: { solo: '솔로', couple: '커플', group: '그룹', fun: '재미' },
+      poseCategories: { solo: '솔로', couple: '커플', group: '그룹', fun: '재미', meme: '밈' },
       remoteBoothTitle: '원격 포토부스',
       createRoom: '방 만들기',
       joinRoom: '방 참여',
@@ -2695,7 +2808,7 @@ import Layout from '../layouts/Layout.astro';
       shareDownload: '下载',
       shareGif: '下载 GIF',
       poseChallenges: '姿势挑战',
-      poseCategories: { solo: '独自', couple: '情侣', group: '团体', fun: '趣味' },
+      poseCategories: { solo: '独自', couple: '情侣', group: '团体', fun: '趣味', meme: '表情包' },
       remoteBoothTitle: '远程照相亭',
       createRoom: '创建房间',
       joinRoom: '加入房间',
@@ -2852,7 +2965,7 @@ import Layout from '../layouts/Layout.astro';
       shareDownload: 'डाउनलोड',
       shareGif: 'GIF डाउनलोड',
       poseChallenges: 'पोज़ चुनौतियां',
-      poseCategories: { solo: 'सोलो', couple: 'कपल', group: 'ग्रुप', fun: 'मज़ा' },
+      poseCategories: { solo: 'सोलो', couple: 'कपल', group: 'ग्रुप', fun: 'मज़ा', meme: 'मीम' },
       remoteBoothTitle: 'रिमोट फोटोबूथ',
       createRoom: 'कमरा बनाएं',
       joinRoom: 'कमरे में शामिल हों',
@@ -3009,7 +3122,7 @@ import Layout from '../layouts/Layout.astro';
       shareDownload: 'تنزيل',
       shareGif: 'تنزيل GIF',
       poseChallenges: 'تحديات الأوضاع',
-      poseCategories: { solo: 'فردي', couple: 'زوجي', group: 'مجموعة', fun: 'مرح' },
+      poseCategories: { solo: 'فردي', couple: 'زوجي', group: 'مجموعة', fun: 'مرح', meme: 'ميم' },
       remoteBoothTitle: 'كشك صور بعيد',
       createRoom: 'إنشاء غرفة',
       joinRoom: 'الانضمام للغرفة',
@@ -3166,7 +3279,7 @@ import Layout from '../layouts/Layout.astro';
       shareDownload: 'Скачать',
       shareGif: 'Скачать GIF',
       poseChallenges: 'Челленджи поз',
-      poseCategories: { solo: 'Соло', couple: 'Пара', group: 'Группа', fun: 'Веселье' },
+      poseCategories: { solo: 'Соло', couple: 'Пара', group: 'Группа', fun: 'Веселье', meme: 'Мем' },
       remoteBoothTitle: 'Удаленная ФотоБудка',
       createRoom: 'Создать комнату',
       joinRoom: 'Войти в комнату',
@@ -3309,6 +3422,7 @@ import Layout from '../layouts/Layout.astro';
   const formatPdf = document.getElementById('format-pdf');
   const formatGif = document.getElementById('format-gif');
   const tabFrame = document.getElementById('tab-frame');
+  const tabFrameBuilder = document.getElementById('tab-frame-builder');
   const tabFilter = document.getElementById('tab-filter');
   const tabSticker = document.getElementById('tab-sticker');
   const tabDoodle = document.getElementById('tab-doodle');
@@ -3318,6 +3432,7 @@ import Layout from '../layouts/Layout.astro';
   const tabShape = document.getElementById('tab-shape');
   const tabWatermark = document.getElementById('tab-watermark');
   const framePanel = document.getElementById('frame-panel');
+  const frameBuilderPanel = document.getElementById('frame-builder-panel');
   const filterPanel = document.getElementById('filter-panel');
   const stickerPanel = document.getElementById('sticker-panel');
   const doodlePanel = document.getElementById('doodle-panel');
@@ -3930,6 +4045,22 @@ import Layout from '../layouts/Layout.astro';
         { id: 'peace-signs', name: 'Peace Signs', poses: ['Classic V', 'Side Peace', 'Chin Peace', 'Double Peace'] },
         { id: 'cover-face', name: 'Cover Face', poses: ['Hands Over Eyes', 'Peekaboo', 'Mask On', 'Sunglasses'] },
         { id: 'concept-photo', name: 'Concept Photo', poses: ['Teaser 1', 'Teaser 2', 'Highlight', 'Group'] }
+      ]
+    },
+    'meme': {
+      name: 'Meme Booth',
+      icon: '😂',
+      challenges: [
+        { id: 'distracted-bf', name: 'Distracted Boyfriend', poses: ['Looking Back', 'Disapproving', 'Confident', 'Realization'] },
+        { id: 'drake', name: 'Drake Hotline Bling', poses: ['Reject', 'Approve', 'Strong Reject', 'Strong Approve'] },
+        { id: 'change-mind', name: 'Change My Mind', poses: ['Sitting Confident', 'Arms Crossed', 'Listening', 'Conceding'] },
+        { id: 'surprised-pikachu', name: 'Surprised Pikachu', poses: ['Neutral', 'Surprised', 'Shocked', 'Realization'] },
+        { id: 'this-is-fine', name: 'This Is Fine', poses: ['Sipping Coffee', 'Fire Starts', 'Ignoring', 'Melting'] },
+        { id: 'expanding-brain', name: 'Expanding Brain', poses: ['Small Brain', 'Normal Brain', 'Glowing Brain', 'Galaxy Brain'] },
+        { id: 'woman-yelling-cat', name: 'Woman Yelling at Cat', poses: ['Yelling', 'Pointing', 'Confused Cat', 'Calm Cat'] },
+        { id: 'success-kid', name: 'Success Kid', poses: ['Determined', 'Fist Pump', 'Victory', 'Smug'] },
+        { id: 'mocking-spongebob', name: 'Mocking SpongeBob', poses: ['Normal', 'Mocking', 'Retort', 'Confused'] },
+        { id: 'two-buttons', name: 'Two Buttons', poses: ['Sweating', 'First Choice', 'Second Choice', 'Panic'] }
       ]
     }
   };
@@ -4702,6 +4833,7 @@ import Layout from '../layouts/Layout.astro';
     });
     
     tabFrame?.addEventListener('click', () => switchTab('frame'));
+    tabFrameBuilder?.addEventListener('click', () => switchTab('frame-builder'));
     tabFilter?.addEventListener('click', () => switchTab('filter'));
     tabSticker?.addEventListener('click', () => switchTab('sticker'));
     tabDoodle?.addEventListener('click', () => switchTab('doodle'));
@@ -5229,6 +5361,795 @@ import Layout from '../layouts/Layout.astro';
         });
         ctx.stroke();
       });
+    }
+    
+    // Frame Builder functionality
+    let fbState = {
+      borderWidth: 10,
+      borderRadius: 0,
+      borderStyle: 'solid',
+      bottomExt: 0,
+      pattern: 'none',
+      patternOpacity: 0.5,
+      topText: '',
+      bottomText: '',
+      textColor: '#111111',
+      textFont: 'Inter',
+      baseFrameStyle: 'polaroid',
+      communityFrames: []
+    };
+    
+    function initFrameBuilder() {
+      // Render frame style options
+      renderFBFrameStyleOptions();
+      // Render pattern options
+      renderFBPatternOptions();
+      // Set up event listeners
+      setupFBEventListeners();
+      // Initial preview render
+      renderFBPreview();
+      
+      // Load community frames from localStorage
+      loadFBCommunityFrames();
+    }
+    
+    function renderFBFrameStyleOptions() {
+      const container = document.getElementById('fb-frame-style-options');
+      if (!container) return;
+      
+      const frameStyles = [
+        { id: 'none', name: 'None', preview: '□' },
+        { id: 'classic', name: 'Classic', preview: '▢' },
+        { id: 'vintage', name: 'Vintage', preview: '⬜' },
+        { id: 'polaroid', name: 'Polaroid', preview: '▭' },
+        { id: 'instagram', name: 'Instagram', preview: '◻️' },
+        { id: 'rounded', name: 'Rounded', preview: '⬜' },
+        { id: 'square', name: 'Square', preview: '■' },
+        { id: 'cinematic', name: 'Cinematic', preview: '▭' },
+        { id: 'booth', name: 'Booth Strip', preview: '▮' },
+        { id: 'framed', name: 'Framed', preview: '⬜' },
+        { id: 'minimal', name: 'Minimal', preview: '▢' },
+        { id: 'shadow', name: 'Shadow', preview: '▪' }
+      ];
+      
+      container.innerHTML = frameStyles.map(fs => `
+        <button data-style="${fs.id}" 
+          class="fb-style-btn px-4 py-2 rounded-lg border-2 text-sm font-medium transition-all whitespace-nowrap 
+            ${fbState.baseFrameStyle === fs.id 
+              ? 'border-[var(--color-primary)] bg-[var(--color-primary)] text-white' 
+              : 'border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] hover:border-[var(--color-primary)]'}"
+          aria-pressed="${fbState.baseFrameStyle === fs.id}"
+          aria-label="Select ${fs.name} frame style">
+          ${fs.preview} ${fs.name}
+        </button>
+      `).join('');
+    }
+    
+    function renderFBPatternOptions() {
+      const container = document.getElementById('fb-pattern-options');
+      if (!container) return;
+      
+      const patterns = [
+        { id: 'none', name: 'None' },
+        { id: 'christmas', name: 'Christmas' },
+        { id: 'wedding', name: 'Wedding' },
+        { id: 'valentine', name: 'Valentine' },
+        { id: 'birthday', name: 'Birthday' },
+        { id: 'halloween', name: 'Halloween' },
+        { id: 'newyear', name: 'New Year' },
+        { id: 'summer', name: 'Summer' },
+        { id: 'autumn', name: 'Autumn' },
+        { id: 'everyday', name: 'Everyday' },
+        { id: 'gingham', name: 'Gingham' },
+        { id: 'floral', name: 'Floral' },
+        { id: 'dots', name: 'Polka Dots' },
+        { id: 'hearts', name: 'Hearts' },
+        { id: 'daisies', name: 'Daisies' },
+        { id: 'leopard', name: 'Leopard' },
+        { id: 'cherries', name: 'Cherries' }
+      ];
+      
+      container.innerHTML = patterns.map(p => `
+        <button data-pattern="${p.id}" 
+          class="fb-pattern-btn px-3 py-2 rounded-lg border-2 text-xs font-medium transition-all whitespace-nowrap 
+            ${fbState.pattern === p.id 
+              ? 'border-[var(--color-primary)] bg-[var(--color-primary)] text-white' 
+              : 'border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] hover:border-[var(--color-primary)]'}"
+          aria-pressed="${fbState.pattern === p.id}"
+          aria-label="Select ${p.name} pattern">
+          ${p.name}
+        </button>
+      `).join('');
+    }
+    
+    function setupFBEventListeners() {
+      // Frame style selection
+      document.querySelectorAll('#fb-frame-style-options .fb-style-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          fbState.baseFrameStyle = btn.dataset.style;
+          renderFBFrameStyleOptions();
+          renderFBPreview();
+        });
+      });
+      
+      // Pattern selection
+      document.querySelectorAll('#fb-pattern-options .fb-pattern-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          fbState.pattern = btn.dataset.pattern;
+          renderFBPatternOptions();
+          renderFBPreview();
+        });
+      });
+      
+      // Border width
+      const borderWidthEl = document.getElementById('fb-border-width');
+      const borderWidthValueEl = document.getElementById('fb-border-width-value');
+      borderWidthEl?.addEventListener('input', (e) => {
+        fbState.borderWidth = parseInt(e.target.value);
+        borderWidthValueEl.textContent = fbState.borderWidth;
+        renderFBPreview();
+      });
+      
+      // Border radius
+      const borderRadiusEl = document.getElementById('fb-border-radius');
+      const borderRadiusValueEl = document.getElementById('fb-border-radius-value');
+      borderRadiusEl?.addEventListener('input', (e) => {
+        fbState.borderRadius = parseInt(e.target.value);
+        borderRadiusValueEl.textContent = fbState.borderRadius;
+        renderFBPreview();
+      });
+      
+      // Border style
+      const borderStyleEl = document.getElementById('fb-border-style');
+      borderStyleEl?.addEventListener('change', (e) => {
+        fbState.borderStyle = e.target.value;
+        renderFBPreview();
+      });
+      
+      // Bottom extension
+      const bottomExtEl = document.getElementById('fb-bottom-ext');
+      const bottomExtValueEl = document.getElementById('fb-bottom-ext-value');
+      bottomExtEl?.addEventListener('input', (e) => {
+        fbState.bottomExt = parseInt(e.target.value);
+        bottomExtValueEl.textContent = fbState.bottomExt + 'px';
+        renderFBPreview();
+      });
+      
+      // Pattern opacity
+      const patternOpacityEl = document.getElementById('fb-pattern-opacity');
+      const patternOpacityValueEl = document.getElementById('fb-pattern-opacity-value');
+      patternOpacityEl?.addEventListener('input', (e) => {
+        fbState.patternOpacity = parseInt(e.target.value) / 100;
+        patternOpacityValueEl.textContent = Math.round(fbState.patternOpacity * 100) + '%';
+        renderFBPreview();
+      });
+      
+      // Text inputs
+      document.getElementById('fb-top-text')?.addEventListener('input', (e) => {
+        fbState.topText = e.target.value;
+        renderFBPreview();
+      });
+      
+      document.getElementById('fb-bottom-text')?.addEventListener('input', (e) => {
+        fbState.bottomText = e.target.value;
+        renderFBPreview();
+      });
+      
+      document.getElementById('fb-text-color')?.addEventListener('input', (e) => {
+        fbState.textColor = e.target.value;
+        renderFBPreview();
+      });
+      
+      document.getElementById('fb-text-font')?.addEventListener('change', (e) => {
+        fbState.textFont = e.target.value;
+        renderFBPreview();
+      });
+      
+      // Save frame button
+      document.getElementById('fb-save-frame')?.addEventListener('click', () => {
+        saveFBCustomFrame();
+      });
+      
+      // Browse community frames
+      document.getElementById('fb-load-community')?.addEventListener('click', () => {
+        toggleFBCommunityGallery();
+      });
+      
+      // Close community gallery
+      document.getElementById('fb-close-community')?.addEventListener('click', () => {
+        document.getElementById('fb-community-gallery')?.classList.add('hidden');
+      });
+    }
+    
+    function renderFBPreview() {
+      const canvas = document.getElementById('fb-preview-canvas');
+      if (!canvas) return;
+      
+      const ctx = canvas.getContext('2d');
+      const dpr = window.devicePixelRatio || 1;
+      
+      // Preview dimensions (aspect ratio 3:4 for photo)
+      const previewWidth = 300;
+      const previewHeight = 400;
+      
+      canvas.width = previewWidth * dpr;
+      canvas.height = previewHeight * dpr;
+      canvas.style.width = previewWidth + 'px';
+      canvas.style.height = previewHeight + 'px';
+      ctx.scale(dpr, dpr);
+      
+      // Clear
+      ctx.clearRect(0, 0, previewWidth, previewHeight);
+      
+      // Draw background
+      ctx.fillStyle = '#f5f5f5';
+      ctx.fillRect(0, 0, previewWidth, previewHeight);
+      
+      // Calculate frame dimensions
+      const borderW = fbState.borderWidth;
+      const bottomExt = fbState.bottomExt;
+      const frameWidth = previewWidth - borderW * 2;
+      const frameHeight = previewHeight - borderW * 2 - bottomExt;
+      const frameX = borderW;
+      const frameY = borderW;
+      
+      // Draw frame background
+      ctx.fillStyle = '#ffffff';
+      drawRoundedRect(ctx, frameX, frameY, frameWidth, frameHeight, fbState.borderRadius);
+      ctx.fill();
+      
+      // Draw border
+      if (fbState.borderStyle !== 'none' && borderW > 0) {
+        ctx.strokeStyle = '#333333';
+        ctx.lineWidth = borderW;
+        ctx.setLineDash(getLineDash(fbState.borderStyle, borderW));
+        drawRoundedRect(ctx, frameX + borderW/2, frameY + borderW/2, frameWidth - borderW, frameHeight - borderW, fbState.borderRadius - borderW/2);
+        ctx.stroke();
+        ctx.setLineDash([]);
+      }
+      
+      // Draw pattern
+      if (fbState.pattern !== 'none') {
+        drawFBPattern(ctx, frameX, frameY, frameWidth, frameHeight, fbState.borderRadius, fbState.patternOpacity);
+      }
+      
+      // Draw bottom extension (Polaroid style)
+      if (bottomExt > 0) {
+        const extY = frameY + frameHeight;
+        ctx.fillStyle = '#ffffff';
+        drawRoundedRect(ctx, frameX, extY, frameWidth, bottomExt, 0);
+        ctx.fill();
+        
+        if (fbState.borderStyle !== 'none' && borderW > 0) {
+          ctx.strokeStyle = '#333333';
+          ctx.lineWidth = borderW;
+          ctx.setLineDash(getLineDash(fbState.borderStyle, borderW));
+          ctx.beginPath();
+          ctx.moveTo(frameX + borderW/2, extY);
+          ctx.lineTo(frameX + borderW/2, extY + bottomExt);
+          ctx.lineTo(frameX + frameWidth - borderW/2, extY + bottomExt);
+          ctx.lineTo(frameX + frameWidth - borderW/2, extY);
+          ctx.stroke();
+          ctx.setLineDash([]);
+        }
+        
+        // Draw bottom text
+        if (fbState.bottomText) {
+          ctx.fillStyle = fbState.textColor;
+          ctx.font = `bold ${Math.max(12, bottomExt * 0.4)}px ${fbState.textFont}`;
+          ctx.textAlign = 'center';
+          ctx.fillText(fbState.bottomText, previewWidth / 2, extY + bottomExt * 0.65);
+        }
+      }
+      
+      // Draw top text
+      if (fbState.topText) {
+        ctx.fillStyle = fbState.textColor;
+        ctx.font = `bold ${Math.max(12, borderW * 0.8)}px ${fbState.textFont}`;
+        ctx.textAlign = 'center';
+        ctx.fillText(fbState.topText, previewWidth / 2, frameY - 5);
+      }
+      
+      // Draw "Photo Area" placeholder
+      ctx.fillStyle = '#e0e0e0';
+      ctx.font = '14px Inter';
+      ctx.textAlign = 'center';
+      ctx.fillText('📷 Photo Area', previewWidth / 2, previewHeight / 2);
+    }
+    
+    function drawRoundedRect(ctx, x, y, width, height, radius) {
+      if (radius <= 0) {
+        ctx.beginPath();
+        ctx.rect(x, y, width, height);
+        return;
+      }
+      const r = Math.min(radius, width / 2, height / 2);
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + width - r, y);
+      ctx.quadraticCurveTo(x + width, y, x + width, y + r);
+      ctx.lineTo(x + width, y + height - r);
+      ctx.quadraticCurveTo(x + width, y + height, x + width - r, y + height);
+      ctx.lineTo(x + r, y + height);
+      ctx.quadraticCurveTo(x, y + height, x, y + height - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+    }
+    
+    function getLineDash(style, width) {
+      switch (style) {
+        case 'dashed': return [width * 3, width * 2];
+        case 'dotted': return [width, width * 2];
+        case 'double': return [width, width, width * 2, width];
+        default: return [];
+      }
+    }
+    
+    function drawFBPattern(ctx, x, y, width, height, radius, opacity) {
+      ctx.save();
+      ctx.globalAlpha = opacity;
+      
+      // Clip to rounded rect
+      drawRoundedRect(ctx, x, y, width, height, radius);
+      ctx.clip();
+      
+      const patternType = fbState.pattern;
+      
+      switch (patternType) {
+        case 'dots':
+          drawDotsPattern(ctx, x, y, width, height);
+          break;
+        case 'hearts':
+          drawHeartsPattern(ctx, x, y, width, height);
+          break;
+        case 'daisies':
+          drawDaisiesPattern(ctx, x, y, width, height);
+          break;
+        case 'gingham':
+          drawGinghamPattern(ctx, x, y, width, height);
+          break;
+        case 'floral':
+          drawFloralPattern(ctx, x, y, width, height);
+          break;
+        case 'leopard':
+          drawLeopardPattern(ctx, x, y, width, height);
+          break;
+        case 'cherries':
+          drawCherriesPattern(ctx, x, y, width, height);
+          break;
+        case 'christmas':
+          drawChristmasPattern(ctx, x, y, width, height);
+          break;
+        case 'wedding':
+          drawWeddingPattern(ctx, x, y, width, height);
+          break;
+        case 'valentine':
+          drawValentinePattern(ctx, x, y, width, height);
+          break;
+        case 'birthday':
+          drawBirthdayPattern(ctx, x, y, width, height);
+          break;
+        case 'halloween':
+          drawHalloweenPattern(ctx, x, y, width, height);
+          break;
+        case 'newyear':
+          drawNewYearPattern(ctx, x, y, width, height);
+          break;
+        case 'summer':
+          drawSummerPattern(ctx, x, y, width, height);
+          break;
+        case 'autumn':
+          drawAutumnPattern(ctx, x, y, width, height);
+          break;
+        case 'everyday':
+          drawEverydayPattern(ctx, x, y, width, height);
+          break;
+      }
+      
+      ctx.restore();
+    }
+    
+    // Pattern drawing functions (simplified versions for preview)
+    function drawDotsPattern(ctx, x, y, w, h) {
+      ctx.fillStyle = '#ec4899';
+      const spacing = 20;
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          ctx.beginPath();
+          ctx.arc(i, j, 3, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+    }
+    
+    function drawHeartsPattern(ctx, x, y, w, h) {
+      ctx.fillStyle = '#ef4444';
+      const spacing = 30;
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          drawHeart(ctx, i, j, 6);
+        }
+      }
+    }
+    
+    function drawHeart(ctx, x, y, size) {
+      ctx.beginPath();
+      ctx.moveTo(x, y);
+      ctx.bezierCurveTo(x - size/2, y - size/2, x - size, y + size/3, x, y + size);
+      ctx.bezierCurveTo(x + size, y + size/3, x + size/2, y - size/2, x, y);
+      ctx.fill();
+    }
+    
+    function drawDaisiesPattern(ctx, x, y, w, h) {
+      ctx.fillStyle = '#22c55e';
+      const spacing = 25;
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          drawDaisy(ctx, i, j, 5);
+        }
+      }
+    }
+    
+    function drawDaisy(ctx, x, y, size) {
+      for (let i = 0; i < 8; i++) {
+        const angle = (i * Math.PI * 2) / 8;
+        const px = x + Math.cos(angle) * size;
+        const py = y + Math.sin(angle) * size;
+        ctx.beginPath();
+        ctx.arc(px, py, size/2, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.fillStyle = '#facc15';
+      ctx.beginPath();
+      ctx.arc(x, y, size/2, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    
+    function drawGinghamPattern(ctx, x, y, w, h) {
+      ctx.strokeStyle = '#6b7280';
+      ctx.lineWidth = 1;
+      ctx.globalAlpha = 0.3;
+      const spacing = 15;
+      for (let i = x; i < x + w; i += spacing) {
+        ctx.beginPath();
+        ctx.moveTo(i, y);
+        ctx.lineTo(i, y + h);
+        ctx.stroke();
+      }
+      for (let j = y; j < y + h; j += spacing) {
+        ctx.beginPath();
+        ctx.moveTo(x, j);
+        ctx.lineTo(x + w, j);
+        ctx.stroke();
+      }
+    }
+    
+    function drawFloralPattern(ctx, x, y, w, h) {
+      ctx.fillStyle = '#f472b6';
+      const spacing = 30;
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          drawFlower(ctx, i, j, 6);
+        }
+      }
+    }
+    
+    function drawFlower(ctx, x, y, size) {
+      for (let i = 0; i < 5; i++) {
+        const angle = (i * Math.PI * 2) / 5 - Math.PI/2;
+        const px = x + Math.cos(angle) * size;
+        const py = y + Math.sin(angle) * size;
+        ctx.beginPath();
+        ctx.arc(px, py, size/1.5, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.fillStyle = '#facc15';
+      ctx.beginPath();
+      ctx.arc(x, y, size/2, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    
+    function drawLeopardPattern(ctx, x, y, w, h) {
+      ctx.fillStyle = '#78350f';
+      const spacing = 35;
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          const offsetX = (Math.random() - 0.5) * 10;
+          const offsetY = (Math.random() - 0.5) * 10;
+          ctx.beginPath();
+          ctx.ellipse(i + offsetX, j + offsetY, 8 + Math.random() * 4, 4 + Math.random() * 3, Math.random() * Math.PI, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+    }
+    
+    function drawCherriesPattern(ctx, x, y, w, h) {
+      ctx.fillStyle = '#dc2626';
+      const spacing = 30;
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          ctx.beginPath();
+          ctx.arc(i - 3, j, 5, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.beginPath();
+          ctx.arc(i + 3, j, 5, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = '#65a30d';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(i - 3, j - 5);
+          ctx.quadraticCurveTo(i, j - 10, i + 3, j - 5);
+          ctx.stroke();
+        }
+      }
+    }
+    
+    function drawChristmasPattern(ctx, x, y, w, h) {
+      const icons = ['❄️', '🎄', '⭐', '🎁', '🔔'];
+      const spacing = 35;
+      ctx.font = '16px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          ctx.fillText(icons[Math.floor(Math.random() * icons.length)], i, j);
+        }
+      }
+    }
+    
+    function drawWeddingPattern(ctx, x, y, w, h) {
+      ctx.fillStyle = '#ec4899';
+      const spacing = 30;
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          drawHeart(ctx, i, j, 5);
+        }
+      }
+    }
+    
+    function drawValentinePattern(ctx, x, y, w, h) {
+      drawHeartsPattern(ctx, x, y, w, h);
+    }
+    
+    function drawBirthdayPattern(ctx, x, y, w, h) {
+      const icons = ['🎂', '🎈', '🎉', '🎁', '🥳'];
+      const spacing = 35;
+      ctx.font = '16px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          ctx.fillText(icons[Math.floor(Math.random() * icons.length)], i, j);
+        }
+      }
+    }
+    
+    function drawHalloweenPattern(ctx, x, y, w, h) {
+      const icons = ['🎃', '👻', '🕷️', '🦇', '🍬'];
+      const spacing = 35;
+      ctx.font = '16px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          ctx.fillText(icons[Math.floor(Math.random() * icons.length)], i, j);
+        }
+      }
+    }
+    
+    function drawNewYearPattern(ctx, x, y, w, h) {
+      const icons = ['🎆', '🥂', '🎊', '✨', '2026'];
+      const spacing = 35;
+      ctx.font = '16px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          ctx.fillText(icons[Math.floor(Math.random() * icons.length)], i, j);
+        }
+      }
+    }
+    
+    function drawSummerPattern(ctx, x, y, w, h) {
+      const icons = ['☀️', '🌊', '🏖️', '🍉', '🕶️'];
+      const spacing = 35;
+      ctx.font = '16px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          ctx.fillText(icons[Math.floor(Math.random() * icons.length)], i, j);
+        }
+      }
+    }
+    
+    function drawAutumnPattern(ctx, x, y, w, h) {
+      const icons = ['🍂', '🍁', '🎃', '☕', '🧣'];
+      const spacing = 35;
+      ctx.font = '16px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          ctx.fillText(icons[Math.floor(Math.random() * icons.length)], i, j);
+        }
+      }
+    }
+    
+    function drawEverydayPattern(ctx, x, y, w, h) {
+      ctx.strokeStyle = '#9ca3af';
+      ctx.lineWidth = 1;
+      ctx.globalAlpha = 0.2;
+      const spacing = 20;
+      for (let i = x; i < x + w; i += spacing) {
+        for (let j = y; j < y + h; j += spacing) {
+          ctx.beginPath();
+          ctx.arc(i, j, 2, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+      }
+    }
+    
+    function saveFBCustomFrame() {
+      const frameData = {
+        id: 'custom-' + Date.now(),
+        name: 'Custom Frame ' + new Date().toLocaleDateString(),
+        ...fbState,
+        createdAt: new Date().toISOString()
+      };
+      
+      fbState.communityFrames.unshift(frameData);
+      if (fbState.communityFrames.length > 50) {
+        fbState.communityFrames = fbState.communityFrames.slice(0, 50);
+      }
+      
+      localStorage.setItem('snapgrid-custom-frames', JSON.stringify(fbState.communityFrames));
+      renderFBCommunityFrames();
+      
+      // Show success feedback
+      const btn = document.getElementById('fb-save-frame');
+      const originalText = btn.textContent;
+      btn.textContent = 'Saved! ✓';
+      btn.classList.add('bg-green-600');
+      setTimeout(() => {
+        btn.textContent = originalText;
+        btn.classList.remove('bg-green-600');
+      }, 2000);
+    }
+    
+    function loadFBCommunityFrames() {
+      try {
+        const saved = localStorage.getItem('snapgrid-custom-frames');
+        if (saved) {
+          fbState.communityFrames = JSON.parse(saved);
+        }
+      } catch (e) {
+        console.warn('Failed to load community frames:', e);
+      }
+    }
+    
+    function toggleFBCommunityGallery() {
+      const gallery = document.getElementById('fb-community-gallery');
+      if (!gallery) return;
+      
+      if (gallery.classList.contains('hidden')) {
+        renderFBCommunityFrames();
+        gallery.classList.remove('hidden');
+      } else {
+        gallery.classList.add('hidden');
+      }
+    }
+    
+    function renderFBCommunityFrames() {
+      const container = document.getElementById('fb-community-grid');
+      if (!container) return;
+      
+      if (fbState.communityFrames.length === 0) {
+        container.innerHTML = '<div class="text-center text-[var(--color-text-secondary)] py-8 px-4">No community frames yet. Be the first to create one!</div>';
+        return;
+      }
+      
+      container.innerHTML = fbState.communityFrames.map((frame, index) => `
+        <button data-frame-index="${index}" 
+          class="fb-community-frame flex-shrink-0 w-32 h-40 bg-[var(--color-bg-secondary)] rounded-xl border border-[var(--color-border)] p-2 flex flex-col items-center cursor-pointer transition-all hover:border-[var(--color-primary)] hover:shadow-lg"
+          aria-label="Use ${frame.name} frame">
+          <canvas class="w-full h-24 mx-auto" data-fb-preview="${frame.id}"></canvas>
+          <span class="text-xs text-center mt-1 text-[var(--color-text)] truncate w-full">${frame.name}</span>
+        </button>
+      `).join('');
+      
+      // Render mini previews for each community frame
+      fbState.communityFrames.forEach((frame, index) => {
+        const canvas = container.querySelector(`canvas[data-fb-preview="${frame.id}"]`);
+        if (canvas) renderFBCommunityMiniPreview(canvas, frame);
+      });
+      
+      // Add click handlers
+      container.querySelectorAll('.fb-community-frame').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const index = parseInt(btn.dataset.frameIndex);
+          applyFBCommunityFrame(index);
+        });
+      });
+    }
+    
+    function renderFBCommunityMiniPreview(canvas, frame) {
+      const ctx = canvas.getContext('2d');
+      const dpr = window.devicePixelRatio || 1;
+      const w = 100;
+      const h = 130;
+      
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      canvas.style.width = w + 'px';
+      canvas.style.height = h + 'px';
+      ctx.scale(dpr, dpr);
+      
+      // Simplified version of renderFBPreview
+      ctx.fillStyle = '#f5f5f5';
+      ctx.fillRect(0, 0, w, h);
+      
+      const borderW = Math.min(frame.borderWidth || 10, 8);
+      const bottomExt = Math.min(frame.bottomExt || 0, 30);
+      const frameWidth = w - borderW * 2;
+      const frameHeight = h - borderW * 2 - bottomExt;
+      const frameX = borderW;
+      const frameY = borderW;
+      
+      ctx.fillStyle = '#ffffff';
+      drawRoundedRect(ctx, frameX, frameY, frameWidth, frameHeight, frame.borderRadius || 0);
+      ctx.fill();
+      
+      if (frame.borderStyle !== 'none' && borderW > 0) {
+        ctx.strokeStyle = '#333333';
+        ctx.lineWidth = borderW;
+        ctx.setLineDash(getLineDash(frame.borderStyle, borderW));
+        drawRoundedRect(ctx, frameX + borderW/2, frameY + borderW/2, frameWidth - borderW, frameHeight - borderW, (frame.borderRadius || 0) - borderW/2);
+        ctx.stroke();
+        ctx.setLineDash([]);
+      }
+      
+      if (frame.pattern && frame.pattern !== 'none') {
+        drawFBPattern(ctx, frameX, frameY, frameWidth, frameHeight, frame.borderRadius || 0, frame.patternOpacity || 0.5);
+      }
+    }
+    
+    function applyFBCommunityFrame(index) {
+      const frame = fbState.communityFrames[index];
+      if (!frame) return;
+      
+      fbState = { ...fbState, ...frame };
+      
+      // Update UI
+      renderFBFrameStyleOptions();
+      renderFBPatternOptions();
+      document.getElementById('fb-border-width').value = fbState.borderWidth;
+      document.getElementById('fb-border-width-value').textContent = fbState.borderWidth;
+      document.getElementById('fb-border-radius').value = fbState.borderRadius;
+      document.getElementById('fb-border-radius-value').textContent = fbState.borderRadius;
+      document.getElementById('fb-border-style').value = fbState.borderStyle;
+      document.getElementById('fb-bottom-ext').value = fbState.bottomExt;
+      document.getElementById('fb-bottom-ext-value').textContent = fbState.bottomExt + 'px';
+      document.getElementById('fb-pattern-opacity').value = Math.round(fbState.patternOpacity * 100);
+      document.getElementById('fb-pattern-opacity-value').textContent = Math.round(fbState.patternOpacity * 100) + '%';
+      document.getElementById('fb-top-text').value = fbState.topText || '';
+      document.getElementById('fb-bottom-text').value = fbState.bottomText || '';
+      document.getElementById('fb-text-color').value = fbState.textColor;
+      document.getElementById('fb-text-font').value = fbState.textFont;
+      
+      renderFBPreview();
+      
+      // Close gallery
+      document.getElementById('fb-community-gallery')?.classList.add('hidden');
+      
+      // Also apply to the main frame selection
+      state.frame = fbState.baseFrameStyle;
+      state.frameColor = 'white';
+      state.framePattern = fbState.pattern;
+      renderFrameOptions();
+      renderFramePatternOptions();
+      renderResultsStrip();
     }
     
     // Drawing event handlers
@@ -6345,6 +7266,7 @@ import Layout from '../layouts/Layout.astro';
   function switchTab(tab) {
     const tabs = { 
       frame: tabFrame, 
+      'frame-builder': tabFrameBuilder,
       filter: tabFilter, 
       sticker: tabSticker,
       doodle: tabDoodle,
@@ -6356,6 +7278,7 @@ import Layout from '../layouts/Layout.astro';
     };
     const panels = { 
       frame: framePanel, 
+      'frame-builder': frameBuilderPanel,
       filter: filterPanel, 
       sticker: stickerPanel,
       doodle: doodlePanel,
@@ -6383,6 +7306,9 @@ import Layout from '../layouts/Layout.astro';
     }
     if (tab === 'doodle') {
       initDoodleCanvas();
+    }
+    if (tab === 'frame-builder') {
+      initFrameBuilder();
     }
   }
 

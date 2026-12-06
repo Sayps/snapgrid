@@ -1,0 +1,34 @@
+=== Build & Deploy Verification started at 2026-12-06T11:51:37.009Z ===
+[STDOUT] 🏗️  Build & Deploy Verification
+[STDOUT] ================================
+[STDOUT] 📅 2026-12-06T11:51:37.067Z
+[STDERR] (node:29760) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[STDOUT] 📝 Running type check...
+[STDOUT]    ⚠️  Type check had warnings (non-blocking)
+[STDOUT] 🔨 Running npm run build...
+[STDOUT] ✅ Build successful
+[STDOUT] 🔍 Verifying build output...
+[STDOUT]    Pages found: 15
+   Missing pages: 12
+   Total pages in dist: 90
+[STDOUT]    ⚠️  Missing pages: /features/, /terms/, /blog/free-online-photobooth-no-signup, /blog/korean-4-cut-photo-booth-guide, /blog/photo-booth-ideas-for-events, /blog/photo-booth-poses-guide, /blog/vintage-photo-booth-filters-guide, /blog/photo-booth-props-diy-guide, /blog/digital-vs-physical-photo-strips, /blog/photo-booth-caption-ideas
+[STDOUT] 🔄 Checking for regressions...
+[STDOUT] 🔍 Verifying build output...
+[STDOUT]    Pages found: 15
+   Missing pages: 12
+   Total pages in dist: 90
+[STDOUT]    ⚠️  Missing pages: /features/, /terms/, /blog/free-online-photobooth-no-signup, /blog/korean-4-cut-photo-booth-guide, /blog/photo-booth-ideas-for-events, /blog/photo-booth-poses-guide, /blog/vintage-photo-booth-filters-guide, /blog/photo-booth-props-diy-guide, /blog/digital-vs-physical-photo-strips, /blog/photo-booth-caption-ideas
+   ✅ 0 regressions detected
+📋 Checking git status...
+[STDOUT]    ⚠️  Uncommitted changes
+   Changes: M .automation-state/competitiveIntelReport.json,  M .automation-state/competitorCrawl.json,  M .automation-state/contentGapAnalysis.json,  M .automation-state/serpTracking.json,  M docs/research/competitive-intel/crawl-summary-2026-12-06.md,  M docs/research/competitive-intel/crawls/bopbooth-latest.json,  M docs/research/competitive-intel/crawls/lensbooth-latest.json,  M docs/research/competitive-intel/crawls/photoboothOnline-latest.json,  M docs/research/competitive-intel/crawls/rollbooth-latest.json,  M docs/research/competitive-intel/latest-summary.md
+[STDOUT] 📦 Committing build artifacts...
+[STDOUT] 🚀 Pushing to origin/master...
+[STDOUT] ✅ Deployed to GitHub Pages
+🌐 Verifying deployment...
+[STDOUT]    ✅ Deployment artifacts verified
+[STDOUT] 
+✅ Build & Deploy completed successfully!
+
+=== Completed in 10714ms with exit code 0 ===

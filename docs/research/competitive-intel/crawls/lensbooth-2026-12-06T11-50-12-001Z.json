@@ -1,0 +1,6038 @@
+{
+  "siteId": "lensbooth",
+  "siteName": "LensBooth",
+  "baseUrl": "https://lensbooth.app",
+  "crawledAt": "2026-12-06T11:48:56.881Z",
+  "pages": {
+    "/": {
+      "url": "https://lensbooth.app/",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Photo card",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Quad",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Christmas",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Wedding",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Halloween",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "Photo strip size guide →",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Read Article →",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "standard 2×6 inch photobooth strip sizes and dimensions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "how to print photo strips at home",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "creative photo strip ideas",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "photo booth pose ideas",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "how to host a virtual photo booth party",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Strip Sizes &amp; Dimensions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Poses",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "How to Print Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Create Photo Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Virtual Photo Booth",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Filters",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        }
+      ],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb",
+          "#facc15",
+          "#4da6ff",
+          "#ff6de4",
+          "#2ab09c",
+          "#ffe100",
+          "#10b981",
+          "#ffcc4d",
+          "#664500",
+          "#dd2e44",
+          "#e95f28"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations",
+          "Framer Motion"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Free Online Photobooth for Long-Distance Couples | LensBooth",
+        "description": "LensBooth is the first-ever online photobooth for long-distance couples, friends and family. Snap live photo strips solo, as a duo or with a squad. Free, no app.",
+        "h1": "",
+        "h2s": [
+          "Help improve LensBooth",
+          "Submit Your Strip",
+          "Submission Received",
+          "Help us improve LensBooth",
+          "Help us improve LensBooth",
+          "Thank you!",
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "LensBooth",
+            "url": "https://lensbooth.app",
+            "description": "LensBooth is the first-ever online photobooth for long-distance couples, friends and family. Snap live photo strips solo, as a duo or with a squad. Free, no app.",
+            "image": "https://lensbooth.app/assets/lensbooth-preview.jpg?v=038c858a",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Web Browser, iOS, Android, macOS, Windows",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "Free online photo booth",
+              "Real-time synchronized Duo Booth for couples, friends and family",
+              "Squad Booth: live photo strips for 3 or 4 people",
+              "Life4Cuts style 4-frame photo strips",
+              "Polaroid-style instant frames and collages",
+              "Vintage film, B&W, and retro color filters",
+              "Webcam photo booth for laptop, tablet, and phone",
+              "No app download or account required",
+              "300 DPI print-ready photo strip download",
+              "100% private with local in-browser processing",
+              "Build Together: design a cozy 3D scene with someone in real time, with voice chat",
+              "Studio keepsakes: voice cassettes, handwritten-style letters and an anonymous radio"
+            ],
+            "author": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "dateModified": "2026-10-09",
+            "screenshot": "https://lensbooth.app/assets/lensbooth-preview.jpg?v=038c858a"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is LensBooth?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "LensBooth is the first-ever online photo booth for taking pictures together from anywhere. Whether you're capturing solo memories, connecting with a long-distance partner, hanging out with friends miles apart, or catching up with family, you can step into the same virtual booth and create timeless photo strips and instant frame collages in real time."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is LensBooth truly free, and are there watermarks?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. LensBooth is 100% free to use. There are no subscriptions, no paywalls, no hidden fees, and zero watermarks added to your downloaded photo strips or instant cards."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need to download an app or create an account?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No app installation is required. LensBooth runs directly in any modern browser on mobile, tablet, or desktop. You can start shooting immediately as a guest without creating an account. Optional Google Sign-In is available if you want to sync, manage, and back up your saved photo strips across devices."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do Duo Booth and Squad Booth work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Start a Duo Booth for two people or a Squad Booth for 3 or 4. LensBooth creates a private invite link and a booth code (6 characters for Duo, 8 for Squad). Share either with the people you want in the booth. Once everyone joins, all the live cameras appear together, one countdown snaps everyone at the same moment, and everyone receives the finished photo strip."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are my photos private?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Privacy is built into our core architecture. For guest sessions, photo capture, vintage filter rendering, and strip assembly happen 100% locally on your device. We do not permanently store booth photos on our servers, and your photos are never used for AI training. If you sign in, your saved strips are stored securely in your private account."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I print my photo strips at home?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Exported photo strips and instant cards are generated in ultra-crisp, high-resolution formats (300 DPI print-ready). They match standard 2x6 inch photobooth strip proportions and 3x4 instant card sizes, making them perfect for home photo printers, print kiosks, or scrapbooks."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which devices and browsers are supported?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "LensBooth works seamlessly on modern versions of Chrome, Safari, Firefox, and Edge across iOS (iPhone & iPad), Android, macOS, Windows, and Linux. No special hardware or plugins required."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What styles and layouts are available?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can create classic multi-frame vertical photo strips (3-frame and 4-frame) or choose Instant Frames with single portrait, 2-photo stack, 3-photo storyboard, and 4-photo collage layouts. Customize your creations with authentic retro film filters, custom frame border colors, stickers, and timestamps."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use LensBooth for parties or virtual events?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. LensBooth is great for weddings, birthdays, baby showers, long-distance date nights, and virtual meetups. Share a link or generate a QR code so guests can join directly from their own phones and capture memories instantly."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I make Life4Cuts or Korean-style 4-cut photo strips?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. LensBooth is a popular free online alternative to Korean Life4Cuts booths. You can capture classic 4-frame vertical strips, customize with pastel and vintage border designs, apply retro film filters, and download high-resolution 300 DPI strips ready for phone cases, scrapbooks, or printing at home."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I make Polaroid-style photos with the booth?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. In addition to multi-frame strips, you can select Instant Frames to generate classic Polaroid-style photos with iconic white borders, vintage film filters, and custom timestamps in single-photo, 2-photo stack, 3-photo story, or 2x2 collage layouts."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is LensBooth World?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "LensBooth World is a free 3D city walk in the browser. Create your 3D avatar, explore iconic cities like Bengaluru, New York City, or Japan (Tokyo, Kyoto and Osaka) together, and discover eighteen famous places with working LensBooth kiosks to take virtual photo strips together. Invite one person or a group of up to six with a private link. No app, no account, and completely free."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is LensBooth Build Together?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "LensBooth Build Together lets two people design a cozy 3D scene together in real time, right in the browser. Pick a scene like movie night, a café, a rooftop, a picnic, Halloween or Christmas, send your person the invite link, and place sofas, lamps, treats and decor together while you talk by voice. Style the walls and floor, add your own photos, then save the finished scene as a photo or a short video. It is free, needs no account, and the scene is deleted an hour after you both leave."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is LensBooth Letters?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "LensBooth Letters is a free digital love letter maker. Write your message directly on the page, add photos or photo strips, include a date, location and small decorations, then fold the letter and place it in an envelope before sharing it. No account needed - open Letters to start."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is LensBooth Cassette?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "LensBooth Cassette lets you record an actual voice message onto a digital cassette. Customize the cover and label, add one photo, write a short note, then record, preview and re-record until it sounds right. The receiver watches the cassette slide into a player before it plays. Try LensBooth Cassette."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is LensBooth Radio?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "LensBooth Radio is a vintage tabletop radio where tuning the dial plays real, anonymous voice messages left by other visitors. You can listen, move to the next stranger, or record and broadcast a message of your own - every message is automatically checked for safety before it airs. Nothing on LensBooth Radio is live. Tune in at LensBooth Radio."
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://lensbooth.app/#organization",
+            "name": "LensBooth",
+            "url": "https://lensbooth.app",
+            "description": "A free online photobooth for long-distance couples, friends and family to take photo strips together from anywhere.",
+            "foundingDate": "2026-06-13",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://lensbooth.app/assets/lensbooth-logo-512.png?v=1955069d",
+              "width": 512,
+              "height": 512
+            },
+            "sameAs": [
+              "https://instagram.com/app.lensbooth",
+              "https://x.com/lensboothapp",
+              "https://in.pinterest.com/lensboothapp/",
+              "https://www.producthunt.com/products/lensbooth"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "email": "support@lensbooth.app",
+              "url": "https://lensbooth.app/contact",
+              "availableLanguage": "en"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "IN"
+            },
+            "founder": {
+              "@type": "Person",
+              "name": "Kishan Naik",
+              "url": "https://lensbooth.app/about#author"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://lensbooth.app/#website",
+            "url": "https://lensbooth.app",
+            "name": "LensBooth",
+            "description": "Create photo strips online with your long-distance partner, friends or family, or use the solo booth. Free and browser-based.",
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en"
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/",
+        "ogTags": {
+          "title": "Free Online Photobooth for Long-Distance Couples | LensBooth",
+          "description": "LensBooth is the first-ever online photobooth for long-distance couples, friends and family. Snap live photo strips solo, as a duo or with a squad. Free, no app.",
+          "image": "https://lensbooth.app/assets/lensbooth-preview.jpg?v=038c858a",
+          "image:secure_url": "https://lensbooth.app/assets/lensbooth-preview.jpg?v=038c858a",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "A LensBooth photo strip of four frames, created in a browser photo booth",
+          "url": "https://lensbooth.app/",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "Free Online Photobooth for Long-Distance Couples | LensBooth",
+          "description": "LensBooth is the first-ever online photobooth for long-distance couples, friends and family. Snap live photo strips solo, as a duo or with a squad. Free, no app.",
+          "image": "https://lensbooth.app/assets/lensbooth-preview.jpg?v=038c858a",
+          "image:alt": "A LensBooth photo strip of four frames, created in a browser photo booth"
+        }
+      },
+      "textLength": 13647
+    },
+    "/booth": {
+      "url": "https://lensbooth.app/booth",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": false,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": true,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 4,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Quad",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "camera troubleshooting guide",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        }
+      ],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb",
+          "#ffe100",
+          "#ff6de4",
+          "#4da6ff",
+          "#2ab09c"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Online Photo Booth - No App, No Account | LensBooth",
+        "description": "Take photo strips online for free. Snap retro strips solo, or live with a friend or your squad. No app or signup needed - works on any device.",
+        "h1": "",
+        "h2s": [
+          "Got a Code?",
+          "A real photo booth in your browser",
+          "Solo, Duo or Squad",
+          "How Duo Booth works",
+          "What you end up with",
+          "What you need to get started",
+          "Privacy &amp; your photos",
+          "Need help or have questions?",
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://lensbooth.app/booth",
+            "url": "https://lensbooth.app/booth",
+            "name": "Online Photo Booth - No App, No Account",
+            "description": "Take photo strips online, free. Snap solo, with a friend or with your squad - even across distance. No download, no signup. Just open your browser and start shooting.",
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://lensbooth.app/assets/lensbooth-preview.jpg?v=038c858a"
+            },
+            "mainEntity": {
+              "@type": "WebApplication",
+              "name": "LensBooth Booth",
+              "applicationCategory": "MultimediaApplication",
+              "operatingSystem": "Web",
+              "browserRequirements": "Requires a modern web browser with camera access",
+              "url": "https://lensbooth.app/booth",
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              },
+              "publisher": {
+                "@id": "https://lensbooth.app/#organization"
+              },
+              "featureList": [
+                "Solo booth - single-user photo strip capture",
+                "Duo booth - live side-by-side capture with a remote friend",
+                "Invite by link or booth code",
+                "Instant download, no account required"
+              ]
+            },
+            "dateModified": "2026-08-21"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://lensbooth.app/#website",
+            "url": "https://lensbooth.app",
+            "name": "LensBooth",
+            "description": "Create photo strips online with your long-distance partner or friends, or use the solo booth. Free and browser-based.",
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en"
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/booth",
+        "ogTags": {
+          "title": "Online Photo Booth - No App, No Account | LensBooth",
+          "description": "Take photo strips online for free. Snap retro strips solo, or live with a friend or your squad. No app or signup needed - works on any device.",
+          "image": "https://lensbooth.app/assets/og/og-booth.jpg?v=21083982",
+          "image:secure_url": "https://lensbooth.app/assets/og/og-booth.jpg?v=21083982",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "A LensBooth Duo Booth camera screen with a printed photo strip",
+          "url": "https://lensbooth.app/booth",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "Online Photo Booth - No App, No Account | LensBooth",
+          "description": "Take photo strips online for free. Snap retro strips solo, or live with a friend or your squad. No app or signup needed - works on any device.",
+          "image": "https://lensbooth.app/assets/og/og-booth.jpg?v=21083982",
+          "image:alt": "A LensBooth Duo Booth camera screen with a printed photo strip"
+        }
+      },
+      "textLength": 3923
+    },
+    "/studio": {
+      "url": "https://lensbooth.app/studio",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "Strip Sizes &amp; Dimensions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Poses",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "How to Print Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Create Photo Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Virtual Photo Booth",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Filters",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        }
+      ],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif",
+          "inherit !important",
+          "&quot"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "LensBooth Studio: Fun Long Distance Activities for Couples &amp; Friends",
+        "description": "Fun long distance activities for couples and friends to stay close. Explore 3D worlds, create shared keepsakes, send voice cassettes, and write photo letters.",
+        "h1": "",
+        "h2s": [
+          "Your world. Your people. Your memories.",
+          "Create your own little world.",
+          "Make a cassette. Record your voice. Send it.",
+          "Write a letter. Add your photos. Send it.",
+          "Tune in. Hear a stranger. Leave something nice.",
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "@id": "https://lensbooth.app/studio",
+            "url": "https://lensbooth.app/studio",
+            "name": "LensBooth Studio: Fun Long Distance Activities for Couples & Friends",
+            "description": "Fun long distance activities for couples and friends to stay close. Explore 3D worlds, create shared keepsakes, send voice cassettes, and write photo letters.",
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en",
+            "dateModified": "2026-10-15",
+            "hasPart": [
+              {
+                "@id": "https://lensbooth.app/studio/world"
+              },
+              {
+                "@id": "https://lensbooth.app/studio/build-together"
+              },
+              {
+                "@id": "https://lensbooth.app/studio/cassette"
+              },
+              {
+                "@id": "https://lensbooth.app/studio/letters"
+              },
+              {
+                "@id": "https://lensbooth.app/studio/radio"
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/studio",
+        "ogTags": {
+          "title": "LensBooth Studio: Fun Long Distance Activities for Couples &amp; Friends",
+          "description": "Fun long distance activities for couples and friends to stay close. Explore 3D worlds, create shared keepsakes, send voice cassettes, and write photo letters.",
+          "image": "https://lensbooth.app/assets/og/og-studio.jpg?v=820a9831",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "LensBooth Studio: a letter, a voice cassette, a 3D scene and a retro radio",
+          "url": "https://lensbooth.app/studio",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "LensBooth Studio: Fun Long Distance Activities for Couples &amp; Friends",
+          "description": "Fun long distance activities for couples and friends to stay close. Explore 3D worlds, create shared keepsakes, send voice cassettes, and write photo letters.",
+          "image": "https://lensbooth.app/assets/og/og-studio.jpg?v=820a9831",
+          "image:alt": "LensBooth Studio: a letter, a voice cassette, a 3D scene and a retro radio"
+        }
+      },
+      "textLength": 2084
+    },
+    "/studio/world": {
+      "url": "https://lensbooth.app/studio/world",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "Strip Sizes &amp; Dimensions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Poses",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "How to Print Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Create Photo Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Virtual Photo Booth",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Filters",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        }
+      ],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif",
+          "inherit !important",
+          "&quot"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "LensBooth World: Explore 3D Cities With Friends | LensBooth",
+        "description": "Create your 3D avatar, explore Bengaluru, New York and Japan with friends, and make photo strips together at eighteen iconic places. Free, in your browser.",
+        "h1": "What should your friends call you?",
+        "h2s": [
+          "Pick a destination",
+          "Bengaluru",
+          "Welcome to Bengaluru!",
+          "Your strip is ready",
+          "Invite a friend",
+          "Take a strip with…",
+          "Talk while you explore?",
+          "Sound settings",
+          "Community Spotlight",
+          "Leave the city?",
+          "The 3D view stopped",
+          "City Completed!",
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "@id": "https://lensbooth.app/studio/world",
+            "url": "https://lensbooth.app/studio/world",
+            "name": "LensBooth World",
+            "alternateName": "LensBooth World: Your world. Your people. Your memories.",
+            "applicationCategory": "EntertainmentApplication",
+            "browserRequirements": "Requires JavaScript and WebGL",
+            "image": "https://lensbooth.app/assets/og/og-world.jpg?v=de407677",
+            "screenshot": "https://lensbooth.app/assets/studio/studio-world-preview_2x.webp?v=216c06db",
+            "featureList": [
+              "Create a 3D avatar: face, skin tone, hair, outfit and glasses",
+              "Explore Bengaluru, New York City and Japan",
+              "Eighteen LensBooths at iconic places: Vidhana Soudha, Bangalore Palace, Church Street, UB City, ISKCON Temple, St. Mary's Basilica, Times Square, Central Park, Brooklyn Bridge, One World Trade Center, 30 Rockefeller Plaza, The Oculus, Shibuya Crossing, Tokyo Tower, Senso-ji, Fushimi Inari Taisha (Kyoto), Meguro River (Tokyo) and Dotonbori (Osaka)",
+              "Invite one friend or a group of up to six with a private link",
+              "Make photo strips together and download them free"
+            ],
+            "operatingSystem": "Any",
+            "description": "Create your 3D avatar, explore Bengaluru, New York and Japan with friends, and make photo strips together at eighteen iconic places. Free, in your browser.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "dateModified": "2026-10-15",
+            "inLanguage": "en"
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/studio/world",
+        "ogTags": {
+          "title": "LensBooth World: Explore 3D Cities With Friends | LensBooth",
+          "description": "Create your 3D avatar, explore Bengaluru, New York and Japan with friends, and make photo strips together at eighteen iconic places. Free, in your browser.",
+          "image": "https://lensbooth.app/assets/og/og-world.jpg?v=de407677",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "LensBooth World: two friends as 3D avatars at Tokyo Tower with their shared photo strip",
+          "url": "https://lensbooth.app/studio/world",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "LensBooth World: Explore 3D Cities With Friends | LensBooth",
+          "description": "Create your 3D avatar, explore Bengaluru, New York and Japan with friends, and make photo strips together at eighteen iconic places. Free, in your browser.",
+          "image": "https://lensbooth.app/assets/og/og-world.jpg?v=de407677",
+          "image:alt": "LensBooth World: two friends as 3D avatars at Tokyo Tower with their shared photo strip"
+        }
+      },
+      "textLength": 1065
+    },
+    "/studio/build-together": {
+      "url": "https://lensbooth.app/studio/build-together",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Christmas",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Halloween",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "Strip Sizes &amp; Dimensions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Poses",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "How to Print Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Create Photo Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Virtual Photo Booth",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Filters",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        }
+      ],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Build Together: Design a Cozy 3D Scene Together | LensBooth",
+        "description": "Pick a cozy 3D scene and design it together in real time with your partner or friends. Talk while you build, then save a photo or video. Free, in your browser.",
+        "h1": "Invite someone to build with you.",
+        "h2s": [
+          "Pick your scene",
+          "Join a build",
+          "Talk while you build",
+          "Ready to finish?",
+          "Your video",
+          "Keep this moment",
+          "We couldn't connect you right now.",
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "@id": "https://lensbooth.app/studio/build-together",
+            "url": "https://lensbooth.app/studio/build-together",
+            "name": "LensBooth Build Together",
+            "applicationCategory": "EntertainmentApplication",
+            "operatingSystem": "Any",
+            "description": "Pick a cozy 3D scene and design it together in real time with your partner or friends. Talk while you build, then save a photo or video. Free, in your browser.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": "Seven 3D scenes, 150+ objects to place, real-time building for two with a live partner cursor, voice chat while you build, 40+ wall and floor finishes in any colour, style each wall on its own, your own photos as frames and patterns, photo and video keepsakes",
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en",
+            "dateModified": "2026-10-09"
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/studio/build-together",
+        "ogTags": {
+          "title": "Build Together: Design a Cozy 3D Scene Together | LensBooth",
+          "description": "Pick a cozy 3D scene and design it together in real time with your partner or friends. Talk while you build, then save a photo or video. Free, in your browser.",
+          "image": "https://lensbooth.app/assets/og/og-build-together.jpg?v=3db0ac7c",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "Build Together: cozy 3D movie night, picnic and Christmas scenes",
+          "url": "https://lensbooth.app/studio/build-together",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "Build Together: Design a Cozy 3D Scene Together | LensBooth",
+          "description": "Pick a cozy 3D scene and design it together in real time with your partner or friends. Talk while you build, then save a photo or video. Free, in your browser.",
+          "image": "https://lensbooth.app/assets/og/og-build-together.jpg?v=3db0ac7c",
+          "image:alt": "Build Together: cozy 3D movie night, picnic and Christmas scenes"
+        }
+      },
+      "textLength": 1467
+    },
+    "/studio/cassette": {
+      "url": "https://lensbooth.app/studio/cassette",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": false,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Golden",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "flexbox"
+      },
+      "seoData": {
+        "title": "Make a Digital Cassette: Record a Voice Tape | LensBooth",
+        "description": "Make a nostalgic digital cassette: pick a tape, put a photo and a note on the label, record a voice message and share it as a link. Free, no account needed.",
+        "h1": "",
+        "h2s": [
+          "Your cassette is ready.",
+          "How Cassette works",
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "@id": "https://lensbooth.app/studio/cassette",
+            "url": "https://lensbooth.app/studio/cassette",
+            "name": "LensBooth Cassette",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Any",
+            "description": "Make a digital cassette with a photo and a note on the label, record a voice message, and share it as a private link.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en",
+            "dateModified": "2026-09-16"
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/studio/cassette",
+        "ogTags": {
+          "title": "Make a Digital Cassette: Record a Voice Tape | LensBooth",
+          "description": "Make a nostalgic digital cassette: pick a tape, put a photo and a note on the label, record a voice message and share it as a link. Free, no account needed.",
+          "image": "https://lensbooth.app/assets/og/og-cassette.jpg?v=0c26b5a5",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "Two retro cassette tapes, pink and yellow",
+          "url": "https://lensbooth.app/studio/cassette",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "Make a Digital Cassette: Record a Voice Tape | LensBooth",
+          "description": "Make a nostalgic digital cassette: pick a tape, put a photo and a note on the label, record a voice message and share it as a link. Free, no account needed.",
+          "image": "https://lensbooth.app/assets/og/og-cassette.jpg?v=0c26b5a5",
+          "image:alt": "Two retro cassette tapes, pink and yellow"
+        }
+      },
+      "textLength": 307
+    },
+    "/studio/letters": {
+      "url": "https://lensbooth.app/studio/letters",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Sepia",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb",
+          "#fbf6ec",
+          "#f5eada",
+          "#fcfbf7",
+          "#f3eddf",
+          "#efe4ce",
+          "#fdfdfb",
+          "#2b2a28",
+          "#1f3352",
+          "#5a4326",
+          "#9e2438",
+          "#5a5a57"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif",
+          "Caveat, cursive",
+          "Kalam, cursive",
+          "&quot",
+          "Satoshi, -apple-system, BlinkMacSystemFont, &quot"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Write a Handwritten Letter Online Free | LensBooth Studio",
+        "description": "Write a free handwritten-style letter online. Choose paper, ink and fonts, add photos, then share it as a private link or save it to print. No account needed.",
+        "h1": "Letters - LensBooth Studio",
+        "h2s": [
+          "Details",
+          "Your photo strips",
+          "Stickers",
+          "How Letters works",
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "@id": "https://lensbooth.app/studio/letters",
+            "url": "https://lensbooth.app/studio/letters",
+            "name": "LensBooth Letters",
+            "applicationCategory": "DesignApplication",
+            "operatingSystem": "Any",
+            "description": "Write a free handwritten-style digital letter with paper, ink and handwriting font choices, add photos, then share it as a private link or save it to print.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en",
+            "dateModified": "2026-09-15"
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/studio/letters",
+        "ogTags": {
+          "title": "Write a Handwritten Letter Online Free | LensBooth Studio",
+          "description": "Write a free handwritten-style letter online. Choose paper, ink and fonts, add photos, then share it as a private link or save it to print. No account needed.",
+          "image": "https://lensbooth.app/assets/og/og-letters.jpg?v=88ccac37",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "A handwritten-style letter with a photo strip and a kraft envelope",
+          "url": "https://lensbooth.app/studio/letters",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "Write a Handwritten Letter Online Free | LensBooth Studio",
+          "description": "Write a free handwritten-style letter online. Choose paper, ink and fonts, add photos, then share it as a private link or save it to print. No account needed.",
+          "image": "https://lensbooth.app/assets/og/og-letters.jpg?v=88ccac37",
+          "image:alt": "A handwritten-style letter with a photo strip and a kraft envelope"
+        }
+      },
+      "textLength": 149
+    },
+    "/studio/radio": {
+      "url": "https://lensbooth.app/studio/radio",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": false,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": false,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb",
+          "#e9fff6",
+          "#a1dac3",
+          "#ffe3d8",
+          "#fd4d36",
+          "#e7e0c7",
+          "#2df312",
+          "#d70d08",
+          "#98664a"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "flexbox"
+      },
+      "seoData": {
+        "title": "LensBooth Radio: Anonymous Voice Messages | LensBooth",
+        "description": "Tune into LensBooth Radio, hear anonymous voice messages from strangers, and leave one of your own.",
+        "h1": "",
+        "h2s": [
+          "Someone recorded this for you.",
+          "It’s quiet on the air right now.",
+          "The signal slipped away.",
+          "Say something kind to a stranger.",
+          "Your message is ready.",
+          "You’re on the air.",
+          "We can’t put that on the air.",
+          "That’s all for today.",
+          "Sending is paused.",
+          "Report this message?",
+          "Kind. Anonymous. Real.",
+          "How this radio works",
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "@id": "https://lensbooth.app/studio/radio",
+            "url": "https://lensbooth.app/studio/radio",
+            "name": "LensBooth Radio",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Any",
+            "description": "Tune into LensBooth Radio, hear anonymous voice messages from strangers, and leave one of your own.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en",
+            "dateModified": "2026-09-17"
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/studio/radio",
+        "ogTags": {
+          "title": "LensBooth Radio: Anonymous Voice Messages | LensBooth",
+          "description": "Tune into LensBooth Radio, hear anonymous voice messages from strangers, and leave one of your own.",
+          "image": "https://lensbooth.app/assets/og/og-radio.jpg?v=6b600c16",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "The green LensBooth Radio with an FM dial",
+          "url": "https://lensbooth.app/studio/radio",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "LensBooth Radio: Anonymous Voice Messages | LensBooth",
+          "description": "Tune into LensBooth Radio, hear anonymous voice messages from strangers, and leave one of your own.",
+          "image": "https://lensbooth.app/assets/og/og-radio.jpg?v=6b600c16",
+          "image:alt": "The green LensBooth Radio with an FM dial"
+        }
+      },
+      "textLength": 613
+    },
+    "/strips": {
+      "url": "https://lensbooth.app/strips",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": true,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 2,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Meme",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Christmas",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "photo strip sizes and dimensions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "how to print photo strips at home",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "how to share photo strips on Instagram",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "lighting guide",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "webcam quality tips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "printing photo strips at home",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Strip Ideas",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Aesthetic Looks",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        }
+      ],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb",
+          "#544855",
+          "#896059",
+          "#652e2c",
+          "#a27966",
+          "#b6a291",
+          "#5f3b2e",
+          "#7f3a2b",
+          "#cbb9b1",
+          "#9f786a",
+          "#aa9e7e",
+          "#371141"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Free Photo Strip Maker - Retro &amp; Life4Cuts | LensBooth",
+        "description": "Free online photo strip maker. Create retro 4-frame strips, Korean Life4Cuts styles, and Polaroid frames with vintage filters. 100% free, no app needed.",
+        "h1": "",
+        "h2s": [
+          "Free photo strip maker online - vintage filters &amp; custom frames",
+          "Two ways to snap photo booth strips online",
+          "How this photo strip maker works",
+          "What you can do with your photos",
+          "Privacy and how your photos are handled",
+          "Photo strip questions",
+          "Ready to snap?",
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "@id": "https://lensbooth.app/strips",
+            "url": "https://lensbooth.app/strips",
+            "name": "Free Photo Strip Maker - Vintage Filters & Frames",
+            "description": "Pick a style, snap your shots, download your strip - free. 15+ vintage and retro designs, solo or with a friend. No account, no app, just your browser.",
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en",
+            "mainEntity": {
+              "@type": "ItemList",
+              "name": "LensBooth photo strip styles",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Classic"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "LensBooth Classic"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Retro Film"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Vintage Postage"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 5,
+                  "name": "Pixel Quest"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 6,
+                  "name": "Web Rush"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 7,
+                  "name": "Birthday Bliss"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 8,
+                  "name": "Lucky Clover"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 9,
+                  "name": "Denim Dreams"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 10,
+                  "name": "Heartline"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 11,
+                  "name": "Cherry Crush"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 12,
+                  "name": "Cat Club"
+                }
+              ],
+              "numberOfItems": 12
+            },
+            "dateModified": "2026-08-21"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://lensbooth.app/#website",
+            "url": "https://lensbooth.app",
+            "name": "LensBooth",
+            "description": "Create photo strips online with your long-distance partner or friends, or use the solo booth. Free and browser-based.",
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What size is a LensBooth photo strip?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A LensBooth strip follows the classic vertical photo booth proportions, so it prints cleanly at the traditional 2 x 6 inch strip size and sits neatly on an A6 or A4 sheet when you print several at once."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I change the frame after I have taken my photos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Pick any style before you start, and you can restyle the same set of photos afterwards without shooting again."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between a photo strip and an instant frame?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A photo strip takes several photos in a row with a countdown before each shot and stacks them vertically. An instant frame captures a single framed photo, or a small layout such as a two-photo stack, a three-photo storyboard or a 2x2 collage."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need an account to use a strip style?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Every style is free and available immediately. There is no sign-up, no subscription and nothing to pay for."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use a strip style in Duo Booth with a friend?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Every photo strip style works in both Solo Booth and Duo Booth, so you and a friend in another location end up on the same strip."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I make Life4Cuts or Korean-style photo strips?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. LensBooth lets you create authentic Korean 4-cut (Life4Cuts) photo strips directly in your browser. Choose our 4-frame vertical layout, pick cute pastel or vintage border styles, and download crisp 300 DPI strips ready for your phone case or printing."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I make Polaroid-style photos with this strip maker?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Switch to the Instant Frames tab to produce Polaroid-style prints with classic white borders, retro color filters, and custom timestamps in single-portrait, 2-photo stack, 3-photo story, or 2x2 collage layouts."
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "LensBooth Photo Strip Maker",
+            "url": "https://lensbooth.app/strips",
+            "description": "Free online photo strip maker. Create retro 4-frame vertical strips, Korean Life4Cuts styles, and Polaroid-style instant frames with vintage filters.",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Web Browser, iOS, Android, macOS, Windows",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "Free online photo strip maker",
+              "Classic 3-frame and 4-frame vertical strips",
+              "Korean Life4Cuts style photo strips",
+              "Polaroid-style instant frame layouts",
+              "15+ vintage and aesthetic frame borders",
+              "Retro film, B&W, and pastel color filters",
+              "Synchronized remote duo booth capture",
+              "Print-ready 300 DPI 2x6 strip exports",
+              "No app download and no account required"
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "HowTo",
+            "name": "How to Make a Photo Strip Online for Free",
+            "description": "Step-by-step guide to creating free digital and printable photo strips online using LensBooth.",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "Choose your style",
+                "text": "Select from 15+ aesthetic vertical strip designs or Polaroid-style instant frames."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "Open the booth",
+                "text": "Open the free photo booth in your browser to shoot solo or send an invite link for a live Duo Booth."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "Pose for the countdown",
+                "text": "Strike your poses through automated 3-second countdowns."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 4,
+                "name": "Download and print",
+                "text": "Instantly export your finished high-resolution, watermark-free photo strip."
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/strips",
+        "ogTags": {
+          "title": "Free Photo Strip Maker - Retro &amp; Life4Cuts | LensBooth",
+          "description": "Free online photo strip maker. Create retro 4-frame strips, Korean Life4Cuts styles, and Polaroid frames with vintage filters. 100% free, no app needed.",
+          "image": "https://lensbooth.app/assets/og/og-strips.jpg?v=8568897d",
+          "image:secure_url": "https://lensbooth.app/assets/og/og-strips.jpg?v=8568897d",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "LensBooth photo strip styles and instant frame layouts",
+          "url": "https://lensbooth.app/strips",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "Free Photo Strip Maker - Retro &amp; Life4Cuts | LensBooth",
+          "description": "Free online photo strip maker. Create retro 4-frame strips, Korean Life4Cuts styles, and Polaroid frames with vintage filters. 100% free, no app needed.",
+          "image": "https://lensbooth.app/assets/og/og-strips.jpg?v=8568897d",
+          "image:alt": "LensBooth photo strip styles and instant frame layouts"
+        }
+      },
+      "textLength": 6922
+    },
+    "/blog": {
+      "url": "https://lensbooth.app/blog",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": true,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 48
+      },
+      "layouts": [
+        {
+          "name": "Puri",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Christmas",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Wedding",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Graduation",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Halloween",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "Long Distance",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photography",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Party Ideas",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Beginner Guides",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Printing &amp; Keeping",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Camera Tips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Social Media",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Solo Sessions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Nostalgia &amp; History",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Strip Sizes &amp; Dimensions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Poses",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "How to Print Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Create Photo Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Virtual Photo Booth",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Filters",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        }
+      ],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Photo Booth Guides, Ideas &amp; Stories | LensBooth",
+        "description": "Guides, ideas and stories about online photo booths and photo strips - how-tos, pose and prop ideas, occasion guides, lighting tips and photo booth history.",
+        "h1": "",
+        "h2s": [
+          "All 48 articles",
+          "Browse by topic",
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Blog",
+            "@id": "https://lensbooth.app/blog",
+            "name": "LensBooth Blog",
+            "url": "https://lensbooth.app/blog",
+            "description": "Guides, ideas and stories about online photo booths, photo strips and creating memories from anywhere.",
+            "inLanguage": "en",
+            "dateModified": "2026-09-18T00:00:00Z",
+            "publisher": {
+              "@type": "Organization",
+              "name": "LensBooth",
+              "url": "https://lensbooth.app",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://lensbooth.app/assets/lensbooth-logo-512.png?v=1955069d",
+                "width": 512,
+                "height": 512
+              }
+            },
+            "blogPost": [
+              {
+                "@type": "BlogPosting",
+                "headline": "The Story Behind LensBooth",
+                "url": "https://lensbooth.app/blog/the-story-behind-lensbooth",
+                "datePublished": "2026-06-13T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Why We Built Duo Booth",
+                "url": "https://lensbooth.app/blog/why-we-built-shared-booth",
+                "datePublished": "2026-07-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "LensBooth vs GetAngie: The First Ever Online Photobooth for Couples",
+                "url": "https://lensbooth.app/blog/lensbooth-vs-getangie",
+                "datePublished": "2026-09-23T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "What Is a Virtual Photo Booth, and Can You Use One With Someone Far Away?",
+                "url": "https://lensbooth.app/blog/what-is-a-virtual-photo-booth",
+                "datePublished": "2026-06-17T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "How to Create Photo Strips Online, Solo or With Someone Far Away",
+                "url": "https://lensbooth.app/blog/how-to-create-photo-strips-online",
+                "datePublished": "2026-06-17T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "The Best Virtual Photo Booth for Friends and Couples, Depending on Where You Are",
+                "url": "https://lensbooth.app/blog/best-virtual-photo-booth-for-friends-and-couples",
+                "datePublished": "2026-06-17T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "10 Creative Photo Strip Ideas to Try",
+                "url": "https://lensbooth.app/blog/10-creative-photo-strip-ideas",
+                "datePublished": "2026-06-17T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "25 Photo Booth Pose Ideas You'll Actually Want to Try",
+                "url": "https://lensbooth.app/blog/photo-booth-pose-ideas",
+                "datePublished": "2026-07-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "25 Virtual Date Ideas for Long-Distance Couples",
+                "url": "https://lensbooth.app/blog/virtual-date-ideas",
+                "datePublished": "2026-07-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "How to Start a Photo Strip Tradition You'll Never Regret",
+                "url": "https://lensbooth.app/blog/photo-strip-tradition",
+                "datePublished": "2026-07-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "The Comeback of Photo Strips: Why They're Trending Again in 2026",
+                "url": "https://lensbooth.app/blog/the-comeback-of-photo-strips",
+                "datePublished": "2026-07-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Why Printed Photos Still Matter",
+                "url": "https://lensbooth.app/blog/why-printed-photos-still-matter",
+                "datePublished": "2026-08-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Photo Booth Culture Around the World",
+                "url": "https://lensbooth.app/blog/photo-booth-culture-around-the-world",
+                "datePublished": "2026-08-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "The History of the Photo Booth",
+                "url": "https://lensbooth.app/blog/history-of-the-photo-booth",
+                "datePublished": "2026-08-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "How to Get the Vintage Film Look",
+                "url": "https://lensbooth.app/blog/vintage-film-photo-aesthetic",
+                "datePublished": "2026-08-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Photo Booth Filters Explained",
+                "url": "https://lensbooth.app/blog/photo-booth-filters-explained",
+                "datePublished": "2026-08-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Why Black and White Photo Strips Look So Good",
+                "url": "https://lensbooth.app/blog/black-and-white-photo-strips",
+                "datePublished": "2026-08-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "How to Make Your Webcam Photos Look Better",
+                "url": "https://lensbooth.app/blog/webcam-photo-quality-tips",
+                "datePublished": "2026-08-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "How to Light a Photo Booth Properly",
+                "url": "https://lensbooth.app/blog/photo-booth-lighting-guide",
+                "datePublished": "2026-08-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "16 Virtual Team Building Ideas That Are Not Forced Fun",
+                "url": "https://lensbooth.app/blog/virtual-team-building-photo-ideas",
+                "datePublished": "2026-08-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Virtual Birthday Party Ideas That Work",
+                "url": "https://lensbooth.app/blog/virtual-birthday-party-ideas",
+                "datePublished": "2026-08-06T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "6 Creative Ways to Make Digital Memories Online",
+                "url": "https://lensbooth.app/blog/creative-ways-to-make-digital-memories-online",
+                "datePublished": "2026-09-18T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "How to Make a Digital Cassette With Your Voice, Photos & Memories",
+                "url": "https://lensbooth.app/blog/digital-cassette-voice-message",
+                "datePublished": "2026-09-18T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "How to Make a Digital Love Letter Online With Photos & Memories",
+                "url": "https://lensbooth.app/blog/digital-love-letter-online",
+                "datePublished": "2026-09-18T00:00:00Z"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Hear Anonymous Voice Messages From Strangers",
+                "url": "https://lensbooth.app/blog/anonymous-voice-messages-tiny-radio",
+                "datePublished": "2026-09-18T00:00:00Z"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": "LensBooth Blog",
+            "url": "https://lensbooth.app/blog",
+            "mainEntity": {
+              "@type": "ItemList",
+              "numberOfItems": 43,
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "url": "https://lensbooth.app/blog/the-story-behind-lensbooth",
+                  "name": "The Story Behind LensBooth"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "url": "https://lensbooth.app/blog/why-we-built-shared-booth",
+                  "name": "Why We Built Duo Booth"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "url": "https://lensbooth.app/blog/what-is-a-virtual-photo-booth",
+                  "name": "What Is a Virtual Photo Booth, and Can You Share One?"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "url": "https://lensbooth.app/blog/how-to-create-photo-strips-online",
+                  "name": "How to Create Photo Strips Online, Solo or Together"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 5,
+                  "url": "https://lensbooth.app/blog/best-virtual-photo-booth-for-friends-and-couples",
+                  "name": "The Best Virtual Photo Booth for Friends and Couples"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 6,
+                  "url": "https://lensbooth.app/blog/10-creative-photo-strip-ideas",
+                  "name": "10 Creative Photo Strip Ideas to Try"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 7,
+                  "url": "https://lensbooth.app/blog/photo-booth-pose-ideas",
+                  "name": "25 Photo Booth Pose Ideas You'll Actually Want to Try"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 8,
+                  "url": "https://lensbooth.app/blog/virtual-date-ideas",
+                  "name": "25 Virtual Date Ideas That Are Actually Fun (2026)"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 9,
+                  "url": "https://lensbooth.app/blog/photo-strip-tradition",
+                  "name": "How to Start a Photo Strip Tradition You'll Never Regret"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 10,
+                  "url": "https://lensbooth.app/blog/the-comeback-of-photo-strips",
+                  "name": "The Comeback of Photo Strips: Why They're Trending Again in 2026"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 11,
+                  "url": "https://lensbooth.app/blog/why-printed-photos-still-matter",
+                  "name": "Why Printed Photos Still Matter"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 12,
+                  "url": "https://lensbooth.app/blog/photo-booth-culture-around-the-world",
+                  "name": "Photo Booth Culture Around the World"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 13,
+                  "url": "https://lensbooth.app/blog/history-of-the-photo-booth",
+                  "name": "The History of the Photo Booth"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 14,
+                  "url": "https://lensbooth.app/blog/vintage-film-photo-aesthetic",
+                  "name": "How to Get the Vintage Film Look"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 15,
+                  "url": "https://lensbooth.app/blog/photo-booth-filters-explained",
+                  "name": "Photo Booth Filters Explained"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 16,
+                  "url": "https://lensbooth.app/blog/black-and-white-photo-strips",
+                  "name": "Why Black and White Photo Strips Look So Good"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 17,
+                  "url": "https://lensbooth.app/blog/webcam-photo-quality-tips",
+                  "name": "How to Make Your Webcam Photos Look Better"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 18,
+                  "url": "https://lensbooth.app/blog/photo-booth-lighting-guide",
+                  "name": "How to Light a Photo Booth Properly"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 19,
+                  "url": "https://lensbooth.app/blog/virtual-team-building-photo-ideas",
+                  "name": "16 Virtual Team Building Ideas That Are Not Forced Fun"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 20,
+                  "url": "https://lensbooth.app/blog/virtual-birthday-party-ideas",
+                  "name": "Virtual Birthday Party Ideas That Work"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 21,
+                  "url": "https://lensbooth.app/blog/how-to-stay-close-with-long-distance-friends",
+                  "name": "How to Stay Close With Long-Distance Friends"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 22,
+                  "url": "https://lensbooth.app/blog/long-distance-relationship-activities",
+                  "name": "20 Long-Distance Relationship Activities"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 23,
+                  "url": "https://lensbooth.app/blog/baby-shower-photo-booth-ideas",
+                  "name": "18 Baby Shower Photo Booth Ideas"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 24,
+                  "url": "https://lensbooth.app/blog/valentines-day-photo-ideas",
+                  "name": "22 Valentine's Day Photo Ideas for Couples"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 25,
+                  "url": "https://lensbooth.app/blog/new-year-photo-booth-ideas",
+                  "name": "18 New Year's Eve Photo Booth Ideas"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 26,
+                  "url": "https://lensbooth.app/blog/halloween-photo-booth-ideas",
+                  "name": "20 Halloween Photo Booth Ideas"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 27,
+                  "url": "https://lensbooth.app/blog/christmas-photo-booth-ideas",
+                  "name": "20 Christmas Photo Booth Ideas"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 28,
+                  "url": "https://lensbooth.app/blog/graduation-photo-ideas",
+                  "name": "18 Graduation Photo Ideas Beyond the Cap and Gown"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 29,
+                  "url": "https://lensbooth.app/blog/birthday-photo-booth-ideas",
+                  "name": "20 Birthday Photo Booth Ideas Worth Repeating"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 30,
+                  "url": "https://lensbooth.app/blog/wedding-photo-booth-ideas",
+                  "name": "Wedding Photo Booth Ideas That Actually Get Used"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 31,
+                  "url": "https://lensbooth.app/blog/what-to-do-with-photo-strips",
+                  "name": "24 Things to Do With Your Photo Strips"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 32,
+                  "url": "https://lensbooth.app/blog/aesthetic-photo-strip-ideas",
+                  "name": "Aesthetic Photo Strip Ideas: 6 Looks"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 33,
+                  "url": "https://lensbooth.app/blog/best-friend-photo-ideas",
+                  "name": "20 Best Friend Photo Ideas Worth Keeping"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 34,
+                  "url": "https://lensbooth.app/blog/solo-photo-booth-ideas",
+                  "name": "18 Solo Photo Booth Ideas for Shooting Alone"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 35,
+                  "url": "https://lensbooth.app/blog/photo-booth-theme-ideas",
+                  "name": "22 Photo Booth Theme Ideas"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 36,
+                  "url": "https://lensbooth.app/blog/photo-strip-caption-ideas",
+                  "name": "120 Photo Strip Captions for Every Mood"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 37,
+                  "url": "https://lensbooth.app/blog/photo-booth-prop-ideas",
+                  "name": "34 Photo Booth Prop Ideas That Actually Work"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 38,
+                  "url": "https://lensbooth.app/blog/how-to-host-a-virtual-photo-booth-party",
+                  "name": "How to Host a Virtual Photo Booth Party"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 39,
+                  "url": "https://lensbooth.app/blog/browser-photo-booth-vs-app",
+                  "name": "Browser Photo Booth vs App, an Honest Comparison"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 40,
+                  "url": "https://lensbooth.app/blog/fix-camera-not-working-in-browser",
+                  "name": "Camera Not Working in Your Browser? 6 Fixes"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 41,
+                  "url": "https://lensbooth.app/blog/how-to-share-photo-strips-on-instagram",
+                  "name": "How to Share Photo Strips on Instagram"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 42,
+                  "url": "https://lensbooth.app/blog/photo-strip-sizes-and-dimensions",
+                  "name": "Photo Strip Sizes and Dimensions Explained"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 43,
+                  "url": "https://lensbooth.app/blog/how-to-print-photo-strips-at-home",
+                  "name": "How to Print Photo Strips at Home"
+                }
+              ]
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://lensbooth.app"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://lensbooth.app/blog"
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/blog",
+        "ogTags": {
+          "title": "Photo Booth Guides, Ideas &amp; Stories | LensBooth",
+          "description": "Guides, ideas and stories about online photo booths and photo strips - how-tos, pose and prop ideas, occasion guides, lighting tips and photo booth history.",
+          "image": "https://lensbooth.app/assets/og/og-blog.jpg?v=eecb47e1",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "The LensBooth Blog: covers of four photo booth guides",
+          "url": "https://lensbooth.app/blog",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "Photo Booth Guides, Ideas &amp; Stories | LensBooth",
+          "description": "Guides, ideas and stories about online photo booths and photo strips - how-tos, pose and prop ideas, occasion guides, lighting tips and photo booth history.",
+          "image": "https://lensbooth.app/assets/og/og-blog.jpg?v=eecb47e1",
+          "image:alt": "The LensBooth Blog: covers of four photo booth guides"
+        }
+      },
+      "textLength": 9607
+    },
+    "/about": {
+      "url": "https://lensbooth.app/about",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Puri",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "Strip Sizes &amp; Dimensions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Poses",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "How to Print Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Create Photo Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Virtual Photo Booth",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Filters",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        }
+      ],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb",
+          "#ffe100",
+          "#2ab09c",
+          "#ff6de4",
+          "#c80d32"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif",
+          "var(--font-main)"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "About LensBooth - Free Virtual Photo Booth",
+        "description": "LensBooth is the first online photo booth built for long-distance relationships. Take photo strips together from anywhere, free, with no app or account.",
+        "h1": "",
+        "h2s": [
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://lensbooth.app/#organization",
+            "name": "LensBooth",
+            "url": "https://lensbooth.app",
+            "description": "A free online photobooth for long-distance couples and friends to take photo strips together from anywhere.",
+            "foundingDate": "2026-06-13",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://lensbooth.app/assets/lensbooth-logo-512.png?v=1955069d",
+              "width": 512,
+              "height": 512
+            },
+            "sameAs": [
+              "https://instagram.com/app.lensbooth",
+              "https://x.com/lensboothapp",
+              "https://in.pinterest.com/lensboothapp/",
+              "https://www.producthunt.com/products/lensbooth"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "email": "support@lensbooth.app",
+              "url": "https://lensbooth.app/contact",
+              "availableLanguage": "en"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "IN"
+            },
+            "founder": {
+              "@type": "Person",
+              "name": "Kishan Naik",
+              "url": "https://lensbooth.app/about#author"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://lensbooth.app/#website",
+            "url": "https://lensbooth.app",
+            "name": "LensBooth",
+            "description": "Create photo strips online with your long-distance partner or friends, or use the solo booth. Free and browser-based.",
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            "@id": "https://lensbooth.app/about",
+            "url": "https://lensbooth.app/about",
+            "name": "About LensBooth - Free Virtual Photo Booth",
+            "description": "Who built LensBooth and why: the first online photo booth made for long-distance relationships, so far-apart couples and friends can share the same photo.",
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "mainEntity": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://lensbooth.app/assets/lensbooth-preview.jpg?v=038c858a"
+            },
+            "dateModified": "2026-08-21"
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/about",
+        "ogTags": {
+          "title": "About LensBooth - Free Virtual Photo Booth",
+          "description": "LensBooth is the first online photo booth built for long-distance relationships. Take photo strips together from anywhere, free, with no app or account.",
+          "image": "https://lensbooth.app/assets/og/og-about.jpg?v=c43cbf9f",
+          "image:secure_url": "https://lensbooth.app/assets/og/og-about.jpg?v=c43cbf9f",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "The LensBooth booth printing a photo strip of a couple",
+          "url": "https://lensbooth.app/about",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "About LensBooth - Free Virtual Photo Booth",
+          "description": "LensBooth is the first online photo booth built for long-distance relationships. Take photo strips together from anywhere, free, with no app or account.",
+          "image": "https://lensbooth.app/assets/og/og-about.jpg?v=c43cbf9f",
+          "image:alt": "The LensBooth booth printing a photo strip of a couple"
+        }
+      },
+      "textLength": 4149
+    },
+    "/contact": {
+      "url": "https://lensbooth.app/contact",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Quad",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "the six fixes for a camera not working in your browser",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "what a virtual photo booth is",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Strip Sizes &amp; Dimensions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Poses",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "How to Print Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Create Photo Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Virtual Photo Booth",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Filters",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        }
+      ],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb",
+          "#ffe100",
+          "#2ab09c",
+          "#ff6de4",
+          "#4da6ff",
+          "#ffcc4d",
+          "#664500",
+          "#dd2e44",
+          "#e95f28",
+          "#10b981"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Contact LensBooth - Support &amp; Feedback | LensBooth",
+        "description": "Contact the LensBooth team for help with Duo Booth, Squad Booth, camera permissions, or a strip that will not save. Send feedback and feature ideas - we read them.",
+        "h1": "",
+        "h2s": [
+          "Help us improve LensBooth",
+          "Help us improve LensBooth",
+          "Thank you!",
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "ContactPage",
+            "@id": "https://lensbooth.app/contact",
+            "url": "https://lensbooth.app/contact",
+            "name": "Contact LensBooth",
+            "description": "Report a bug, ask a question or send feedback to the LensBooth team.",
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "inLanguage": "en",
+            "about": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "mainEntity": {
+              "@type": "Organization",
+              "@id": "https://lensbooth.app/#organization",
+              "contactPoint": {
+                "@type": "ContactPoint",
+                "contactType": "customer support",
+                "email": "support@lensbooth.app",
+                "url": "https://lensbooth.app/contact",
+                "availableLanguage": "en"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "IN"
+              }
+            },
+            "dateModified": "2026-08-21"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://lensbooth.app/#website",
+            "url": "https://lensbooth.app",
+            "name": "LensBooth",
+            "description": "Create photo strips online with your long-distance partner or friends, or use the solo booth. Free and browser-based.",
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Do I need to create an account?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. LensBooth works instantly - no sign-up, no email, no password. Just open and start."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are my photos stored anywhere?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No by default. Guest Solo and Duo Booth photos are processed directly on your device or streamed peer-to-peer between participants and are never stored on our servers. If you choose to sign in with Google and save photo strips, they are stored securely in your private cloud gallery until you delete them."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does Duo Booth work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Duo Booth connects two people directly using peer-to-peer technology. Your camera feed goes straight to the other person - not through any server. The booth session closes automatically after inactivity."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which browsers are supported?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "LensBooth works on modern browsers like Chrome, Firefox, Safari, and Edge. For Duo Booth, Chrome or Firefox works best."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is LensBooth free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes - completely free. No subscriptions, no hidden fees. Just open and capture."
+                }
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/contact",
+        "ogTags": {
+          "title": "Contact LensBooth - Support &amp; Feedback | LensBooth",
+          "description": "Contact the LensBooth team for help with Duo Booth, Squad Booth, camera permissions, or a strip that will not save. Send feedback and feature ideas - we read them.",
+          "image": "https://lensbooth.app/assets/og/og-contact.jpg?v=2c3eba1e",
+          "image:secure_url": "https://lensbooth.app/assets/og/og-contact.jpg?v=2c3eba1e",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "Contact LensBooth at support@lensbooth.app",
+          "url": "https://lensbooth.app/contact",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "Contact LensBooth - Support &amp; Feedback | LensBooth",
+          "description": "Contact the LensBooth team for help with Duo Booth, Squad Booth, camera permissions, or a strip that will not save. Send feedback and feature ideas - we read them.",
+          "image": "https://lensbooth.app/assets/og/og-contact.jpg?v=2c3eba1e",
+          "image:alt": "Contact LensBooth at support@lensbooth.app"
+        }
+      },
+      "textLength": 3229
+    },
+    "/privacy": {
+      "url": "https://lensbooth.app/privacy",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": true,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "Strip Sizes &amp; Dimensions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Poses",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "How to Print Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Create Photo Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Virtual Photo Booth",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Filters",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        }
+      ],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb",
+          "#ffe100",
+          "#2ab09c",
+          "#a78bfa",
+          "#eb5757",
+          "#ff6de4",
+          "#34d399",
+          "#4da6ff"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Privacy &amp; Data Safety Policy | LensBooth",
+        "description": "How LensBooth handles your photos: camera access, what stays on your device, the analytics we collect, and your rights under GDPR and the DPDP Act.",
+        "h1": "",
+        "h2s": [
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://lensbooth.app/privacy",
+            "url": "https://lensbooth.app/privacy",
+            "name": "Privacy & Data Safety Policy",
+            "description": "How LensBooth handles photos, session data, personal information, cookies, international transfers, and user privacy rights.",
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en",
+            "dateModified": "2026-09-28"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://lensbooth.app/#website",
+            "url": "https://lensbooth.app",
+            "name": "LensBooth",
+            "description": "Create photo strips online with your long-distance partner or friends, or use the solo booth. Free and browser-based.",
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en"
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/privacy",
+        "ogTags": {
+          "title": "Privacy &amp; Data Safety Policy | LensBooth",
+          "description": "How LensBooth handles your photos: camera access, what stays on your device, the analytics we collect, and your rights under GDPR and the DPDP Act.",
+          "image": "https://lensbooth.app/assets/og/og-privacy.jpg?v=cf1d4f52",
+          "image:secure_url": "https://lensbooth.app/assets/og/og-privacy.jpg?v=cf1d4f52",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "LensBooth privacy policy: camera access, on-device photos, analytics and your rights",
+          "url": "https://lensbooth.app/privacy",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "Privacy &amp; Data Safety Policy | LensBooth",
+          "description": "How LensBooth handles your photos: camera access, what stays on your device, the analytics we collect, and your rights under GDPR and the DPDP Act.",
+          "image": "https://lensbooth.app/assets/og/og-privacy.jpg?v=cf1d4f52",
+          "image:alt": "LensBooth privacy policy: camera access, on-device photos, analytics and your rights"
+        }
+      },
+      "textLength": 40093
+    },
+    "/terms": {
+      "url": "https://lensbooth.app/terms",
+      "features": {
+        "hasMultiplayer": true,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": false,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": true,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": true,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Quad",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [
+        {
+          "title": "Strip Sizes &amp; Dimensions",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Poses",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "How to Print Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Create Photo Strips",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Virtual Photo Booth",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        },
+        {
+          "title": "Photo Booth Filters",
+          "url": "",
+          "category": "Blog",
+          "date": "",
+          "excerpt": "",
+          "keywords": []
+        }
+      ],
+      "designPatterns": {
+        "colorPalette": [
+          "#f4f4f0",
+          "#f12850",
+          "#ffffff",
+          "#000000",
+          "#1a1a1a",
+          "#16a34a",
+          "#dc2626",
+          "#d97706",
+          "#2563eb",
+          "#ffe100",
+          "#a78bfa",
+          "#2ab09c",
+          "#4da6ff",
+          "#34d399",
+          "#eb5757",
+          "#ff6de4",
+          "#c80d32"
+        ],
+        "fonts": [
+          "'Satoshi', 'Inter', sans-serif",
+          "'Satoshi', sans-serif",
+          "'Satoshi', system-ui, -apple-system, sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Terms of Service &amp; Usage Guidelines | LensBooth",
+        "description": "Read the LensBooth terms of service - what you can do with your photo strips, how Duo and Squad Booth sessions work, and the rules that keep the booth safe.",
+        "h1": "",
+        "h2s": [
+          "Status"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://lensbooth.app/terms",
+            "url": "https://lensbooth.app/terms",
+            "name": "Terms of Service & Usage Guidelines",
+            "description": "The terms governing use of LensBooth, including acceptable use, content ownership and service availability.",
+            "isPartOf": {
+              "@id": "https://lensbooth.app/#website"
+            },
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en",
+            "dateModified": "2026-09-28"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://lensbooth.app/#website",
+            "url": "https://lensbooth.app",
+            "name": "LensBooth",
+            "description": "Create photo strips online with your long-distance partner or friends, or use the solo booth. Free and browser-based.",
+            "publisher": {
+              "@id": "https://lensbooth.app/#organization"
+            },
+            "inLanguage": "en"
+          }
+        ],
+        "canonicalUrl": "https://lensbooth.app/terms",
+        "ogTags": {
+          "title": "Terms of Service &amp; Usage Guidelines | LensBooth",
+          "description": "Read the LensBooth terms of service - what you can do with your photo strips, how Duo and Squad Booth sessions work, and the rules that keep the booth safe.",
+          "image": "https://lensbooth.app/assets/og/og-terms.jpg?v=541bd37c",
+          "image:secure_url": "https://lensbooth.app/assets/og/og-terms.jpg?v=541bd37c",
+          "image:type": "image/jpeg",
+          "image:width": "1200",
+          "image:height": "630",
+          "image:alt": "LensBooth terms of service: photo strips, Duo Booth sessions and acceptable use",
+          "url": "https://lensbooth.app/terms",
+          "type": "website",
+          "site_name": "LensBooth",
+          "locale": "en_US"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "site": "@lensboothapp",
+          "title": "Terms of Service &amp; Usage Guidelines | LensBooth",
+          "description": "Read the LensBooth terms of service - what you can do with your photo strips, how Duo and Squad Booth sessions work, and the rules that keep the booth safe.",
+          "image": "https://lensbooth.app/assets/og/og-terms.jpg?v=541bd37c",
+          "image:alt": "LensBooth terms of service: photo strips, Duo Booth sessions and acceptable use"
+        }
+      },
+      "textLength": 19644
+    }
+  },
+  "errors": [],
+  "aggregatedFeatures": {
+    "hasMultiplayer": true,
+    "hasCommunityGallery": true,
+    "hasDoodleMode": true,
+    "hasPoseChallenges": true,
+    "hasWatermark": true,
+    "hasPrintFeature": true,
+    "hasPwa": true,
+    "hasMultiLanguage": true,
+    "hasAccessibility": true,
+    "hasFaceFilters": true,
+    "hasSubscription": true,
+    "hasApiAccess": true,
+    "hasAnalyticsDashboard": true,
+    "hasDualCamera": true,
+    "layoutCount": 4,
+    "hasVideoExport": true,
+    "hasOfflineSupport": true,
+    "blogPostCount": 48,
+    "hasWhiteLabel": true
+  },
+  "aggregatedLayouts": [
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Photo card",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Quad",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Christmas",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Wedding",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Halloween",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Quad",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Christmas",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Halloween",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Golden",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Sepia",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Meme",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Christmas",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Puri",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Christmas",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Wedding",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Graduation",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Halloween",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Puri",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Quad",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Quad",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    }
+  ],
+  "aggregatedBlogPosts": [
+    {
+      "title": "Photo strip size guide →",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Read Article →",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "standard 2×6 inch photobooth strip sizes and dimensions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "how to print photo strips at home",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "creative photo strip ideas",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "photo booth pose ideas",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "how to host a virtual photo booth party",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Strip Sizes &amp; Dimensions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Poses",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "How to Print Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Create Photo Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Virtual Photo Booth",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Filters",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "camera troubleshooting guide",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Strip Sizes &amp; Dimensions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Poses",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "How to Print Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Create Photo Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Virtual Photo Booth",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Filters",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Strip Sizes &amp; Dimensions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Poses",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "How to Print Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Create Photo Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Virtual Photo Booth",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Filters",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Strip Sizes &amp; Dimensions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Poses",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "How to Print Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Create Photo Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Virtual Photo Booth",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Filters",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "photo strip sizes and dimensions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "how to print photo strips at home",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "how to share photo strips on Instagram",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "lighting guide",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "webcam quality tips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "printing photo strips at home",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Strip Ideas",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Aesthetic Looks",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Long Distance",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photography",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Party Ideas",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Beginner Guides",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Printing &amp; Keeping",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Camera Tips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Social Media",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Solo Sessions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Nostalgia &amp; History",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Strip Sizes &amp; Dimensions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Poses",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "How to Print Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Create Photo Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Virtual Photo Booth",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Filters",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Strip Sizes &amp; Dimensions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Poses",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "How to Print Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Create Photo Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Virtual Photo Booth",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Filters",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "the six fixes for a camera not working in your browser",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "what a virtual photo booth is",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Strip Sizes &amp; Dimensions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Poses",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "How to Print Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Create Photo Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Virtual Photo Booth",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Filters",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Strip Sizes &amp; Dimensions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Poses",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "How to Print Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Create Photo Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Virtual Photo Booth",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Filters",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Strip Sizes &amp; Dimensions",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Poses",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "How to Print Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Create Photo Strips",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Virtual Photo Booth",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    },
+    {
+      "title": "Photo Booth Filters",
+      "url": "",
+      "category": "Blog",
+      "date": "",
+      "excerpt": "",
+      "keywords": []
+    }
+  ]
+}
