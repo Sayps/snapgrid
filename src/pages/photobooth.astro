@@ -3,12 +3,52 @@ import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout title="Photobooth - SnapGrid">
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SnapGrid Photobooth",
+    "applicationCategory": "PhotographyApplication",
+    "operatingSystem": "Web Browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    },
+    "featureList": [
+      "AI Background Removal",
+      "43+ Live Filters",
+      "22 Layout Templates",
+      "Instagram Story Export (9:16)",
+      "Instagram Post Export (1:1)",
+      "GIF Boomerang Export",
+      "70+ Themed Stickers",
+      "Custom Watermark",
+      "Photo Shapes (Circle, Heart, Rounded, Polaroid)",
+      "Photo Reposition & Crop",
+      "Community Gallery",
+      "Print Functionality",
+      "Date Overlay",
+      "Custom Frames & Borders",
+      "Privacy-First: All Processing On-Device"
+    ],
+    "description": "Free online photo booth with AI background removal, 43+ filters, 22 layouts, Instagram-optimized exports, GIF boomerang, 70+ stickers, and community gallery. No signup, no watermark, 100% free.",
+    "url": "https://sayps.github.io/photobooth/",
+    "author": {
+      "@type": "Organization",
+      "name": "SnapGrid"
+    }
+  })}></script>
   <!-- Preload camera permission prompt styles -->
   <style is:global>
     .camera-prompt-overlay {
       animation: fadeIn 0.3s ease-out;
     }
     @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes slideUp { from { opacity: 0; transform: translate(-50%, 20px); } to { opacity: 1; transform: translate(-50%, 0); } }
+    @keyframes fadeOut { from { opacity: 1; } to { opacity: 0; } }
+    .animate-slide-up { animation: slideUp 0.3s ease-out; }
+    .animate-fade-out { animation: fadeOut 0.3s ease-in forwards; }
     
     /* Camera border styles for themed booths */
     .camera-border-cyberpunk { border: 3px solid #06b6d4; box-shadow: 0 0 20px #06b6d4, inset 0 0 20px #06b6d4; }
@@ -143,7 +183,26 @@ import Layout from '../layouts/Layout.astro';
         </div>
 
         <div class="flex gap-3 justify-center mb-6">
-          <button id="share-results-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Share photostrip">Share</button>
+          <button id="share-results-btn" class="btn btn-primary w-full px-6 py-2.5 text-sm font-medium rounded-lg flex items-center justify-center gap-2" aria-label="Share photostrip">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="19" r="3"></circle>
+              <path d="M8.59 13.51l1.707 1.707a1 1 0 0 0 1.414 0l3.414-3.414a1 1 0 0 0 0-1.414L9.29 2.99a1 1 0 0 0-1.414 0l-1.707 1.707a1 1 0 0 0 0 1.414z"></path>
+            </svg>
+            <span>Share</span>
+          </button>
+          <button id="pose-challenges-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg flex items-center justify-center gap-2" aria-label="Pose challenges">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Poses</span>
+          </button>
+        </div>
+
+        <div class="flex gap-3 justify-center mb-6">
           <button id="story-results-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Download 1080 by 1920 story image">IG Story</button>
           <button id="post-results-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Download 1080 by 1080 post image">IG Post</button>
         </div>
@@ -507,6 +566,79 @@ import Layout from '../layouts/Layout.astro';
               <path d="M8 12l3 3 5-5"></path>
             </svg>
             <p class="text-[var(--color-text-secondary)]">No saved strips yet. Create a strip and click "Save Current Strip" to add it here.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pose Challenges Modal (inspired by Picapica) -->
+    <div id="pose-modal" class="fixed inset-0 bg-black/50 flex items-center justify-center z-50 hidden">
+      <div class="bg-[var(--color-card)] rounded-[var(--radius-xl)] max-w-2xl w-full mx-4 max-h-[90vh] flex flex-col shadow-xl border border-[var(--color-border)]">
+        <div class="p-5 border-b border-[var(--color-border)] flex items-center justify-between">
+          <h3 class="font-semibold text-lg text-[var(--color-text)]">Pose Challenges</h3>
+          <button id="close-pose-modal" class="text-[var(--color-text-secondary)] hover:text-[var(--color-text)] text-2xl leading-none">&times;</button>
+        </div>
+        <div class="p-5 border-b border-[var(--color-border)]">
+          <p class="text-xs font-medium uppercase tracking-wider text-[var(--color-text-secondary)] mb-3">Need inspiration? Pick a challenge and follow the prompts!</p>
+          <div class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide" id="pose-category-tabs">
+            <!-- Category tabs injected by JS -->
+          </div>
+        </div>
+        <div class="p-5 overflow-y-auto flex-1">
+          <div id="pose-challenges-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <!-- Pose challenges injected by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Share Modal -->
+    <div id="share-modal" class="fixed inset-0 bg-black/50 flex items-center justify-center z-50 hidden">
+      <div class="bg-[var(--color-card)] rounded-[var(--radius-xl)] max-w-md w-full mx-4 shadow-xl border border-[var(--color-border)]">
+        <div class="p-5 border-b border-[var(--color-border)] flex items-center justify-between">
+          <h3 class="font-semibold text-lg text-[var(--color-text)]">Share Your Strip</h3>
+          <button id="close-share-modal" class="text-[var(--color-text-secondary)] hover:text-[var(--color-text)] text-2xl leading-none">&times;</button>
+        </div>
+        <div class="p-5 space-y-3">
+          <button id="share-native" class="w-full btn btn-primary flex items-center justify-center gap-2 py-3" type="button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="19" r="3"></circle>
+              <path d="M8.59 13.51l1.707 1.707a1 1 0 0 0 1.414 0l3.414-3.414a1 1 0 0 0 0-1.414L9.29 2.99a1 1 0 0 0-1.414 0l-1.707 1.707a1 1 0 0 0 0 1.414z"></path>
+            </svg>
+            <span>Native Share (Instagram, Messages, etc.)</span>
+          </button>
+          <button id="share-copy-image" class="w-full btn btn-secondary flex items-center justify-center gap-2 py-3" type="button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>Copy Image to Clipboard</span>
+          </button>
+          <button id="share-copy-link" class="w-full btn btn-secondary flex items-center justify-center gap-2 py-3" type="button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+            </svg>
+            <span>Copy Page Link</span>
+          </button>
+          <button id="share-download" class="w-full btn btn-secondary flex items-center justify-center gap-2 py-3" type="button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <span>Download PNG</span>
+          </button>
+          <div class="pt-3 border-t border-[var(--color-border)]">
+            <button id="share-gif" class="w-full btn btn-ghost flex items-center justify-center gap-2 py-3" type="button">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M8 21h8"></path>
+                <path d="M12 17v4"></path>
+              </svg>
+              <span>Download GIF Boomerang</span>
+            </button>
           </div>
         </div>
       </div>
@@ -1028,6 +1160,80 @@ import Layout from '../layouts/Layout.astro';
     { id: 'angry', emoji: '😡', name: 'Angry' }
   ];
 
+  // Pose Challenges (inspired by Picapica)
+  const poseCategories = {
+    'best-friends': {
+      name: 'Best Friends',
+      icon: '👯',
+      challenges: [
+        { id: 'normal-besties', name: 'Normal Besties', poses: ['Normal', 'Silly', 'Serious', 'Group Hug'] },
+        { id: 'main-character', name: 'Main Character', poses: ['Main Character', 'Sidekick', 'Villain', 'Narrator'] },
+        { id: 'inside-joke', name: 'Inside Joke', poses: ['The Joke', 'Laughing', 'Explaining', 'Facepalm'] },
+        { id: 'album-cover', name: 'Album Cover', poses: ['Cover Art', 'Track 1', 'Track 2', 'Hidden Track'] }
+      ]
+    },
+    'vibe-check': {
+      name: 'Vibe Check',
+      icon: '✨',
+      challenges: [
+        { id: 'serious', name: 'Serious', poses: ['Serious', 'Intense', 'Mysterious', 'Cool'] },
+        { id: 'smile', name: 'Smile', poses: ['Big Smile', 'Subtle Smile', 'Laughing', 'Cheeks Up'] },
+        { id: 'chaos', name: 'Chaos', poses: ['Wild', 'Mid-Action', 'Surprised', 'Messy'] },
+        { id: 'final-form', name: 'Final Form', poses: ['Power Up', 'Ultimate', 'Victory', 'Legend'] }
+      ]
+    },
+    'date-night': {
+      name: 'Date Night',
+      icon: '💑',
+      challenges: [
+        { id: 'look-away', name: 'Look Away', poses: ['Looking Away', 'Shy', 'Caught Looking', 'Eye Contact'] },
+        { id: 'smile', name: 'Sweet Smile', poses: ['Warm Smile', 'Whispering', 'Cheek Kiss', 'Forehead Touch'] },
+        { id: 'movie-poster', name: 'Movie Poster', poses: ['Romantic Lead', 'Action Duo', 'Comedy Pair', 'Drama Scene'] },
+        { id: 'soft-launch', name: 'Soft Launch', poses: ['Hands Only', 'Side Profile', 'Back View', 'Silhouette'] }
+      ]
+    },
+    'party': {
+      name: 'Party',
+      icon: '🎉',
+      challenges: [
+        { id: 'arrival', name: 'Arrival', poses: ['Just Walked In', 'Drink in Hand', 'Hype', 'Squad Entrance'] },
+        { id: 'best-angle', name: 'Best Angle', poses: ['Left Side', 'Right Side', 'Chin Up', 'Over Shoulder'] },
+        { id: 'group-chaos', name: 'Group Chaos', poses: ['Pile Up', 'Human Pyramid', 'All Talking', 'Candid'] },
+        { id: 'afterparty', name: 'Afterparty', poses: ['Tired Happy', 'Late Night', 'Last Song', 'Going Home'] }
+      ]
+    },
+    'aesthetic': {
+      name: 'Aesthetic',
+      icon: '🌸',
+      challenges: [
+        { id: 'soft-face', name: 'Soft Face', poses: ['Soft Gaze', 'Eyes Closed', 'Profile', 'Dreamy'] },
+        { id: 'look-down', name: 'Look Down', poses: ['Downward Gaze', 'Reading', 'Thoughtful', 'Modest'] },
+        { id: 'detail-shot', name: 'Detail Shot', poses: ['Hands', 'Accessories', 'Outfit Detail', 'Texture'] },
+        { id: 'cover-photo', name: 'Cover Photo', poses: ['Wide Shot', 'Centered', 'Rule of Thirds', 'Minimalist'] }
+      ]
+    },
+    'wedding': {
+      name: 'Wedding',
+      icon: '💒',
+      challenges: [
+        { id: 'bride-groom', name: 'Bride & Groom', poses: ['First Look', 'Veil Lift', 'Ring Exchange', 'Kiss'] },
+        { id: 'wedding-party', name: 'Wedding Party', poses: ['Bridesmaids', 'Groomsmen', 'Full Party', 'Toss'] },
+        { id: 'family', name: 'Family', poses: ['Parents', 'Grandparents', 'Generations', 'Group'] },
+        { id: 'reception', name: 'Reception', poses: ['First Dance', 'Cake Cut', 'Toast', 'Dancing'] }
+      ]
+    },
+    'kpop': {
+      name: 'K-Pop / 4-Cut',
+      icon: '🎤',
+      challenges: [
+        { id: 'heart-fingers', name: 'Heart Fingers', poses: ['Small Heart', 'Big Heart', 'Finger Heart', 'Double Heart'] },
+        { id: 'peace-signs', name: 'Peace Signs', poses: ['Classic V', 'Side Peace', 'Chin Peace', 'Double Peace'] },
+        { id: 'cover-face', name: 'Cover Face', poses: ['Hands Over Eyes', 'Peekaboo', 'Mask On', 'Sunglasses'] },
+        { id: 'concept-photo', name: 'Concept Photo', poses: ['Teaser 1', 'Teaser 2', 'Highlight', 'Group'] }
+      ]
+    }
+  };
+
   // Date formats
   const dateFormats = [
     { id: 'short', label: 'MM/DD/YYYY', format: (d) => d.toLocaleDateString('en-US') },
@@ -1399,7 +1605,9 @@ import Layout from '../layouts/Layout.astro';
     });
 
     // Share + story export
-    shareResultsBtn?.addEventListener('click', shareResults);
+    shareResultsBtn?.addEventListener('click', () => {
+      shareModal.classList.remove('hidden');
+    });
     storyResultsBtn?.addEventListener('click', downloadStory);
     postResultsBtn?.addEventListener('click', downloadPostExport);
     printResultsBtn?.addEventListener('click', printStrip);
@@ -1407,6 +1615,10 @@ import Layout from '../layouts/Layout.astro';
       state.downloadFormat = 'gif';
       downloadStrip();
     });
+    
+    // Pose challenges button
+    const poseChallengesBtn = document.getElementById('pose-challenges-btn');
+    poseChallengesBtn?.addEventListener('click', openPoseModal);
     
     // Results panel buttons
     downloadResultsBtn?.addEventListener('click', downloadStrip);
@@ -1856,6 +2068,171 @@ import Layout from '../layouts/Layout.astro';
       state.watermarkDiagonal = e.target.checked;
       renderResultsStrip();
     });
+    
+    // Pose Challenges Modal
+    const poseModal = document.getElementById('pose-modal');
+    const closePoseModal = document.getElementById('close-pose-modal');
+    const poseCategoryTabs = document.getElementById('pose-category-tabs');
+    const poseChallengesGrid = document.getElementById('pose-challenges-grid');
+    
+    // Add pose challenge button to results panel (we'll do this in HTML)
+    // For now, let's add keyboard shortcut 'P' for pose challenges
+    document.addEventListener('keydown', (e) => {
+      if (e.code === 'KeyP' && !controlsPanel.classList.contains('hidden') && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        e.preventDefault();
+        openPoseModal();
+      }
+    });
+    
+    closePoseModal?.addEventListener('click', () => {
+      poseModal.classList.add('hidden');
+    });
+    
+    poseModal?.addEventListener('click', (e) => {
+      if (e.target === poseModal) poseModal.classList.add('hidden');
+    });
+    
+    function openPoseModal() {
+      poseModal.classList.remove('hidden');
+      renderPoseCategories();
+      // Default to first category
+      const firstCategory = Object.keys(poseCategories)[0];
+      renderPoseChallenges(firstCategory);
+    }
+    
+    function renderPoseCategories() {
+      if (!poseCategoryTabs) return;
+      poseCategoryTabs.innerHTML = Object.entries(poseCategories).map(([id, cat]) => `
+        <button data-category="${id}" class="px-3 py-1.5 text-sm rounded-lg border border-[var(--color-border)] hover:border-[var(--color-primary)] transition-colors whitespace-nowrap ${id === Object.keys(poseCategories)[0] ? 'bg-[var(--color-primary)] text-white border-[var(--color-primary)]' : 'text-[var(--color-text)]'}">${cat.icon} ${cat.name}</button>
+      `).join('');
+      
+      poseCategoryTabs.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const categoryId = btn.dataset.category;
+          renderPoseChallenges(categoryId);
+          poseCategoryTabs.querySelectorAll('button').forEach(b => {
+            b.classList.toggle('bg-[var(--color-primary)]', b.dataset.category === categoryId);
+            b.classList.toggle('text-white', b.dataset.category === categoryId);
+            b.classList.toggle('text-[var(--color-text)]', b.dataset.category !== categoryId);
+            b.classList.toggle('border-[var(--color-primary)]', b.dataset.category === categoryId);
+            b.classList.toggle('border-[var(--color-border)]', b.dataset.category !== categoryId);
+          });
+        });
+      });
+    }
+    
+    function renderPoseChallenges(categoryId) {
+      if (!poseChallengesGrid) return;
+      const category = poseCategories[categoryId];
+      if (!category) return;
+      
+      poseChallengesGrid.innerHTML = category.challenges.map(challenge => `
+        <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)] cursor-pointer hover:border-[var(--color-primary)] transition-colors" data-challenge='${JSON.stringify(challenge).replace(/'/g, '&apos;')}' data-category="${categoryId}">
+          <div class="font-medium text-sm text-[var(--color-text)] mb-2">${challenge.name}</div>
+          <div class="flex flex-wrap gap-1">
+            ${challenge.poses.map(pose => `<span class="text-xs px-2 py-1 bg-[var(--color-primary)]/10 text-[var(--color-primary)] rounded-full">${pose}</span>`).join('')}
+          </div>
+        </div>
+      `).join('');
+      
+      poseChallengesGrid.querySelectorAll('[data-challenge]').forEach(el => {
+        el.addEventListener('click', () => {
+          const challenge = JSON.parse(el.dataset.challenge.replace(/&apos;/g, "'"));
+          applyPoseChallenge(challenge);
+        });
+      });
+    }
+    
+    function applyPoseChallenge(challenge) {
+      // Set the layout to match the number of poses
+      const poseCount = challenge.poses.length;
+      let targetLayout = 'classic';
+      
+      // Find a layout that matches the pose count
+      for (const [id, layout] of Object.entries(layouts)) {
+        if (layout.shots === poseCount && !layout.animated) {
+          targetLayout = id;
+          break;
+        }
+      }
+      
+      state.layout = targetLayout;
+      state.totalShots = poseCount;
+      totalShotsEl.textContent = state.totalShots;
+      updateLayoutSelectorUI();
+      
+      // Show the poses as guidance
+      alert(`Pose Challenge: ${challenge.name}\n\nFollow these ${poseCount} poses:\n${challenge.poses.map((p, i) => `${i + 1}. ${p}`).join('\n')}\n\nLayout set to ${layouts[targetLayout].name} (${poseCount} shots).`);
+      
+      poseModal.classList.add('hidden');
+    }
+    
+    // Share Modal
+    const shareModal = document.getElementById('share-modal');
+    const closeShareModal = document.getElementById('close-share-modal');
+    
+    closeShareModal?.addEventListener('click', () => {
+      shareModal.classList.add('hidden');
+    });
+    
+    shareModal?.addEventListener('click', (e) => {
+      if (e.target === shareModal) shareModal.classList.add('hidden');
+    });
+    
+    // Share modal buttons
+    const shareNativeBtn = document.getElementById('share-native');
+    const shareCopyImageBtn = document.getElementById('share-copy-image');
+    const shareCopyLinkBtn = document.getElementById('share-copy-link');
+    const shareDownloadBtn = document.getElementById('share-download');
+    const shareGifBtn = document.getElementById('share-gif');
+    
+    shareNativeBtn?.addEventListener('click', async () => {
+      shareModal.classList.add('hidden');
+      await shareResults();
+    });
+    
+    shareCopyImageBtn?.addEventListener('click', async () => {
+      try {
+        const canvas = state.cardMode ? await composeCardsCanvas() : await composeStripCanvas();
+        const blob = await canvasToBlob(canvas);
+        await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
+        playSound('success');
+        showToast('Image copied to clipboard!');
+      } catch (err) {
+        console.error('Copy image failed:', err);
+        showToast('Failed to copy image');
+      }
+      shareModal.classList.add('hidden');
+    });
+    
+    shareCopyLinkBtn?.addEventListener('click', () => {
+      navigator.clipboard.writeText(window.location.href);
+      playSound('success');
+      showToast('Link copied!');
+      shareModal.classList.add('hidden');
+    });
+    
+    shareDownloadBtn?.addEventListener('click', () => {
+      shareModal.classList.add('hidden');
+      downloadStrip();
+    });
+    
+    shareGifBtn?.addEventListener('click', () => {
+      shareModal.classList.add('hidden');
+      state.downloadFormat = 'gif';
+      downloadStrip();
+    });
+    
+    function showToast(message) {
+      const toast = document.createElement('div');
+      toast.className = 'fixed bottom-6 left-1/2 -translate-x-1/2 bg-[var(--color-text)] text-[var(--color-bg)] px-6 py-3 rounded-xl shadow-xl z-50 animate-slide-up';
+      toast.textContent = message;
+      document.body.appendChild(toast);
+      setTimeout(() => {
+        toast.classList.add('animate-fade-out');
+        setTimeout(() => toast.remove(), 300);
+      }, 2000);
+    }
     
     document.addEventListener('keydown', (e) => {
       if (e.code === 'Space' && !controlsPanel.classList.contains('hidden')) {
