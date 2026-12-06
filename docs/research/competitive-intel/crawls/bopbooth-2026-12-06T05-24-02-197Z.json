@@ -1,0 +1,64 @@
+{
+  "siteId": "bopbooth",
+  "siteName": "BopBooth",
+  "baseUrl": "https://bopbooth.com",
+  "crawledAt": "2026-12-06T05:24:02.193Z",
+  "pages": {},
+  "errors": [
+    {
+      "page": "/",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/app.html",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/customize.html",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/korean-4-cut.html",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/polaroid-maker.html",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/photo-dump-grid.html",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/aesthetic-photo-filters.html",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/features.html",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/blog",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/about.html",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/contact.html",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/privacy.html",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/terms.html",
+      "error": "tools is not defined"
+    }
+  ],
+  "aggregatedFeatures": {},
+  "aggregatedLayouts": [],
+  "aggregatedBlogPosts": []
+}

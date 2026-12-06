@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T04:51:39.370Z",
+  "generatedAt": "2026-12-06T06:22:25.724Z",
   "snapgrid": {
-    "multiplayer": false,
+    "multiplayer": true,
     "aiBackgroundRemoval": true,
     "gifBoomerang": true,
-    "videoExport": false,
+    "videoExport": true,
     "communityGallery": true,
     "doodleMode": true,
     "poseChallenges": true,
@@ -15,7 +15,7 @@
     "printFeature": true,
     "pwa": true,
     "offlineSupport": true,
-    "multiLanguage": false,
+    "multiLanguage": true,
     "accessibility": true,
     "faceFilters": true,
     "customStickers": true,
@@ -24,10 +24,10 @@
     "apiAccess": true,
     "whiteLabel": false,
     "analyticsDashboard": false,
-    "layoutCount": 22,
+    "layoutCount": 27,
     "filterCount": 43,
-    "stickerCount": 70,
-    "blogPostCount": 54
+    "stickerCount": 255,
+    "blogPostCount": 58
   },
   "competitors": {
     "rollbooth": {
@@ -75,7 +75,14 @@
         "subscription": true,
         "apiAccess": true,
         "whiteLabel": false,
-        "analyticsDashboard": false
+        "analyticsDashboard": false,
+        "seasonalTemplates": true,
+        "memeBooth": true,
+        "framesBooth": true,
+        "filterBooth": true,
+        "instantBooth": true,
+        "customFrameBuilder": true,
+        "giftVideo": true
       },
       "layoutCount": 28,
       "filterCount": 45,
@@ -123,10 +130,16 @@
         "subscription": false,
         "apiAccess": true,
         "whiteLabel": false,
-        "analyticsDashboard": false
+        "analyticsDashboard": false,
+        "seasonalTemplates": true,
+        "aspectRatioSelect": true,
+        "flashControl": true,
+        "dateStamp": true,
+        "shareModal": true,
+        "retakePhotos": true
       },
-      "layoutCount": 17,
-      "filterCount": 27,
+      "layoutCount": 21,
+      "filterCount": 26,
       "stickerCount": 70,
       "blogPostCount": 25
     },
@@ -182,9 +195,20 @@
         "subscription": false,
         "apiAccess": false,
         "whiteLabel": false,
-        "analyticsDashboard": false
+        "analyticsDashboard": false,
+        "seasonalTemplates": true,
+        "threeDWorld": true,
+        "buildTogether": true,
+        "cassetteVoice": true,
+        "lettersVoice": true,
+        "radioVoice": true,
+        "avatarCreation": true,
+        "poseIdeasLDR": true,
+        "soloDuoSquadBooths": true,
+        "sixLetterCodes": true,
+        "webRTC": true
       },
-      "layoutCount": 12,
+      "layoutCount": 30,
       "filterCount": 10,
       "stickerCount": 20,
       "blogPostCount": 30
@@ -221,7 +245,7 @@
       "features": {
         "multiplayer": true,
         "aiBackgroundRemoval": false,
-        "gifBoomerang": false,
+        "gifBoomerang": true,
         "videoExport": false,
         "communityGallery": false,
         "doodleMode": false,
@@ -241,7 +265,32 @@
         "subscription": false,
         "apiAccess": false,
         "whiteLabel": false,
-        "analyticsDashboard": false
+        "analyticsDashboard": false,
+        "seasonalTemplates": true,
+        "gifMode": true,
+        "instantTimer": true,
+        "threeSecondTimer": true,
+        "uploadPhotos": true,
+        "shootTogether": true,
+        "sixLetterCodes": true,
+        "webRTC": true,
+        "templateCategories": 14,
+        "templateCount": 136,
+        "languages": [
+          "en",
+          "zh",
+          "zh-TW",
+          "jp",
+          "ko",
+          "th",
+          "vi",
+          "id",
+          "ms",
+          "fil",
+          "hi-IN",
+          "fr",
+          "de"
+        ]
       },
       "layoutCount": 15,
       "filterCount": 20,
@@ -307,10 +356,8 @@
     "rollbooth": {
       "name": "RollBooth",
       "missing": [
-        "multiplayer",
-        "videoExport",
         "subscription",
-        "layouts (+6 more)",
+        "layouts (+1 more)",
         "filters (+2 more)"
       ],
       "winning": [
@@ -319,20 +366,22 @@
         "photoShapes",
         "pwa",
         "offlineSupport",
+        "multiLanguage",
         "accessibility",
         "faceFilters",
         "customStickers",
         "stickersDragDrop"
       ],
       "parity": [
+        "multiplayer",
         "gifBoomerang",
+        "videoExport",
         "communityGallery",
         "poseChallenges",
         "dualCamera",
         "watermark",
         "instagramExports",
         "printFeature",
-        "multiLanguage",
         "apiAccess",
         "whiteLabel",
         "analyticsDashboard"
@@ -342,26 +391,26 @@
       "name": "BopBooth",
       "missing": [],
       "winning": [
+        "multiplayer",
+        "videoExport",
         "doodleMode",
         "poseChallenges",
         "photoShapes",
         "pwa",
         "offlineSupport",
+        "multiLanguage",
         "accessibility",
         "faceFilters",
         "customStickers"
       ],
       "parity": [
-        "multiplayer",
         "aiBackgroundRemoval",
         "gifBoomerang",
-        "videoExport",
         "communityGallery",
         "dualCamera",
         "watermark",
         "instagramExports",
         "printFeature",
-        "multiLanguage",
         "stickersDragDrop",
         "subscription",
         "apiAccess",
@@ -372,8 +421,7 @@
     "lensbooth": {
       "name": "LensBooth",
       "missing": [
-        "multiplayer",
-        "videoExport"
+        "layouts (+3 more)"
       ],
       "winning": [
         "aiBackgroundRemoval",
@@ -384,6 +432,7 @@
         "photoShapes",
         "pwa",
         "offlineSupport",
+        "multiLanguage",
         "accessibility",
         "faceFilters",
         "customStickers",
@@ -391,11 +440,12 @@
         "apiAccess"
       ],
       "parity": [
+        "multiplayer",
+        "videoExport",
         "communityGallery",
         "watermark",
         "instagramExports",
         "printFeature",
-        "multiLanguage",
         "subscription",
         "whiteLabel",
         "analyticsDashboard"
@@ -403,13 +453,10 @@
     },
     "photoboothOnline": {
       "name": "Photobooth-Online",
-      "missing": [
-        "multiplayer",
-        "multiLanguage"
-      ],
+      "missing": [],
       "winning": [
         "aiBackgroundRemoval",
-        "gifBoomerang",
+        "videoExport",
         "communityGallery",
         "doodleMode",
         "poseChallenges",
@@ -424,10 +471,12 @@
         "apiAccess"
       ],
       "parity": [
-        "videoExport",
+        "multiplayer",
+        "gifBoomerang",
         "watermark",
         "instagramExports",
         "printFeature",
+        "multiLanguage",
         "subscription",
         "whiteLabel",
         "analyticsDashboard"
@@ -437,8 +486,10 @@
       "name": "IdealPhoto",
       "missing": [],
       "winning": [
+        "multiplayer",
         "aiBackgroundRemoval",
         "gifBoomerang",
+        "videoExport",
         "doodleMode",
         "poseChallenges",
         "dualCamera",
@@ -448,16 +499,14 @@
         "printFeature",
         "pwa",
         "offlineSupport",
+        "multiLanguage",
         "accessibility",
         "customStickers",
         "stickersDragDrop",
         "apiAccess"
       ],
       "parity": [
-        "multiplayer",
-        "videoExport",
         "communityGallery",
-        "multiLanguage",
         "faceFilters",
         "subscription",
         "whiteLabel",
@@ -467,28 +516,16 @@
   },
   "opportunities": [
     {
-      "feature": "multiplayer",
-      "competitorCount": 3,
-      "priority": "high",
-      "description": "Real-time synchronized photo booths for remote friends/couples"
-    },
-    {
-      "feature": "videoExport",
-      "competitorCount": 2,
-      "priority": "medium",
-      "description": "Export photo strips as MP4/WebM video for social media"
-    },
-    {
       "feature": "subscription",
       "competitorCount": 1,
       "priority": "low",
       "description": "Premium tier with advanced features"
     },
     {
-      "feature": "layouts (+6 more)",
+      "feature": "layouts (+1 more)",
       "competitorCount": 1,
       "priority": "low",
-      "description": "layouts (+6 more)"
+      "description": "layouts (+1 more)"
     },
     {
       "feature": "filters (+2 more)",
@@ -497,217 +534,285 @@
       "description": "filters (+2 more)"
     },
     {
-      "feature": "multiLanguage",
+      "feature": "layouts (+3 more)",
       "competitorCount": 1,
       "priority": "low",
-      "description": "UI translated to 10+ languages with hreflang SEO"
+      "description": "layouts (+3 more)"
     }
   ],
   "threats": [
     {
-      "feature": "multiplayer/remote booth",
+      "feature": "3D virtual world / avatars (LensBooth World)",
       "competitors": [
-        "rollbooth",
-        "lensbooth",
-        "photoboothOnline"
+        "lensbooth"
       ],
       "impact": "high",
-      "description": "Real-time synchronized multi-user photo booths are a major differentiator for long-distance use cases",
+      "description": "LensBooth World - 3D cities (Tokyo, NYC, Bengaluru) with customizable avatars and photobooth kiosks. Unique moat combining gaming + photobooth.",
+      "effort": "very high"
+    },
+    {
+      "feature": "Build Together / Collaborative 3D",
+      "competitors": [
+        "lensbooth"
+      ],
+      "impact": "medium",
+      "description": "Real-time collaborative 3D scene building with voice chat - friends build rooms together then take photos in them",
+      "effort": "very high"
+    },
+    {
+      "feature": "Voice messages (cassette/letters/radio)",
+      "competitors": [
+        "lensbooth"
+      ],
+      "impact": "medium",
+      "description": "Audio-based keepsakes: cassette tapes, voice letters with envelope animation, radio recordings. Emotional differentiator for LDR couples.",
+      "effort": "medium"
+    },
+    {
+      "feature": "Meme Booth (pose recreation)",
+      "competitors": [
+        "rollbooth"
+      ],
+      "impact": "medium",
+      "description": "Meme Booth - users copy viral meme poses side-by-side with the reference. Viral social feature for Gen Z.",
+      "effort": "medium"
+    },
+    {
+      "feature": "Custom Frame Builder (community frames)",
+      "competitors": [
+        "rollbooth"
+      ],
+      "impact": "medium",
+      "description": "Users can design and share custom frames. Community-driven content flywheel.",
+      "effort": "medium"
+    },
+    {
+      "feature": "Filter Booth (45 live filters)",
+      "competitors": [
+        "rollbooth"
+      ],
+      "impact": "medium",
+      "description": "Dedicated live filter camera with 45 real-time filters (film stocks, Y2K, VHS, CCD, etc.) shown on camera feed before capture.",
       "effort": "high"
     },
     {
-      "feature": "video export",
+      "feature": "Seasonal/Event Templates (136 templates, 14 categories)",
       "competitors": [
+        "photoboothOnline",
         "rollbooth",
-        "lensbooth"
+        "bopbooth"
       ],
-      "impact": "medium",
-      "description": "Video export for social media (Reels/TikTok) is increasingly expected",
+      "impact": "high",
+      "description": "Photobooth-Online has 136 templates across 14 categories (Christmas 10, Halloween 17, Wedding 8, Birthday 8, Korean 4-Cut 9, etc.). Massive template library.",
       "effort": "medium"
     },
     {
-      "feature": "multi-language support",
+      "feature": "Gift Video from Polaroids",
       "competitors": [
-        "photoboothOnline"
+        "rollbooth"
       ],
-      "impact": "medium",
-      "description": "12+ languages significantly expands addressable market",
+      "impact": "low",
+      "description": "Animated gift video: envelope opens, Polaroids slide out and develop, note unfolds. Unique sharing format.",
       "effort": "medium"
     },
     {
-      "feature": "3D virtual world / avatars",
+      "feature": "Camera Controls (aspect ratio, flash, date stamp)",
       "competitors": [
-        "lensbooth"
+        "bopbooth"
       ],
       "impact": "low",
-      "description": "LensBooth World is a unique moat - 3D cities with photobooth kiosks",
-      "effort": "very high"
+      "description": "Pro camera controls: aspect ratio (1:1, 4:3, 9:16, Full), flash on/off, digicam date stamp burn-in.",
+      "effort": "low"
     },
     {
-      "feature": "build together / collaborative 3D",
+      "feature": "Advanced Share Modal",
       "competitors": [
-        "lensbooth"
+        "bopbooth"
       ],
       "impact": "low",
-      "description": "Real-time collaborative 3D scene building with voice chat",
-      "effort": "very high"
-    },
-    {
-      "feature": "voice messages (cassette/letters)",
-      "competitors": [
-        "lensbooth"
-      ],
-      "impact": "low",
-      "description": "Audio-based keepsakes (cassette tapes, voice letters)",
-      "effort": "medium"
+      "description": "Comprehensive share: native share, copy image, copy link, download PNG, Instagram Story/Post, TikTok, Facebook, retake photos.",
+      "effort": "low"
     }
   ],
   "recommendations": [
     {
       "id": "rec-1",
-      "title": "Add Multiplayer/Remote Booth Support",
+      "title": "Add Seasonal/Event Templates (14 categories, 100+ templates)",
       "priority": "high",
-      "effort": "high",
+      "effort": "medium",
       "impact": "high",
-      "description": "Implement WebRTC-based synchronized photo capture for 2-4 users. This is the #1 feature gap vs RollBooth and LensBooth.",
+      "description": "Competitors have massive template libraries: Photobooth-Online 136 templates (14 categories), RollBooth 28 layouts + seasonal, BopBooth 21 layouts. We need Christmas, Halloween, Wedding, Birthday, Graduation, Korean 4-Cut, Y2K, Instagram Story, Polaroid, Vintage, Film, Cute, Pink, Black & White categories.",
       "tasks": [
-        "Set up WebRTC signaling server",
-        "Implement room creation/join flow",
-        "Synchronize countdown across clients",
-        "Compose multi-user strip on each client",
-        "Add QR code invite sharing"
+        "Design 100+ seasonal frame packs across 14 categories",
+        "Add template selector with category tabs in UI",
+        "Create seasonal landing pages for SEO (/christmas-photo-booth, /halloween-photo-booth, etc.)",
+        "Add auto-suggest templates based on current date",
+        "Add template preview images like competitors",
+        "Implement template URL params (?templateId=x&layout=y)"
       ]
     },
     {
       "id": "rec-2",
-      "title": "Add Video Export (MP4/WebM)",
+      "title": "Enhance Community Gallery with Social Features",
       "priority": "high",
       "effort": "medium",
       "impact": "high",
-      "description": "Export photo strips as animated videos for Reels/TikTok. Use MediaRecorder API or WASM ffmpeg.",
+      "description": "RollBooth has Community Board with featured strips. Add likes, comments, remix, user profiles, weekly features to drive retention and UGC.",
       "tasks": [
-        "Design video timeline (strip -> animation)",
-        "Add music/background audio options",
-        "Implement WebM/MP4 export",
-        "Add Instagram Reels 9:16 preset",
-        "Add TikTok 9:16 preset"
+        "Add like/comment system (localStorage + optional backend)",
+        "Implement \"Remix this strip\" - opens booth with same template",
+        "Add user profile pages with their strips",
+        "Create weekly featured algorithm (engagement-based)",
+        "Add Instagram/TikTok hashtag tracking for submissions",
+        "Add \"Share to Community\" button in export flow"
       ]
     },
     {
       "id": "rec-3",
-      "title": "Implement Multi-Language Support (i18n)",
-      "priority": "medium",
-      "effort": "medium",
-      "impact": "medium",
-      "description": "Add 10+ languages starting with Korean, Japanese, Spanish, French, Portuguese. Photobooth-Online has 12 languages.",
-      "tasks": [
-        "Set up i18n framework (astro-i18next or custom)",
-        "Extract all UI strings",
-        "Translate to priority languages",
-        "Add language switcher with flag icons",
-        "Implement hreflang SEO tags",
-        "Add RTL support for Arabic/Hebrew"
-      ]
-    },
-    {
-      "id": "rec-4",
-      "title": "Add Seasonal/Event Templates",
-      "priority": "medium",
-      "effort": "low",
-      "impact": "medium",
-      "description": "RollBooth and BopBooth have strong seasonal templates (Christmas, Halloween, Birthday, Wedding, Graduation).",
-      "tasks": [
-        "Design 12+ seasonal frame packs",
-        "Add template selector in UI",
-        "Create seasonal landing pages for SEO",
-        "Add auto-suggest based on date"
-      ]
-    },
-    {
-      "id": "rec-5",
-      "title": "Enhance Community Gallery with Social Features",
-      "priority": "medium",
-      "effort": "low",
-      "impact": "medium",
-      "description": "Add comments, likes, remix button, user profiles, and weekly featured strips like RollBooth.",
-      "tasks": [
-        "Add like/comment system (localStorage + optional backend)",
-        "Implement \"Remix this strip\" feature",
-        "Add user profile pages",
-        "Create weekly featured algorithm",
-        "Add Instagram/TikTok tag tracking"
-      ]
-    },
-    {
-      "id": "rec-6",
-      "title": "Add Pose Challenge / Guide System",
-      "priority": "high",
-      "effort": "low",
-      "impact": "high",
-      "description": "SnapGrid already has pose challenges - enhance with visual guides, pose categories, and difficulty ratings.",
-      "tasks": [
-        "Add pose preview images",
-        "Categorize poses (solo, couple, group, funny, aesthetic)",
-        "Add \"pose of the day\" rotation",
-        "Create pose guide blog posts for SEO"
-      ]
-    },
-    {
-      "id": "rec-7",
-      "title": "Add Print Optimization Features",
-      "priority": "medium",
-      "effort": "low",
-      "impact": "medium",
-      "description": "Enhance print feature with bleed margins, crop marks, print preview, and paper size templates.",
-      "tasks": [
-        "Add 2x6, 3.5x4.5, 4x6, 5x7 print presets",
-        "Show bleed/safe area overlay",
-        "Add crop marks option",
-        "Generate print-ready PDF at 300 DPI"
-      ]
-    },
-    {
-      "id": "rec-8",
-      "title": "Implement AI Theme Generation",
-      "priority": "medium",
-      "effort": "medium",
-      "impact": "high",
-      "description": "Use generative AI to create custom frames/filters from text prompts. Unique differentiator.",
-      "tasks": [
-        "Integrate Stable Diffusion or similar via API",
-        "Build prompt interface in Frame tab",
-        "Add style presets (vintage, anime, cyberpunk, etc.)",
-        "Cache generated assets locally"
-      ]
-    },
-    {
-      "id": "rec-9",
-      "title": "Add Analytics Dashboard for Users",
-      "priority": "low",
-      "effort": "medium",
-      "impact": "low",
-      "description": "Personal analytics: strips created, filters used, most popular layouts, export formats.",
-      "tasks": [
-        "Design privacy-first local analytics",
-        "Add dashboard page",
-        "Show fun stats and achievements",
-        "Add export data option"
-      ]
-    },
-    {
-      "id": "rec-10",
       "title": "Accessibility Audit & WCAG 2.1 AA Compliance",
       "priority": "high",
       "effort": "medium",
       "impact": "high",
-      "description": "SnapGrid claims accessibility but needs full audit. RollBooth and others lack this - competitive advantage.",
+      "description": "SnapGrid claims accessibility but needs full audit. Zero competitors have this - major competitive advantage for enterprise/education markets.",
       "tasks": [
         "Run axe-core audit on all pages",
         "Fix color contrast issues",
         "Add keyboard navigation for all features",
-        "Implement screen reader announcements",
+        "Implement screen reader announcements for dynamic content",
         "Add reduced motion preferences",
-        "Test with NVDA/VoiceOver"
+        "Test with NVDA/VoiceOver",
+        "Publish accessibility statement"
+      ]
+    },
+    {
+      "id": "rec-4",
+      "title": "Add Meme Booth (Pose Recreation)",
+      "priority": "medium",
+      "effort": "medium",
+      "impact": "high",
+      "description": "RollBooth's Meme Booth is viral: users recreate meme poses side-by-side. Perfect for Gen Z social sharing and TikTok content.",
+      "tasks": [
+        "Curate 50+ popular meme templates with pose guides",
+        "Build side-by-side comparison view (meme | user)",
+        "Add pose overlay transparency slider",
+        "Create \"Meme Booth\" tab in layout selector",
+        "Add meme category pages for SEO"
+      ]
+    },
+    {
+      "id": "rec-5",
+      "title": "Implement Custom Frame Builder (Community Frames)",
+      "priority": "medium",
+      "effort": "medium",
+      "impact": "medium",
+      "description": "RollBooth's \"Build Your Own Frame\" creates community content flywheel. Users design, share, and use each other's frames.",
+      "tasks": [
+        "Build frame editor (borders, patterns, corners, text areas)",
+        "Add frame gallery with community submissions",
+        "Implement frame rating/reporting system",
+        "Add \"Use this frame\" one-click apply",
+        "Create frame builder landing page for SEO"
+      ]
+    },
+    {
+      "id": "rec-6",
+      "title": "Add Filter Booth (45+ Live Filters)",
+      "priority": "medium",
+      "effort": "high",
+      "impact": "high",
+      "description": "RollBooth's Filter Booth shows 45 live filters on camera feed before capture (film stocks, Y2K, VHS, CCD, halftone, etc.). Major engagement driver.",
+      "tasks": [
+        "Implement real-time filter preview on camera feed",
+        "Port 45+ filters (CSS + WebGL shaders)",
+        "Add filter strength slider",
+        "Create \"Filter Booth\" mode in layout selector",
+        "Add filter categories (Film, Retro, Y2K, Artistic, etc.)"
+      ]
+    },
+    {
+      "id": "rec-7",
+      "title": "Add Gift Video Export (Polaroid Animation)",
+      "priority": "low",
+      "effort": "medium",
+      "impact": "medium",
+      "description": "RollBooth's gift video: envelope opens, Polaroids develop with shake animation, note unfolds. Unique emotional sharing format for gifts.",
+      "tasks": [
+        "Design gift video timeline (envelope -> develop -> note)",
+        "Add wrapping paper/theme selection",
+        "Implement canvas animation with GSAP",
+        "Export as MP4/WebM for sharing",
+        "Add \"Make it a Gift\" button in Polaroid mode"
+      ]
+    },
+    {
+      "id": "rec-8",
+      "title": "Add Pro Camera Controls (Aspect Ratio, Flash, Date Stamp)",
+      "priority": "low",
+      "effort": "low",
+      "impact": "low",
+      "description": "BopBooth has camera aspect ratio (1:1, 4:3, 9:16, Full), flash control, digicam date stamp burn-in. Nice-to-have for power users.",
+      "tasks": [
+        "Add aspect ratio selector in camera toolbar",
+        "Add flash on/off/auto toggle",
+        "Add date stamp overlay option (burn-in)",
+        "Persist settings in localStorage"
+      ]
+    },
+    {
+      "id": "rec-9",
+      "title": "Enhance Share Modal to Match BopBooth",
+      "priority": "low",
+      "effort": "low",
+      "impact": "low",
+      "description": "BopBooth has comprehensive share: native, copy image/link, download PNG, IG Story/Post, TikTok, Facebook, retake. Ensure parity.",
+      "tasks": [
+        "Audit current share modal vs BopBooth",
+        "Add missing social targets (TikTok, Facebook)",
+        "Add \"Retake Photos\" button in share modal",
+        "Add copy image to clipboard"
+      ]
+    },
+    {
+      "id": "rec-10",
+      "title": "Add AI Labs - Custom Theme Generation",
+      "priority": "high",
+      "effort": "medium",
+      "impact": "high",
+      "description": "Generative AI for custom frames/filters from text prompts. Unique differentiator - no competitor has this yet.",
+      "tasks": [
+        "Integrate Stable Diffusion or similar via API (Replicate/Fal)",
+        "Build prompt interface in Frame/AI tab",
+        "Add style presets (vintage, anime, cyberpunk, etc.)",
+        "Cache generated assets locally",
+        "Add \"AI Labs\" branding and landing page"
+      ]
+    },
+    {
+      "id": "rec-11",
+      "title": "Add Pose Challenges Enhancement with LDR Poses",
+      "priority": "medium",
+      "effort": "low",
+      "impact": "medium",
+      "description": "LensBooth has excellent LDR pose guides (heart, high-five, lean in, mirror, pass, match props). Add to our pose challenges.",
+      "tasks": [
+        "Add LDR-specific pose category",
+        "Create pose preview images for each",
+        "Add \"Long Distance\" filter in pose selector",
+        "Write blog post: \"Long Distance Photo Booth Pose Ideas\""
+      ]
+    },
+    {
+      "id": "rec-12",
+      "title": "Add Analytics Dashboard for Users",
+      "priority": "low",
+      "effort": "medium",
+      "impact": "low",
+      "description": "Personal analytics: strips created, filters used, most popular layouts, export formats. Privacy-first local analytics.",
+      "tasks": [
+        "Design privacy-first local analytics schema",
+        "Add dashboard page in user menu",
+        "Show fun stats and achievements",
+        "Add export data option (GDPR)"
       ]
     }
   ]

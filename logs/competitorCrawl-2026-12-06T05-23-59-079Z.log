@@ -1,0 +1,152 @@
+=== Competitor Crawl & Intelligence started at 2026-12-06T05:23:59.080Z ===
+[STDOUT] 🚀 Starting automated competitor crawl...
+[STDOUT] 📅 2026-12-06T05:23:59.166Z
+[STDOUT] 🎯 Targets: RollBooth, BopBooth, LensBooth, Photobooth-Online
+
+🔍 Crawling RollBooth...
+[STDOUT]   📄 Crawling RollBooth: /
+[STDERR]   ❌ Error crawling https://rollbooth.com/: tools is not defined
+[STDOUT]   📄 Crawling RollBooth: /layout
+  📄 Crawling RollBooth: /filter-cam
+  📄 Crawling RollBooth: /polaroid-booth
+[STDERR]   ❌ Error crawling https://rollbooth.com/layout: tools is not defined
+  ❌ Error crawling https://rollbooth.com/filter-cam: tools is not defined
+  ❌ Error crawling https://rollbooth.com/polaroid-booth: tools is not defined
+  ❌ Error crawling https://rollbooth.com/community-board: tools is not defined
+  ❌ Error crawling https://rollbooth.com/blog: tools is not defined
+[STDOUT]   📄 Crawling RollBooth: /community-board
+  📄 Crawling RollBooth: /blog
+  📄 Crawling RollBooth: /photobooth-online
+  📄 Crawling RollBooth: /gen-z-photobooth
+[STDERR]   ❌ Error crawling https://rollbooth.com/photobooth-online: tools is not defined
+  ❌ Error crawling https://rollbooth.com/gen-z-photobooth: tools is not defined
+  ❌ Error crawling https://rollbooth.com/vintage-photobooth: tools is not defined
+  ❌ Error crawling https://rollbooth.com/photostrip-maker: tools is not defined
+  ❌ Error crawling https://rollbooth.com/build-frame: tools is not defined
+  ❌ Error crawling https://rollbooth.com/about: tools is not defined
+  ❌ Error crawling https://rollbooth.com/contact: tools is not defined
+[STDOUT]   📄 Crawling RollBooth: /vintage-photobooth
+  📄 Crawling RollBooth: /photostrip-maker
+  📄 Crawling RollBooth: /build-frame
+  📄 Crawling RollBooth: /about
+  📄 Crawling RollBooth: /contact
+  📄 Crawling RollBooth: /privacy
+  📄 Crawling RollBooth: /terms
+[STDERR]   ❌ Error crawling https://rollbooth.com/privacy: tools is not defined
+  ❌ Error crawling https://rollbooth.com/terms: tools is not defined
+[STDOUT]   📢 Changes detected for RollBooth:
+[STDOUT]      New features: 1
+     New layouts: 0
+     New blog posts: 0
+[STDOUT]   💾 Saved to C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\crawls\rollbooth-2026-12-06T05-23-59-175Z.json
+[STDOUT] 
+🔍 Crawling BopBooth...
+[STDOUT]   📄 Crawling BopBooth: /
+[STDERR]   ❌ Error crawling https://bopbooth.com/: tools is not defined
+  ❌ Error crawling https://bopbooth.com/app.html: tools is not defined
+[STDOUT]   📄 Crawling BopBooth: /app.html
+  📄 Crawling BopBooth: /customize.html
+[STDERR]   ❌ Error crawling https://bopbooth.com/customize.html: tools is not defined
+  ❌ Error crawling https://bopbooth.com/korean-4-cut.html: tools is not defined
+[STDOUT]   📄 Crawling BopBooth: /korean-4-cut.html
+  📄 Crawling BopBooth: /polaroid-maker.html
+[STDERR]   ❌ Error crawling https://bopbooth.com/polaroid-maker.html: tools is not defined
+[STDOUT]   📄 Crawling BopBooth: /photo-dump-grid.html
+[STDERR]   ❌ Error crawling https://bopbooth.com/photo-dump-grid.html: tools is not defined
+[STDOUT]   📄 Crawling BopBooth: /aesthetic-photo-filters.html
+[STDERR]   ❌ Error crawling https://bopbooth.com/aesthetic-photo-filters.html: tools is not defined
+[STDOUT]   📄 Crawling BopBooth: /features.html
+[STDERR]   ❌ Error crawling https://bopbooth.com/features.html: tools is not defined
+[STDOUT]   📄 Crawling BopBooth: /blog
+[STDERR]   ❌ Error crawling https://bopbooth.com/blog: tools is not defined
+  ❌ Error crawling https://bopbooth.com/about.html: tools is not defined
+[STDOUT]   📄 Crawling BopBooth: /about.html
+  📄 Crawling BopBooth: /contact.html
+[STDERR]   ❌ Error crawling https://bopbooth.com/contact.html: tools is not defined
+[STDOUT]   📄 Crawling BopBooth: /privacy.html
+  📄 Crawling BopBooth: /terms.html
+[STDERR]   ❌ Error crawling https://bopbooth.com/privacy.html: tools is not defined
+[STDERR]   ❌ Error crawling https://bopbooth.com/terms.html: tools is not defined
+[STDOUT]   📢 Changes detected for BopBooth:
+     New features: 1
+     New layouts: 0
+[STDOUT]      New blog posts: 0
+[STDOUT]   💾 Saved to C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\crawls\bopbooth-2026-12-06T05-24-02-197Z.json
+[STDOUT] 
+🔍 Crawling LensBooth...
+[STDOUT]   📄 Crawling LensBooth: /
+[STDERR]   ❌ Error crawling https://lensbooth.app/: tools is not defined
+  ❌ Error crawling https://lensbooth.app/booth: tools is not defined
+[STDOUT]   📄 Crawling LensBooth: /booth
+  📄 Crawling LensBooth: /studio
+  📄 Crawling LensBooth: /studio/world
+  📄 Crawling LensBooth: /studio/build-together
+[STDERR]   ❌ Error crawling https://lensbooth.app/studio: tools is not defined
+  ❌ Error crawling https://lensbooth.app/studio/world: tools is not defined
+  ❌ Error crawling https://lensbooth.app/studio/build-together: tools is not defined
+[STDOUT]   📄 Crawling LensBooth: /studio/cassette
+  📄 Crawling LensBooth: /studio/letters
+[STDERR]   ❌ Error crawling https://lensbooth.app/studio/cassette: tools is not defined
+  ❌ Error crawling https://lensbooth.app/studio/letters: tools is not defined
+  ❌ Error crawling https://lensbooth.app/studio/radio: tools is not defined
+[STDOUT]   📄 Crawling LensBooth: /studio/radio
+  📄 Crawling LensBooth: /strips
+  📄 Crawling LensBooth: /blog
+[STDERR]   ❌ Error crawling https://lensbooth.app/strips: tools is not defined
+  ❌ Error crawling https://lensbooth.app/blog: tools is not defined
+  ❌ Error crawling https://lensbooth.app/about: tools is not defined
+[STDOUT]   📄 Crawling LensBooth: /about
+  📄 Crawling LensBooth: /contact
+  📄 Crawling LensBooth: /privacy
+  📄 Crawling LensBooth: /terms
+[STDERR]   ❌ Error crawling https://lensbooth.app/contact: tools is not defined
+  ❌ Error crawling https://lensbooth.app/privacy: tools is not defined
+  ❌ Error crawling https://lensbooth.app/terms: tools is not defined
+[STDOUT]   📢 Changes detected for LensBooth:
+     New features: 1
+     New layouts: 0
+     New blog posts: 0
+[STDOUT]   💾 Saved to C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\crawls\lensbooth-2026-12-06T05-24-05-207Z.json
+[STDOUT] 
+🔍 Crawling Photobooth-Online...
+[STDOUT]   📄 Crawling Photobooth-Online: /
+[STDERR]   ❌ Error crawling https://www.photobooth-online.com/: tools is not defined
+  ❌ Error crawling https://www.photobooth-online.com/capture: tools is not defined
+[STDOUT]   📄 Crawling Photobooth-Online: /capture
+  📄 Crawling Photobooth-Online: /templates
+  📄 Crawling Photobooth-Online: /christmas-photo-booth
+  📄 Crawling Photobooth-Online: /cute-photo-booth
+  📄 Crawling Photobooth-Online: /life4cutsusa-online
+[STDERR]   ❌ Error crawling https://www.photobooth-online.com/templates: tools is not defined
+  ❌ Error crawling https://www.photobooth-online.com/christmas-photo-booth: tools is not defined
+  ❌ Error crawling https://www.photobooth-online.com/cute-photo-booth: tools is not defined
+  ❌ Error crawling https://www.photobooth-online.com/life4cutsusa-online: tools is not defined
+  ❌ Error crawling https://www.photobooth-online.com/graduation-photo-booth: tools is not defined
+  ❌ Error crawling https://www.photobooth-online.com/instagram-story-photo-strips: tools is not defined
+[STDOUT]   📄 Crawling Photobooth-Online: /graduation-photo-booth
+  📄 Crawling Photobooth-Online: /instagram-story-photo-strips
+  📄 Crawling Photobooth-Online: /wedding-photo-booth
+  📄 Crawling Photobooth-Online: /long-distance-photo-booth
+  📄 Crawling Photobooth-Online: /blog
+  📄 Crawling Photobooth-Online: /about
+[STDERR]   ❌ Error crawling https://www.photobooth-online.com/wedding-photo-booth: tools is not defined
+  ❌ Error crawling https://www.photobooth-online.com/long-distance-photo-booth: tools is not defined
+  ❌ Error crawling https://www.photobooth-online.com/blog: tools is not defined
+  ❌ Error crawling https://www.photobooth-online.com/about: tools is not defined
+[STDOUT]   📄 Crawling Photobooth-Online: /contact
+[STDERR]   ❌ Error crawling https://www.photobooth-online.com/contact: tools is not defined
+[STDOUT]   📄 Crawling Photobooth-Online: /privacy
+[STDERR]   ❌ Error crawling https://www.photobooth-online.com/privacy: tools is not defined
+  ❌ Error crawling https://www.photobooth-online.com/terms: tools is not defined
+[STDOUT]   📄 Crawling Photobooth-Online: /terms
+  📢 Changes detected for Photobooth-Online:
+     New features: 1
+     New layouts: 0
+[STDOUT]      New blog posts: 0
+[STDOUT]   💾 Saved to C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\crawls\photoboothOnline-2026-12-06T05-24-08-218Z.json
+[STDOUT] 
+📋 Summary report: C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\crawl-summary-2026-12-06.md
+[STDOUT] 
+✅ Automated competitor crawl completed!
+
+=== Completed in 12158ms with exit code 0 ===

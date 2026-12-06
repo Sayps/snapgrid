@@ -1,0 +1,72 @@
+{
+  "siteId": "photoboothOnline",
+  "siteName": "Photobooth-Online",
+  "baseUrl": "https://www.photobooth-online.com",
+  "crawledAt": "2026-12-06T05:24:08.214Z",
+  "pages": {},
+  "errors": [
+    {
+      "page": "/",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/capture",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/templates",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/christmas-photo-booth",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/cute-photo-booth",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/life4cutsusa-online",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/graduation-photo-booth",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/instagram-story-photo-strips",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/wedding-photo-booth",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/long-distance-photo-booth",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/blog",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/about",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/contact",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/privacy",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/terms",
+      "error": "tools is not defined"
+    }
+  ],
+  "aggregatedFeatures": {},
+  "aggregatedLayouts": [],
+  "aggregatedBlogPosts": []
+}

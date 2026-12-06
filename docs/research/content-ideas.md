@@ -1,19 +1,13 @@
 # Content Ideas - 2026-12-06
 
-**Existing posts:** 52
-**New ideas:** 45
+**Existing posts:** 58
+**New ideas:** 39
 
 ## Priority Queue
 
-### High Priority (7)
+### High Priority (1)
 
-- [ ] **snapgrid vs lensbooth** (slug: `snapgrid-vs-lensbooth`) - informational intent
-- [ ] **best free online photobooth 2026** (slug: `best-free-online-photobooth-2026`) - informational intent
 - [ ] **top photobooth websites compared** (slug: `top-photobooth-websites-compared`) - informational intent
-- [ ] **photobooth apps that don't require signup** (slug: `photobooth-apps-that-dont-require-signup`) - informational intent
-- [ ] **privacy first photobooth tools** (slug: `privacy-first-photobooth-tools`) - informational intent
-- [ ] **ai photobooth background removal** (slug: `ai-photobooth-background-removal`) - informational intent
-- [ ] **free photo strip maker online** (slug: `free-photo-strip-maker-online`) - informational intent
 
 ### Medium Priority (38)
 
@@ -58,14 +52,8 @@
 
 ## Category Breakdown
 
-### competitor-comparisons (7)
-- `snapgrid-vs-lensbooth` - snapgrid vs lensbooth
-- `best-free-online-photobooth-2026` - best free online photobooth 2026
+### competitor-comparisons (1)
 - `top-photobooth-websites-compared` - top photobooth websites compared
-- `photobooth-apps-that-dont-require-signup` - photobooth apps that don't require signup
-- `privacy-first-photobooth-tools` - privacy first photobooth tools
-- `ai-photobooth-background-removal` - ai photobooth background removal
-- `free-photo-strip-maker-online` - free photo strip maker online
 
 ### photo-strips (9)
 - `photo-strip-size-guide` - photo strip size guide

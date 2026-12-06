@@ -1,0 +1,11 @@
+=== Lighthouse Performance Audit started at 2026-12-06T05:24:36.627Z ===
+[STDOUT] 🏎️  Lighthouse Performance Audit
+[STDOUT] =================================
+[STDOUT] 📅 2026-12-06T05:24:36.698Z
+🎯 Testing 5 URLs
+
+[STDOUT] 🔍 Auditing Homepage: https://sayps.github.io/
+[STDERR] (node:10476) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+
+=== Completed in 300030ms with exit code null ===

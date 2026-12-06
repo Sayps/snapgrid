@@ -1,7 +1,7 @@
 /**
  * Automated Competitor Crawler for SnapGrid
  * 
- * Uses chrome-devtools MCP to crawl competitor websites and extract:
+ * Uses Puppeteer to crawl competitor websites and extract:
  * - New features and layout templates
  * - Design changes and UI patterns
  * - Blog content and SEO keywords
@@ -14,6 +14,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import puppeteer from 'puppeteer';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -120,98 +121,7 @@ const COMPETITOR_SITES = [
   },
 ];
 
-const EXTRACTION_SCHEMAS = {
-  features: {
-    type: 'object',
-    properties: {
-      hasMultiplayer: { type: 'boolean' },
-      hasAiBackgroundRemoval: { type: 'boolean' },
-      hasGifBoomerang: { type: 'boolean' },
-      hasVideoExport: { type: 'boolean' },
-      hasCommunityGallery: { type: 'boolean' },
-      hasDoodleMode: { type: 'boolean' },
-      hasPoseChallenges: { type: 'boolean' },
-      hasDualCamera: { type: 'boolean' },
-      hasPhotoShapes: { type: 'boolean' },
-      hasWatermark: { type: 'boolean' },
-      hasInstagramExports: { type: 'boolean' },
-      hasPrintFeature: { type: 'boolean' },
-      hasPwa: { type: 'boolean' },
-      hasOfflineSupport: { type: 'boolean' },
-      hasMultiLanguage: { type: 'boolean' },
-      languages: { type: 'array', items: { type: 'string' } },
-      hasAccessibility: { type: 'boolean' },
-      hasFaceFilters: { type: 'boolean' },
-      hasCustomStickers: { type: 'boolean' },
-      hasStickersDragDrop: { type: 'boolean' },
-      hasSubscription: { type: 'boolean' },
-      hasApiAccess: { type: 'boolean' },
-      hasWhiteLabel: { type: 'boolean' },
-      hasAnalyticsDashboard: { type: 'boolean' },
-      layoutCount: { type: 'number' },
-      filterCount: { type: 'number' },
-      stickerCount: { type: 'number' },
-      blogPostCount: { type: 'number' },
-    },
-  },
-  layouts: {
-    type: 'array',
-    items: {
-      type: 'object',
-      properties: {
-        name: { type: 'string' },
-        description: { type: 'string' },
-        photoCount: { type: 'number' },
-        isNew: { type: 'boolean' },
-        isTrending: { type: 'boolean' },
-        tags: { type: 'array', items: { type: 'string' } },
-        thumbnailUrl: { type: 'string' },
-      },
-    },
-  },
-  blogPosts: {
-    type: 'array',
-    items: {
-      type: 'object',
-      properties: {
-        title: { type: 'string' },
-        url: { type: 'string' },
-        category: { type: 'string' },
-        date: { type: 'string' },
-        excerpt: { type: 'string' },
-        keywords: { type: 'array', items: { type: 'string' } },
-      },
-    },
-  },
-  designPatterns: {
-    type: 'object',
-    properties: {
-      colorPalette: { type: 'array', items: { type: 'string' } },
-      fonts: { type: 'array', items: { type: 'string' } },
-      borderRadius: { type: 'string' },
-      spacing: { type: 'string' },
-      buttonStyles: { type: 'array', items: { type: 'string' } },
-      cardStyles: { type: 'array', items: { type: 'string' } },
-      animations: { type: 'array', items: { type: 'string' } },
-      layoutPattern: { type: 'string' },
-    },
-  },
-  seoData: {
-    type: 'object',
-    properties: {
-      title: { type: 'string' },
-      description: { type: 'string' },
-      h1: { type: 'string' },
-      h2s: { type: 'array', items: { type: 'string' } },
-      structuredData: { type: 'array', items: { type: 'object' } },
-      canonicalUrl: { type: 'string' },
-      ogTags: { type: 'object' },
-      twitterCard: { type: 'object' },
-    },
-  },
-};
-
-async function crawlCompetitor(site) {
+async function crawlCompetitor(site, browser) {
   const results = {
     siteId: site.id,
     siteName: site.name,
@@ -225,37 +135,27 @@ async function crawlCompetitor(site) {
   
   for (const pagePath of allPaths) {
     const url = new URL(pagePath, site.baseUrl).href;
+    const page = await browser.newPage();
+    
     try {
       console.log(`  📄 Crawling ${site.name}: ${pagePath}`);
       
       // Navigate to page
-      await tools["chrome-devtools"].navigate_page({
-        pageId: 16,
-        type: "url",
-        url: url,
-      });
+      await page.goto(url, { waitUntil: 'networkidle2', timeout: 30000 });
       
-      // Wait for page to load
+      // Wait for content to load
       await new Promise(r => setTimeout(r, 2000));
       
-      // Take snapshot
-      const snapshot = await tools["chrome-devtools"].take_snapshot({
-        pageId: 16,
-        verbose: true,
-      });
-      
-      // Get page HTML for deeper extraction
-      const html = await tools["chrome-devtools"].evaluate_script({
-        pageId: 16,
-        function: "() => document.documentElement.outerHTML",
-      });
+      // Get page content
+      const html = await page.content();
+      const text = await page.evaluate(() => document.body.innerText);
       
       // Extract structured data
-      const features = await extractFeatures(snapshot, html);
-      const layouts = await extractLayouts(snapshot, html);
-      const blogPosts = await extractBlogPosts(snapshot, html);
-      const designPatterns = await extractDesignPatterns(snapshot, html);
-      const seoData = await extractSeoData(snapshot, html);
+      const features = extractFeatures(text, html);
+      const layouts = extractLayouts(text, html);
+      const blogPosts = extractBlogPosts(html);
+      const designPatterns = extractDesignPatterns(html);
+      const seoData = extractSeoData(html);
       
       results.pages[pagePath] = {
         url,
@@ -264,46 +164,48 @@ async function crawlCompetitor(site) {
         blogPosts,
         designPatterns,
         seoData,
-        snapshot: snapshot.substring(0, 50000), // Truncate for storage
+        textLength: text.length,
       };
       
     } catch (error) {
       console.error(`  ❌ Error crawling ${url}:`, error.message);
       results.errors.push({ page: pagePath, error: error.message });
+    } finally {
+      await page.close();
     }
   }
   
   return results;
 }
 
-async function extractFeatures(snapshot, html) {
-  const text = snapshot + ' ' + html;
-  const lowerText = text.toLowerCase();
+function extractFeatures(text, html) {
+  const combined = text + ' ' + html;
+  const lowerText = combined.toLowerCase();
   
   const features = {
-    hasMultiplayer: /multiplayer|remote.?booth|duo.?booth|squad.?booth|shoot.?together|long.?distance|join.?from.?anywhere/i.test(text),
-    hasAiBackgroundRemoval: /ai.?background|background.?removal|remove.?bg|cut.?out.?person|selfie.?segmentation|mediapipe/i.test(text),
-    hasGifBoomerang: /gif.?boomerang|boomerang|animated.?gif/i.test(text),
-    hasVideoExport: /video.?export|mp4|webm|download.?video|reels|tiktok/i.test(text),
-    hasCommunityGallery: /community|gallery|wall|featured|showcase|user.?photos|submissions/i.test(text),
-    hasDoodleMode: /doodle|draw|drawing|annotate|sketch/i.test(text),
-    hasPoseChallenges: /pose.?challenge|pose.?guide|pose.?idea|strike.?a.?pose/i.test(text),
-    hasDualCamera: /dual.?camera|front.?back|both.?camera|bereal|simultaneous/i.test(text),
-    hasPhotoShapes: /photo.?shape|shape.?mask|circle.?mask|heart.?shape|polaroid.?shape|rounded/i.test(text),
-    hasWatermark: /watermark|custom.?watermark|branding/i.test(text),
-    hasInstagramExports: /instagram.?export|9:16|1:1|story.?export|post.?export/i.test(text),
-    hasPrintFeature: /print|print.?ready|pdf|300.?dpi|bleed|crop.?marks/i.test(text),
-    hasPwa: /pwa|progressive.?web.?app|manifest|service.?worker/i.test(text),
-    hasOfflineSupport: /offline|offline.?support|works.?offline/i.test(text),
-    hasMultiLanguage: /language|translate|i18n|hreflang|中文|日本語|한국어|Français|Deutsch/i.test(text),
-    hasAccessibility: /accessibility|wcag|aria|screen.?reader|keyboard.?nav|reduced.?motion|high.?contrast/i.test(text),
-    hasFaceFilters: /face.?filter|ar.?filter|ears|glasses|makeup|beauty.?filter/i.test(text),
-    hasCustomStickers: /custom.?sticker|upload.?sticker|own.?sticker/i.test(text),
-    hasStickersDragDrop: /drag.?drop|drag.?sticker|resize.?sticker|rotate.?sticker|pinch.?to.?resize/i.test(text),
-    hasSubscription: /subscription|premium|pro|paid|upgrade|tier/i.test(text),
-    hasApiAccess: /api|developer|integration|webhook|rest/i.test(text),
-    hasWhiteLabel: /white.?label|whitelabel|business|enterprise/i.test(text),
-    hasAnalyticsDashboard: /analytics|dashboard|insights|stats|metrics/i.test(text),
+    hasMultiplayer: /multiplayer|remote.?booth|duo.?booth|squad.?booth|shoot.?together|long.?distance|join.?from.?anywhere/i.test(combined),
+    hasAiBackgroundRemoval: /ai.?background|background.?removal|remove.?bg|cut.?out.?person|selfie.?segmentation|mediapipe/i.test(combined),
+    hasGifBoomerang: /gif.?boomerang|boomerang|animated.?gif/i.test(combined),
+    hasVideoExport: /video.?export|mp4|webm|download.?video|reels|tiktok/i.test(combined),
+    hasCommunityGallery: /community|gallery|wall|featured|showcase|user.?photos|submissions/i.test(combined),
+    hasDoodleMode: /doodle|draw|drawing|annotate|sketch/i.test(combined),
+    hasPoseChallenges: /pose.?challenge|pose.?guide|pose.?idea|strike.?a.?pose/i.test(combined),
+    hasDualCamera: /dual.?camera|front.?back|both.?camera|bereal|simultaneous/i.test(combined),
+    hasPhotoShapes: /photo.?shape|shape.?mask|circle.?mask|heart.?shape|polaroid.?shape|rounded/i.test(combined),
+    hasWatermark: /watermark|custom.?watermark|branding/i.test(combined),
+    hasInstagramExports: /instagram.?export|9:16|1:1|story.?export|post.?export/i.test(combined),
+    hasPrintFeature: /print|print.?ready|pdf|300.?dpi|bleed|crop.?marks/i.test(combined),
+    hasPwa: /pwa|progressive.?web.?app|manifest|service.?worker/i.test(combined),
+    hasOfflineSupport: /offline|offline.?support|works.?offline/i.test(combined),
+    hasMultiLanguage: /language|translate|i18n|hreflang|中文|日本語|한국어|Français|Deutsch/i.test(combined),
+    hasAccessibility: /accessibility|wcag|aria|screen.?reader|keyboard.?nav|reduced.?motion|high.?contrast/i.test(combined),
+    hasFaceFilters: /face.?filter|ar.?filter|ears|glasses|makeup|beauty.?filter/i.test(combined),
+    hasCustomStickers: /custom.?sticker|upload.?sticker|own.?sticker/i.test(combined),
+    hasStickersDragDrop: /drag.?drop|drag.?sticker|resize.?sticker|rotate.?sticker|pinch.?to.?resize/i.test(combined),
+    hasSubscription: /subscription|premium|pro|paid|upgrade|tier/i.test(combined),
+    hasApiAccess: /api|developer|integration|webhook|rest/i.test(combined),
+    hasWhiteLabel: /white.?label|whitelabel|business|enterprise/i.test(combined),
+    hasAnalyticsDashboard: /analytics|dashboard|insights|stats|metrics/i.test(combined),
     layoutCount: 0,
     filterCount: 0,
     stickerCount: 0,
@@ -311,20 +213,20 @@ async function extractFeatures(snapshot, html) {
   };
   
   // Extract counts
-  const layoutMatch = text.match(/(\d+)\s*(layouts?|frames?|templates?|styles?)/i);
+  const layoutMatch = combined.match(/(\d+)\s*(layouts?|frames?|templates?|styles?)/i);
   if (layoutMatch) features.layoutCount = parseInt(layoutMatch[1]);
   
-  const filterMatch = text.match(/(\d+)\s*(filters?|effects?)/i);
+  const filterMatch = combined.match(/(\d+)\s*(filters?|effects?)/i);
   if (filterMatch) features.filterCount = parseInt(filterMatch[1]);
   
-  const stickerMatch = text.match(/(\d+)\s*(stickers?)/i);
+  const stickerMatch = combined.match(/(\d+)\s*(stickers?)/i);
   if (stickerMatch) features.stickerCount = parseInt(stickerMatch[1]);
   
-  const blogMatch = text.match(/(\d+)\s*(posts?|articles?|guides?)/i);
+  const blogMatch = combined.match(/(\d+)\s*(posts?|articles?|guides?)/i);
   if (blogMatch) features.blogPostCount = parseInt(blogMatch[1]);
   
   // Extract languages
-  const langMatches = text.match(/简体中文|繁體中文|日本語|한국어|Français|Deutsch|Español|Português|Tiếng Việt|Bahasa|हिन्दी|ไทย/gi);
+  const langMatches = combined.match(/简体中文|繁體中文|日本語|한국어|Français|Deutsch|Español|Português|Tiếng Việt|Bahasa|हिन्दी|ไทย/gi);
   if (langMatches) {
     features.languages = [...new Set(langMatches.map(l => l.toLowerCase()))];
     features.hasMultiLanguage = true;
@@ -333,10 +235,10 @@ async function extractFeatures(snapshot, html) {
   return features;
 }
 
-async function extractLayouts(snapshot, html) {
+function extractLayouts(text, html) {
   const layouts = [];
+  const combined = text + ' ' + html;
   
-  // Look for layout names in snapshot
   const layoutKeywords = [
     '4-cut', '3-cut', '2-cut', '6-cut', '9-cut',
     'polaroid', 'instant', 'photo card', 'puri',
@@ -356,12 +258,11 @@ async function extractLayouts(snapshot, html) {
     'blue porcelain', 'bubblegum',
   ];
   
-  const text = snapshot + ' ' + html;
   const foundLayouts = new Set();
   
   for (const keyword of layoutKeywords) {
     const regex = new RegExp(keyword, 'gi');
-    if (regex.test(text)) {
+    if (regex.test(combined)) {
       foundLayouts.add(keyword);
     }
   }
@@ -381,10 +282,9 @@ async function extractLayouts(snapshot, html) {
   return layouts;
 }
 
-async function extractBlogPosts(snapshot, html) {
+function extractBlogPosts(html) {
   const posts = [];
   
-  // Look for blog post patterns
   const blogPatterns = [
     /<a[^>]+href=["']([^"']*\/blog\/[^"']+)["'][^>]*>([^<]+)<\/a>/gi,
     /<a[^>]+href=["']([^"']*\/guides?\/[^"']+)["'][^>]*>([^<]+)<\/a>/gi,
@@ -409,7 +309,6 @@ async function extractBlogPosts(snapshot, html) {
     }
   }
   
-  // Deduplicate
   const seen = new Set();
   return posts.filter(p => {
     if (seen.has(p.title)) return false;
@@ -418,7 +317,7 @@ async function extractBlogPosts(snapshot, html) {
   }).slice(0, 50);
 }
 
-async function extractDesignPatterns(snapshot, html) {
+function extractDesignPatterns(html) {
   const patterns = {
     colorPalette: [],
     fonts: [],
@@ -430,24 +329,20 @@ async function extractDesignPatterns(snapshot, html) {
     layoutPattern: '',
   };
   
-  // Extract colors from CSS
   const colorMatches = html.match(/#[0-9a-fA-F]{6}/g);
   if (colorMatches) {
     patterns.colorPalette = [...new Set(colorMatches.map(c => c.toLowerCase()))].slice(0, 20);
   }
   
-  // Extract fonts
   const fontMatches = html.match(/font-family\s*:\s*([^;]+)/gi);
   if (fontMatches) {
     patterns.fonts = [...new Set(fontMatches.map(f => f.replace(/font-family\s*:\s*/i, '').trim()))].slice(0, 10);
   }
   
-  // Detect layout pattern
   if (html.includes('grid') || html.includes('grid-template')) patterns.layoutPattern = 'grid';
   else if (html.includes('flex') || html.includes('flexbox')) patterns.layoutPattern = 'flexbox';
   else patterns.layoutPattern = 'unknown';
   
-  // Detect animations
   if (html.includes('transition')) patterns.animations.push('CSS transitions');
   if (html.includes('animation')) patterns.animations.push('CSS animations');
   if (html.includes('framer-motion') || html.includes('motion')) patterns.animations.push('Framer Motion');
@@ -457,7 +352,7 @@ async function extractDesignPatterns(snapshot, html) {
   return patterns;
 }
 
-async function extractSeoData(snapshot, html) {
+function extractSeoData(html) {
   const seo = {
     title: '',
     description: '',
@@ -469,25 +364,20 @@ async function extractSeoData(snapshot, html) {
     twitterCard: {},
   };
   
-  // Title
   const titleMatch = html.match(/<title>([^<]+)<\/title>/i);
   if (titleMatch) seo.title = titleMatch[1].trim();
   
-  // Meta description
   const descMatch = html.match(/<meta[^>]+name=["']description["'][^>]+content=["']([^"']+)["']/i);
   if (descMatch) seo.description = descMatch[1].trim();
   
-  // H1
   const h1Match = html.match(/<h1[^>]*>([^<]+)<\/h1>/i);
   if (h1Match) seo.h1 = h1Match[1].trim();
   
-  // H2s
   const h2Matches = html.match(/<h2[^>]*>([^<]+)<\/h2>/gi);
   if (h2Matches) {
     seo.h2s = h2Matches.map(h => h.replace(/<\/?h2[^>]*>/gi, '').trim()).slice(0, 20);
   }
   
-  // Structured data
   const jsonLdMatches = html.match(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi);
   if (jsonLdMatches) {
     for (const match of jsonLdMatches) {
@@ -500,11 +390,9 @@ async function extractSeoData(snapshot, html) {
     }
   }
   
-  // Canonical
   const canonicalMatch = html.match(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i);
   if (canonicalMatch) seo.canonicalUrl = canonicalMatch[1];
   
-  // OG tags
   const ogMatches = html.match(/<meta[^>]+property=["']og:([^"']+)["'][^>]+content=["']([^"']+)["']/gi);
   if (ogMatches) {
     for (const match of ogMatches) {
@@ -516,7 +404,6 @@ async function extractSeoData(snapshot, html) {
     }
   }
   
-  // Twitter card
   const twitterMatches = html.match(/<meta[^>]+name=["']twitter:([^"']+)["'][^>]+content=["']([^"']+)["']/gi);
   if (twitterMatches) {
     for (const match of twitterMatches) {
@@ -548,7 +435,6 @@ async function detectChanges(previousCrawl, currentCrawl) {
     return changes;
   }
   
-  // Compare features
   const prevFeatures = previousCrawl.aggregatedFeatures || {};
   const currFeatures = currentCrawl.aggregatedFeatures || {};
   
@@ -564,7 +450,6 @@ async function detectChanges(previousCrawl, currentCrawl) {
     }
   }
   
-  // Compare layouts
   const prevLayouts = new Set((previousCrawl.aggregatedLayouts || []).map(l => l.name.toLowerCase()));
   const currLayouts = new Set((currentCrawl.aggregatedLayouts || []).map(l => l.name.toLowerCase()));
   
@@ -574,7 +459,6 @@ async function detectChanges(previousCrawl, currentCrawl) {
     }
   }
   
-  // Compare blog posts
   const prevPosts = new Set((previousCrawl.aggregatedBlogPosts || []).map(p => p.title));
   const currPosts = new Set((currentCrawl.aggregatedBlogPosts || []).map(p => p.title));
   
@@ -600,7 +484,6 @@ function aggregateCrawlData(crawlResult) {
   let allPosts = [];
   
   for (const [path, page] of Object.entries(crawlResult.pages)) {
-    // Aggregate features (OR logic)
     for (const [key, value] of Object.entries(page.features)) {
       if (value === true) featureCounts[key] = true;
       if (typeof value === 'number' && value > (featureCounts[key] || 0)) {
@@ -624,14 +507,11 @@ async function saveCrawlResult(crawlResult) {
   const filename = `${crawlResult.siteId}-${timestamp}.json`;
   const filepath = path.join(CRAWL_DIR, filename);
   
-  // Add aggregated data
   crawlResult.aggregatedFeatures = aggregateCrawlData(crawlResult).features;
   crawlResult.aggregatedLayouts = aggregateCrawlData(crawlResult).layouts;
   crawlResult.aggregatedBlogPosts = aggregateCrawlData(crawlResult).blogPosts;
   
   fs.writeFileSync(filepath, JSON.stringify(crawlResult, null, 2), 'utf8');
-  
-  // Also save as latest
   fs.writeFileSync(path.join(CRAWL_DIR, `${crawlResult.siteId}-latest.json`), JSON.stringify(crawlResult, null, 2), 'utf8');
   
   return filepath;
@@ -656,7 +536,6 @@ async function saveChanges(changes) {
   
   fs.writeFileSync(filepath, JSON.stringify(changes, null, 2), 'utf8');
   
-  // Also append to changelog
   const changelogPath = path.join(CHANGES_DIR, 'changelog.md');
   let changelog = fs.existsSync(changelogPath) ? fs.readFileSync(changelogPath, 'utf8') : '# Competitor Changes Changelog\n\n';
   
@@ -694,8 +573,8 @@ async function generateSummaryReport(allResults) {
   report += `**Sites crawled:** ${allResults.length}\n\n`;
   
   report += `## Summary by Competitor\n\n`;
-  report += `| Competitor | Pages Crawled | New Features | New Layouts | New Blog Posts | Errors |\n`;
-  report += `|------------|---------------|--------------|-------------|----------------|--------|\n`;
+  report += `| Competitor | Pages Crawled | Features Detected | Layouts Found | Blog Posts | Errors |\n`;
+  report += `|------------|---------------|-------------------|---------------|------------|--------|\n`;
   
   for (const result of allResults) {
     const agg = aggregateCrawlData(result);
@@ -749,51 +628,57 @@ async function generateSummaryReport(allResults) {
 }
 
 async function main() {
-  console.log('🚀 Starting automated competitor crawl...');
+  console.log('🚀 Starting automated competitor crawl (Puppeteer)...');
   console.log(`📅 ${new Date().toISOString()}`);
   console.log(`🎯 Targets: ${COMPETITOR_SITES.map(s => s.name).join(', ')}`);
   
+  const browser = await puppeteer.launch({
+    headless: true,
+    args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
+  });
+  
   const allResults = [];
   
-  for (const site of COMPETITOR_SITES) {
-    console.log(`\n🔍 Crawling ${site.name}...`);
-    
-    try {
-      const previousCrawl = await loadPreviousCrawl(site.id);
-      const currentCrawl = await crawlCompetitor(site);
+  try {
+    for (const site of COMPETITOR_SITES) {
+      console.log(`\n🔍 Crawling ${site.name}...`);
       
-      // Detect changes
-      const changes = await detectChanges(previousCrawl, currentCrawl);
-      
-      if (changes.newFeatures.length > 0 || changes.newLayouts.length > 0 || changes.newBlogPosts.length > 0) {
-        console.log(`  📢 Changes detected for ${site.name}:`);
-        console.log(`     New features: ${changes.newFeatures.length}`);
-        console.log(`     New layouts: ${changes.newLayouts.length}`);
-        console.log(`     New blog posts: ${changes.newBlogPosts.length}`);
-        await saveChanges(changes);
-      } else {
-        console.log(`  ✅ No significant changes for ${site.name}`);
+      try {
+        const previousCrawl = await loadPreviousCrawl(site.id);
+        const currentCrawl = await crawlCompetitor(site, browser);
+        
+        const changes = await detectChanges(previousCrawl, currentCrawl);
+        
+        if (changes.newFeatures.length > 0 || changes.newLayouts.length > 0 || changes.newBlogPosts.length > 0) {
+          console.log(`  📢 Changes detected for ${site.name}:`);
+          console.log(`     New features: ${changes.newFeatures.length}`);
+          console.log(`     New layouts: ${changes.newLayouts.length}`);
+          console.log(`     New blog posts: ${changes.newBlogPosts.length}`);
+          await saveChanges(changes);
+        } else {
+          console.log(`  ✅ No significant changes for ${site.name}`);
+        }
+        
+        const savedPath = await saveCrawlResult(currentCrawl);
+        console.log(`  💾 Saved to ${savedPath}`);
+        
+        allResults.push(currentCrawl);
+        
+      } catch (error) {
+        console.error(`  ❌ Failed to crawl ${site.name}:`, error.message);
       }
       
-      // Save crawl result
-      const savedPath = await saveCrawlResult(currentCrawl);
-      console.log(`  💾 Saved to ${savedPath}`);
-      
-      allResults.push(currentCrawl);
-      
-    } catch (error) {
-      console.error(`  ❌ Failed to crawl ${site.name}:`, error.message);
+      await new Promise(r => setTimeout(r, 3000));
     }
     
-    // Small delay between sites
-    await new Promise(r => setTimeout(r, 3000));
+    const reportPath = await generateSummaryReport(allResults);
+    console.log(`\n📋 Summary report: ${reportPath}`);
+    
+    console.log('\n✅ Automated competitor crawl completed!');
+    
+  } finally {
+    await browser.close();
   }
-  
-  // Generate summary report
-  const reportPath = await generateSummaryReport(allResults);
-  console.log(`\n📋 Summary report: ${reportPath}`);
-  
-  console.log('\n✅ Automated competitor crawl completed!');
 }
 
 main().catch(err => {

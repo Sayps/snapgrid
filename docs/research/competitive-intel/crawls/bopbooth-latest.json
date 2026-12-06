@@ -1,0 +1,6291 @@
+{
+  "siteId": "bopbooth",
+  "siteName": "BopBooth",
+  "baseUrl": "https://bopbooth.com",
+  "crawledAt": "2026-12-06T06:18:53.622Z",
+  "pages": {
+    "/": {
+      "url": "https://bopbooth.com/",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": true,
+        "hasGifBoomerang": true,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": true,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": true,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 17,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "3-cut",
+          "description": "",
+          "photoCount": 3,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "2-cut",
+          "description": "",
+          "photoCount": 2,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "6-cut",
+          "description": "",
+          "photoCount": 6,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "9-cut",
+          "description": "",
+          "photoCount": 9,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Photo card",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Puri",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Diptych",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Cinema",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Boomerang",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Contact sheet",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Wedding",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Graduation",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Sepia",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#0e0e0f",
+          "#1a1612"
+        ],
+        "fonts": [],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "GSAP"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Free Online Photo Booth - 4-Cut Strip Maker | BopBooth",
+        "description": "Take Korean 4-cut photo strips online for free. Vintage filters, polaroid frames, instant download. No signup needed.",
+        "h1": "",
+        "h2s": [
+          "How it works",
+          "Frequently asked"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "BopBooth",
+            "url": "https://bopbooth.com/",
+            "image": "https://bopbooth.com/assets/og-image.jpg",
+            "screenshot": "https://bopbooth.com/assets/og-image.jpg",
+            "description": "Free online photo booth. Take 4-cut Korean photo strips, 2-cut couple strips, 6-cut grids, polaroids, photocards, and GIF boomerangs with vintage filters and aesthetic frames. No signup, no watermark, instant download.",
+            "applicationCategory": "PhotoApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires a modern browser with camera access (Chrome, Safari, Firefox, Edge).",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "4-Cut Korean Photo Strip",
+              "2-Cut Couple Photo Strip",
+              "6-Cut Photo Grid",
+              "9-Cut Photo Dump",
+              "Polaroid Generator",
+              "Photo Card / Instax Mini",
+              "Puri 4-Cut (Korean Photoism)",
+              "Diptych Layout",
+              "GIF Boomerang Maker",
+              "27 live filters — Aura, Disposable, Mocha, Sage, Twilight, Y2K Chrome, Vintage, Coquette, Retro Digicam, VHS, Kawaii, Cinematic and more",
+              "AI background removal with custom color replace",
+              "70+ themed stickers — couple, coffee, music, movies, grind, snacks, music player widgets, birthday, graduation",
+              "Draggable + resizable text overlays with multiple fonts",
+              "Instagram Story (9:16) and Post (1:1) exports with live swipe-preview background picker",
+              "No signup, no watermark, no upload"
+            ],
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.9",
+              "ratingCount": "120"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is BopBooth really free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, 100% free forever. No hidden fees, no premium tiers, no paywalled features. Take unlimited photos, use every filter and frame, and download everything for free. The site is supported by unobtrusive display ads."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need to create an account or sign in?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No account required. BopBooth runs entirely in your browser open the page and start taking photos. We don't collect your email and never ask you to register."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are my photos saved or uploaded anywhere?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Never. All photo processing happens locally in your browser using the Canvas API. Your camera feed and images are never sent to any server. When you close the tab, everything is gone."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does BopBooth work on iPhone and Android?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. BopBooth works on iPhone (Safari), Android (Chrome), and on every modern desktop browser. A front-facing camera is required. On iPhone, downloads go through the iOS share sheet so you can save directly to Photos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What photo booth layouts can I make?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "BopBooth supports 17+ layouts including the Korean 4-Cut Strip, 2-Cut Couple Strip, 3-Cut Strip, 6-Cut Grid, 9-Cut Photo Dump, Polaroid, Photo Card (Instax mini), Puri 4-Cut, Diptych, Square Collage, Tilted 3-Cut, and animated GIF Boomerang."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What filters does the photo booth have?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "27 free live filters including Aura (purple/pink ethereal glow), Disposable (35mm film camera vibe), Mocha (warm cinnamon), Sage (muted Pinterest aesthetic), Twilight (dusky blue/purple), Y2K Chrome, Cinematic, Film 35mm, VHS, Kawaii, Honey, Blue Hour, Vintage, Retro, Noir, Sunset, Dreamy, Drama, Pastel, Punch, Moody, Soft Glow, Warm, Cool, Fade, B&W and None. Plus 9 aesthetic frames (Y2K Chrome, Coquette, Retro Digicam, Heart, Valentine, Birthday, Graduation, Holiday, New Year)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I add stickers and text to my photos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. 70+ themed stickers organized into packs: couple (rings, forever, love key, dove, you & me), coffee (cup, iced coffee, latte heart, donut, but first coffee), music (note, headphones, vinyl, mixtape, mic), Spotify-style music player widgets, movies (clapboard, popcorn, film reel, 3D glasses, ticket), snacks (pizza, burger, fries, ice cream, sushi, ramen, cupcake, lollipop, hot dog, cookie, taco), grind (laptop, money bag, briefcase, boss mode), birthday, graduation and more. All stickers can be dragged, rotated, and resized anywhere on your strip. Custom text overlays with multiple fonts and colors are also supported."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does BopBooth have AI background removal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. BopBooth includes AI-powered background removal that cuts out the person from your photo and replaces the background with any color you choose. Works on both camera shots and uploaded photos. The AI model runs entirely in your browser — no photo upload required for privacy."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I download my photo strip?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes download as a high-quality PNG or animated GIF. You can also export directly as Instagram Story (9:16) or Instagram Post (1:1) with your choice of background color."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use BopBooth at events or parties?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Absolutely. BopBooth is great for birthdays, weddings, graduations, and office parties. Open it on a laptop or tablet, pick a themed frame (Birthday, Graduation, Valentine, Holiday), and let your guests take photo strips, no setup or hardware needed."
+                }
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://bopbooth.com/",
+        "ogTags": {
+          "type": "website",
+          "title": "Free Online Photo Booth - 4-Cut Strip Maker | BopBooth",
+          "description": "Take Korean 4-cut photo strips online for free. Vintage filters, polaroid frames, instant download. No signup needed.",
+          "url": "https://bopbooth.com/",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Free Online Photo Booth - 4-Cut Strip Maker | BopBooth",
+          "description": "Take Korean 4-cut photo strips online for free. No signup needed.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 6477
+    },
+    "/app.html": {
+      "url": "https://bopbooth.com/app.html",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": true,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": true,
+        "hasPhotoShapes": true,
+        "hasWatermark": false,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 1,
+        "filterCount": 27,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "3-cut",
+          "description": "",
+          "photoCount": 3,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "2-cut",
+          "description": "",
+          "photoCount": 2,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "6-cut",
+          "description": "",
+          "photoCount": 6,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "9-cut",
+          "description": "",
+          "photoCount": 9,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Photo card",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Puri",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Diptych",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Cinema",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Boomerang",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Quad",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Sepia",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#faf6ee",
+          "#f3ecdd",
+          "#e8dcc4",
+          "#2a2520",
+          "#5a4f42",
+          "#9a8e7e",
+          "#c9a07a",
+          "#8b6f47",
+          "#f2c6cc",
+          "#d89ba3",
+          "#18181b",
+          "#ff8c2e",
+          "#ef4444",
+          "#8a8a8e",
+          "#ffffff",
+          "#ece3d0",
+          "#f7efdb",
+          "#5c0000",
+          "#f3eee6",
+          "#d8cdb8"
+        ],
+        "fonts": [
+          "'DM Sans', sans-serif",
+          "'DM Serif Display', serif",
+          "\"DM Sans\", sans-serif",
+          "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "inherit",
+          "\"DM Serif Display\", serif}.text-2xl{font-size:1.5rem",
+          "'Caveat',cursive"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations",
+          "Framer Motion"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Photo Booth App Take Photos Now | BopBooth",
+        "description": "Use BopBooth",
+        "h1": "",
+        "h2s": [
+          "Choose your layout"
+        ],
+        "structuredData": [],
+        "canonicalUrl": "https://bopbooth.com/app",
+        "ogTags": {
+          "type": "website",
+          "title": "BopBooth Free Online Photo Booth",
+          "description": "Take fun photo strips with filters, frames, stickers and GIF mode free, no sign-up!",
+          "url": "https://bopbooth.com/app",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "BopBooth Free Online Photo Booth",
+          "description": "Take fun photo strips with filters, frames, stickers and GIF mode — free, no sign-up!",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 1308
+    },
+    "/customize.html": {
+      "url": "https://bopbooth.com/customize.html",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": true,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": false,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": true,
+        "hasWatermark": false,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": true,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 2,
+        "filterCount": 20,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "3-cut",
+          "description": "",
+          "photoCount": 3,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "2-cut",
+          "description": "",
+          "photoCount": 2,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "6-cut",
+          "description": "",
+          "photoCount": 6,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "9-cut",
+          "description": "",
+          "photoCount": 9,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Photo card",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Puri",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Diptych",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Cinema",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Christmas",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Graduation",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Sepia",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#fafafa",
+          "#f4f4f5",
+          "#e4e4e7",
+          "#2a2520",
+          "#5a4f42",
+          "#9a8e7e",
+          "#c9a07a",
+          "#8b6f47",
+          "#f2c6cc",
+          "#d89ba3",
+          "#f7f7f8",
+          "#ffffff",
+          "#feda75",
+          "#fa7e1e",
+          "#d62976",
+          "#962fbf",
+          "#4f5bd5",
+          "#fff8ef",
+          "#f3eee6",
+          "#d8cdb8"
+        ],
+        "fonts": [
+          "'DM Sans', sans-serif",
+          "'DM Serif Display', serif",
+          "\"DM Sans\", sans-serif",
+          "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "inherit",
+          "\"DM Serif Display\", serif}.text-\\[10px\\]{font-size:10px}.text-\\[11px\\]{font-size:11px}.text-\\[9px\\]{font-size:9px}.text-base{font-size:1rem",
+          "\" dm=\"\" serif=\"\" display\",=\"\" !important",
+          "\" playfair=\"\" display\",=\"\" serif=\"\" !important",
+          "\" dancing=\"\" script\",=\"\" cursive=\"\" !important",
+          "\" caveat\",=\"\" \"dancing=\"\" script\",=\"\" cursive=\"\" !important"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations",
+          "Framer Motion"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Customize Photo | BopBooth",
+        "description": "",
+        "h1": "",
+        "h2s": [],
+        "structuredData": [],
+        "canonicalUrl": "",
+        "ogTags": {
+          "type": "website",
+          "title": "Customize Photo | BopBooth",
+          "description": "Customize your photo strip with frames, colors, stickers, and text.",
+          "url": "https://bopbooth.com/customize",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Customize Photo | BopBooth",
+          "description": "Customize your photo strip with frames, colors, stickers, and text.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 259
+    },
+    "/korean-4-cut.html": {
+      "url": "https://bopbooth.com/korean-4-cut.html",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": true,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": false,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 26,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "2-cut",
+          "description": "",
+          "photoCount": 2,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "6-cut",
+          "description": "",
+          "photoCount": 6,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "9-cut",
+          "description": "",
+          "photoCount": 9,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Puri",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Boomerang",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Contact sheet",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#0e0e0f",
+          "#1a1612"
+        ],
+        "fonts": [
+          "'DM Sans',sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Korean 4-Cut Photo Strip Maker — Free Online (인생네컷 Style) | BopBooth",
+        "description": "Make a Korean 4-cut photo strip online for free. Take 4 poses with your webcam or phone, add vintage filters and frames, and download a print-ready 2×6 strip. No signup, no watermark.",
+        "h1": "",
+        "h2s": [
+          "What is a Korean 4-cut photo strip?",
+          "Make one in your browser — 5 steps",
+          "Getting four shots that actually look good",
+          "Filters and frames that suit the 4-cut",
+          "Printing your strip",
+          "Other layouts worth trying",
+          "Questions about the 4-cut format"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "BopBooth",
+                "item": "https://bopbooth.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Korean 4-Cut Photo Strip",
+                "item": "https://bopbooth.com/korean-4-cut"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "HowTo",
+            "name": "How to make a Korean 4-cut photo strip online",
+            "description": "Create a 4-pose Korean-style photo strip in your browser with a webcam or phone camera, then download it as a print-ready PNG.",
+            "totalTime": "PT2M",
+            "supply": [
+              {
+                "@type": "HowToSupply",
+                "name": "A device with a camera"
+              },
+              {
+                "@type": "HowToSupply",
+                "name": "A modern browser (Chrome, Safari, Firefox, Edge)"
+              }
+            ],
+            "step": [
+              {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "Open the 4-cut layout",
+                "text": "Open the BopBooth photo booth with the 4-Cut Strip layout pre-selected and allow camera access when prompted.",
+                "url": "https://bopbooth.com/app?mode=4cut"
+              },
+              {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "Pick a filter",
+                "text": "Choose a filter from the row above the camera. The filter previews live and is baked into the saved photo."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "Take four poses",
+                "text": "Press capture and pose four times. A shot counter tracks your progress through the sequence."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 4,
+                "name": "Customize the strip",
+                "text": "Open Customize to change the strip background colour, add a frame, drop on stickers, or type a caption."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 5,
+                "name": "Download or share",
+                "text": "Download the finished strip as a PNG, or export an Instagram Story or Post version."
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is a Korean 4-cut photo strip?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A Korean 4-cut photo strip is a tall, narrow print holding four photos stacked vertically, usually about 2 by 6 inches. The format was popularised by self-service photo booth studios in South Korea, where it is known as insaengnetcut (인생네컷), literally 'four cuts of life'. Friends and couples take four quick poses, then split the printed strip between them."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I make a Korean 4-cut photo strip online for free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. BopBooth runs the whole 4-cut booth in your browser at no cost. You take four poses with your webcam or phone camera, choose a filter and frame, and download the finished strip as a PNG. There is no signup, no watermark, and no upload — every photo is processed locally on your device."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What size is a Korean 4-cut photo strip?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The classic Korean booth strip is roughly 2 by 6 inches (about 5 by 15 cm), with four landscape photos stacked vertically and a caption band at the bottom. BopBooth exports at that proportion in high resolution, so the PNG stays sharp if you print it at 2 by 6 inches."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I print the photo strip at home?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Download the PNG and print it at 2 by 6 inches on photo paper, or place two strips side by side on a single 4 by 6 print to use a standard photo-printing service and cut them apart afterwards."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need a webcam, or does a phone work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Either works. On a phone, open the site in Chrome or Safari and allow camera access — the front camera is used by default. You can also upload four photos you already have instead of taking new ones."
+                }
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://bopbooth.com/korean-4-cut",
+        "ogTags": {
+          "type": "article",
+          "title": "Korean 4-Cut Photo Strip Maker — Free Online (인생네컷 Style)",
+          "description": "Take 4 poses, pick a filter and frame, download a print-ready 2×6 Korean photo strip. Free, no signup, nothing uploaded.",
+          "url": "https://bopbooth.com/korean-4-cut",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Korean 4-Cut Photo Strip Maker — Free Online",
+          "description": "Take 4 poses, pick a filter and frame, download a print-ready 2×6 Korean photo strip. Free, no signup.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 6082
+    },
+    "/polaroid-maker.html": {
+      "url": "https://bopbooth.com/polaroid-maker.html",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": true,
+        "hasVideoExport": true,
+        "hasCommunityGallery": false,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": false,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": true,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 26,
+        "stickerCount": 0,
+        "blogPostCount": 1
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "2-cut",
+          "description": "",
+          "photoCount": 2,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "9-cut",
+          "description": "",
+          "photoCount": 9,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Photo card",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Boomerang",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#0e0e0f",
+          "#1a1612"
+        ],
+        "fonts": [
+          "'DM Sans',sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Polaroid Photo Maker Online: Free Instant-Style Photos | BopBooth",
+        "description": "Make polaroid photos online for free. Take a shot with your webcam or phone, get the white instant-film border and caption, then download it. No signup, no watermark.",
+        "h1": "",
+        "h2s": [
+          "What makes a photo look like a polaroid",
+          "Making one takes about thirty seconds",
+          "Polaroid, Photo Card, or Double Polaroid?",
+          "Filters that actually read as instant film",
+          "Framing the shot",
+          "What to write in the caption band",
+          "Printing at home",
+          "Other layouts to try",
+          "Questions about the polaroid format"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "BopBooth",
+                "item": "https://bopbooth.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Polaroid Photo Maker",
+                "item": "https://bopbooth.com/polaroid-maker"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "HowTo",
+            "name": "How to make a polaroid photo online",
+            "description": "Create an instant-film style photo with a white border and caption in your browser, then download it as a PNG.",
+            "totalTime": "PT1M",
+            "supply": [
+              {
+                "@type": "HowToSupply",
+                "name": "A device with a camera, or a photo you already have"
+              },
+              {
+                "@type": "HowToSupply",
+                "name": "A modern browser (Chrome, Safari, Firefox, Edge)"
+              }
+            ],
+            "step": [
+              {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "Open the polaroid layout",
+                "text": "Open the BopBooth photo booth with the Polaroid layout pre-selected and allow camera access when prompted.",
+                "url": "https://bopbooth.com/app?mode=polaroid"
+              },
+              {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "Pick a filter",
+                "text": "Choose a filter from the row above the camera. Fade, Film and Disposable read closest to real instant film."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "Take the shot",
+                "text": "Press capture once. A polaroid uses a single frame, so there is no sequence to sit through."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 4,
+                "name": "Customize the border",
+                "text": "Open Customize to change the border colour, add a frame style, drop on stickers, or type your own caption."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 5,
+                "name": "Download or share",
+                "text": "Save the PNG, or export an Instagram Story or Post version with a background colour of your choice."
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Can I make a polaroid photo online for free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. BopBooth runs the polaroid layout in your browser at no cost. Take a shot with your webcam or phone camera, pick a filter, and download the finished photo as a PNG. There is no signup, no watermark, and nothing is uploaded to a server."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between a polaroid and an instax mini photo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A classic Polaroid frame is close to square with a thick white band along the bottom. An instax mini is smaller and noticeably more rectangular, closer to a credit card in proportion, with an even border on all four sides. BopBooth has both: Polaroid for the square look and Photo Card for the instax mini look."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I add my own caption to the white border?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The customize step lets you type your own text into the caption band. By default the border carries the BopBooth wordmark and the current date, but you can replace that with anything you like."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use a photo I already have instead of the camera?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The customize step lets you upload an existing photo into the frame instead of taking a new one, which is useful for turning old phone pictures into instant-film prints."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What size should I print a polaroid photo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Original Polaroid prints are about 3.5 by 4.2 inches including the border. Instax mini prints are about 2.1 by 3.4 inches. Printing the PNG at either size on photo paper gives a result close to the real thing."
+                }
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://bopbooth.com/polaroid-maker",
+        "ogTags": {
+          "type": "article",
+          "title": "Polaroid Photo Maker Online: Free Instant-Style Photos",
+          "description": "Take a photo, get the white instant-film border and a dated caption, download it. Free, in your browser, nothing uploaded.",
+          "url": "https://bopbooth.com/polaroid-maker",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Polaroid Photo Maker Online: Free Instant-Style Photos",
+          "description": "Take a photo, get the white instant-film border and a dated caption, download it. Free, no signup.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 8256
+    },
+    "/photo-dump-grid.html": {
+      "url": "https://bopbooth.com/photo-dump-grid.html",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": false,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "6-cut",
+          "description": "",
+          "photoCount": 6,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "9-cut",
+          "description": "",
+          "photoCount": 9,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Diptych",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Contact sheet",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Webcam",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#0e0e0f",
+          "#1a1612"
+        ],
+        "fonts": [
+          "'DM Sans',sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "How to Make a Photo Dump Grid (3x3) Online Free | BopBooth",
+        "description": "Make a 3x3 photo dump grid online for free. Take nine shots with your webcam or phone, or upload photos you already have, then download one square image ready for Instagram.",
+        "h1": "",
+        "h2s": [
+          "The photo dump, briefly",
+          "Building the grid",
+          "Use one filter for all nine",
+          "Choosing nine photos that hold together",
+          "Grid or carousel?",
+          "Other grid sizes",
+          "Printing a grid",
+          "Questions about photo dump grids"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "BopBooth",
+                "item": "https://bopbooth.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Photo Dump Grid",
+                "item": "https://bopbooth.com/photo-dump-grid"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "HowTo",
+            "name": "How to make a 3x3 photo dump grid online",
+            "description": "Build a nine-photo grid in your browser using a webcam, a phone camera, or images you already have, then download it as a single square PNG.",
+            "totalTime": "PT3M",
+            "supply": [
+              {
+                "@type": "HowToSupply",
+                "name": "A device with a camera, or nine photos you already have"
+              },
+              {
+                "@type": "HowToSupply",
+                "name": "A modern browser (Chrome, Safari, Firefox, Edge)"
+              }
+            ],
+            "step": [
+              {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "Open the 9-cut layout",
+                "text": "Open the BopBooth photo booth with the 9-Cut Grid layout pre-selected and allow camera access when prompted.",
+                "url": "https://bopbooth.com/app?mode=9cut"
+              },
+              {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "Choose a filter first",
+                "text": "Pick one filter before you start. Applying the same filter to all nine frames is what makes a grid read as one image instead of nine."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "Take nine shots",
+                "text": "Press capture and pose nine times. A shot counter tracks your progress, and any frame can be retaken."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 4,
+                "name": "Swap in existing photos",
+                "text": "In the customize step you can replace any slot with a photo from your camera roll instead of a captured frame."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 5,
+                "name": "Download or export for Instagram",
+                "text": "Save the grid as a PNG, or use the Post export for a 1:1 version sized for the Instagram feed."
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is a photo dump?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A photo dump is a batch of loosely related, deliberately unpolished photos posted together rather than a single curated shot. It became popular on Instagram around 2020 as a reaction against heavily edited feeds. A 3x3 grid is the compact version, packing nine of those photos into one square image."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I make a 3x3 photo grid online for free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Open the BopBooth photo booth with the 9-Cut Grid layout, take nine shots or upload nine photos you already have, then download the finished grid as a single PNG. It runs in the browser, needs no signup, and adds no watermark."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Should I post a photo dump as a grid or as a carousel?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A grid shows all nine photos at once in the feed, so nothing depends on someone swiping. A carousel gives each photo its own full frame but most viewers only see the first one or two. Use a grid when the set matters more than any single shot."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use photos from my camera roll instead of the webcam?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The customize step lets you replace any slot in the grid with an existing photo, so you can build a grid entirely from pictures you already have."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What size is the exported photo dump grid?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The 9-cut grid exports as a large square PNG, sized so each of the nine cells stays sharp when the grid is viewed full screen on a phone. The Instagram Post export produces a 1:1 version with a background colour of your choice."
+                }
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://bopbooth.com/photo-dump-grid",
+        "ogTags": {
+          "type": "article",
+          "title": "How to Make a Photo Dump Grid (3x3) Online Free",
+          "description": "Nine shots, one square image, ready to post. Free, in your browser, with nothing uploaded anywhere.",
+          "url": "https://bopbooth.com/photo-dump-grid",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "How to Make a Photo Dump Grid (3x3) Online Free",
+          "description": "Nine shots, one square image, ready to post. Free, no signup.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 7027
+    },
+    "/aesthetic-photo-filters.html": {
+      "url": "https://bopbooth.com/aesthetic-photo-filters.html",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": true,
+        "hasVideoExport": true,
+        "hasCommunityGallery": false,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": false,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 26,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "2-cut",
+          "description": "",
+          "photoCount": 2,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "6-cut",
+          "description": "",
+          "photoCount": 6,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "9-cut",
+          "description": "",
+          "photoCount": 9,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Photo card",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Puri",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Cinema",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Boomerang",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Contact sheet",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Golden",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Sepia",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#0e0e0f",
+          "#1a1612"
+        ],
+        "fonts": [
+          "'DM Sans',sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Best Aesthetic Photo Filters for Photo Strips (26 Compared) | BopBooth",
+        "description": "A guide to all 26 aesthetic photo filters in BopBooth: film, vintage, Y2K, moody and pastel looks, which layout each one suits, and how to pick one that works across a whole strip.",
+        "h1": "",
+        "h2s": [
+          "Filters matter more in a photo booth than in a photo app",
+          "Film and faded",
+          "Warm and golden",
+          "Cool and clean",
+          "Dark and dramatic",
+          "Bright and playful",
+          "Matching the filter to the layout",
+          "Filters and frames are different things",
+          "Three mistakes that cost more than the filter choice",
+          "Questions about filters"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "BopBooth",
+                "item": "https://bopbooth.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Aesthetic Photo Filters",
+                "item": "https://bopbooth.com/aesthetic-photo-filters"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Best Aesthetic Photo Filters for Photo Strips",
+            "description": "A guide to the 26 filters available in the BopBooth photo booth, grouped by mood, with advice on matching a filter to a layout.",
+            "author": {
+              "@type": "Organization",
+              "name": "BopBooth"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "BopBooth"
+            },
+            "mainEntityOfPage": "https://bopbooth.com/aesthetic-photo-filters",
+            "image": "https://bopbooth.com/assets/og-image.jpg"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Which filter looks most like a disposable camera?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Disposable is the closest match. It applies a light warm cast with lowered contrast and slightly reduced saturation, which is what a cheap film camera under mixed indoor light actually produces. Film is a slightly stronger version of the same idea."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does the filter get saved into the downloaded photo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The filter is applied to the canvas at the moment of capture, so the downloaded PNG carries the same look as the live preview. Older iOS Safari versions that ignore canvas filters fall back to a manual pixel pass that produces the same result."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use a different filter for each photo in a strip?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can change the filter between captures, but it is usually a bad idea. A strip or grid reads as one image, and mixed filters make it look like unrelated photos pasted together. Pick one filter before you start and keep it for the whole sequence."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between a filter and a frame?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A filter changes the colour of the photo itself. A frame changes the border, background and decoration around the photos. Y2K Chrome, Coquette and Retro Digicam are frames, not filters, so they can be combined with any filter you like."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which filter is best for black and white photo strips?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "B&W is the standard choice, with mild added contrast and a neutral grey range. Noir is the higher contrast option, with crushed blacks and a darker overall exposure, which suits low light and dramatic poses."
+                }
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://bopbooth.com/aesthetic-photo-filters",
+        "ogTags": {
+          "type": "article",
+          "title": "Best Aesthetic Photo Filters for Photo Strips (26 Compared)",
+          "description": "All 26 filters explained: what each one does, which layout it suits, and how to pick one that holds a whole strip together.",
+          "url": "https://bopbooth.com/aesthetic-photo-filters",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Best Aesthetic Photo Filters for Photo Strips (26 Compared)",
+          "description": "All 26 filters explained: what each does, which layout it suits, and how to pick one.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 9007
+    },
+    "/features.html": {
+      "url": "https://bopbooth.com/features.html",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": true,
+        "hasGifBoomerang": true,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": true,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": true,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 17,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "3-cut",
+          "description": "",
+          "photoCount": 3,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "2-cut",
+          "description": "",
+          "photoCount": 2,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "6-cut",
+          "description": "",
+          "photoCount": 6,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "9-cut",
+          "description": "",
+          "photoCount": 9,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Photo card",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Puri",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Diptych",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Cinema",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Boomerang",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Contact sheet",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Wedding",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Graduation",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Sepia",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#0e0e0f",
+          "#1a1612"
+        ],
+        "fonts": [],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "GSAP"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Free Online Photo Booth - 4-Cut Strip Maker | BopBooth",
+        "description": "Take Korean 4-cut photo strips online for free. Vintage filters, polaroid frames, instant download. No signup needed.",
+        "h1": "",
+        "h2s": [
+          "How it works",
+          "Frequently asked"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "BopBooth",
+            "url": "https://bopbooth.com/",
+            "image": "https://bopbooth.com/assets/og-image.jpg",
+            "screenshot": "https://bopbooth.com/assets/og-image.jpg",
+            "description": "Free online photo booth. Take 4-cut Korean photo strips, 2-cut couple strips, 6-cut grids, polaroids, photocards, and GIF boomerangs with vintage filters and aesthetic frames. No signup, no watermark, instant download.",
+            "applicationCategory": "PhotoApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires a modern browser with camera access (Chrome, Safari, Firefox, Edge).",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "4-Cut Korean Photo Strip",
+              "2-Cut Couple Photo Strip",
+              "6-Cut Photo Grid",
+              "9-Cut Photo Dump",
+              "Polaroid Generator",
+              "Photo Card / Instax Mini",
+              "Puri 4-Cut (Korean Photoism)",
+              "Diptych Layout",
+              "GIF Boomerang Maker",
+              "27 live filters — Aura, Disposable, Mocha, Sage, Twilight, Y2K Chrome, Vintage, Coquette, Retro Digicam, VHS, Kawaii, Cinematic and more",
+              "AI background removal with custom color replace",
+              "70+ themed stickers — couple, coffee, music, movies, grind, snacks, music player widgets, birthday, graduation",
+              "Draggable + resizable text overlays with multiple fonts",
+              "Instagram Story (9:16) and Post (1:1) exports with live swipe-preview background picker",
+              "No signup, no watermark, no upload"
+            ],
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.9",
+              "ratingCount": "120"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is BopBooth really free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, 100% free forever. No hidden fees, no premium tiers, no paywalled features. Take unlimited photos, use every filter and frame, and download everything for free. The site is supported by unobtrusive display ads."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need to create an account or sign in?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No account required. BopBooth runs entirely in your browser open the page and start taking photos. We don't collect your email and never ask you to register."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are my photos saved or uploaded anywhere?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Never. All photo processing happens locally in your browser using the Canvas API. Your camera feed and images are never sent to any server. When you close the tab, everything is gone."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does BopBooth work on iPhone and Android?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. BopBooth works on iPhone (Safari), Android (Chrome), and on every modern desktop browser. A front-facing camera is required. On iPhone, downloads go through the iOS share sheet so you can save directly to Photos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What photo booth layouts can I make?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "BopBooth supports 17+ layouts including the Korean 4-Cut Strip, 2-Cut Couple Strip, 3-Cut Strip, 6-Cut Grid, 9-Cut Photo Dump, Polaroid, Photo Card (Instax mini), Puri 4-Cut, Diptych, Square Collage, Tilted 3-Cut, and animated GIF Boomerang."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What filters does the photo booth have?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "27 free live filters including Aura (purple/pink ethereal glow), Disposable (35mm film camera vibe), Mocha (warm cinnamon), Sage (muted Pinterest aesthetic), Twilight (dusky blue/purple), Y2K Chrome, Cinematic, Film 35mm, VHS, Kawaii, Honey, Blue Hour, Vintage, Retro, Noir, Sunset, Dreamy, Drama, Pastel, Punch, Moody, Soft Glow, Warm, Cool, Fade, B&W and None. Plus 9 aesthetic frames (Y2K Chrome, Coquette, Retro Digicam, Heart, Valentine, Birthday, Graduation, Holiday, New Year)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I add stickers and text to my photos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. 70+ themed stickers organized into packs: couple (rings, forever, love key, dove, you & me), coffee (cup, iced coffee, latte heart, donut, but first coffee), music (note, headphones, vinyl, mixtape, mic), Spotify-style music player widgets, movies (clapboard, popcorn, film reel, 3D glasses, ticket), snacks (pizza, burger, fries, ice cream, sushi, ramen, cupcake, lollipop, hot dog, cookie, taco), grind (laptop, money bag, briefcase, boss mode), birthday, graduation and more. All stickers can be dragged, rotated, and resized anywhere on your strip. Custom text overlays with multiple fonts and colors are also supported."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does BopBooth have AI background removal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. BopBooth includes AI-powered background removal that cuts out the person from your photo and replaces the background with any color you choose. Works on both camera shots and uploaded photos. The AI model runs entirely in your browser — no photo upload required for privacy."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I download my photo strip?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes download as a high-quality PNG or animated GIF. You can also export directly as Instagram Story (9:16) or Instagram Post (1:1) with your choice of background color."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use BopBooth at events or parties?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Absolutely. BopBooth is great for birthdays, weddings, graduations, and office parties. Open it on a laptop or tablet, pick a themed frame (Birthday, Graduation, Valentine, Holiday), and let your guests take photo strips, no setup or hardware needed."
+                }
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://bopbooth.com/",
+        "ogTags": {
+          "type": "website",
+          "title": "Free Online Photo Booth - 4-Cut Strip Maker | BopBooth",
+          "description": "Take Korean 4-cut photo strips online for free. Vintage filters, polaroid frames, instant download. No signup needed.",
+          "url": "https://bopbooth.com/",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Free Online Photo Booth - 4-Cut Strip Maker | BopBooth",
+          "description": "Take Korean 4-cut photo strips online for free. No signup needed.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 6477
+    },
+    "/blog": {
+      "url": "https://bopbooth.com/blog",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": true,
+        "hasGifBoomerang": true,
+        "hasVideoExport": true,
+        "hasCommunityGallery": true,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": true,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": true,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": true,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": true,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 17,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "3-cut",
+          "description": "",
+          "photoCount": 3,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "2-cut",
+          "description": "",
+          "photoCount": 2,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "6-cut",
+          "description": "",
+          "photoCount": 6,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "9-cut",
+          "description": "",
+          "photoCount": 9,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Photo card",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Puri",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Diptych",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Collage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Y2k",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Noir",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Cinema",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Square",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Boomerang",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Contact sheet",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Wedding",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Graduation",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Pink",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Dream",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Sepia",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#0e0e0f",
+          "#1a1612"
+        ],
+        "fonts": [],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "GSAP"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Free Online Photo Booth - 4-Cut Strip Maker | BopBooth",
+        "description": "Take Korean 4-cut photo strips online for free. Vintage filters, polaroid frames, instant download. No signup needed.",
+        "h1": "",
+        "h2s": [
+          "How it works",
+          "Frequently asked"
+        ],
+        "structuredData": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "BopBooth",
+            "url": "https://bopbooth.com/",
+            "image": "https://bopbooth.com/assets/og-image.jpg",
+            "screenshot": "https://bopbooth.com/assets/og-image.jpg",
+            "description": "Free online photo booth. Take 4-cut Korean photo strips, 2-cut couple strips, 6-cut grids, polaroids, photocards, and GIF boomerangs with vintage filters and aesthetic frames. No signup, no watermark, instant download.",
+            "applicationCategory": "PhotoApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires a modern browser with camera access (Chrome, Safari, Firefox, Edge).",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "4-Cut Korean Photo Strip",
+              "2-Cut Couple Photo Strip",
+              "6-Cut Photo Grid",
+              "9-Cut Photo Dump",
+              "Polaroid Generator",
+              "Photo Card / Instax Mini",
+              "Puri 4-Cut (Korean Photoism)",
+              "Diptych Layout",
+              "GIF Boomerang Maker",
+              "27 live filters — Aura, Disposable, Mocha, Sage, Twilight, Y2K Chrome, Vintage, Coquette, Retro Digicam, VHS, Kawaii, Cinematic and more",
+              "AI background removal with custom color replace",
+              "70+ themed stickers — couple, coffee, music, movies, grind, snacks, music player widgets, birthday, graduation",
+              "Draggable + resizable text overlays with multiple fonts",
+              "Instagram Story (9:16) and Post (1:1) exports with live swipe-preview background picker",
+              "No signup, no watermark, no upload"
+            ],
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.9",
+              "ratingCount": "120"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is BopBooth really free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, 100% free forever. No hidden fees, no premium tiers, no paywalled features. Take unlimited photos, use every filter and frame, and download everything for free. The site is supported by unobtrusive display ads."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need to create an account or sign in?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No account required. BopBooth runs entirely in your browser open the page and start taking photos. We don't collect your email and never ask you to register."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are my photos saved or uploaded anywhere?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Never. All photo processing happens locally in your browser using the Canvas API. Your camera feed and images are never sent to any server. When you close the tab, everything is gone."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does BopBooth work on iPhone and Android?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. BopBooth works on iPhone (Safari), Android (Chrome), and on every modern desktop browser. A front-facing camera is required. On iPhone, downloads go through the iOS share sheet so you can save directly to Photos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What photo booth layouts can I make?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "BopBooth supports 17+ layouts including the Korean 4-Cut Strip, 2-Cut Couple Strip, 3-Cut Strip, 6-Cut Grid, 9-Cut Photo Dump, Polaroid, Photo Card (Instax mini), Puri 4-Cut, Diptych, Square Collage, Tilted 3-Cut, and animated GIF Boomerang."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What filters does the photo booth have?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "27 free live filters including Aura (purple/pink ethereal glow), Disposable (35mm film camera vibe), Mocha (warm cinnamon), Sage (muted Pinterest aesthetic), Twilight (dusky blue/purple), Y2K Chrome, Cinematic, Film 35mm, VHS, Kawaii, Honey, Blue Hour, Vintage, Retro, Noir, Sunset, Dreamy, Drama, Pastel, Punch, Moody, Soft Glow, Warm, Cool, Fade, B&W and None. Plus 9 aesthetic frames (Y2K Chrome, Coquette, Retro Digicam, Heart, Valentine, Birthday, Graduation, Holiday, New Year)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I add stickers and text to my photos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. 70+ themed stickers organized into packs: couple (rings, forever, love key, dove, you & me), coffee (cup, iced coffee, latte heart, donut, but first coffee), music (note, headphones, vinyl, mixtape, mic), Spotify-style music player widgets, movies (clapboard, popcorn, film reel, 3D glasses, ticket), snacks (pizza, burger, fries, ice cream, sushi, ramen, cupcake, lollipop, hot dog, cookie, taco), grind (laptop, money bag, briefcase, boss mode), birthday, graduation and more. All stickers can be dragged, rotated, and resized anywhere on your strip. Custom text overlays with multiple fonts and colors are also supported."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does BopBooth have AI background removal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. BopBooth includes AI-powered background removal that cuts out the person from your photo and replaces the background with any color you choose. Works on both camera shots and uploaded photos. The AI model runs entirely in your browser — no photo upload required for privacy."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I download my photo strip?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes download as a high-quality PNG or animated GIF. You can also export directly as Instagram Story (9:16) or Instagram Post (1:1) with your choice of background color."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use BopBooth at events or parties?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Absolutely. BopBooth is great for birthdays, weddings, graduations, and office parties. Open it on a laptop or tablet, pick a themed frame (Birthday, Graduation, Valentine, Holiday), and let your guests take photo strips, no setup or hardware needed."
+                }
+              }
+            ]
+          }
+        ],
+        "canonicalUrl": "https://bopbooth.com/",
+        "ogTags": {
+          "type": "website",
+          "title": "Free Online Photo Booth - 4-Cut Strip Maker | BopBooth",
+          "description": "Take Korean 4-cut photo strips online for free. Vintage filters, polaroid frames, instant download. No signup needed.",
+          "url": "https://bopbooth.com/",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Free Online Photo Booth - 4-Cut Strip Maker | BopBooth",
+          "description": "Take Korean 4-cut photo strips online for free. No signup needed.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 6477
+    },
+    "/about.html": {
+      "url": "https://bopbooth.com/about.html",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": true,
+        "hasVideoExport": true,
+        "hasCommunityGallery": false,
+        "hasDoodleMode": true,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": true,
+        "hasInstagramExports": false,
+        "hasPrintFeature": true,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": false,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Instant",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Vintage",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Story",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Boomerang",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Classic",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Glow",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Birthday",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Wedding",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Graduation",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#0e0e0f",
+          "#1a1612"
+        ],
+        "fonts": [
+          "'DM Sans',sans-serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [
+          "CSS transitions",
+          "CSS animations"
+        ],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "About Us | BopBooth",
+        "description": "Learn about BopBooth the free online photo booth that lets anyone take Korean 4-cut strips, polaroids, and GIF boomerangs with no signup.",
+        "h1": "",
+        "h2s": [
+          "What is BopBooth?",
+          "Our Mission",
+          "Why We Built It",
+          "Features We're Proud Of",
+          "Made with Love",
+          "Get in Touch"
+        ],
+        "structuredData": [],
+        "canonicalUrl": "https://bopbooth.com/about",
+        "ogTags": {
+          "type": "website",
+          "title": "About BopBooth Free Online Photo Booth",
+          "description": "Learn about BopBooth the free online photo booth for Korean 4-cut strips, polaroids, and GIF boomerangs. No signup, no upload.",
+          "url": "https://bopbooth.com/about",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "About BopBooth Free Online Photo Booth",
+          "description": "Free online photo booth Korean 4-cut strips, polaroids, GIFs. No signup.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 3977
+    },
+    "/contact.html": {
+      "url": "https://bopbooth.com/contact.html",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": false,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": false,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": false,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 2,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#0e0e0f",
+          "#1a1612",
+          "#2e7d32",
+          "#c8313a"
+        ],
+        "fonts": [
+          "'DM Serif Display',serif"
+        ],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Contact Us | BopBooth",
+        "description": "Get in touch with the BopBooth team. We reply within 48 hours.",
+        "h1": "",
+        "h2s": [
+          "Contact Info",
+          "Send a Message"
+        ],
+        "structuredData": [],
+        "canonicalUrl": "https://bopbooth.com/contact",
+        "ogTags": {
+          "type": "website",
+          "title": "Contact BopBooth Free Online Photo Booth",
+          "description": "Get in touch with the BopBooth team. Questions, feedback, or partnership inquiries welcome.",
+          "url": "https://bopbooth.com/contact",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Contact BopBooth",
+          "description": "Get in touch with the BopBooth team.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 971
+    },
+    "/privacy.html": {
+      "url": "https://bopbooth.com/privacy.html",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": false,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": false,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": false,
+        "hasAccessibility": true,
+        "hasFaceFilters": false,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": false,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#0e0e0f",
+          "#1a1612"
+        ],
+        "fonts": [],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Privacy Policy | BopBooth",
+        "description": "BopBooth",
+        "h1": "",
+        "h2s": [
+          "1. Information We Collect",
+          "2. How We Use Information",
+          "3. Third-Party Services",
+          "4. Cookie Policy",
+          "5. Your Rights",
+          "6. Data Security",
+          "7. Children's Privacy",
+          "8. Changes to This Policy",
+          "9. Contact Us"
+        ],
+        "structuredData": [],
+        "canonicalUrl": "https://bopbooth.com/privacy",
+        "ogTags": {
+          "type": "website",
+          "title": "Privacy Policy | BopBooth",
+          "description": "BopBooth",
+          "url": "https://bopbooth.com/privacy",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Privacy Policy | BopBooth",
+          "description": "Photos never leave your device all processing happens locally.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 6268
+    },
+    "/terms.html": {
+      "url": "https://bopbooth.com/terms.html",
+      "features": {
+        "hasMultiplayer": false,
+        "hasAiBackgroundRemoval": false,
+        "hasGifBoomerang": false,
+        "hasVideoExport": true,
+        "hasCommunityGallery": false,
+        "hasDoodleMode": false,
+        "hasPoseChallenges": false,
+        "hasDualCamera": false,
+        "hasPhotoShapes": false,
+        "hasWatermark": false,
+        "hasInstagramExports": false,
+        "hasPrintFeature": false,
+        "hasPwa": true,
+        "hasOfflineSupport": false,
+        "hasMultiLanguage": false,
+        "hasAccessibility": true,
+        "hasFaceFilters": true,
+        "hasCustomStickers": false,
+        "hasStickersDragDrop": false,
+        "hasSubscription": true,
+        "hasApiAccess": true,
+        "hasWhiteLabel": true,
+        "hasAnalyticsDashboard": true,
+        "layoutCount": 0,
+        "filterCount": 0,
+        "stickerCount": 0,
+        "blogPostCount": 0
+      },
+      "layouts": [
+        {
+          "name": "4-cut",
+          "description": "",
+          "photoCount": 4,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Polaroid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Grid",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Strip",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        },
+        {
+          "name": "Frame",
+          "description": "",
+          "photoCount": 1,
+          "isNew": false,
+          "isTrending": false,
+          "tags": [],
+          "thumbnailUrl": ""
+        }
+      ],
+      "blogPosts": [],
+      "designPatterns": {
+        "colorPalette": [
+          "#0e0e0f",
+          "#1a1612"
+        ],
+        "fonts": [],
+        "borderRadius": "",
+        "spacing": "",
+        "buttonStyles": [],
+        "cardStyles": [],
+        "animations": [],
+        "layoutPattern": "grid"
+      },
+      "seoData": {
+        "title": "Terms of Service | BopBooth",
+        "description": "BopBooth Terms of Service free service, user photo ownership, acceptable use, and liability limitations.",
+        "h1": "",
+        "h2s": [
+          "1. Acceptance of Terms",
+          "2. Description of Service",
+          "3. Acceptable Use",
+          "4. Your Content &amp; Photo Ownership",
+          "5. Intellectual Property",
+          "6. Third-Party Services &amp; Advertising",
+          "7. Disclaimers &amp; No Warranty",
+          "8. Limitation of Liability",
+          "9. Service Modifications &amp; Availability",
+          "10. Indemnification",
+          "11. Governing Law",
+          "12. Contact"
+        ],
+        "structuredData": [],
+        "canonicalUrl": "https://bopbooth.com/terms",
+        "ogTags": {
+          "type": "website",
+          "title": "Terms of Service | BopBooth",
+          "description": "BopBooth Terms of Service — free service, user photo ownership, acceptable use, and liability limitations.",
+          "url": "https://bopbooth.com/terms",
+          "image": "https://bopbooth.com/assets/og-image.jpg",
+          "site_name": "BopBooth"
+        },
+        "twitterCard": {
+          "card": "summary_large_image",
+          "title": "Terms of Service | BopBooth",
+          "description": "BopBooth Terms of Service.",
+          "image": "https://bopbooth.com/assets/og-image.jpg"
+        }
+      },
+      "textLength": 6870
+    }
+  },
+  "errors": [],
+  "aggregatedFeatures": {
+    "hasAiBackgroundRemoval": true,
+    "hasGifBoomerang": true,
+    "hasVideoExport": true,
+    "hasCommunityGallery": true,
+    "hasDualCamera": true,
+    "hasWatermark": true,
+    "hasInstagramExports": true,
+    "hasPrintFeature": true,
+    "hasPwa": true,
+    "hasMultiLanguage": true,
+    "hasAccessibility": true,
+    "hasFaceFilters": true,
+    "hasStickersDragDrop": true,
+    "hasSubscription": true,
+    "hasApiAccess": true,
+    "hasAnalyticsDashboard": true,
+    "layoutCount": 17,
+    "hasDoodleMode": true,
+    "hasPhotoShapes": true,
+    "filterCount": 27,
+    "blogPostCount": 1,
+    "hasWhiteLabel": true
+  },
+  "aggregatedLayouts": [
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "3-cut",
+      "description": "",
+      "photoCount": 3,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "2-cut",
+      "description": "",
+      "photoCount": 2,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "6-cut",
+      "description": "",
+      "photoCount": 6,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "9-cut",
+      "description": "",
+      "photoCount": 9,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Photo card",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Puri",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Diptych",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Cinema",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Boomerang",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Contact sheet",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Wedding",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Graduation",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Sepia",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "3-cut",
+      "description": "",
+      "photoCount": 3,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "2-cut",
+      "description": "",
+      "photoCount": 2,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "6-cut",
+      "description": "",
+      "photoCount": 6,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "9-cut",
+      "description": "",
+      "photoCount": 9,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Photo card",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Puri",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Diptych",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Cinema",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Boomerang",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Quad",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Sepia",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "3-cut",
+      "description": "",
+      "photoCount": 3,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "2-cut",
+      "description": "",
+      "photoCount": 2,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "6-cut",
+      "description": "",
+      "photoCount": 6,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "9-cut",
+      "description": "",
+      "photoCount": 9,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Photo card",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Puri",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Diptych",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Cinema",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Christmas",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Graduation",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Sepia",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "2-cut",
+      "description": "",
+      "photoCount": 2,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "6-cut",
+      "description": "",
+      "photoCount": 6,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "9-cut",
+      "description": "",
+      "photoCount": 9,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Puri",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Boomerang",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Contact sheet",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "2-cut",
+      "description": "",
+      "photoCount": 2,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "9-cut",
+      "description": "",
+      "photoCount": 9,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Photo card",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Boomerang",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "6-cut",
+      "description": "",
+      "photoCount": 6,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "9-cut",
+      "description": "",
+      "photoCount": 9,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Diptych",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Contact sheet",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Webcam",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "2-cut",
+      "description": "",
+      "photoCount": 2,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "6-cut",
+      "description": "",
+      "photoCount": 6,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "9-cut",
+      "description": "",
+      "photoCount": 9,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Photo card",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Puri",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Cinema",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Boomerang",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Contact sheet",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Golden",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Sepia",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "3-cut",
+      "description": "",
+      "photoCount": 3,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "2-cut",
+      "description": "",
+      "photoCount": 2,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "6-cut",
+      "description": "",
+      "photoCount": 6,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "9-cut",
+      "description": "",
+      "photoCount": 9,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Photo card",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Puri",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Diptych",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Cinema",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Boomerang",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Contact sheet",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Wedding",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Graduation",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Sepia",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "3-cut",
+      "description": "",
+      "photoCount": 3,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "2-cut",
+      "description": "",
+      "photoCount": 2,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "6-cut",
+      "description": "",
+      "photoCount": 6,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "9-cut",
+      "description": "",
+      "photoCount": 9,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Photo card",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Puri",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Diptych",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Collage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Y2k",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Noir",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Cinema",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Square",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Boomerang",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Contact sheet",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Wedding",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Graduation",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Pink",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Dream",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Sepia",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Instant",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Vintage",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Story",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Boomerang",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Classic",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Glow",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Birthday",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Wedding",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Graduation",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "4-cut",
+      "description": "",
+      "photoCount": 4,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Polaroid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Grid",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Strip",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    },
+    {
+      "name": "Frame",
+      "description": "",
+      "photoCount": 1,
+      "isNew": false,
+      "isTrending": false,
+      "tags": [],
+      "thumbnailUrl": ""
+    }
+  ],
+  "aggregatedBlogPosts": []
+}

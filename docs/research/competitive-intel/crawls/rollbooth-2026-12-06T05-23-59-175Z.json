@@ -1,0 +1,72 @@
+{
+  "siteId": "rollbooth",
+  "siteName": "RollBooth",
+  "baseUrl": "https://rollbooth.com",
+  "crawledAt": "2026-12-06T05:23:59.169Z",
+  "pages": {},
+  "errors": [
+    {
+      "page": "/",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/layout",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/filter-cam",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/polaroid-booth",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/community-board",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/blog",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/photobooth-online",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/gen-z-photobooth",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/vintage-photobooth",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/photostrip-maker",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/build-frame",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/about",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/contact",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/privacy",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/terms",
+      "error": "tools is not defined"
+    }
+  ],
+  "aggregatedFeatures": {},
+  "aggregatedLayouts": [],
+  "aggregatedBlogPosts": []
+}

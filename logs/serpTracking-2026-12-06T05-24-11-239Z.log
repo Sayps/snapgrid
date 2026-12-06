@@ -1,0 +1,18 @@
+=== SERP Rank Tracking started at 2026-12-06T05:24:11.239Z ===
+[STDOUT] google positions via serper.dev, 2026-12-06T05:24:19Z
+[STDOUT] query                                  snapgrid  bopboot lensboo rollboo polaroi tryphot 
+free online photobooth no signup       -         -       -       3       1       -       
+   top 5: 1. polaroidcam.com | 2. lensbooth.app | 3. rollbooth.com | 4. collagephotoapp.com | 5. 360photoboothrental.com
+[STDOUT] photo strip maker online free          -         -       -       1       -       -       
+   top 5: 1. rollbooth.com | 2. cutiora.com | 3. fotostrip.online | 4. lensbooth.app | 5. mysketchbooth.com
+korean photobooth 4 cut online         -         -       -       8       3       -       
+   top 5: 1. freebooth.online | 2. play.google.com | 3. polaroidcam.com | 4. boothexperiences.com | 5. life4cutsusa.com
+virtual photobooth for parties         -         -       -       -       -       7       
+   top 5: 1. giggleandriot.com | 2. eventoly.com | 3. snapfiesta.com | 4. scottwyden.com | 5. postpopstudios.com
+best online photo booth 2026           -         -       -       5       -       -       
+[STDOUT]    top 5: 1. snappic.com | 2. pictor.pro | 3. photobooth-online.com | 4. snap360app.com | 5. rollbooth.com
+
+snapgrid appears for 0/5 queries
+[STDOUT] inserted a Google row into docs/research/seo-baseline-2026-12-04.md
+
+=== Completed in 8030ms with exit code 0 ===

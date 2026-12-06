@@ -1,0 +1,68 @@
+{
+  "siteId": "lensbooth",
+  "siteName": "LensBooth",
+  "baseUrl": "https://lensbooth.app",
+  "crawledAt": "2026-12-06T05:24:05.202Z",
+  "pages": {},
+  "errors": [
+    {
+      "page": "/",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/booth",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/studio",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/studio/world",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/studio/build-together",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/studio/cassette",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/studio/letters",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/studio/radio",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/strips",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/blog",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/about",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/contact",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/privacy",
+      "error": "tools is not defined"
+    },
+    {
+      "page": "/terms",
+      "error": "tools is not defined"
+    }
+  ],
+  "aggregatedFeatures": {},
+  "aggregatedLayouts": [],
+  "aggregatedBlogPosts": []
+}
