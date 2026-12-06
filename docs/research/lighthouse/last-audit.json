@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-12-06T11:12:35.254Z",
+  "results": [
+    {
+      "name": "Homepage",
+      "url": "https://sayps.github.io/",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 67
+      },
+      "passed": 4,
+      "warnings": 0,
+      "failed": 1
+    },
+    {
+      "name": "Photobooth",
+      "url": "https://sayps.github.io/photobooth/",
+      "scores": {
+        "performance": 98,
+        "accessibility": 95,
+        "best-practices": 96,
+        "seo": 100,
+        "agentic-browsing": 66
+      },
+      "passed": 4,
+      "warnings": 0,
+      "failed": 1
+    },
+    {
+      "name": "Blog Index",
+      "url": "https://sayps.github.io/blog/",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 67
+      },
+      "passed": 4,
+      "warnings": 0,
+      "failed": 1
+    },
+    {
+      "name": "Layouts",
+      "url": "https://sayps.github.io/layouts/",
+      "scores": {
+        "performance": 89,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 67
+      },
+      "passed": 3,
+      "warnings": 1,
+      "failed": 1
+    },
+    {
+      "name": "Features",
+      "url": "https://sayps.github.io/features/",
+      "scores": {},
+      "passed": 0,
+      "warnings": 0,
+      "failed": 5
+    }
+  ]
+}

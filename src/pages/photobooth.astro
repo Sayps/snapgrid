@@ -85,7 +85,7 @@ import Layout from '../layouts/Layout.astro';
   </style>
 
   <!-- Main Photobooth Content -->
-  <main class="flex-1 flex flex-col min-h-screen relative" style="margin-top: 64px;">
+  <main id="main-content" class="flex-1 flex flex-col min-h-screen relative" style="margin-top: 64px;" role="main" aria-label="Photo Booth">
     
     <!-- Camera Access Section -->
     <div id="camera-section" class="flex-1 flex flex-col items-center justify-start pt-8 pb-8 px-4 relative">
@@ -266,6 +266,15 @@ import Layout from '../layouts/Layout.astro';
               <path d="M8.59 13.51l1.707 1.707a1 1 0 0 0 1.414 0l3.414-3.414a1 1 0 0 0 0-1.414L9.29 2.99a1 1 0 0 0-1.414 0l-1.707 1.707a1 1 0 0 0 0 1.414z"></path>
             </svg>
             <span>Share</span>
+          </button>
+          <button id="community-share-results-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg flex items-center justify-center gap-2" aria-label="Share to Community Gallery">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Community</span>
           </button>
           <button id="pose-challenges-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg flex items-center justify-center gap-2" aria-label="Pose challenges">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -678,6 +687,14 @@ import Layout from '../layouts/Layout.astro';
           </div>
         </div>
         <div class="p-5 overflow-y-auto flex-1">
+          <!-- Community Gallery Filters/Tabs -->
+          <div class="flex gap-2 mb-4 overflow-x-auto scrollbar-hide" role="tablist" aria-label="Community gallery filters">
+            <button id="community-tab-all" data-tab="all" class="flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium transition-all whitespace-nowrap bg-[var(--color-primary)] text-white" role="tab" aria-selected="true">All Strips</button>
+            <button id="community-tab-featured" data-tab="featured" class="flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium transition-all whitespace-nowrap bg-[var(--color-bg-secondary)] text-[var(--color-text-secondary)] hover:bg-[var(--color-bg-tertiary)]" role="tab" aria-selected="false">⭐ Featured</button>
+            <button id="community-tab-following" data-tab="following" class="flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium transition-all whitespace-nowrap bg-[var(--color-bg-secondary)] text-[var(--color-text-secondary)] hover:bg-[var(--color-bg-tertiary)]" role="tab" aria-selected="false">👥 Following</button>
+            <button id="community-tab-mine" data-tab="mine" class="flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium transition-all whitespace-nowrap bg-[var(--color-bg-secondary)] text-[var(--color-text-secondary)] hover:bg-[var(--color-bg-tertiary)]" role="tab" aria-selected="false">📸 Mine</button>
+          </div>
+          
           <div id="community-gallery-grid" class="community-gallery">
             <!-- Community gallery items injected by JS -->
           </div>
@@ -945,15 +962,193 @@ import Layout from '../layouts/Layout.astro';
     });
   }
   
-  function showToast(message) {
+  /* ==================== ACCESSIBILITY FUNCTIONS ==================== */
+
+  // Announce to screen readers via live region
+  function announceToScreenReader(message, priority = 'polite') {
+    const liveRegion = document.getElementById(
+      priority === 'assertive' ? 'a11y-live-assertive' : 'a11y-live-polite'
+    );
+    if (liveRegion) {
+      liveRegion.textContent = '';
+      // Small delay to ensure the change is announced
+      setTimeout(() => {
+        liveRegion.textContent = message;
+      }, 50);
+    }
+  }
+
+  // Enhanced showToast with screen reader announcement
+  function showToast(message, announce = true) {
     const toast = document.createElement('div');
     toast.className = 'fixed bottom-6 left-1/2 -translate-x-1/2 bg-[var(--color-text)] text-[var(--color-bg)] px-6 py-3 rounded-xl shadow-xl z-50 animate-slide-up';
     toast.textContent = message;
+    toast.setAttribute('role', 'status');
+    toast.setAttribute('aria-live', 'polite');
     document.body.appendChild(toast);
+    
+    if (announce) {
+      announceToScreenReader(message);
+    }
+    
     setTimeout(() => {
       toast.classList.add('animate-fade-out');
       setTimeout(() => toast.remove(), 300);
     }, 3000);
+  }
+
+  // Focus management for modals
+  function trapFocus(element) {
+    const focusableElements = element.querySelectorAll(
+      'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+    );
+    const firstElement = focusableElements[0];
+    const lastElement = focusableElements[focusableElements.length - 1];
+
+    function handleTab(e) {
+      if (e.key !== 'Tab') return;
+      
+      if (e.shiftKey) {
+        if (document.activeElement === firstElement) {
+          e.preventDefault();
+          lastElement.focus();
+        }
+      } else {
+        if (document.activeElement === lastElement) {
+          e.preventDefault();
+          firstElement.focus();
+        }
+      }
+    }
+
+    element.addEventListener('keydown', handleTab);
+    firstElement?.focus();
+    
+    return () => {
+      element.removeEventListener('keydown', handleTab);
+    };
+  }
+
+  // Restore focus to previous element
+  function restoreFocus() {
+    const previousFocus = state.a11yFocusHistory.pop();
+    if (previousFocus && typeof previousFocus.focus === 'function') {
+      previousFocus.focus();
+    }
+  }
+
+  // Save current focus
+  function saveFocus() {
+    state.a11yFocusHistory.push(document.activeElement);
+  }
+
+  // Keyboard navigation for horizontal scrollable areas
+  function initHorizontalKeyboardScroll(containerSelector, itemSelector) {
+    const container = document.querySelector(containerSelector);
+    if (!container) return;
+    
+    container.addEventListener('keydown', (e) => {
+      const items = container.querySelectorAll(itemSelector);
+      const currentIndex = Array.from(items).findIndex(item => item === document.activeElement);
+      
+      if (currentIndex === -1) return;
+      
+      let nextIndex = currentIndex;
+      if (e.key === 'ArrowRight') {
+        nextIndex = Math.min(currentIndex + 1, items.length - 1);
+      } else if (e.key === 'ArrowLeft') {
+        nextIndex = Math.max(currentIndex - 1, 0);
+      } else if (e.key === 'Home') {
+        nextIndex = 0;
+      } else if (e.key === 'End') {
+        nextIndex = items.length - 1;
+      } else {
+        return;
+      }
+      
+      e.preventDefault();
+      items[nextIndex]?.focus();
+    });
+  }
+
+  // Check and apply accessibility preferences
+  function initAccessibilityPreferences() {
+    // Reduced motion
+    const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    state.prefersReducedMotion = reducedMotionQuery.matches;
+    reducedMotionQuery.addEventListener('change', (e) => {
+      state.prefersReducedMotion = e.matches;
+      document.documentElement.classList.toggle('reduce-motion', e.matches);
+    });
+    document.documentElement.classList.toggle('reduce-motion', state.prefersReducedMotion);
+
+    // High contrast
+    const highContrastQuery = window.matchMedia('(prefers-contrast: high)');
+    state.prefersHighContrast = highContrastQuery.matches;
+    highContrastQuery.addEventListener('change', (e) => {
+      state.prefersHighContrast = e.matches;
+      document.documentElement.classList.toggle('high-contrast', e.matches);
+    });
+    document.documentElement.classList.toggle('high-contrast', state.prefersHighContrast);
+  }
+
+  // Initialize horizontal keyboard scroll for all tab/scrollable areas
+  function initAllKeyboardNavigation() {
+    // Layout selector
+    initHorizontalKeyboardScroll('#layout-selector', 'button[data-layout]');
+    // Template selector
+    initHorizontalKeyboardScroll('#template-selector', 'button[data-template]');
+    // Filter options
+    initHorizontalKeyboardScroll('#filter-options', 'button[data-filter]');
+    // Frame options
+    initHorizontalKeyboardScroll('#frame-options', 'button[data-frame]');
+    // Sticker categories
+    initHorizontalKeyboardScroll('#sticker-categories', 'button[data-category]');
+    // Community tabs
+    initHorizontalKeyboardScroll('#template-category-tabs', 'button[data-category]');
+  }
+
+  // Enhanced photo capture announcement
+  function announcePhotoCapture(shotNumber, totalShots) {
+    announceToScreenReader(
+      `Photo ${shotNumber} of ${totalShots} captured. ${totalShots - shotNumber} photos remaining.`
+    );
+  }
+
+  // Enhanced layout/filter change announcement
+  function announceSettingChange(setting, value) {
+    announceToScreenReader(`${setting} changed to ${value}`);
+  }
+
+  // Countdown announcement for screen readers
+  function announceCountdown(seconds) {
+    if (seconds > 0) {
+      announceToScreenReader(`${seconds}`, 'assertive');
+    } else {
+      announceToScreenReader('Smile!', 'assertive');
+    }
+  }
+
+  // Modal open/close focus management
+  function openModal(modalElement) {
+    saveFocus();
+    modalElement.classList.remove('hidden');
+    const cleanup = trapFocus(modalElement);
+    modalElement._focusCleanup = cleanup;
+    // Announce modal opened
+    const title = modalElement.querySelector('h3, h2, [role="heading"]');
+    if (title) {
+      announceToScreenReader(`${title.textContent} opened`);
+    }
+  }
+
+  function closeModal(modalElement) {
+    modalElement.classList.add('hidden');
+    if (modalElement._focusCleanup) {
+      modalElement._focusCleanup();
+      modalElement._focusCleanup = null;
+    }
+    restoreFocus();
   }
 </script>
 
@@ -1024,6 +1219,18 @@ import Layout from '../layouts/Layout.astro';
     exportHeight: 'auto',
     // Community gallery (localStorage)
     communityStrips: [],
+    // Community social features
+    communityTab: 'all', // all, featured, following, mine
+    communityUser: null, // { username, avatar, createdAt }
+    communityLikes: {}, // stripId -> { count, hasLiked }
+    communityComments: {}, // stripId -> [{ username, text, timestamp }]
+    communityFollows: [], // usernames user follows
+    communityRemixEnabled: true,
+    // Accessibility features
+    a11yAnnouncements: [], // Queue of announcements for screen readers
+    a11yFocusHistory: [], // Stack for focus management in modals
+    prefersReducedMotion: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+    prefersHighContrast: window.matchMedia('(prefers-contrast: high)').matches,
     // Photo adjustments
     photoPan: [],
     photoZoom: [],
@@ -3141,6 +3348,7 @@ import Layout from '../layouts/Layout.astro';
   const captureControls = document.getElementById('capture-controls');
   const retakeRow = document.getElementById('retake-row');
   const shareResultsBtn = document.getElementById('share-results-btn');
+  const communityShareResultsBtn = document.getElementById('community-share-results-btn');
   const storyResultsBtn = document.getElementById('story-results-btn');
   const postResultsBtn = document.getElementById('post-results-btn');
   const printResultsBtn = document.getElementById('print-results-btn');
@@ -3166,6 +3374,10 @@ import Layout from '../layouts/Layout.astro';
   const communityClearAll = document.getElementById('community-clear-all');
   const communityGalleryGrid = document.getElementById('community-gallery-grid');
   const communityEmptyState = document.getElementById('community-empty-state');
+  const communityTabAll = document.getElementById('community-tab-all');
+  const communityTabFeatured = document.getElementById('community-tab-featured');
+  const communityTabFollowing = document.getElementById('community-tab-following');
+  const communityTabMine = document.getElementById('community-tab-mine');
   
   // Adjust panel elements
   const adjustPhotoSelector = document.getElementById('adjust-photo-selector');
@@ -3739,6 +3951,10 @@ import Layout from '../layouts/Layout.astro';
   }
 
   async function init() {
+    // Initialize accessibility preferences FIRST
+    initAccessibilityPreferences();
+    initAllKeyboardNavigation();
+    
     await setupCamera();
     setupEventListeners();
     renderLayoutOptions();
@@ -3762,6 +3978,9 @@ import Layout from '../layouts/Layout.astro';
     updateUILanguage(); // Apply saved language
     // Auto-hide swipe hint after 5 seconds
     setTimeout(hideSwipeHint, 5000);
+    
+    // Announce app ready
+    announceToScreenReader('SnapGrid photo booth ready. Use Tab to navigate, Enter or Space to activate buttons.');
   }
 
   async function setupCamera() {
@@ -4266,7 +4485,61 @@ import Layout from '../layouts/Layout.astro';
 
     // Share + story export
     shareResultsBtn?.addEventListener('click', () => {
-      shareModal.classList.remove('hidden');
+      openModal(shareModal);
+    });
+    communityShareResultsBtn?.addEventListener('click', async () => {
+      // Directly save current strip to community gallery
+      try {
+        const canvas = state.cardMode ? await composeCardsCanvas() : await composeStripCanvas();
+        const dataUrl = canvas.toDataURL('image/png');
+        
+        // Get or prompt for username
+        let user = JSON.parse(localStorage.getItem('snapgrid-community-user') || 'null');
+        if (!user) {
+          const username = prompt('Enter your username to share to community:');
+          if (!username) return;
+          user = { username: username.trim(), avatar: username.trim()[0].toUpperCase(), createdAt: Date.now() };
+          localStorage.setItem('snapgrid-community-user', JSON.stringify(user));
+          state.communityUser = user;
+        }
+        
+        const strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
+        const stripId = 'strip_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+        strips.unshift({
+          id: stripId,
+          dataUrl,
+          timestamp: Date.now(),
+          layout: state.layout,
+          filter: state.filter,
+          frameStyle: state.frameStyle,
+          frameColor: state.frameColor,
+          framePattern: state.framePattern,
+          cameraStyle: state.cameraStyle,
+          template: state.template,
+          username: user.username,
+          featured: false
+        });
+        if (strips.length > 50) strips.length = 50;
+        localStorage.setItem('snapgrid-community', JSON.stringify(strips));
+        
+        state.communityStrips = strips;
+        playSound('success');
+        showToast('Shared to Community Gallery! 🎉');
+        
+        // Brief visual feedback
+        const originalText = communityShareResultsBtn.innerHTML;
+        communityShareResultsBtn.innerHTML = `
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 6L9 17l-5-5"></path>
+          </svg>
+          <span>Shared!</span>
+        `;
+        setTimeout(() => {
+          communityShareResultsBtn.innerHTML = originalText;
+        }, 2000);
+      } catch (err) {
+        console.error('Failed to share to community:', err);
+      }
     });
     storyResultsBtn?.addEventListener('click', downloadStory);
     postResultsBtn?.addEventListener('click', downloadPostExport);
@@ -4499,9 +4772,9 @@ import Layout from '../layouts/Layout.astro';
     const currentFlag = flags[state.language] || '🇺🇸';
     languageCurrent.textContent = state.language.toUpperCase();
     
-    closeStickerModal?.addEventListener('click', () => stickerModal.classList.add('hidden'));
+    closeStickerModal?.addEventListener('click', () => closeModal(stickerModal));
     stickerModal?.addEventListener('click', (e) => {
-      if (e.target === stickerModal) stickerModal.classList.add('hidden');
+      if (e.target === stickerModal) closeModal(stickerModal);
     });
     
     playOverlay?.addEventListener('click', setupCamera);
@@ -4625,16 +4898,26 @@ import Layout from '../layouts/Layout.astro';
     
     // Community Gallery
     communityGalleryBtn?.addEventListener('click', () => {
-      communityModal.classList.remove('hidden');
+      openModal(communityModal);
       renderCommunityGallery();
     });
     
     closeCommunityModal?.addEventListener('click', () => {
-      communityModal.classList.add('hidden');
+      closeModal(communityModal);
     });
     
     communityModal?.addEventListener('click', (e) => {
-      if (e.target === communityModal) communityModal.classList.add('hidden');
+      if (e.target === communityModal) closeModal(communityModal);
+    });
+    
+    // Community tab handlers
+    [communityTabAll, communityTabFeatured, communityTabFollowing, communityTabMine].forEach(btn => {
+      if (btn) {
+        btn.addEventListener('click', () => {
+          state.communityTab = btn.dataset.tab;
+          renderCommunityGallery();
+        });
+      }
     });
     
     communitySaveCurrent?.addEventListener('click', async () => {
@@ -4642,13 +4925,32 @@ import Layout from '../layouts/Layout.astro';
         const canvas = state.cardMode ? await composeCardsCanvas() : await composeStripCanvas();
         const dataUrl = canvas.toDataURL('image/png');
         
-        // Save to localStorage
+        // Get or prompt for username
+        let user = JSON.parse(localStorage.getItem('snapgrid-community-user') || 'null');
+        if (!user) {
+          const username = prompt('Enter your username to save to community gallery:');
+          if (!username) return;
+          user = { username: username.trim(), avatar: username.trim()[0].toUpperCase(), createdAt: Date.now() };
+          localStorage.setItem('snapgrid-community-user', JSON.stringify(user));
+          state.communityUser = user;
+        }
+        
+        // Save to localStorage with full metadata
         const strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
+        const stripId = 'strip_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
         strips.unshift({
+          id: stripId,
           dataUrl,
           timestamp: Date.now(),
           layout: state.layout,
-          filter: state.filter
+          filter: state.filter,
+          frameStyle: state.frameStyle,
+          frameColor: state.frameColor,
+          framePattern: state.framePattern,
+          cameraStyle: state.cameraStyle,
+          template: state.template,
+          username: user.username,
+          featured: false
         });
         // Keep only last 50
         if (strips.length > 50) strips.length = 50;
@@ -5000,15 +5302,15 @@ import Layout from '../layouts/Layout.astro';
     });
     
     closePoseModal?.addEventListener('click', () => {
-      poseModal.classList.add('hidden');
+      closeModal(poseModal);
     });
     
     poseModal?.addEventListener('click', (e) => {
-      if (e.target === poseModal) poseModal.classList.add('hidden');
+      if (e.target === poseModal) closeModal(poseModal);
     });
     
     function openPoseModal() {
-      poseModal.classList.remove('hidden');
+      openModal(poseModal);
       renderPoseCategories();
       // Default to first category
       const firstCategory = Object.keys(poseCategories)[0];
@@ -5522,7 +5824,7 @@ import Layout from '../layouts/Layout.astro';
       
       // Reset to create view
       showMultiplayerView('create');
-      multiplayerModal.classList.remove('hidden');
+      openModal(multiplayerModal);
       
       // Pre-fill name if available
       if (state.multiplayerName) {
@@ -5531,8 +5833,8 @@ import Layout from '../layouts/Layout.astro';
     }
     
     function closeMultiplayerModal() {
-      if (multiplayerModal) multiplayerModal.classList.add('hidden');
-      if (multiplayerQrModal) multiplayerQrModal.classList.add('hidden');
+      if (multiplayerModal) closeModal(multiplayerModal);
+      if (multiplayerQrModal) closeModal(multiplayerQrModal);
     }
     
     function showMultiplayerView(view) {
@@ -5563,10 +5865,10 @@ import Layout from '../layouts/Layout.astro';
     });
     
     closeMultiplayerQrModal?.addEventListener('click', () => {
-      multiplayerQrModal.classList.add('hidden');
+      closeModal(multiplayerQrModal);
     });
     multiplayerQrModal?.addEventListener('click', (e) => {
-      if (e.target === multiplayerQrModal) multiplayerQrModal.classList.add('hidden');
+      if (e.target === multiplayerQrModal) closeModal(multiplayerQrModal);
     });
     
     // Create Room
@@ -6243,6 +6545,11 @@ import Layout from '../layouts/Layout.astro';
         cameraContainer.classList.remove('hidden');
         setCameraControlsVisible(true);
         playOverlay.classList.add('hidden');
+        
+        // Announce layout change for screen readers
+        const layoutName = layouts[state.layout]?.name || state.layout;
+        announceSettingChange('Layout', layoutName);
+        announceToScreenReader(`Layout changed to ${layoutName}. ${state.totalShots} shots required.`);
       });
     });
   }
@@ -6511,6 +6818,11 @@ import Layout from '../layouts/Layout.astro';
         state.filter = btn.dataset.filter;
         renderFilterOptions();
         renderResultsStrip();
+        
+        // Announce filter change for screen readers
+        const filterName = filters[state.filter]?.name || state.filter;
+        announceSettingChange('Filter', filterName);
+        announceToScreenReader(`Filter changed to ${filterName}`);
       });
     });
   }
@@ -6528,6 +6840,11 @@ import Layout from '../layouts/Layout.astro';
         state.cameraStyle = btn.dataset.style;
         renderCameraStyleOptions();
         updateCameraBorder();
+        
+        // Announce camera style change
+        const styleName = cameraStyles[state.cameraStyle]?.name || state.cameraStyle;
+        announceSettingChange('Camera style', styleName);
+        announceToScreenReader(`Camera style changed to ${styleName}`);
       });
     });
   }
@@ -6547,6 +6864,11 @@ import Layout from '../layouts/Layout.astro';
         state.frameStyle = btn.dataset.frame;
         renderFrameOptions();
         renderResultsStrip();
+        
+        // Announce frame change
+        const frameName = frames[state.frameStyle]?.name || state.frameStyle;
+        announceSettingChange('Frame', frameName);
+        announceToScreenReader(`Frame changed to ${frameName}`);
       });
     });
   }
@@ -6561,6 +6883,10 @@ import Layout from '../layouts/Layout.astro';
         state.frameColor = btn.dataset.color;
         renderFrameColorOptions();
         renderResultsStrip();
+        
+        // Announce frame color change
+        announceSettingChange('Frame color', state.frameColor);
+        announceToScreenReader(`Frame color changed to ${state.frameColor}`);
       });
     });
   }
@@ -6848,57 +7174,368 @@ import Layout from '../layouts/Layout.astro';
     }
   }
 
-  // Community Gallery rendering
+  // Community Gallery rendering with social features
   function renderCommunityGallery() {
     const strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
     state.communityStrips = strips;
     
     if (!communityGalleryGrid) return;
     
-    if (strips.length === 0) {
+    // Load social data from localStorage
+    const likes = JSON.parse(localStorage.getItem('snapgrid-community-likes') || '{}');
+    const comments = JSON.parse(localStorage.getItem('snapgrid-community-comments') || '{}');
+    const user = JSON.parse(localStorage.getItem('snapgrid-community-user') || 'null');
+    state.communityLikes = likes;
+    state.communityComments = comments;
+    state.communityUser = user;
+    
+    // Filter strips based on current tab
+    let filteredStrips = strips;
+    if (state.communityTab === 'featured') {
+      filteredStrips = strips.filter(s => s.featured === true);
+    } else if (state.communityTab === 'mine' && user) {
+      filteredStrips = strips.filter(s => s.username === user.username);
+    } else if (state.communityTab === 'following' && user) {
+      filteredStrips = strips.filter(s => state.communityFollows.includes(s.username));
+    }
+    
+    if (filteredStrips.length === 0) {
       communityGalleryGrid.innerHTML = '';
       communityEmptyState.classList.remove('hidden');
       return;
     }
     
     communityEmptyState.classList.add('hidden');
-    communityGalleryGrid.innerHTML = strips.map((strip, index) => `
-      <div class="community-gallery-item relative group" data-index="${index}">
-        <img src="${strip.dataUrl}" alt="Community strip ${index + 1}" class="w-full h-full object-cover">
-        <div class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-          <button data-action="delete" data-index="${index}" class="px-3 py-1.5 text-xs font-medium bg-red-500 text-white rounded-lg hover:bg-red-600 transition-colors">Delete</button>
-        </div>
-      </div>
-    `).join('');
     
-    // Add click handlers
+    // Sort: featured first, then by engagement (likes + comments), then by date
+    filteredStrips.sort((a, b) => {
+      const aFeatured = a.featured ? 1 : 0;
+      const bFeatured = b.featured ? 1 : 0;
+      if (aFeatured !== bFeatured) return bFeatured - aFeatured;
+      
+      const aEngagement = (likes[a.id]?.count || 0) + (comments[a.id]?.length || 0);
+      const bEngagement = (likes[b.id]?.count || 0) + (comments[b.id]?.length || 0);
+      if (aEngagement !== bEngagement) return bEngagement - aEngagement;
+      
+      return new Date(b.timestamp) - new Date(a.timestamp);
+    });
+    
+    communityGalleryGrid.innerHTML = filteredStrips.map((strip, originalIndex) => {
+      const stripLikes = likes[strip.id] || { count: 0, hasLiked: false };
+      const stripComments = comments[strip.id] || [];
+      const isOwn = user && strip.username === user.username;
+      const isFeatured = strip.featured === true;
+      
+      return `
+        <div class="community-gallery-item relative group" data-id="${strip.id}" data-original-index="${strips.indexOf(strip)}">
+          <img src="${strip.dataUrl}" alt="Community strip by ${strip.username || 'Anonymous'}" class="w-full h-full object-cover">
+          
+          ${isFeatured ? '<div class="absolute top-2 left-2 z-10"><span class="bg-yellow-400 text-black text-[10px] font-bold px-1.5 py-0.5 rounded">⭐ Featured</span></div>' : ''}
+          
+          <!-- Social bar on hover -->
+          <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5">
+                <!-- Like button -->
+                <button data-action="like" data-strip-id="${strip.id}" class="flex items-center gap-1 px-2 py-1 text-[11px] font-medium text-white/90 hover:text-white bg-white/10 rounded-full backdrop-blur-sm transition-all ${stripLikes.hasLiked ? 'text-red-400' : ''}" title="${stripLikes.hasLiked ? 'Unlike' : 'Like'}">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="${stripLikes.hasLiked ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                  <span class="like-count">${stripLikes.count}</span>
+                </button>
+                
+                <!-- Comment button -->
+                <button data-action="comment" data-strip-id="${strip.id}" class="flex items-center gap-1 px-2 py-1 text-[11px] font-medium text-white/90 hover:text-white bg-white/10 rounded-full backdrop-blur-sm transition-all" title="Comments">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                  <span class="comment-count">${stripComments.length}</span>
+                </button>
+                
+                <!-- Remix button -->
+                <button data-action="remix" data-strip-id="${strip.id}" data-layout="${strip.layout}" data-template="${strip.template || ''}" class="flex items-center gap-1 px-2 py-1 text-[11px] font-medium text-white/90 hover:text-white bg-white/10 rounded-full backdrop-blur-sm transition-all" title="Remix this strip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 3v12"></path><path d="M3 12h18"></path><path d="M3 3l7.07 7.07"></path><path d="M14 14l7.07 7.07"></path></svg>
+                  <span>Remix</span>
+                </button>
+              </div>
+              
+              <div class="flex items-center gap-1.5">
+                ${isOwn ? `
+                  <button data-action="delete" data-strip-id="${strip.id}" class="px-2 py-1 text-[11px] font-medium text-red-400 hover:text-red-300 bg-white/10 rounded-full backdrop-blur-sm transition-all" title="Delete">🗑️</button>
+                ` : ''}
+                <button data-action="share" data-strip-id="${strip.id}" class="px-2 py-1 text-[11px] font-medium text-white/90 hover:text-white bg-white/10 rounded-full backdrop-blur-sm transition-all" title="Share">📤</button>
+              </div>
+            </div>
+            
+            <!-- User info -->
+            <div class="flex items-center gap-2 mt-1.5 px-1">
+              <div class="w-6 h-6 rounded-full bg-[var(--color-primary)] flex items-center justify-center text-white text-[10px] font-bold">${(strip.username || 'A')[0].toUpperCase()}</div>
+              <span class="text-[11px] font-medium text-white truncate">${strip.username || 'Anonymous'}</span>
+              <span class="text-[10px] text-white/60">${new Date(strip.timestamp).toLocaleDateString()}</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }).join('');
+    
+    // Add click handlers for social actions
+    communityGalleryGrid.querySelectorAll('[data-action="like"]').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const stripId = btn.dataset.stripId;
+        toggleLike(stripId);
+      });
+    });
+    
+    communityGalleryGrid.querySelectorAll('[data-action="comment"]').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const stripId = btn.dataset.stripId;
+        openCommentModal(stripId);
+      });
+    });
+    
+    communityGalleryGrid.querySelectorAll('[data-action="remix"]').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const stripId = btn.dataset.stripId;
+        const layout = btn.dataset.layout;
+        const template = btn.dataset.template;
+        remixStrip(stripId, layout, template);
+      });
+    });
+    
     communityGalleryGrid.querySelectorAll('[data-action="delete"]').forEach(btn => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        const index = parseInt(btn.dataset.index);
-        deleteCommunityStrip(index);
+        const stripId = btn.dataset.stripId;
+        deleteCommunityStripById(stripId);
       });
     });
     
-    communityGalleryGrid.querySelectorAll('.community-gallery-item').forEach(item => {
-      item.addEventListener('click', () => {
-        const index = parseInt(item.dataset.index);
-        viewCommunityStrip(index);
+    communityGalleryGrid.querySelectorAll('[data-action="share"]').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const stripId = btn.dataset.stripId;
+        shareCommunityStrip(stripId);
       });
+    });
+    
+    // Click on item opens detail view
+    communityGalleryGrid.querySelectorAll('.community-gallery-item').forEach(item => {
+      item.addEventListener('click', (e) => {
+        if (e.target.closest('button')) return; // Don't trigger if clicking a button
+        const stripId = item.dataset.id;
+        viewCommunityStrip(stripId);
+      });
+    });
+    
+    // Update tab UI
+    updateCommunityTabUI();
+  }
+  
+  function updateCommunityTabUI() {
+    const tabs = { all: communityTabAll, featured: communityTabFeatured, following: communityTabFollowing, mine: communityTabMine };
+    Object.entries(tabs).forEach(([tab, btn]) => {
+      if (!btn) return;
+      const isActive = state.communityTab === tab;
+      btn.classList.toggle('bg-[var(--color-primary)]', isActive);
+      btn.classList.toggle('text-white', isActive);
+      btn.classList.toggle('bg-[var(--color-bg-secondary)]', !isActive);
+      btn.classList.toggle('text-[var(--color-text-secondary)]', !isActive);
+      btn.setAttribute('aria-selected', String(isActive));
     });
   }
   
-  function deleteCommunityStrip(index) {
-    const strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
-    strips.splice(index, 1);
-    localStorage.setItem('snapgrid-community', JSON.stringify(strips));
+  function toggleLike(stripId) {
+    const likes = JSON.parse(localStorage.getItem('snapgrid-community-likes') || '{}');
+    const user = JSON.parse(localStorage.getItem('snapgrid-community-user') || 'null');
+    
+    if (!user) {
+      promptUsername(() => toggleLike(stripId));
+      return;
+    }
+    
+    if (!likes[stripId]) {
+      likes[stripId] = { count: 0, users: [] };
+    }
+    
+    const hasLiked = likes[stripId].users.includes(user.username);
+    
+    if (hasLiked) {
+      likes[stripId].users = likes[stripId].users.filter(u => u !== user.username);
+      likes[stripId].count = Math.max(0, likes[stripId].count - 1);
+    } else {
+      likes[stripId].users.push(user.username);
+      likes[stripId].count += 1;
+    }
+    
+    localStorage.setItem('snapgrid-community-likes', JSON.stringify(likes));
+    state.communityLikes = likes;
     renderCommunityGallery();
   }
   
-  function viewCommunityStrip(index) {
+  function openCommentModal(stripId) {
+    const comments = JSON.parse(localStorage.getItem('snapgrid-community-comments') || '{}');
+    const stripComments = comments[stripId] || [];
+    const user = JSON.parse(localStorage.getItem('snapgrid-community-user') || 'null');
+    
+    if (!user) {
+      promptUsername(() => openCommentModal(stripId));
+      return;
+    }
+    
+    // Create modal
+    const modal = document.createElement('div');
+    modal.className = 'fixed inset-0 bg-black/50 flex items-center justify-center z-50';
+    modal.innerHTML = `
+      <div class="bg-[var(--color-card)] rounded-[var(--radius-xl)] max-w-md w-full mx-4 max-h-[80vh] flex flex-col shadow-xl border border-[var(--color-border)]">
+        <div class="p-4 border-b border-[var(--color-border)] flex items-center justify-between">
+          <h3 class="font-semibold text-lg text-[var(--color-text)]">Comments</h3>
+          <button class="close-comment-modal text-[var(--color-text-secondary)] hover:text-[var(--color-text)] text-2xl leading-none">&times;</button>
+        </div>
+        <div class="p-4 overflow-y-auto flex-1">
+          <div class="space-y-3 max-h-64 overflow-y-auto" id="comment-list">
+            ${stripComments.length === 0 ? '<p class="text-[var(--color-text-secondary)] text-center py-4">No comments yet. Be the first!</p>' : stripComments.map(c => `
+              <div class="flex gap-2">
+                <div class="w-7 h-7 rounded-full bg-[var(--color-primary)] flex items-center justify-center text-white text-xs font-bold flex-shrink-0">${c.username[0].toUpperCase()}</div>
+                <div class="flex-1 min-w-0">
+                  <p class="font-medium text-sm text-[var(--color-text)]">${c.username}</p>
+                  <p class="text-sm text-[var(--color-text-secondary)]">${c.text}</p>
+                  <p class="text-[10px] text-[var(--color-text-secondary)]">${new Date(c.timestamp).toLocaleDateString()}</p>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+        <div class="p-4 border-t border-[var(--color-border)]">
+          <div class="flex gap-2">
+            <input type="text" id="comment-input" placeholder="Write a comment..." class="flex-1 px-4 py-2 rounded-xl border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:border-[var(--color-primary)]" maxlength="500">
+            <button id="comment-submit" class="px-4 py-2 rounded-xl bg-[var(--color-primary)] text-white text-sm font-medium hover:bg-[var(--color-primary-dark)] transition-colors">Post</button>
+          </div>
+        </div>
+      </div>
+    `;
+    
+    document.body.appendChild(modal);
+    
+    // Close handlers
+    modal.querySelector('.close-comment-modal').addEventListener('click', () => modal.remove());
+    modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
+    
+    // Submit comment
+    modal.querySelector('#comment-submit').addEventListener('click', () => {
+      const input = modal.querySelector('#comment-input');
+      const text = input.value.trim();
+      if (!text) return;
+      
+      const comments = JSON.parse(localStorage.getItem('snapgrid-community-comments') || '{}');
+      if (!comments[stripId]) comments[stripId] = [];
+      
+      comments[stripId].push({
+        username: user.username,
+        text,
+        timestamp: Date.now()
+      });
+      
+      localStorage.setItem('snapgrid-community-comments', JSON.stringify(comments));
+      state.communityComments = comments;
+      modal.remove();
+      renderCommunityGallery();
+    });
+    
+    // Enter to submit
+    modal.querySelector('#comment-input').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') modal.querySelector('#comment-submit').click();
+    });
+    
+    // Focus input
+    setTimeout(() => modal.querySelector('#comment-input').focus(), 100);
+  }
+  
+  function remixStrip(stripId, layout, template) {
     const strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
-    const strip = strips[index];
+    const strip = strips.find(s => s.id === stripId);
     if (!strip) return;
+    
+    // Apply the template/layout from the strip
+    if (template && templates[template]) {
+      applyTemplate(template);
+    } else if (layout && layouts[layout]) {
+      state.layout = layout;
+      state.totalShots = layouts[layout].shots;
+      totalShotsEl.textContent = state.totalShots;
+      updateLayoutSelectorUI();
+    }
+    
+    // Copy other settings
+    if (strip.filter) state.filter = strip.filter;
+    if (strip.frameStyle) state.frameStyle = strip.frameStyle;
+    if (strip.frameColor) state.frameColor = strip.frameColor;
+    if (strip.framePattern) state.framePattern = strip.framePattern;
+    if (strip.cameraStyle) state.cameraStyle = strip.cameraStyle;
+    
+    renderFrameOptions();
+    renderFrameColorOptions();
+    renderFramePatternOptions();
+    renderFilterOptions();
+    renderCameraStyleOptions();
+    
+    // Close community modal
+    communityModal.classList.add('hidden');
+    controlsPanel.classList.add('hidden');
+    resultsPanel.classList.add('hidden');
+    cameraContainer.classList.remove('hidden');
+    setCameraControlsVisible(true);
+    playOverlay.classList.add('hidden');
+    
+    showToast('Remix loaded! Tap to start your version.');
+  }
+  
+  function deleteCommunityStripById(stripId) {
+    if (!confirm('Delete this strip?')) return;
+    
+    let strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
+    strips = strips.filter(s => s.id !== stripId);
+    localStorage.setItem('snapgrid-community', JSON.stringify(strips));
+    
+    // Also clean up likes/comments
+    const likes = JSON.parse(localStorage.getItem('snapgrid-community-likes') || '{}');
+    delete likes[stripId];
+    localStorage.setItem('snapgrid-community-likes', JSON.stringify(likes));
+    
+    const comments = JSON.parse(localStorage.getItem('snapgrid-community-comments') || '{}');
+    delete comments[stripId];
+    localStorage.setItem('snapgrid-community-comments', JSON.stringify(comments));
+    
+    renderCommunityGallery();
+  }
+  
+  function shareCommunityStrip(stripId) {
+    const strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
+    const strip = strips.find(s => s.id === stripId);
+    if (!strip) return;
+    
+    // Create a shareable URL with the strip data
+    const shareUrl = `${window.location.origin}${window.location.pathname}?community=${stripId}`;
+    
+    if (navigator.share) {
+      navigator.share({
+        title: `SnapGrid Community Strip by ${strip.username || 'Anonymous'}`,
+        text: `Check out this photo strip on SnapGrid!`,
+        url: shareUrl
+      });
+    } else {
+      navigator.clipboard.writeText(shareUrl);
+      showToast('Link copied to clipboard!');
+    }
+  }
+  
+  function viewCommunityStrip(stripId) {
+    const strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
+    const strip = strips.find(s => s.id === stripId);
+    if (!strip) return;
+    
+    const likes = JSON.parse(localStorage.getItem('snapgrid-community-likes') || '{}');
+    const comments = JSON.parse(localStorage.getItem('snapgrid-community-comments') || '{}');
+    const stripLikes = likes[strip.id] || { count: 0 };
+    const stripComments = comments[strip.id] || [];
     
     // Open in new tab/window for full view
     const win = window.open('', '_blank');
@@ -6908,22 +7545,65 @@ import Layout from '../layouts/Layout.astro';
         <head>
           <title>SnapGrid Community Strip</title>
           <style>
-            body { margin: 0; background: #1a1a2e; display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: system-ui; }
-            img { max-width: 90vw; max-height: 90vh; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
-            .info { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); color: white; text-align: center; }
+            body { margin: 0; background: #1a1a2e; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; font-family: system-ui; color: white; }
+            img { max-width: 90vw; max-height: 70vh; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+            .info { text-align: center; margin-top: 20px; }
+            .stats { display: flex; gap: 20px; justify-content: center; margin-top: 10px; color: #aaa; font-size: 14px; }
+            .actions { margin-top: 20px; display: flex; gap: 10px; }
+            button { padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; }
+            .btn-primary { background: #06b6d4; color: white; }
+            .btn-secondary { background: #333; color: white; }
           </style>
         </head>
         <body>
           <img src="${strip.dataUrl}" alt="Community Strip">
           <div class="info">
+            <h2>By ${strip.username || 'Anonymous'}</h2>
             <p>Layout: ${layouts[strip.layout]?.name || strip.layout}</p>
             <p>Filter: ${strip.filter || 'None'}</p>
             <p>Saved: ${new Date(strip.timestamp).toLocaleDateString()}</p>
+            <div class="stats">
+              <span>❤️ ${stripLikes.count} likes</span>
+              <span>💬 ${stripComments.length} comments</span>
+            </div>
+            <div class="actions">
+              <button class="btn-primary" onclick="window.opener.postMessage({type:'remix', stripId:'${strip.id}'}, '*'); window.close()">Remix This Strip</button>
+              <button class="btn-secondary" onclick="window.close()">Close</button>
+            </div>
           </div>
+          <script>
+            window.addEventListener('message', (e) => {
+              if (e.data.type === 'remix') {
+                // Handled by opener
+              }
+            });
+          <\/script>
         </body>
       </html>
     `);
     win.document.close();
+  }
+  
+  function promptUsername(callback) {
+    const username = prompt('Enter your username to use community features:');
+    if (!username) return;
+    
+    const user = {
+      username: username.trim(),
+      avatar: username.trim()[0].toUpperCase(),
+      createdAt: Date.now()
+    };
+    
+    localStorage.setItem('snapgrid-community-user', JSON.stringify(user));
+    state.communityUser = user;
+    
+    // Initialize follows if not exists
+    if (!localStorage.getItem('snapgrid-community-follows')) {
+      localStorage.setItem('snapgrid-community-follows', JSON.stringify([]));
+    }
+    state.communityFollows = JSON.parse(localStorage.getItem('snapgrid-community-follows') || '[]');
+    
+    if (callback) callback();
   }
 
   function renderFramePatternOptions() {
@@ -7399,6 +8079,9 @@ import Layout from '../layouts/Layout.astro';
     state.currentShot = state.photos.length;
     updateShotCounter();
     
+    // Announce photo capture for screen readers
+    announcePhotoCapture(state.currentShot, state.totalShots);
+    
     if (state.photos.length < state.totalShots) {
       await showCountdown();
     } else {
@@ -7527,14 +8210,19 @@ import Layout from '../layouts/Layout.astro';
       countdownOverlay.classList.remove('hidden');
       if (countdownEl) countdownEl.textContent = count;
       
+      // Announce countdown for screen readers
+      announceCountdown(count);
+      
       const interval = setInterval(() => {
         count--;
         if (count <= 0) {
           clearInterval(interval);
           countdownOverlay.classList.add('hidden');
+          announceCountdown(0);
           resolve();
         } else if (countdownEl) {
           countdownEl.textContent = count;
+          announceCountdown(count);
         }
       }, 1000);
     });
@@ -7657,12 +8345,12 @@ import Layout from '../layouts/Layout.astro';
         const stickerData = stickers.find(s => s.id === stickerId);
         if (stickerData) {
           addStickerToPhoto(selectedPhotoIndex, stickerData);
-          stickerModal.classList.add('hidden');
+          closeModal(stickerModal);
         }
       });
     });
     
-    stickerModal.classList.remove('hidden');
+    openModal(stickerModal);
   }
 
   function addStickerToPhoto(photoIndex, sticker) {
@@ -7747,12 +8435,12 @@ import Layout from '../layouts/Layout.astro';
         const stickerData = stickers.find(s => s.id === stickerId);
         if (stickerData) {
           addStickerToPhoto(selectedPhotoIndex, stickerData);
-          stickerModal.classList.add('hidden');
+          closeModal(stickerModal);
         }
       });
     });
     
-    stickerModal.classList.remove('hidden');
+    openModal(stickerModal);
   }
   
   function addStickerToPhoto(photoIndex, sticker) {

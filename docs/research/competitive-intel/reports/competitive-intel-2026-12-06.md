@@ -85,7 +85,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 
 ### IdealPhoto
 
-**Winning vs IdealPhoto (18):**
+**Winning vs IdealPhoto (19):**
 - multiplayer: Real-time synchronized photo booths for remote friends/couples
 - aiBackgroundRemoval: AI-powered background removal/replacement (MediaPipe Selfie Segmentation)
 - gifBoomerang: Animated GIF boomerang export
@@ -104,6 +104,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - customStickers: User upload custom sticker images
 - stickersDragDrop: Drag, rotate, resize stickers on canvas
 - apiAccess: Developer API for integrations
+- seasonalTemplates: Holiday/event-specific frame packs (Christmas, Halloween, Wedding, etc.)
 
 ## Top Opportunities (Features Competitors Have)
 
@@ -182,17 +183,6 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - **Description:** Comprehensive share: native share, copy image, copy link, download PNG, Instagram Story/Post, TikTok, Facebook, retake photos.
 
 ## Recommendations (Prioritized Roadmap)
-
-### rec-1: Add Seasonal/Event Templates (14 categories, 100+ templates)
-- **Priority:** high | **Effort:** medium | **Impact:** high
-- Competitors have massive template libraries: Photobooth-Online 136 templates (14 categories), RollBooth 28 layouts + seasonal, BopBooth 21 layouts. We need Christmas, Halloween, Wedding, Birthday, Graduation, Korean 4-Cut, Y2K, Instagram Story, Polaroid, Vintage, Film, Cute, Pink, Black & White categories.
-- **Tasks:**
-  - [ ] Design 100+ seasonal frame packs across 14 categories
-  - [ ] Add template selector with category tabs in UI
-  - [ ] Create seasonal landing pages for SEO (/christmas-photo-booth, /halloween-photo-booth, etc.)
-  - [ ] Add auto-suggest templates based on current date
-  - [ ] Add template preview images like competitors
-  - [ ] Implement template URL params (?templateId=x&layout=y)
 
 ### rec-2: Enhance Community Gallery with Social Features
 - **Priority:** high | **Effort:** medium | **Impact:** high
@@ -330,6 +320,8 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 | apiAccess | ✅ | Developer API for integrations |
 | whiteLabel | ❌ | White-label solution for businesses |
 | analyticsDashboard | ❌ | User analytics and insights dashboard |
+| seasonalTemplates | ✅ | Holiday/event-specific frame packs (Christmas, Halloween, Wedding, etc.) |
+| templateCount | 105 | Count |
 | layoutCount | 27 | Count |
 | filterCount | 43 | Count |
 | stickerCount | 255 | Count |

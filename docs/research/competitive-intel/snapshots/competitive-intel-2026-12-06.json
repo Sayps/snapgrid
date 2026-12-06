@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:46:51.094Z",
+  "generatedAt": "2026-12-06T11:10:04.314Z",
   "snapgrid": {
     "multiplayer": true,
     "aiBackgroundRemoval": true,
@@ -24,6 +24,8 @@
     "apiAccess": true,
     "whiteLabel": false,
     "analyticsDashboard": false,
+    "seasonalTemplates": true,
+    "templateCount": 105,
     "layoutCount": 27,
     "filterCount": 43,
     "stickerCount": 255,
@@ -384,7 +386,8 @@
         "printFeature",
         "apiAccess",
         "whiteLabel",
-        "analyticsDashboard"
+        "analyticsDashboard",
+        "seasonalTemplates"
       ]
     },
     "bopbooth": {
@@ -415,7 +418,8 @@
         "subscription",
         "apiAccess",
         "whiteLabel",
-        "analyticsDashboard"
+        "analyticsDashboard",
+        "seasonalTemplates"
       ]
     },
     "lensbooth": {
@@ -448,7 +452,8 @@
         "printFeature",
         "subscription",
         "whiteLabel",
-        "analyticsDashboard"
+        "analyticsDashboard",
+        "seasonalTemplates"
       ]
     },
     "photoboothOnline": {
@@ -479,7 +484,8 @@
         "multiLanguage",
         "subscription",
         "whiteLabel",
-        "analyticsDashboard"
+        "analyticsDashboard",
+        "seasonalTemplates"
       ]
     },
     "idealphoto": {
@@ -503,7 +509,8 @@
         "accessibility",
         "customStickers",
         "stickersDragDrop",
-        "apiAccess"
+        "apiAccess",
+        "seasonalTemplates"
       ],
       "parity": [
         "communityGallery",
@@ -636,23 +643,8 @@
   ],
   "recommendations": [
     {
-      "id": "rec-1",
-      "title": "Add Seasonal/Event Templates (14 categories, 100+ templates)",
-      "priority": "high",
-      "effort": "medium",
-      "impact": "high",
-      "description": "Competitors have massive template libraries: Photobooth-Online 136 templates (14 categories), RollBooth 28 layouts + seasonal, BopBooth 21 layouts. We need Christmas, Halloween, Wedding, Birthday, Graduation, Korean 4-Cut, Y2K, Instagram Story, Polaroid, Vintage, Film, Cute, Pink, Black & White categories.",
-      "tasks": [
-        "Design 100+ seasonal frame packs across 14 categories",
-        "Add template selector with category tabs in UI",
-        "Create seasonal landing pages for SEO (/christmas-photo-booth, /halloween-photo-booth, etc.)",
-        "Add auto-suggest templates based on current date",
-        "Add template preview images like competitors",
-        "Implement template URL params (?templateId=x&layout=y)"
-      ]
-    },
-    {
       "id": "rec-2",
+      "featureKey": "communitySocialFeatures",
       "title": "Enhance Community Gallery with Social Features",
       "priority": "high",
       "effort": "medium",
@@ -669,6 +661,7 @@
     },
     {
       "id": "rec-3",
+      "featureKey": "accessibilityAudit",
       "title": "Accessibility Audit & WCAG 2.1 AA Compliance",
       "priority": "high",
       "effort": "medium",
@@ -686,6 +679,7 @@
     },
     {
       "id": "rec-4",
+      "featureKey": "memeBooth",
       "title": "Add Meme Booth (Pose Recreation)",
       "priority": "medium",
       "effort": "medium",
@@ -701,6 +695,7 @@
     },
     {
       "id": "rec-5",
+      "featureKey": "customFrameBuilder",
       "title": "Implement Custom Frame Builder (Community Frames)",
       "priority": "medium",
       "effort": "medium",

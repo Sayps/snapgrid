@@ -345,6 +345,8 @@ const SNAPGRID_FEATURES = {
   apiAccess: true,
   whiteLabel: false,
   analyticsDashboard: false,
+  seasonalTemplates: true,
+  templateCount: 105,
   layoutCount: 27,
   filterCount: 43,
   stickerCount: 255,
@@ -491,10 +493,11 @@ function generateFeatureGapReport() {
     },
   ];
 
-  // Generate recommendations
-  report.recommendations = [
+  // Generate dynamic recommendations based on actual feature gaps
+  const recommendationTemplates = [
     {
       id: 'rec-1',
+      featureKey: 'seasonalTemplates',
       title: 'Add Seasonal/Event Templates (14 categories, 100+ templates)',
       priority: 'high',
       effort: 'medium',
@@ -511,6 +514,7 @@ function generateFeatureGapReport() {
     },
     {
       id: 'rec-2',
+      featureKey: 'communitySocialFeatures',
       title: 'Enhance Community Gallery with Social Features',
       priority: 'high',
       effort: 'medium',
@@ -527,6 +531,7 @@ function generateFeatureGapReport() {
     },
     {
       id: 'rec-3',
+      featureKey: 'accessibilityAudit',
       title: 'Accessibility Audit & WCAG 2.1 AA Compliance',
       priority: 'high',
       effort: 'medium',
@@ -544,6 +549,7 @@ function generateFeatureGapReport() {
     },
     {
       id: 'rec-4',
+      featureKey: 'memeBooth',
       title: 'Add Meme Booth (Pose Recreation)',
       priority: 'medium',
       effort: 'medium',
@@ -559,6 +565,7 @@ function generateFeatureGapReport() {
     },
     {
       id: 'rec-5',
+      featureKey: 'customFrameBuilder',
       title: 'Implement Custom Frame Builder (Community Frames)',
       priority: 'medium',
       effort: 'medium',
@@ -674,6 +681,18 @@ function generateFeatureGapReport() {
       ],
     },
   ];
+
+  // Assign recommendations to report
+  report.recommendations = recommendationTemplates;
+
+  // Filter out recommendations for features already implemented
+  const implementedFeatures = new Set(Object.keys(SNAPGRID_FEATURES).filter(key => SNAPGRID_FEATURES[key] === true));
+  report.recommendations = report.recommendations.filter(rec => {
+    if (rec.featureKey && implementedFeatures.has(rec.featureKey)) {
+      return false;
+    }
+    return true;
+  });
 
   return report;
 }
