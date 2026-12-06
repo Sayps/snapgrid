@@ -39,6 +39,13 @@ import Layout from '../layouts/Layout.astro';
       "name": "SnapGrid"
     }
   })}></script>
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#3b82f6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="SnapGrid">
+  <link rel="apple-touch-icon" href="/icons/icon-192x192.png">
   <!-- Preload camera permission prompt styles -->
   <style is:global>
     .camera-prompt-overlay {
@@ -698,6 +705,39 @@ import Layout from '../layouts/Layout.astro';
       </div>
     </div>
   </main>
+
+<!-- Service Worker Registration for PWA/Offline Support -->
+<script is:inline>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js')
+        .then(registration => {
+          console.log('SW registered:', registration.scope);
+          registration.addEventListener('updatefound', () => {
+            const newWorker = registration.installing;
+            newWorker.addEventListener('statechange', () => {
+              if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
+                console.log('New version available');
+                showToast('New version available! Refresh to update.');
+              }
+            });
+          });
+        })
+        .catch(err => console.log('SW registration failed:', err));
+    });
+  }
+  
+  function showToast(message) {
+    const toast = document.createElement('div');
+    toast.className = 'fixed bottom-6 left-1/2 -translate-x-1/2 bg-[var(--color-text)] text-[var(--color-bg)] px-6 py-3 rounded-xl shadow-xl z-50 animate-slide-up';
+    toast.textContent = message;
+    document.body.appendChild(toast);
+    setTimeout(() => {
+      toast.classList.add('animate-fade-out');
+      setTimeout(() => toast.remove(), 300);
+    }, 3000);
+  }
+</script>
 
   <!-- Audio context for sound effects -->
   <div id="audio-container" class="hidden">

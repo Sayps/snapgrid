@@ -1,126 +1,1655 @@
 {
-  "takenAt": "2026-12-04T08:53:08.919Z",
+  "takenAt": "2026-12-06T04:27:29.297Z",
   "sites": {
     "SnapGrid": {
       "name": "SnapGrid",
-      "origin": "https://snapgrid.app",
+      "origin": "https://sayps.github.io",
       "reachable": true,
-      "title": "SnapGrid - Free Online Photobooth",
-      "description": "Take free photo strips online with SnapGrid. No signup, no download, no watermark. Snap with your webcam, add filters and frames, download instantly.",
-      "h1": [
-        "Capture moments, create memories"
-      ],
-      "h2Count": 6,
-      "wordCount": 819,
-      "features": [
-        "webcam",
-        "filters",
-        "stickers",
-        "layouts",
-        "print",
-        "pdf",
-        "png",
-        "story-9-16",
-        "watermark",
-        "privacy",
-        "no-signup"
-      ],
-      "sitemapUrls": 51,
-      "guideUrls": 23,
-      "hasLlmsTxt": true,
-      "llmsChars": 4356,
-      "hasRobots": true,
-      "robotsSitemap": true
+      "features": {
+        "stickes-drag-drop": true,
+        "community-gallery": true,
+        "doodle-mode": true,
+        "watermark": true,
+        "instagram-exports": true,
+        "print-feature": true,
+        "no-signup": true,
+        "privacy-first": true,
+        "templates-themes": true,
+        "subscription": true,
+        "ai-background-removal": true,
+        "gif-boomerang": true,
+        "video-export": true,
+        "pose-challenges": true,
+        "ai-theme-generation": true,
+        "photo-shapes": true,
+        "reposition-crop": true,
+        "api-access": true,
+        "face-filters": true,
+        "white-label": true,
+        "offline-support": true,
+        "dual-camera": true
+      },
+      "pages": {
+        "/": {
+          "url": "https://sayps.github.io",
+          "wordCount": 1032,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": true,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": true,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": true,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/photobooth": {
+          "url": "https://sayps.github.io/photobooth",
+          "wordCount": 318,
+          "features": {
+            "ai-background-removal": true,
+            "gif-boomerang": true,
+            "video-export": true,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": true,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": true,
+            "doodle-mode": true,
+            "ai-theme-generation": true,
+            "watermark": true,
+            "photo-shapes": true,
+            "reposition-crop": true,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": false,
+            "privacy-first": false,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/blog/.": {
+          "url": "https://sayps.github.io/blog/.",
+          "wordCount": 1737,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": true,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": true,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": true,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": true,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": true,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/blog/4-cut-korean-photo-strip-guide": {
+          "url": "https://sayps.github.io/blog/4-cut-korean-photo-strip-guide",
+          "wordCount": 800,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": true,
+            "face-filters": true,
+            "stickes-drag-drop": true,
+            "custom-stickers": false,
+            "community-gallery": false,
+            "shared-albums": false,
+            "pose-challenges": true,
+            "doodle-mode": true,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": false,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": false,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/blog/6-cut-grid-photobooth": {
+          "url": "https://sayps.github.io/blog/6-cut-grid-photobooth",
+          "wordCount": 782,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": true,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": true,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": false,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": false,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": true,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/blog/9-cut-photo-dump-guide": {
+          "url": "https://sayps.github.io/blog/9-cut-photo-dump-guide",
+          "wordCount": 799,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/blog/bachelorette-party-photo-booth-ideas": {
+          "url": "https://sayps.github.io/blog/bachelorette-party-photo-booth-ideas",
+          "wordCount": 1236,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": false,
+            "shared-albums": false,
+            "pose-challenges": true,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": false,
+            "print-feature": true,
+            "no-signup": false,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": false,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        }
+      }
     },
     "BopBooth": {
       "name": "BopBooth",
       "origin": "https://bopbooth.com",
       "reachable": true,
-      "status": 200,
-      "finalUrl": "https://bopbooth.com/",
-      "landingPageOnly": false,
-      "title": "Free Online Photo Booth - 4-Cut Strip Maker | BopBooth",
-      "description": "Take Korean 4-cut photo strips online for free. Vintage filters, polaroid frames, instant download. No signup needed.",
-      "h1": [
-        "Your photobooth, in the browser."
+      "pages": {
+        "/": {
+          "url": "https://bopbooth.com/",
+          "status": 200,
+          "wordCount": 1092,
+          "features": {
+            "ai-background-removal": true,
+            "gif-boomerang": true,
+            "video-export": false,
+            "dual-camera": true,
+            "face-filters": false,
+            "stickes-drag-drop": true,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": true,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/blog": {
+          "url": "https://bopbooth.com/blog",
+          "status": 200,
+          "wordCount": 1092,
+          "features": {
+            "ai-background-removal": true,
+            "gif-boomerang": true,
+            "video-export": false,
+            "dual-camera": true,
+            "face-filters": false,
+            "stickes-drag-drop": true,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": true,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/features": {
+          "url": "https://bopbooth.com/features",
+          "status": 200,
+          "wordCount": 1092,
+          "features": {
+            "ai-background-removal": true,
+            "gif-boomerang": true,
+            "video-export": false,
+            "dual-camera": true,
+            "face-filters": false,
+            "stickes-drag-drop": true,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": true,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/pricing": {
+          "url": "https://bopbooth.com/pricing",
+          "status": 200,
+          "wordCount": 1092,
+          "features": {
+            "ai-background-removal": true,
+            "gif-boomerang": true,
+            "video-export": false,
+            "dual-camera": true,
+            "face-filters": false,
+            "stickes-drag-drop": true,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": true,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/community": {
+          "url": "https://bopbooth.com/community",
+          "status": 200,
+          "wordCount": 1092,
+          "features": {
+            "ai-background-removal": true,
+            "gif-boomerang": true,
+            "video-export": false,
+            "dual-camera": true,
+            "face-filters": false,
+            "stickes-drag-drop": true,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": true,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/api": {
+          "url": "https://bopbooth.com/api",
+          "status": 200,
+          "wordCount": 1092,
+          "features": {
+            "ai-background-removal": true,
+            "gif-boomerang": true,
+            "video-export": false,
+            "dual-camera": true,
+            "face-filters": false,
+            "stickes-drag-drop": true,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": true,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        }
+      },
+      "features": {
+        "ai-background-removal": true,
+        "gif-boomerang": true,
+        "dual-camera": true,
+        "stickes-drag-drop": true,
+        "community-gallery": true,
+        "watermark": true,
+        "instagram-exports": true,
+        "print-feature": true,
+        "no-signup": true,
+        "privacy-first": true,
+        "templates-themes": true,
+        "api-access": true,
+        "subscription": true
+      },
+      "newContent": [],
+      "designPatterns": [
+        {
+          "page": "/",
+          "colors": [
+            "#0e0e0f",
+            "#1a1612",
+            "#f68583"
+          ],
+          "fonts": []
+        },
+        {
+          "page": "/blog",
+          "colors": [
+            "#0e0e0f",
+            "#1a1612",
+            "#acdfd9"
+          ],
+          "fonts": []
+        },
+        {
+          "page": "/features",
+          "colors": [
+            "#0e0e0f",
+            "#1a1612",
+            "#95e6e0"
+          ],
+          "fonts": []
+        },
+        {
+          "page": "/pricing",
+          "colors": [
+            "#0e0e0f",
+            "#1a1612",
+            "#b0c3c5"
+          ],
+          "fonts": []
+        },
+        {
+          "page": "/community",
+          "colors": [
+            "#0e0e0f",
+            "#1a1612",
+            "#f28187"
+          ],
+          "fonts": []
+        },
+        {
+          "page": "/api",
+          "colors": [
+            "#0e0e0f",
+            "#1a1612",
+            "#b1c2c4"
+          ],
+          "fonts": []
+        }
       ],
-      "h2Count": 6,
-      "wordCount": 1092,
-      "features": [
-        "ai-background-removal",
-        "gif",
-        "boomerang",
-        "webcam",
-        "filters",
-        "stickers",
-        "layouts",
-        "print",
-        "png",
-        "story-9-16",
-        "watermark",
-        "privacy",
-        "no-signup"
-      ],
-      "sitemapUrls": 19,
-      "guideUrls": 0,
-      "hasLlmsTxt": true,
-      "llmsChars": 53377,
-      "hasRobots": true,
-      "robotsSitemap": true
-    },
-    "LensBooth": {
-      "name": "LensBooth",
-      "origin": "https://lensbooth.com",
-      "reachable": true,
-      "status": 200,
-      "finalUrl": "https://lensbooth.com/",
-      "landingPageOnly": true,
-      "title": null,
-      "description": null,
-      "h1": [],
-      "h2Count": 0,
-      "wordCount": 0,
-      "features": [],
-      "sitemapUrls": 1,
-      "guideUrls": 0,
-      "hasLlmsTxt": true,
-      "llmsChars": 65,
-      "hasRobots": true,
-      "robotsSitemap": true
+      "errors": []
     },
     "RollBooth": {
       "name": "RollBooth",
       "origin": "https://rollbooth.com",
       "reachable": true,
-      "status": 200,
-      "finalUrl": "https://rollbooth.com/",
-      "landingPageOnly": false,
-      "title": "Free Online Photobooth — Retro Photo Strips, Vintage Filters & Frames",
-      "description": "RollBooth is a free online photobooth website: snap retro photo strips with your webcam or phone, add vintage filters, frames and stickers, and download instantly. No app, no sign-up.",
-      "h1": [
-        "Your Online Photobooth"
+      "pages": {
+        "/": {
+          "url": "https://rollbooth.com/",
+          "status": 200,
+          "wordCount": 1121,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": true,
+            "video-export": true,
+            "dual-camera": true,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/community-board": {
+          "url": "https://rollbooth.com/community-board",
+          "status": 200,
+          "wordCount": 225,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": false,
+            "print-feature": false,
+            "no-signup": false,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": false,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/blog": {
+          "url": "https://rollbooth.com/blog",
+          "status": 200,
+          "wordCount": 2382,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": true,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        }
+      },
+      "features": {
+        "gif-boomerang": true,
+        "video-export": true,
+        "dual-camera": true,
+        "community-gallery": true,
+        "watermark": true,
+        "instagram-exports": true,
+        "print-feature": true,
+        "no-signup": true,
+        "privacy-first": true,
+        "templates-themes": true,
+        "api-access": true,
+        "multiplayer-remote": true
+      },
+      "newContent": [],
+      "designPatterns": [
+        {
+          "page": "/",
+          "colors": [
+            "#c24b18",
+            "#ffffff",
+            "#f7f1e8",
+            "#1d1613",
+            "#241d1a",
+            "#191310",
+            "#fffdf7",
+            "#f4ecdd",
+            "#6d5c52",
+            "#5c4c44"
+          ],
+          "fonts": [
+            "'Gaegu', 'Gaegu Fallback', cursive",
+            "'Instrument Serif', 'Instrument Serif Fallback', serif",
+            "'DM Sans', 'DM Sans Fallback', sans-serif"
+          ]
+        },
+        {
+          "page": "/community-board",
+          "colors": [
+            "#c24b18",
+            "#241d1a",
+            "#191310",
+            "#f7f1e8",
+            "#1d1613",
+            "#c98b4d",
+            "#a86a33",
+            "#8a5326",
+            "#3a2412",
+            "#f0d3ac"
+          ],
+          "fonts": [
+            "'Instrument Serif', 'Instrument Serif Fallback', serif",
+            "'Gaegu', 'Gaegu Fallback', cursive"
+          ]
+        },
+        {
+          "page": "/blog",
+          "colors": [
+            "#f2ede6",
+            "#ffffff",
+            "#1a1714",
+            "#8a857d",
+            "#c8a84b",
+            "#f5ead8",
+            "#c24b18",
+            "#f2ead8",
+            "#d8c08a",
+            "#e8eef0"
+          ],
+          "fonts": [
+            "'DM Sans', 'DM Sans Fallback', sans-serif",
+            "'Instrument Serif', 'Instrument Serif Fallback', serif"
+          ]
+        }
       ],
-      "h2Count": 3,
-      "wordCount": 1121,
-      "features": [
-        "gif",
-        "video",
-        "webcam",
-        "filters",
-        "stickers",
-        "layouts",
-        "print",
-        "png",
-        "watermark",
-        "privacy",
-        "no-signup"
+      "errors": [
+        {
+          "page": "/photobooth",
+          "error": "HTTP 404"
+        },
+        {
+          "page": "/api",
+          "error": "HTTP 404"
+        },
+        {
+          "page": "/features",
+          "error": "HTTP 404"
+        }
+      ]
+    },
+    "LensBooth": {
+      "name": "LensBooth",
+      "origin": "https://lensbooth.app",
+      "reachable": true,
+      "pages": {
+        "/": {
+          "url": "https://lensbooth.app/",
+          "status": 200,
+          "wordCount": 2378,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": true,
+            "dual-camera": false,
+            "face-filters": true,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": true,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": true,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": false,
+            "privacy-first": true,
+            "multiplayer-remote": true,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": true,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/blog": {
+          "url": "https://lensbooth.app/blog",
+          "status": 200,
+          "wordCount": 1632,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": true,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": true,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": false,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": true,
+            "accessibility": false,
+            "multi-language": false
+          }
+        }
+      },
+      "features": {
+        "video-export": true,
+        "face-filters": true,
+        "community-gallery": true,
+        "pose-challenges": true,
+        "watermark": true,
+        "instagram-exports": true,
+        "print-feature": true,
+        "privacy-first": true,
+        "multiplayer-remote": true,
+        "templates-themes": true,
+        "subscription": true,
+        "offline-support": true
+      },
+      "newContent": [
+        {
+          "url": "/blog",
+          "title": "Blog"
+        },
+        {
+          "url": "/blog",
+          "title": "Blog"
+        },
+        {
+          "url": "/blog",
+          "title": "All articles"
+        },
+        {
+          "url": "/blog/category/guides",
+          "title": "Guides"
+        },
+        {
+          "url": "/blog/category/ideas",
+          "title": "Ideas"
+        },
+        {
+          "url": "/blog/category/occasions",
+          "title": "Occasions"
+        },
+        {
+          "url": "/blog/category/long-distance",
+          "title": "Long Distance"
+        },
+        {
+          "url": "/blog/category/photography",
+          "title": "Photography"
+        },
+        {
+          "url": "/blog/category/culture",
+          "title": "Culture"
+        },
+        {
+          "url": "/blog/category/studio",
+          "title": "Studio"
+        },
+        {
+          "url": "/blog/the-story-behind-lensbooth",
+          "title": "The Story Behind LensBooth How one photo booth visit inspired the idea for a browser-based online ph"
+        },
+        {
+          "url": "/blog/why-we-built-shared-booth",
+          "title": "Why We Built Duo Booth Why it fits exactly two people, why it opens from a link, and why one shared "
+        },
+        {
+          "url": "/blog/lensbooth-vs-getangie",
+          "title": "LensBooth vs GetAngie: The First Ever Online Photobooth for Couples Built first for long-distance co"
+        },
+        {
+          "url": "/blog/creative-ways-to-make-digital-memories-online",
+          "title": "6 Creative Ways to Make Digital Memories Online Shared photo strips, letters, voice cassettes, 3D ro"
+        },
+        {
+          "url": "/blog/what-is-a-virtual-photo-booth",
+          "title": "What Is a Virtual Photo Booth, and Can You Share One? How a browser photo booth works, how two peopl"
+        },
+        {
+          "url": "/blog/how-to-create-photo-strips-online",
+          "title": "How to Create Photo Strips Online, Solo or Together Pick a layout, shoot alone or with someone far a"
+        },
+        {
+          "url": "/blog/digital-cassette-voice-message",
+          "title": "How to Make a Digital Cassette With Your Voice, Photos & Memories How to record your voice onto a di"
+        },
+        {
+          "url": "/blog/best-virtual-photo-booth-for-friends-and-couples",
+          "title": "The Best Virtual Photo Booth for Friends and Couples Five free booths checked the same way, includin"
+        },
+        {
+          "url": "/blog/10-creative-photo-strip-ideas",
+          "title": "10 Creative Photo Strip Ideas to Try Explore creative photo strip ideas for friends, couples, and so"
+        },
+        {
+          "url": "/blog/digital-love-letter-online",
+          "title": "How to Make a Digital Love Letter Online With Photos & Memories How to write, add photos to, fold an"
+        }
       ],
-      "sitemapUrls": 75,
-      "guideUrls": 54,
-      "hasLlmsTxt": true,
-      "llmsChars": 13128,
-      "hasRobots": true,
-      "robotsSitemap": true
+      "designPatterns": [
+        {
+          "page": "/",
+          "colors": [
+            "#f4f4f0",
+            "#f12850",
+            "#4da6ff",
+            "#ff6de4",
+            "#2ab09c",
+            "#ffe100",
+            "#10b981",
+            "#ffcc4d",
+            "#664500",
+            "#dd2e44"
+          ],
+          "fonts": []
+        },
+        {
+          "page": "/blog",
+          "colors": [
+            "#f4f4f0"
+          ],
+          "fonts": []
+        }
+      ],
+      "errors": [
+        {
+          "page": "/app",
+          "error": "HTTP 404"
+        },
+        {
+          "page": "/features",
+          "error": "HTTP 404"
+        }
+      ]
+    },
+    "Photobooth-io": {
+      "name": "Photobooth-io",
+      "origin": "https://photobooth-io.cc",
+      "reachable": true,
+      "pages": {
+        "/": {
+          "url": "https://photobooth-io.cc/",
+          "status": 200,
+          "wordCount": 663,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": true,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": true,
+            "custom-stickers": false,
+            "community-gallery": false,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": true,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": true,
+            "reposition-crop": true,
+            "instagram-exports": true,
+            "print-feature": false,
+            "no-signup": false,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": false,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        }
+      },
+      "features": {
+        "video-export": true,
+        "stickes-drag-drop": true,
+        "doodle-mode": true,
+        "photo-shapes": true,
+        "reposition-crop": true,
+        "instagram-exports": true,
+        "privacy-first": true
+      },
+      "newContent": [],
+      "designPatterns": [
+        {
+          "page": "/",
+          "colors": [],
+          "fonts": []
+        }
+      ],
+      "errors": [
+        {
+          "page": "/blog",
+          "error": "HTTP 404"
+        },
+        {
+          "page": "/features",
+          "error": "HTTP 404"
+        },
+        {
+          "page": "/stickers",
+          "error": "HTTP 404"
+        },
+        {
+          "page": "/layouts",
+          "error": "HTTP 404"
+        }
+      ]
+    },
+    "IdealPhoto": {
+      "name": "IdealPhoto",
+      "origin": "https://idealphoto.net",
+      "reachable": true,
+      "pages": {
+        "/": {
+          "url": "https://idealphoto.net/",
+          "status": 200,
+          "wordCount": 1487,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": true,
+            "dual-camera": false,
+            "face-filters": true,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": true,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": false,
+            "no-signup": true,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": true,
+            "mobile-app": true,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/gallery": {
+          "url": "https://idealphoto.net/gallery/",
+          "status": 200,
+          "wordCount": 109,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": false,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": false,
+            "print-feature": false,
+            "no-signup": false,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": false,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/features": {
+          "url": "https://idealphoto.net/features/",
+          "status": 200,
+          "wordCount": 293,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": true,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": false,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": true,
+            "print-feature": true,
+            "no-signup": false,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        }
+      },
+      "features": {
+        "video-export": true,
+        "face-filters": true,
+        "community-gallery": true,
+        "ai-theme-generation": true,
+        "instagram-exports": true,
+        "no-signup": true,
+        "privacy-first": true,
+        "templates-themes": true,
+        "subscription": true,
+        "mobile-app": true,
+        "print-feature": true
+      },
+      "newContent": [],
+      "designPatterns": [
+        {
+          "page": "/",
+          "colors": [
+            "#0f0f11",
+            "#ffffff",
+            "#0f172a",
+            "#fbcfe8",
+            "#f59e0b",
+            "#ef4444",
+            "#9333ea",
+            "#06b6d4",
+            "#3b82f6",
+            "#111827"
+          ],
+          "fonts": []
+        },
+        {
+          "page": "/gallery",
+          "colors": [
+            "#0f0f11"
+          ],
+          "fonts": []
+        },
+        {
+          "page": "/features",
+          "colors": [
+            "#0f0f11"
+          ],
+          "fonts": []
+        }
+      ],
+      "errors": [
+        {
+          "page": "/pricing",
+          "error": "HTTP 404"
+        }
+      ]
+    },
+    "Picapica": {
+      "name": "Picapica",
+      "origin": "https://picapica.app",
+      "reachable": true,
+      "pages": {
+        "/": {
+          "url": "https://picapica.app/",
+          "status": 200,
+          "wordCount": 756,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": false,
+            "shared-albums": false,
+            "pose-challenges": true,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": false,
+            "print-feature": false,
+            "no-signup": false,
+            "privacy-first": false,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/photobooth": {
+          "url": "https://picapica.app/photobooth",
+          "status": 200,
+          "wordCount": 83,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": false,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": false,
+            "print-feature": false,
+            "no-signup": false,
+            "privacy-first": false,
+            "multiplayer-remote": false,
+            "templates-themes": false,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/challenges": {
+          "url": "https://picapica.app/challenges",
+          "status": 200,
+          "wordCount": 197,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": true,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": false,
+            "print-feature": false,
+            "no-signup": false,
+            "privacy-first": false,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/wall": {
+          "url": "https://picapica.app/wall",
+          "status": 200,
+          "wordCount": 42,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": true,
+            "shared-albums": false,
+            "pose-challenges": true,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": false,
+            "print-feature": false,
+            "no-signup": false,
+            "privacy-first": false,
+            "multiplayer-remote": false,
+            "templates-themes": true,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/my-photos": {
+          "url": "https://picapica.app/my-photos",
+          "status": 200,
+          "wordCount": 29,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": false,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": false,
+            "print-feature": false,
+            "no-signup": false,
+            "privacy-first": false,
+            "multiplayer-remote": false,
+            "templates-themes": false,
+            "analytics-dashboard": false,
+            "api-access": true,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        }
+      },
+      "features": {
+        "pose-challenges": true,
+        "templates-themes": true,
+        "api-access": true,
+        "community-gallery": true
+      },
+      "newContent": [],
+      "designPatterns": [
+        {
+          "page": "/",
+          "colors": [],
+          "fonts": []
+        },
+        {
+          "page": "/photobooth",
+          "colors": [],
+          "fonts": []
+        },
+        {
+          "page": "/challenges",
+          "colors": [
+            "#ff3f91",
+            "#fff24a",
+            "#00f0ff",
+            "#ff2bd6",
+            "#581326",
+            "#ffd8dc",
+            "#ffde33",
+            "#00c2ff",
+            "#d7e8ff",
+            "#8fa7d9"
+          ],
+          "fonts": []
+        },
+        {
+          "page": "/wall",
+          "colors": [],
+          "fonts": []
+        },
+        {
+          "page": "/my-photos",
+          "colors": [],
+          "fonts": []
+        }
+      ],
+      "errors": []
+    },
+    "TryPhotoBooth": {
+      "name": "TryPhotoBooth",
+      "origin": "https://tryphotobooth.com",
+      "reachable": false,
+      "pages": {},
+      "features": {},
+      "newContent": [],
+      "designPatterns": [],
+      "errors": [
+        {
+          "page": "/",
+          "error": "HTTP 429"
+        },
+        {
+          "page": "/blog",
+          "error": "HTTP 429"
+        },
+        {
+          "page": "/features",
+          "error": "HTTP 429"
+        }
+      ]
+    },
+    "Monobooth": {
+      "name": "Monobooth",
+      "origin": "https://monobooth.app",
+      "reachable": true,
+      "pages": {
+        "/": {
+          "url": "https://monobooth.app/",
+          "status": 200,
+          "wordCount": 5,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": false,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": false,
+            "print-feature": false,
+            "no-signup": false,
+            "privacy-first": false,
+            "multiplayer-remote": false,
+            "templates-themes": false,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        },
+        "/blog": {
+          "url": "https://monobooth.app/blog/",
+          "status": 200,
+          "wordCount": 177,
+          "features": {
+            "ai-background-removal": false,
+            "gif-boomerang": false,
+            "video-export": false,
+            "dual-camera": false,
+            "face-filters": false,
+            "stickes-drag-drop": false,
+            "custom-stickers": false,
+            "community-gallery": false,
+            "shared-albums": false,
+            "pose-challenges": false,
+            "doodle-mode": false,
+            "ai-theme-generation": false,
+            "watermark": false,
+            "photo-shapes": false,
+            "reposition-crop": false,
+            "instagram-exports": false,
+            "print-feature": false,
+            "no-signup": false,
+            "privacy-first": true,
+            "multiplayer-remote": false,
+            "templates-themes": false,
+            "analytics-dashboard": false,
+            "api-access": false,
+            "white-label": false,
+            "subscription": false,
+            "mobile-app": false,
+            "pwa": false,
+            "offline-support": false,
+            "accessibility": false,
+            "multi-language": false
+          }
+        }
+      },
+      "features": {
+        "privacy-first": true
+      },
+      "newContent": [
+        {
+          "url": "/blog/emerald-ocean-photo-strip-frame/",
+          "title": ""
+        },
+        {
+          "url": "/blog/emerald-ocean-photo-strip-frame/",
+          "title": "Emerald Ocean: A Photo-Strip Frame for Designed Keepsakes"
+        },
+        {
+          "url": "/blog/ocean-breeze-photo-strip-frame/",
+          "title": ""
+        },
+        {
+          "url": "/blog/ocean-breeze-photo-strip-frame/",
+          "title": "Ocean Breeze: A Designed Photo-Strip Frame for Your Next Event"
+        },
+        {
+          "url": "/blog/silver-duct-tape-photo-strip-frame/",
+          "title": ""
+        },
+        {
+          "url": "/blog/silver-duct-tape-photo-strip-frame/",
+          "title": "Silver Duct Tape: A Photo Strip Frame Worth Taking Home"
+        },
+        {
+          "url": "/blog/",
+          "title": "Blog"
+        }
+      ],
+      "designPatterns": [
+        {
+          "page": "/",
+          "colors": [],
+          "fonts": [
+            "'Inter', sans-serif"
+          ]
+        },
+        {
+          "page": "/blog",
+          "colors": [
+            "#ffffff"
+          ],
+          "fonts": []
+        }
+      ],
+      "errors": [
+        {
+          "page": "/features",
+          "error": "HTTP 404"
+        }
+      ]
     }
   }
 }

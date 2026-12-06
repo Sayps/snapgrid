@@ -2,6 +2,7 @@
 //
 //   node scripts/serp-rank.mjs            # print the table, append history
 //   node scripts/serp-rank.mjs --json     # machine-readable only
+//   node scripts/serp-rank.mjs --alert    # output only changes, for CI notifications
 //
 // The key is never stored in the repo. It is read from SERP_API_KEY, or from
 // C:\Users\<you>\.config\snapgrid\serp-key.txt (created once, outside git).
