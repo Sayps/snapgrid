@@ -3875,6 +3875,190 @@ export const blogPosts = [
     ],
     related: ['photo-booth-on-your-phone', 'how-to-take-better-photo-booth-pictures', 'solo-shot-guide', 'photo-booth-pose-ideas'],
   },
+  {
+    slug: 'prom-photo-booth-ideas',
+    title: 'Prom Photo Booth Ideas: High School Dances and Formal Strips | SnapGrid',
+    description:
+      'Create prom photo booth strips with SnapGrid. Best layouts, lighting, and caption ideas for high school proms. Perfect for memories that last.',
+    h1: 'Prom Photo Booth Ideas',
+    category: 'Event Planning',
+    readingTime: 7,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Prom Layout',
+    intro:
+      'Prom photo booths need glamorous layouts and flattering lighting. SnapGrid offers layouts and filters perfect for formal high school events.',
+    keyTakeaways: [
+      'Best layouts for prom photos',
+      'Flattering lighting for formal events',
+      'Caption ideas for prom memories',
+      'Perfect for sharing on prom night',
+    ],
+    sections: [
+      {
+        heading: 'Prom lighting setup',
+        paragraphs: [
+          'Use dimmable LED panels for soft, even illumination that flatters all skin tones in formal attire and creates professional-looking portraits.',
+          'Create a dramatic backdrop with dark colors or sequined curtains for glamour effect that elevates the prom atmosphere in every photo.',
+          'Position a ring light above for catchlights in eyes that make prom photos look professional and magazine-quality.',
+          'Test the lighting setup with a few students before the dance begins to ensure proper exposure and color temperature.',
+        ],
+        list: [
+          'Dimmable LED panels for even illumination',
+          'Dark sequined backdrop for glamour effect',
+          'Ring light for professional catchlights',
+          'Test before event for proper exposure',
+        ],
+      },
+      {
+        heading: 'Best layouts for prom',
+        paragraphs: [
+          'Photo Card: Four photos in clean frame—perfect for couple shots and friend groups at prom. The bordered look feels like a keepsake.',
+          '6-Cut Grid: Six photos capture prom entrance, posing, dancing, and group shots in one strip. Documents the full night experience.',
+          'Diptych: Two photos side by side for before-and-after prom outfit transformations. Shows the complete preparation journey.',
+          'Solo Shot: Individual portraits with caption band for names and school. Perfect for yearbook submissions.',
+        ],
+      },
+      {
+        heading: 'Prom filters for flattering skin tones',
+        paragraphs: [
+          'Portra 400: Warm skin tones and gentle highlight roll-off that flattering for formal photography. The classic professional portrait look.',
+          'Soft Skin: Flatters all skin tones in flash photography for natural-looking prom photos. Ideal for gymnasium and banquet hall lighting.',
+          'Vivid: Enhances colors in prom attire like ties, dresses, and accessories. Makes formal wear pop in group shots.',
+          'Golden Hour: Adds warm glow that mimics sunset lighting. Perfect for outdoor prom venues and tented events.',
+        ],
+      },
+      {
+        heading: 'Prom caption ideas',
+        paragraphs: [
+          '[Name] & [Date]: Classic couple caption for prom memories that will last forever in photo albums.',
+          '[School Name] Prom 2026: School pride caption for group shots that classmates will share for years.',
+          'Crazy in love!: Fun caption for social media sharing that captures the excitement of the night.',
+          'Best night ever!!!: Excited caption for celebrating prom with friends and creating lasting memories.',
+          'Add the venue: Many couples include the location name for complete documentation of their special night.',
+        ],
+      },
+      {
+        heading: 'Prom station setup tips',
+        paragraphs: [
+          'Set up near the entrance for arrival photos or near the dance floor for action shots throughout the night.',
+          'Use a tripod at 5 feet height for consistent framing across all prom participants and groups.',
+          'Create a clear sign: "Prom Photo Booth - Check camera, take 4 photos, enjoy!" with prom colors.',
+          'Assign a student volunteer to manage the station and help with outfit adjustments between shots.',
+        ],
+        list: [
+          'Near entrance or dance floor',
+          'Tripod at 5 feet height',
+          'Clear instruction sign',
+          'Student volunteer manager',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What layout works best for couple prom photos?',
+        a: 'Photo Card for clean presentation, or Solo Shot with caption band for names.',
+      },
+      {
+        q: 'How do I make prom photos look professional?',
+        a: 'Use Portra 400 filter with ring light. Position subjects facing the light source.',
+      },
+      {
+        q: 'Can I add our prom theme?',
+        a: 'Yes. Use themed stickers and filters that match your prom decorations.',
+      },
+    ],
+    related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-booth-on-your-phone'],
+  },
+  {
+    slug: 'real-estate-agent-photo-booth',
+    title: 'Real Estate Agent Photo Booth: Professional Branded Strips | SnapGrid',
+    description:
+      'Create professional photo booth content for real estate agents. Branded strips, office photos, and client marketing content. Perfect for open houses.',
+    h1: 'Real Estate Agent Photo Booth',
+    category: 'Event Planning',
+    readingTime: 8,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Agent Layout',
+    intro:
+      'Real estate agents need professional photos for listings and marketing. SnapGrid offers branded layouts and privacy-first processing.',
+    keyTakeaways: [
+      'Professional branding for agent photos',
+      'Open house engagement strips',
+      'Client marketing content',
+      'Privacy-safe processing for client data',
+    ],
+    sections: [
+      {
+        heading: 'Why choose SnapGrid for real estate?',
+        paragraphs: [
+          'Privacy-first processing means client photos never leave their devices. Essential for HIPAA compliance at health fairs and client privacy regulations.',
+          'Create branded strips with agent photos and logos for professional marketing materials that stand out from standard business cards.',
+          'No equipment rental—set up quickly at open houses using any smartphone or tablet. Perfect for impromptu client events and scheduled open houses.',
+          'Instant export means clients leave with digital photos immediately. No waiting for emailed links or cloud downloads.',
+        ],
+      },
+      {
+        heading: 'Best layouts for real estate events',
+        paragraphs: [
+          'Photo Card: Four photos in clean frame—perfect for agent intro, property exterior, living room, and signature shot. Complete property tour in one strip.',
+          '6-Cut Grid: Six photos capture open house tour highlights and agent interaction moments. Documents the full visitor experience from entrance to kitchen.',
+          'Solo Shot: Professional headshot for listings and marketing materials. Clean, professional look for MLS profiles and social media.',
+          '9-Cut Photo Dump: Nine photos capture full property walkthrough, neighborhood, and client reactions. Comprehensive documentation for marketing.',
+        ],
+      },
+      {
+        heading: 'Adding real estate branding',
+        paragraphs: [
+          'Use captions for agent names and contact info. Clients can save phone numbers directly from the photo strip without typing.',
+          'Add logo stickers for branded strips that build professional credibility and reinforce brand recognition with every share.',
+          'Choose warm filters like Golden Hour or Vintage to enhance property photography aesthetics and create inviting atmospheres.',
+          'Custom background upload lets you use property photos or branded wallpapers as virtual staging behind clients.',
+        ],
+      },
+      {
+        heading: 'Sharing property photos',
+        paragraphs: [
+          'Upload strips to MLS portals for open house documentation and permanent property records.',
+          'Create WhatsApp groups for instant sharing with visiting clients who want immediate access to their photos.',
+          'Print strips for thank-you cards and referral programs that create tangible touchpoints with clients.',
+          'Post to Instagram and LinkedIn with property hashtags for organic reach and engagement with local buyers.',
+        ],
+      },
+      {
+        heading: 'Open house station setup tips',
+        paragraphs: [
+          'Position the device at the entryway for arrival photos or in the best-lit room for consistent quality throughout the event.',
+          'Use a tripod at 4 feet height for professional framing that captures full outfits and backgrounds without awkward angles.',
+          'Create a branded sign: "Open House Photo Booth - Scan, snap, share!" with agent contact info prominently displayed.',
+          'Have a co-host manage the station while the agent tours visitors through the property for seamless guest experience.',
+          'Test the camera and lighting before the first visitor arrives to ensure optimal setup and photo quality.',
+        ],
+        list: [
+          'Entryway or best-lit room',
+          'Tripod at 4 feet height',
+          'Branded instruction sign',
+          'Co-host station manager',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can I add my logo?',
+        a: 'Yes. Use stickers to add logo graphics. For custom logos, upload as background before photo capture.',
+      },
+      {
+        q: 'What layout works best for 15 visitors?',
+        a: 'Use 9-Cut Grid to fit all 15. Capture the full open house experience.',
+      },
+      {
+        q: 'Are photos stored?',
+        a: 'No. All processing is local. Close the tab and your session ends completely.',
+      },
+    ],
+    related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-booth-on-your-phone'],
+  },
 ];
 
 export const blogCategories = Array.from(new Set(blogPosts.map((p) => p.category)));
