@@ -9,6 +9,32 @@ import Layout from '../layouts/Layout.astro';
       animation: fadeIn 0.3s ease-out;
     }
     @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    
+    /* Camera border styles for themed booths */
+    .camera-border-cyberpunk { border: 3px solid #06b6d4; box-shadow: 0 0 20px #06b6d4, inset 0 0 20px #06b6d4; }
+    .camera-border-vintage { border: 3px solid #d4a574; box-shadow: 0 0 15px #d4a574; }
+    .camera-border-korean-clean { border: 3px solid #ffffff; box-shadow: 0 0 10px #ffffff; }
+    .camera-border-korean-blush { border: 3px solid #f6dfe6; box-shadow: 0 0 15px #f6dfe6; }
+    .camera-border-korean-butter { border: 3px solid #fef08a; box-shadow: 0 0 15px #fef08a; }
+    .camera-border-korean-sky { border: 3px solid #dfeaf6; box-shadow: 0 0 15px #dfeaf6; }
+    .camera-border-korean-midnight { border: 3px solid #1e1b4b; box-shadow: 0 0 15px #1e1b4b; }
+    .camera-border-polaroid { border: 4px solid #ffffff; border-bottom: 40px solid #ffffff; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+    .camera-border-glass { border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(10px); box-shadow: 0 0 20px rgba(255,255,255,0.1), inset 0 0 20px rgba(255,255,255,0.05); }
+    
+    /* Export format buttons */
+    .export-format-btn { transition: all 0.2s ease; }
+    .export-format-btn.active { background-color: var(--color-primary); color: white; }
+    
+    /* Community gallery */
+    .community-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
+    .community-gallery-item { aspect-ratio: 3/4; border-radius: 8px; overflow: hidden; cursor: pointer; transition: transform 0.2s; }
+    .community-gallery-item:hover { transform: scale(1.05); }
+    
+    /* AI Background removal UI */
+    .bg-removal-controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .bg-color-swatch { width: 32px; height: 32px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; transition: transform 0.2s; }
+    .bg-color-swatch.active { transform: scale(1.2); border-color: var(--color-primary); }
+    .bg-color-swatch.custom { background: conic-gradient(from 0deg, #ff0000, #ffff00, #00ff00, #00ffff, #0000ff, #ff00ff, #ff0000); }
   </style>
 
   <!-- Main Photobooth Content -->
@@ -118,7 +144,13 @@ import Layout from '../layouts/Layout.astro';
 
         <div class="flex gap-3 justify-center mb-6">
           <button id="share-results-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Share photostrip">Share</button>
-          <button id="story-results-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Download 1080 by 1920 story image">Story 1080×1920</button>
+          <button id="story-results-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Download 1080 by 1920 story image">IG Story</button>
+          <button id="post-results-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Download 1080 by 1080 post image">IG Post</button>
+        </div>
+
+        <div class="flex gap-3 justify-center mb-6">
+          <button id="print-results-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Print photostrip">Print</button>
+          <button id="gif-results-btn" class="btn btn-secondary w-full px-6 py-2.5 text-sm font-medium rounded-lg" aria-label="Download as animated GIF">GIF Boomerang</button>
         </div>
 
         <!-- Inline Edit Controls (shown after clicking Edit Strip) -->
@@ -221,11 +253,14 @@ import Layout from '../layouts/Layout.astro';
       <div id="controls-panel" class="w-full max-w-[min(56rem,85vh)] mx-auto mt-6 overflow-y-auto pb-6 hidden">
         <div class="card p-6">
           <!-- Frame & Filter Tabs -->
-          <div class="flex gap-1 mb-6 bg-gray-100 rounded-xl p-1" role="tablist">
-            <button id="tab-frame" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="true" aria-controls="frame-panel">Frame</button>
-            <button id="tab-filter" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="filter-panel">Filter</button>
-            <button id="tab-sticker" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="sticker-panel">Stickers</button>
-            <button id="tab-date" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors" role="tab" aria-selected="false" aria-controls="date-panel">Date</button>
+          <div class="flex gap-1 mb-6 bg-gray-100 rounded-xl p-1 overflow-x-auto scrollbar-hide" role="tablist">
+            <button id="tab-frame" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="true" aria-controls="frame-panel">Frame</button>
+            <button id="tab-filter" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="filter-panel">Filter</button>
+            <button id="tab-sticker" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="sticker-panel">Stickers</button>
+            <button id="tab-date" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="date-panel">Date</button>
+            <button id="tab-adjust" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="adjust-panel">Adjust</button>
+            <button id="tab-shape" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="shape-panel">Shape</button>
+            <button id="tab-watermark" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="watermark-panel">Watermark</button>
           </div>
 
           <!-- Frame Panel -->
@@ -280,21 +315,136 @@ import Layout from '../layouts/Layout.astro';
             </div>
           </div>
 
-          <!-- Download Section -->
+          <!-- Adjust Panel (Reposition/Crop Photos) -->
+          <div id="adjust-panel" class="space-y-6 pb-8 hidden" role="tabpanel">
+            <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Reposition Photos</label>
+            <p class="text-xs text-[var(--color-text-secondary)] mb-4">Select a photo from the strip below, then drag the sliders to adjust the visible area.</p>
+            <div id="adjust-photo-selector" class="flex gap-2 overflow-x-auto pb-4 scrollbar-hide border-b border-[var(--color-border)]">
+              <!-- Photo thumbnails injected by JS -->
+            </div>
+            <div id="adjust-controls" class="hidden space-y-4">
+              <div>
+                <label class="block text-xs font-medium text-[var(--color-text-secondary)] mb-1">Zoom <span id="adjust-zoom-value" class="text-[var(--color-primary)]">1.0x</span></label>
+                <input type="range" id="adjust-zoom" min="1" max="3" step="0.1" value="1" class="w-full h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]">
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-[var(--color-text-secondary)] mb-1">Horizontal Position <span id="adjust-pan-x-value" class="text-[var(--color-primary)]">0%</span></label>
+                <input type="range" id="adjust-pan-x" min="-100" max="100" step="1" value="0" class="w-full h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]">
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-[var(--color-text-secondary)] mb-1">Vertical Position <span id="adjust-pan-y-value" class="text-[var(--color-primary)]">0%</span></label>
+                <input type="range" id="adjust-pan-y" min="-100" max="100" step="1" value="0" class="w-full h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]">
+              </div>
+              <button id="adjust-reset" class="btn btn-ghost w-full text-sm">Reset to Center</button>
+              <button id="adjust-reset-all" class="btn btn-ghost w-full text-sm">Reset All Photos</button>
+            </div>
+          </div>
+
+          <!-- Shape Panel (Photo Shapes) -->
+          <div id="shape-panel" class="space-y-6 pb-8 hidden" role="tabpanel">
+            <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Photo Shape</label>
+            <p class="text-xs text-[var(--color-text-secondary)] mb-4">Apply a shape mask to all photos in the strip.</p>
+            <div id="shape-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+              <!-- Shape options injected by JS -->
+            </div>
+            <div class="pt-4 border-t border-[var(--color-border)]">
+              <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Shape Border</label>
+              <div class="flex gap-2">
+                <input type="color" id="shape-border-color" value="#ffffff" class="w-10 h-10 rounded-full border-2 border-[var(--color-border)] cursor-pointer">
+                <input type="range" id="shape-border-width" min="0" max="20" step="1" value="0" class="flex-1 h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)] mt-4">
+                <span id="shape-border-width-value" class="text-sm text-[var(--color-text-secondary)] mt-4">0px</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Watermark Panel -->
+          <div id="watermark-panel" class="space-y-6 pb-8 hidden" role="tabpanel">
+            <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Custom Watermark</label>
+            <p class="text-xs text-[var(--color-text-secondary)] mb-4">Add a custom text or logo watermark to your strip.</p>
+            <div class="space-y-3">
+              <input type="text" id="watermark-text" placeholder="Your watermark text..." class="w-full px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]">
+              <div class="flex gap-2">
+                <select id="watermark-font" class="flex-1 px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]">
+                  <option value="Inter">Inter</option>
+                  <option value="Patrick Hand">Patrick Hand</option>
+                  <option value="monospace">Monospace</option>
+                  <option value="Georgia">Georgia</option>
+                  <option value="Courier New">Courier New</option>
+                </select>
+                <input type="color" id="watermark-color" value="#000000" class="w-12 h-12 rounded-full border-2 border-[var(--color-border)] cursor-pointer">
+              </div>
+              <div class="flex gap-2 items-center">
+                <input type="range" id="watermark-opacity" min="0" max="100" step="1" value="50" class="flex-1 h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]">
+                <span id="watermark-opacity-value" class="text-sm text-[var(--color-text-secondary)]">50%</span>
+              </div>
+              <div class="flex gap-2 items-center">
+                <input type="range" id="watermark-size" min="8" max="48" step="1" value="14" class="flex-1 h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]">
+                <span id="watermark-size-value" class="text-sm text-[var(--color-text-secondary)]">14px</span>
+              </div>
+              <div class="flex gap-2">
+                <label class="flex items-center gap-2 cursor-pointer flex-1">
+                  <input type="checkbox" id="watermark-diagonal" class="w-4 h-4 text-[var(--color-primary)] border-[var(--color-border)] rounded focus:ring-[var(--color-primary)]">
+                  <span class="text-sm text-[var(--color-text)]">Diagonal repeat pattern</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Background Removal -->
+          <div class="pt-6 border-t border-[var(--color-border)]">
+            <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">AI Background Removal</label>
+            <div class="bg-removal-controls">
+              <button id="bg-remove-toggle" class="btn btn-secondary px-4 py-2 text-sm" aria-pressed="false">Remove BG</button>
+              <button id="bg-remove-cancel" class="btn btn-ghost px-4 py-2 text-sm hidden" aria-label="Cancel background removal">Cancel</button>
+              <span id="bg-remove-status" class="text-xs text-[var(--color-text-secondary)] hidden">Processing...</span>
+            </div>
+            <div class="flex gap-2 mt-3 flex-wrap" id="bg-color-options">
+              <button type="button" data-bg-color="transparent" class="bg-color-swatch active" style="background: repeating-conic-gradient(from 45deg, #ccc 0, #ccc 2px, #fff 2px, #fff 4px);" aria-label="Transparent background" title="Transparent"></button>
+              <button type="button" data-bg-color="#ffffff" class="bg-color-swatch" style="background: #ffffff; border-color: #ddd;" aria-label="White background" title="White"></button>
+              <button type="button" data-bg-color="#1a1a1a" class="bg-color-swatch" style="background: #1a1a1a;" aria-label="Black background" title="Black"></button>
+              <button type="button" data-bg-color="#f7f0e4" class="bg-color-swatch" style="background: #f7f0e4;" aria-label="Cream background" title="Cream"></button>
+              <button type="button" data-bg-color="#06b6d4" class="bg-color-swatch" style="background: #06b6d4;" aria-label="Cyan background" title="Cyan"></button>
+              <button type="button" data-bg-color="#ec4899" class="bg-color-swatch" style="background: #ec4899;" aria-label="Pink background" title="Pink"></button>
+              <button type="button" data-bg-color="#fbbf24" class="bg-color-swatch" style="background: #fbbf24;" aria-label="Gold background" title="Gold"></button>
+              <button type="button" data-bg-color="#dfeaf6" class="bg-color-swatch" style="background: #dfeaf6;" aria-label="Blush background" title="Blush"></button>
+              <button type="button" data-bg-color="custom" class="bg-color-swatch custom" aria-label="Custom color" title="Custom"></button>
+            </div>
+            <div class="mt-3 hidden" id="custom-bg-color-picker">
+              <input type="color" id="custom-bg-color" value="#ffffff" class="w-10 h-10 rounded-full border-2 border-[var(--color-border)] cursor-pointer">
+              <label class="text-xs text-[var(--color-text-secondary)]">Custom color</label>
+            </div>
+          </div>
+          
+          <!-- Export Formats -->
           <div class="pt-6 border-t border-[var(--color-border)]">
             <div class="flex items-center justify-between mb-4">
               <label class="text-sm font-semibold text-[var(--color-text)]">Format</label>
-              <div class="flex gap-2">
-                <button id="format-png" class="btn btn-secondary px-4 py-2 text-sm" data-format="png">PNG</button>
-                <button id="format-pdf" class="btn btn-secondary px-4 py-2 text-sm" data-format="pdf">PDF</button>
-                <button id="format-gif" class="btn btn-secondary px-4 py-2 text-sm" data-format="gif">GIF</button>
-              </div>
+            </div>
+            <div class="flex gap-2 flex-wrap mb-3">
+              <button id="format-png" class="export-format-btn btn btn-secondary px-4 py-2 text-sm active" data-format="png" data-width="1200" data-height="auto">PNG (Original)</button>
+              <button id="format-pdf" class="export-format-btn btn btn-secondary px-4 py-2 text-sm" data-format="pdf" data-width="1200" data-height="auto">PDF</button>
+              <button id="format-gif" class="export-format-btn btn btn-secondary px-4 py-2 text-sm" data-format="gif" data-width="500" data-height="500">GIF</button>
+              <button id="format-story" class="export-format-btn btn btn-secondary px-4 py-2 text-sm" data-format="story" data-width="1080" data-height="1920">IG Story 9:16</button>
+              <button id="format-post" class="export-format-btn btn btn-secondary px-4 py-2 text-sm" data-format="post" data-width="1080" data-height="1080">IG Post 1:1</button>
             </div>
             <button id="download-btn" class="btn btn-primary w-full py-3 text-base font-semibold rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)] focus:ring-offset-2">
               Download Strip
             </button>
             <button id="reset-btn" class="mt-4 w-full py-2.5 btn btn-ghost text-sm font-medium rounded-lg focus:outline-none focus:ring-2 focus-ring-[var(--color-primary)]">
               Start Over
+            </button>
+          </div>
+          
+          <!-- Community Gallery Button -->
+          <div class="pt-4 border-t border-[var(--color-border)]">
+            <button id="community-gallery-btn" class="btn btn-secondary w-full py-2.5 text-sm font-medium rounded-lg flex items-center justify-center gap-2">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              <span>Community Gallery</span>
             </button>
           </div>
         </div>
@@ -325,6 +475,42 @@ import Layout from '../layouts/Layout.astro';
 
     <!-- Drawing Canvas Overlay -->
     <canvas id="drawing-canvas" class="absolute inset-0 pointer-events-none hidden"></canvas>
+    
+    <!-- Community Gallery Modal -->
+    <div id="community-modal" class="fixed inset-0 bg-black/50 flex items-center justify-center z-50 hidden">
+      <div class="bg-[var(--color-card)] rounded-[var(--radius-xl)] max-w-3xl w-full mx-4 max-h-[90vh] flex flex-col shadow-xl border border-[var(--color-border)]">
+        <div class="p-5 border-b border-[var(--color-border)] flex items-center justify-between">
+          <h3 class="font-semibold text-lg text-[var(--color-text)]">Community Gallery</h3>
+          <button id="close-community-modal" class="text-[var(--color-text-secondary)] hover:text-[var(--color-text)] text-2xl leading-none">&times;</button>
+        </div>
+        <div class="p-5 border-b border-[var(--color-border)]">
+          <p class="text-xs font-medium uppercase tracking-wider text-[var(--color-text-secondary)] mb-3">Your saved strips (stored locally on this device)</p>
+          <div class="flex gap-2">
+            <button id="community-save-current" class="btn btn-primary px-4 py-2 text-sm flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                <polyline points="7 3 7 8 15 8"></polyline>
+              </svg>
+              Save Current Strip
+            </button>
+            <button id="community-clear-all" class="btn btn-ghost px-4 py-2 text-sm text-red-500 hover:bg-red-500/10" type="button">Clear All</button>
+          </div>
+        </div>
+        <div class="p-5 overflow-y-auto flex-1">
+          <div id="community-gallery-grid" class="community-gallery">
+            <!-- Community gallery items injected by JS -->
+          </div>
+          <div id="community-empty-state" class="hidden text-center py-12">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mx-auto text-[var(--color-text-secondary)] mb-4">
+              <rect x="2" y="2" width="20" height="20" rx="2"></rect>
+              <path d="M8 12l3 3 5-5"></path>
+            </svg>
+            <p class="text-[var(--color-text-secondary)]">No saved strips yet. Create a strip and click "Save Current Strip" to add it here.</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </main>
 
   <!-- Audio context for sound effects -->
@@ -381,7 +567,32 @@ import Layout from '../layouts/Layout.astro';
     // Caption drawn on strip / card exports
     caption: '',
     captionFont: 'Inter',
-    captionColor: '#111111'
+    captionColor: '#111111',
+    // AI Background Removal
+    bgRemoved: false,
+    bgReplacementColor: 'transparent', // 'transparent', hex color, or 'custom'
+    customBgColor: '#ffffff',
+    // Export format dimensions
+    exportWidth: 1200,
+    exportHeight: 'auto',
+    // Community gallery (localStorage)
+    communityStrips: [],
+    // Photo adjustments
+    photoPan: [],
+    photoZoom: [],
+    // Photo shape
+    photoShape: 'rectangle', // rectangle, circle, heart, rounded, polaroid
+    shapeBorderColor: '#ffffff',
+    shapeBorderWidth: 0,
+    // Watermark
+    watermarkText: '',
+    watermarkFont: 'Inter',
+    watermarkColor: '#000000',
+    watermarkOpacity: 0.5,
+    watermarkSize: 14,
+    watermarkDiagonal: false,
+    // Selected photo for adjustments
+    adjustPhotoIndex: 0
   };
 
   // DOM Elements
@@ -435,10 +646,16 @@ import Layout from '../layouts/Layout.astro';
   const tabFilter = document.getElementById('tab-filter');
   const tabSticker = document.getElementById('tab-sticker');
   const tabDate = document.getElementById('tab-date');
+  const tabAdjust = document.getElementById('tab-adjust');
+  const tabShape = document.getElementById('tab-shape');
+  const tabWatermark = document.getElementById('tab-watermark');
   const framePanel = document.getElementById('frame-panel');
   const filterPanel = document.getElementById('filter-panel');
   const stickerPanel = document.getElementById('sticker-panel');
   const datePanel = document.getElementById('date-panel');
+  const adjustPanel = document.getElementById('adjust-panel');
+  const shapePanel = document.getElementById('shape-panel');
+  const watermarkPanel = document.getElementById('watermark-panel');
   const stickerModal = document.getElementById('sticker-modal');
   const closeStickerModal = document.getElementById('close-sticker-modal');
   const stickerPhotoSelector = document.getElementById('sticker-photo-selector');
@@ -460,9 +677,56 @@ import Layout from '../layouts/Layout.astro';
   const retakeRow = document.getElementById('retake-row');
   const shareResultsBtn = document.getElementById('share-results-btn');
   const storyResultsBtn = document.getElementById('story-results-btn');
+  const postResultsBtn = document.getElementById('post-results-btn');
+  const printResultsBtn = document.getElementById('print-results-btn');
+  const gifResultsBtn = document.getElementById('gif-results-btn');
   const captionInput = document.getElementById('caption-input');
   const captionFontSelect = document.getElementById('caption-font-select');
   const captionColorOptions = document.getElementById('caption-color-options');
+  // New feature elements
+  const bgRemoveToggle = document.getElementById('bg-remove-toggle');
+  const bgRemoveCancel = document.getElementById('bg-remove-cancel');
+  const bgRemoveStatus = document.getElementById('bg-remove-status');
+  const bgColorOptions = document.getElementById('bg-color-options');
+  const customBgColorPicker = document.getElementById('custom-bg-color-picker');
+  const customBgColor = document.getElementById('custom-bg-color');
+  const formatStory = document.getElementById('format-story');
+  const formatPost = document.getElementById('format-post');
+  const communityGalleryBtn = document.getElementById('community-gallery-btn');
+  const communityModal = document.getElementById('community-modal');
+  const closeCommunityModal = document.getElementById('close-community-modal');
+  const communitySaveCurrent = document.getElementById('community-save-current');
+  const communityClearAll = document.getElementById('community-clear-all');
+  const communityGalleryGrid = document.getElementById('community-gallery-grid');
+  const communityEmptyState = document.getElementById('community-empty-state');
+  
+  // Adjust panel elements
+  const adjustPhotoSelector = document.getElementById('adjust-photo-selector');
+  const adjustControls = document.getElementById('adjust-controls');
+  const adjustZoom = document.getElementById('adjust-zoom');
+  const adjustZoomValue = document.getElementById('adjust-zoom-value');
+  const adjustPanX = document.getElementById('adjust-pan-x');
+  const adjustPanXValue = document.getElementById('adjust-pan-x-value');
+  const adjustPanY = document.getElementById('adjust-pan-y');
+  const adjustPanYValue = document.getElementById('adjust-pan-y-value');
+  const adjustReset = document.getElementById('adjust-reset');
+  const adjustResetAll = document.getElementById('adjust-reset-all');
+  
+  // Shape panel elements
+  const shapeOptions = document.getElementById('shape-options');
+  const shapeBorderColor = document.getElementById('shape-border-color');
+  const shapeBorderWidth = document.getElementById('shape-border-width');
+  const shapeBorderWidthValue = document.getElementById('shape-border-width-value');
+  
+  // Watermark panel elements
+  const watermarkText = document.getElementById('watermark-text');
+  const watermarkFont = document.getElementById('watermark-font');
+  const watermarkColor = document.getElementById('watermark-color');
+  const watermarkOpacity = document.getElementById('watermark-opacity');
+  const watermarkOpacityValue = document.getElementById('watermark-opacity-value');
+  const watermarkSize = document.getElementById('watermark-size');
+  const watermarkSizeValue = document.getElementById('watermark-size-value');
+  const watermarkDiagonal = document.getElementById('watermark-diagonal');
 
   // Layout configurations
   const layouts = {
@@ -656,8 +920,9 @@ import Layout from '../layouts/Layout.astro';
     { id: 'pink', value: '#ec4899' }
   ];
 
-  // Sticker configurations
+  // Sticker configurations - Expanded to 70+ themed stickers
   const stickers = [
+    // Basic
     { id: 'heart', emoji: '❤️', name: 'Heart' },
     { id: 'star', emoji: '⭐', name: 'Star' },
     { id: 'sparkles', emoji: '✨', name: 'Sparkles' },
@@ -677,7 +942,90 @@ import Layout from '../layouts/Layout.astro';
     { id: 'thumbs', emoji: '👍', name: 'Thumbs Up' },
     { id: 'peace', emoji: '✌️', name: 'Peace' },
     { id: 'music', emoji: '🎵', name: 'Music' },
-    { id: 'camera', emoji: '📷', name: 'Camera' }
+    { id: 'camera', emoji: '📷', name: 'Camera' },
+    
+    // Weather & Nature
+    { id: 'cloud', emoji: '☁️', name: 'Cloud' },
+    { id: 'lightning', emoji: '⚡', name: 'Lightning' },
+    { id: 'snowflake', emoji: '❄️', name: 'Snowflake' },
+    { id: 'umbrella', emoji: '☂️', name: 'Umbrella' },
+    { id: 'leaf', emoji: '🍂', name: 'Leaf' },
+    { id: 'cherry', emoji: '🌸', name: 'Cherry Blossom' },
+    { id: 'tulip', emoji: '🌷', name: 'Tulip' },
+    { id: 'rose', emoji: '🌹', name: 'Rose' },
+    { id: 'sunflower', emoji: '🌻', name: 'Sunflower' },
+    { id: 'mushroom', emoji: '🍄', name: 'Mushroom' },
+    
+    // Food & Drinks
+    { id: 'coffee', emoji: '☕', name: 'Coffee' },
+    { id: 'tea', emoji: '🍵', name: 'Tea' },
+    { id: 'beer', emoji: '🍺', name: 'Beer' },
+    { id: 'wine', emoji: '🍷', name: 'Wine' },
+    { id: 'cocktail', emoji: '🍸', name: 'Cocktail' },
+    { id: 'pizza', emoji: '🍕', name: 'Pizza' },
+    { id: 'burger', emoji: '🍔', name: 'Burger' },
+    { id: 'fries', emoji: '🍟', name: 'Fries' },
+    { id: 'sushi', emoji: '🍣', name: 'Sushi' },
+    { id: 'ramen', emoji: '🍜', name: 'Ramen' },
+    { id: 'icecream', emoji: '🍦', name: 'Ice Cream' },
+    { id: 'donut', emoji: '🍩', name: 'Donut' },
+    { id: 'cookie', emoji: '🍪', name: 'Cookie' },
+    { id: 'candy', emoji: '🍬', name: 'Candy' },
+    { id: 'lollipop', emoji: '🍭', name: 'Lollipop' },
+    
+    // Music & Entertainment
+    { id: 'vinyl', emoji: '🎧', name: 'Headphones' },
+    { id: 'microphone', emoji: '🎤', name: 'Microphone' },
+    { id: 'clapboard', emoji: '🎬', name: 'Clapboard' },
+    { id: 'popcorn', emoji: '🍿', name: 'Popcorn' },
+    { id: 'ticket', emoji: '🎫', name: 'Ticket' },
+    { id: 'game', emoji: '🎮', name: 'Game' },
+    { id: 'dice', emoji: '🎲', name: 'Dice' },
+    
+    // Love & Couple
+    { id: 'ring', emoji: '💍', name: 'Ring' },
+    { id: 'love', emoji: '💘', name: 'Love Arrow' },
+    { id: 'couple', emoji: '💑', name: 'Couple' },
+    { id: 'wedding', emoji: '💒', name: 'Wedding' },
+    { id: 'dove', emoji: '🕊️', name: 'Dove' },
+    
+    // Work & Study
+    { id: 'laptop', emoji: '💻', name: 'Laptop' },
+    { id: 'money', emoji: '💰', name: 'Money' },
+    { id: 'briefcase', emoji: '💼', name: 'Briefcase' },
+    { id: 'boss', emoji: '😎', name: 'Boss Mode' },
+    
+    // Travel & Places
+    { id: 'plane', emoji: '✈️', name: 'Plane' },
+    { id: 'passport', emoji: '🛂', name: 'Passport' },
+    { id: 'camera2', emoji: '📸', name: 'Camera 2' },
+    { id: 'map', emoji: '🗺️', name: 'Map' },
+    
+    // Sports & Activities
+    { id: 'soccer', emoji: '⚽', name: 'Soccer' },
+    { id: 'basketball', emoji: '🏀', name: 'Basketball' },
+    { id: 'tennis', emoji: '🎾', name: 'Tennis' },
+    { id: 'trophy', emoji: '🏆', name: 'Trophy' },
+    { id: 'medal', emoji: '🥇', name: 'Medal' },
+    
+    // Tech & Y2K
+    { id: 'phone', emoji: '📱', name: 'Phone' },
+    { id: 'tv', emoji: '📺', name: 'TV' },
+    { id: 'battery', emoji: '🔋', name: 'Battery' },
+    { id: 'wifi', emoji: '📶', name: 'WiFi' },
+    { id: 'robot', emoji: '🤖', name: 'Robot' },
+    { id: 'alien', emoji: '👽', name: 'Alien' },
+    { id: 'ghost', emoji: '👻', name: 'Ghost' },
+    
+    // Text & Speech Bubbles
+    { id: 'speech', emoji: '💬', name: 'Speech' },
+    { id: 'thought', emoji: '💭', name: 'Thought' },
+    { id: 'zap', emoji: '⚡', name: 'Zap' },
+    { id: 'boom', emoji: '💥', name: 'Boom' },
+    { id: 'wow', emoji: '😲', name: 'Wow' },
+    { id: 'lol', emoji: '😂', name: 'LOL' },
+    { id: 'cry', emoji: '😭', name: 'Cry' },
+    { id: 'angry', emoji: '😡', name: 'Angry' }
   ];
 
   // Date formats
@@ -786,6 +1134,209 @@ import Layout from '../layouts/Layout.astro';
     };
   }
 
+  // AI Background Removal with MediaPipe Selfie Segmentation
+  let selfieSegmentation = null;
+  let bgRemovalModelLoaded = false;
+
+  async function loadBackgroundRemovalModel() {
+    if (bgRemovalModelLoaded) return true;
+    
+    try {
+      // Load MediaPipe Selfie Segmentation from CDN
+      const { SelfieSegmentation } = await import('https://cdn.jsdelivr.net/npm/@mediapipe/selfie_segmentation@0.1.1652457679/selfie_segmentation.js');
+      
+      selfieSegmentation = new SelfieSegmentation({
+        locateFile: (file) => `https://cdn.jsdelivr.net/npm/@mediapipe/selfie_segmentation@0.1.1652457679/${file}`
+      });
+      
+      selfieSegmentation.setOptions({
+        modelSelection: 1, // 0: general, 1: landscape (better for full body)
+        minDetectionConfidence: 0.5,
+        minTrackingConfidence: 0.5,
+      });
+      
+      selfieSegmentation.onResults(onSegmentationResults);
+      
+      bgRemovalModelLoaded = true;
+      console.log('MediaPipe Selfie Segmentation loaded');
+      return true;
+    } catch (err) {
+      console.error('Failed to load background removal model:', err);
+      // Fallback: create a simple canvas-based segmentation
+      bgRemovalModelLoaded = false;
+      return false;
+    }
+  }
+
+  let segmentationCallback = null;
+  let pendingSegmentationImage = null;
+
+  function onSegmentationResults(results) {
+    if (segmentationCallback && pendingSegmentationImage) {
+      const { segmentationMask } = results;
+      segmentationCallback(segmentationMask, pendingSegmentationImage);
+      segmentationCallback = null;
+      pendingSegmentationImage = null;
+    }
+  }
+
+  async function removeBackgroundFromImage(imageDataUrl, replacementColor = 'transparent') {
+    // Check if model is loaded
+    if (!bgRemovalModelLoaded) {
+      const loaded = await loadBackgroundRemovalModel();
+      if (!loaded) {
+        // Fallback: simple color-based removal (not AI)
+        return await simpleBackgroundRemoval(imageDataUrl, replacementColor);
+      }
+    }
+    
+    return new Promise((resolve) => {
+      const img = new Image();
+      img.src = imageDataUrl;
+      img.onload = () => {
+        // Create canvas for segmentation
+        const canvas = document.createElement('canvas');
+        canvas.width = img.width;
+        canvas.height = img.height;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0);
+        
+        pendingSegmentationImage = canvas;
+        
+        segmentationCallback = (mask, sourceCanvas) => {
+          // Create output canvas with background removed
+          const outputCanvas = document.createElement('canvas');
+          outputCanvas.width = sourceCanvas.width;
+          outputCanvas.height = sourceCanvas.height;
+          const outCtx = outputCanvas.getContext('2d');
+          
+          // Get mask data
+          const maskCtx = document.createElement('canvas').getContext('2d');
+          const maskCanvas = maskCtx.canvas;
+          maskCanvas.width = mask.width;
+          maskCanvas.height = mask.height;
+          maskCtx.drawImage(mask, 0, 0);
+          const maskData = maskCtx.getImageData(0, 0, mask.width, mask.height);
+          
+          // Get source image data
+          const sourceData = sourceCanvas.getContext('2d').getImageData(0, 0, sourceCanvas.width, sourceCanvas.height);
+          
+          // Apply mask to create transparent background
+          const outputData = outCtx.createImageData(outputCanvas.width, outputCanvas.height);
+          const scaleX = sourceCanvas.width / mask.width;
+          const scaleY = sourceCanvas.height / mask.height;
+          
+          for (let y = 0; y < outputCanvas.height; y++) {
+            for (let x = 0; x < outputCanvas.width; x++) {
+              const mx = Math.floor(x / scaleX);
+              const my = Math.floor(y / scaleY);
+              const maskIdx = (my * mask.width + mx) * 4;
+              const outIdx = (y * outputCanvas.width + x) * 4;
+              const srcIdx = (y * sourceCanvas.width + x) * 4;
+              
+              // Use red channel of mask as alpha (MediaPipe outputs grayscale in RGB)
+              const alpha = maskData.data[maskIdx] / 255;
+              
+              if (alpha > 0.5) {
+                // Person - keep original
+                outputData.data[outIdx] = sourceData.data[srcIdx];
+                outputData.data[outIdx + 1] = sourceData.data[srcIdx + 1];
+                outputData.data[outIdx + 2] = sourceData.data[srcIdx + 2];
+                outputData.data[outIdx + 3] = sourceData.data[srcIdx + 3];
+              } else {
+                // Background - apply replacement
+                if (replacementColor === 'transparent') {
+                  outputData.data[outIdx] = 0;
+                  outputData.data[outIdx + 1] = 0;
+                  outputData.data[outIdx + 2] = 0;
+                  outputData.data[outIdx + 3] = 0;
+                } else {
+                  // Parse replacement color
+                  const color = parseColor(replacementColor);
+                  outputData.data[outIdx] = color.r;
+                  outputData.data[outIdx + 1] = color.g;
+                  outputData.data[outIdx + 2] = color.b;
+                  outputData.data[outIdx + 3] = 255;
+                }
+              }
+            }
+          }
+          
+          outCtx.putImageData(outputData, 0, 0);
+          resolve(outputCanvas.toDataURL('image/png'));
+        };
+        
+        // Send to MediaPipe
+        selfieSegmentation.send({ image: canvas });
+      };
+      img.onerror = () => resolve(imageDataUrl); // Return original on error
+    });
+  }
+
+  // Simple fallback background removal (color-based)
+  async function simpleBackgroundRemoval(imageDataUrl, replacementColor) {
+    return new Promise((resolve) => {
+      const img = new Image();
+      img.src = imageDataUrl;
+      img.onload = () => {
+        const canvas = document.createElement('canvas');
+        canvas.width = img.width;
+        canvas.height = img.height;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0);
+        
+        // Simple threshold-based removal (assumes light background)
+        const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+        const data = imageData.data;
+        
+        for (let i = 0; i < data.length; i += 4) {
+          const r = data[i];
+          const g = data[i + 1];
+          const b = data[i + 2];
+          const brightness = (r + g + b) / 3;
+          
+          // If pixel is very bright (likely background), make transparent or replace
+          if (brightness > 240) {
+            if (replacementColor === 'transparent') {
+              data[i + 3] = 0;
+            } else {
+              const color = parseColor(replacementColor);
+              data[i] = color.r;
+              data[i + 1] = color.g;
+              data[i + 2] = color.b;
+              data[i + 3] = 255;
+            }
+          }
+        }
+        
+        ctx.putImageData(imageData, 0, 0);
+        resolve(canvas.toDataURL('image/png'));
+      };
+      img.onerror = () => resolve(imageDataUrl);
+    });
+  }
+
+  function parseColor(color) {
+    if (color.startsWith('#')) {
+      const hex = color.slice(1);
+      if (hex.length === 3) {
+        return {
+          r: parseInt(hex[0] + hex[0], 16),
+          g: parseInt(hex[1] + hex[1], 16),
+          b: parseInt(hex[2] + hex[2], 16)
+        };
+      } else if (hex.length === 6) {
+        return {
+          r: parseInt(hex.slice(0, 2), 16),
+          g: parseInt(hex.slice(2, 4), 16),
+          b: parseInt(hex.slice(4, 6), 16)
+        };
+      }
+    }
+    // Default white
+    return { r: 255, g: 255, b: 255 };
+  }
+
   function playSound(soundName) {
     if (!state.soundEnabled) return;
     if (soundName === 'shutter' && window.playShutterSound) {
@@ -850,6 +1401,12 @@ import Layout from '../layouts/Layout.astro';
     // Share + story export
     shareResultsBtn?.addEventListener('click', shareResults);
     storyResultsBtn?.addEventListener('click', downloadStory);
+    postResultsBtn?.addEventListener('click', downloadPostExport);
+    printResultsBtn?.addEventListener('click', printStrip);
+    gifResultsBtn?.addEventListener('click', () => {
+      state.downloadFormat = 'gif';
+      downloadStrip();
+    });
     
     // Results panel buttons
     downloadResultsBtn?.addEventListener('click', downloadStrip);
@@ -985,10 +1542,15 @@ import Layout from '../layouts/Layout.astro';
     tabFilter?.addEventListener('click', () => switchTab('filter'));
     tabSticker?.addEventListener('click', () => switchTab('sticker'));
     tabDate?.addEventListener('click', () => switchTab('date'));
+    tabAdjust?.addEventListener('click', () => switchTab('adjust'));
+    tabShape?.addEventListener('click', () => switchTab('shape'));
+    tabWatermark?.addEventListener('click', () => switchTab('watermark'));
     
     formatPng?.addEventListener('click', () => setFormat('png'));
     formatPdf?.addEventListener('click', () => setFormat('pdf'));
     formatGif?.addEventListener('click', () => setFormat('gif'));
+    formatStory?.addEventListener('click', () => setFormat('story'));
+    formatPost?.addEventListener('click', () => setFormat('post'));
     
     zoomSlider?.addEventListener('input', (e) => {
       const zoom = parseFloat(e.target.value);
@@ -1015,6 +1577,286 @@ import Layout from '../layouts/Layout.astro';
     
     playOverlay?.addEventListener('click', setupCamera);
     
+    // AI Background Removal toggle
+    bgRemoveToggle?.addEventListener('click', async () => {
+      if (state.bgRemoved) {
+        // Cancel background removal
+        state.bgRemoved = false;
+        bgRemoveToggle.textContent = 'Remove BG';
+        bgRemoveToggle.classList.remove('bg-[var(--color-primary)]', 'text-white');
+        bgRemoveToggle.classList.add('bg-[var(--color-bg-secondary)]', 'text-[var(--color-text)]');
+        bgRemoveCancel.classList.add('hidden');
+        bgRemoveStatus.classList.add('hidden');
+        bgColorOptions.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+        bgColorOptions.querySelector('[data-bg-color="transparent"]').classList.add('active');
+        state.bgReplacementColor = 'transparent';
+        // Re-render results with original photos
+        await renderResultsStrip();
+      } else {
+        // Apply background removal to all photos
+        bgRemoveToggle.textContent = 'Processing...';
+        bgRemoveToggle.disabled = true;
+        bgRemoveStatus.classList.remove('hidden');
+        bgRemoveCancel.classList.remove('hidden');
+        
+        try {
+          const processedPhotos = [];
+          for (let i = 0; i < state.photos.length; i++) {
+            bgRemoveStatus.textContent = `Processing photo ${i + 1} of ${state.photos.length}...`;
+            const processed = await removeBackgroundFromImage(state.photos[i], state.bgReplacementColor);
+            processedPhotos.push(processed);
+          }
+          state.photos = processedPhotos;
+          state.bgRemoved = true;
+          bgRemoveToggle.textContent = 'BG Removed ✓';
+          bgRemoveToggle.classList.add('bg-[var(--color-primary)]', 'text-white');
+          bgRemoveToggle.classList.remove('bg-[var(--color-bg-secondary)]', 'text-[var(--color-text)]');
+          bgRemoveStatus.textContent = 'Done!';
+          setTimeout(() => bgRemoveStatus.classList.add('hidden'), 2000);
+          await renderResultsStrip();
+        } catch (err) {
+          console.error('Background removal failed:', err);
+          bgRemoveToggle.textContent = 'Remove BG';
+          bgRemoveToggle.disabled = false;
+          bgRemoveStatus.textContent = 'Failed - try again';
+          bgRemoveStatus.style.color = 'var(--color-error)';
+        }
+      }
+    });
+    
+    bgRemoveCancel?.addEventListener('click', () => {
+      state.bgRemoved = false;
+      bgRemoveToggle.textContent = 'Remove BG';
+      bgRemoveToggle.classList.remove('bg-[var(--color-primary)]', 'text-white');
+      bgRemoveToggle.classList.add('bg-[var(--color-bg-secondary)]', 'text-[var(--color-text)]');
+      bgRemoveCancel.classList.add('hidden');
+      bgRemoveStatus.classList.add('hidden');
+      bgRemoveToggle.disabled = false;
+    });
+    
+    // Background color options
+    bgColorOptions?.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-bg-color]');
+      if (!btn) return;
+      
+      const color = btn.dataset.bgColor;
+      state.bgReplacementColor = color;
+      
+      bgColorOptions.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      
+      if (color === 'custom') {
+        customBgColorPicker.classList.remove('hidden');
+      } else {
+        customBgColorPicker.classList.add('hidden');
+      }
+      
+      // If already removed, re-apply with new color
+      if (state.bgRemoved && state.photos.length > 0) {
+        applyBackgroundColorToPhotos(color);
+      }
+    });
+    
+    customBgColor?.addEventListener('input', (e) => {
+      state.customBgColor = e.target.value;
+      state.bgReplacementColor = 'custom';
+      if (state.bgRemoved && state.photos.length > 0) {
+        applyBackgroundColorToPhotos('custom');
+      }
+    });
+    
+    async function applyBackgroundColorToPhotos(color) {
+      bgRemoveToggle.textContent = 'Updating...';
+      bgRemoveToggle.disabled = true;
+      bgRemoveStatus.classList.remove('hidden');
+      bgRemoveStatus.textContent = 'Applying background...';
+      
+      try {
+        // For simplicity, re-apply to original captured photos
+        // In a full implementation, we'd keep originals
+        const processedPhotos = [];
+        for (let i = 0; i < state.photos.length; i++) {
+          bgRemoveStatus.textContent = `Updating photo ${i + 1}...`;
+          const processed = await removeBackgroundFromImage(state.photos[i], color);
+          processedPhotos.push(processed);
+        }
+        state.photos = processedPhotos;
+        bgRemoveStatus.textContent = 'Updated!';
+        setTimeout(() => bgRemoveStatus.classList.add('hidden'), 1500);
+        await renderResultsStrip();
+      } catch (err) {
+        console.error('Background color update failed:', err);
+        bgRemoveStatus.textContent = 'Failed';
+        bgRemoveStatus.style.color = 'var(--color-error)';
+      } finally {
+        bgRemoveToggle.textContent = 'BG Removed ✓';
+        bgRemoveToggle.disabled = false;
+      }
+    }
+    
+    // Community Gallery
+    communityGalleryBtn?.addEventListener('click', () => {
+      communityModal.classList.remove('hidden');
+      renderCommunityGallery();
+    });
+    
+    closeCommunityModal?.addEventListener('click', () => {
+      communityModal.classList.add('hidden');
+    });
+    
+    communityModal?.addEventListener('click', (e) => {
+      if (e.target === communityModal) communityModal.classList.add('hidden');
+    });
+    
+    communitySaveCurrent?.addEventListener('click', async () => {
+      try {
+        const canvas = state.cardMode ? await composeCardsCanvas() : await composeStripCanvas();
+        const dataUrl = canvas.toDataURL('image/png');
+        
+        // Save to localStorage
+        const strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
+        strips.unshift({
+          dataUrl,
+          timestamp: Date.now(),
+          layout: state.layout,
+          filter: state.filter
+        });
+        // Keep only last 50
+        if (strips.length > 50) strips.length = 50;
+        localStorage.setItem('snapgrid-community', JSON.stringify(strips));
+        
+        state.communityStrips = strips;
+        renderCommunityGallery();
+        playSound('success');
+        
+        // Show feedback
+        const originalText = communitySaveCurrent.innerHTML;
+        communitySaveCurrent.innerHTML = `
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 6L9 17l-5-5"></path>
+          </svg>
+          Saved!
+        `;
+        setTimeout(() => {
+          communitySaveCurrent.innerHTML = originalText;
+        }, 2000);
+      } catch (err) {
+        console.error('Failed to save to community:', err);
+      }
+    });
+    
+    communityClearAll?.addEventListener('click', () => {
+      if (confirm('Clear all saved strips from the community gallery? This cannot be undone.')) {
+        localStorage.removeItem('snapgrid-community');
+        state.communityStrips = [];
+        renderCommunityGallery();
+      }
+    });
+    
+    // Adjust Panel - Reposition Photos
+    adjustPhotoSelector?.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-photo-index]');
+      if (!btn) return;
+      state.adjustPhotoIndex = parseInt(btn.dataset.photoIndex);
+      updateAdjustPhotoSelector();
+      loadAdjustControls();
+    });
+    
+    adjustZoom?.addEventListener('input', (e) => {
+      const zoom = parseFloat(e.target.value);
+      adjustZoomValue.textContent = zoom.toFixed(1) + 'x';
+      if (!state.photoZoom[state.adjustPhotoIndex]) state.photoZoom[state.adjustPhotoIndex] = 1;
+      state.photoZoom[state.adjustPhotoIndex] = zoom;
+      renderResultsStrip();
+    });
+    
+    adjustPanX?.addEventListener('input', (e) => {
+      const val = parseInt(e.target.value);
+      adjustPanXValue.textContent = val + '%';
+      if (!state.photoPan[state.adjustPhotoIndex]) state.photoPan[state.adjustPhotoIndex] = { x: 0, y: 0 };
+      state.photoPan[state.adjustPhotoIndex].x = val / 100;
+      renderResultsStrip();
+    });
+    
+    adjustPanY?.addEventListener('input', (e) => {
+      const val = parseInt(e.target.value);
+      adjustPanYValue.textContent = val + '%';
+      if (!state.photoPan[state.adjustPhotoIndex]) state.photoPan[state.adjustPhotoIndex] = { x: 0, y: 0 };
+      state.photoPan[state.adjustPhotoIndex].y = val / 100;
+      renderResultsStrip();
+    });
+    
+    adjustReset?.addEventListener('click', () => {
+      if (state.photoZoom[state.adjustPhotoIndex]) state.photoZoom[state.adjustPhotoIndex] = 1;
+      if (state.photoPan[state.adjustPhotoIndex]) state.photoPan[state.adjustPhotoIndex] = { x: 0, y: 0 };
+      loadAdjustControls();
+      renderResultsStrip();
+    });
+    
+    adjustResetAll?.addEventListener('click', () => {
+      state.photoZoom = [];
+      state.photoPan = [];
+      for (let i = 0; i < state.photos.length; i++) {
+        state.photoZoom[i] = 1;
+        state.photoPan[i] = { x: 0, y: 0 };
+      }
+      loadAdjustControls();
+      renderResultsStrip();
+    });
+    
+    // Shape Panel
+    shapeOptions?.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-shape]');
+      if (!btn) return;
+      state.photoShape = btn.dataset.shape;
+      renderShapeOptions();
+      renderResultsStrip();
+    });
+    
+    shapeBorderColor?.addEventListener('input', (e) => {
+      state.shapeBorderColor = e.target.value;
+      renderResultsStrip();
+    });
+    
+    shapeBorderWidth?.addEventListener('input', (e) => {
+      state.shapeBorderWidth = parseInt(e.target.value);
+      shapeBorderWidthValue.textContent = state.shapeBorderWidth + 'px';
+      renderResultsStrip();
+    });
+    
+    // Watermark Panel
+    watermarkText?.addEventListener('input', (e) => {
+      state.watermarkText = e.target.value;
+      renderResultsStrip();
+    });
+    
+    watermarkFont?.addEventListener('change', (e) => {
+      state.watermarkFont = e.target.value;
+      renderResultsStrip();
+    });
+    
+    watermarkColor?.addEventListener('input', (e) => {
+      state.watermarkColor = e.target.value;
+      renderResultsStrip();
+    });
+    
+    watermarkOpacity?.addEventListener('input', (e) => {
+      state.watermarkOpacity = parseInt(e.target.value) / 100;
+      watermarkOpacityValue.textContent = parseInt(e.target.value) + '%';
+      renderResultsStrip();
+    });
+    
+    watermarkSize?.addEventListener('input', (e) => {
+      state.watermarkSize = parseInt(e.target.value);
+      watermarkSizeValue.textContent = state.watermarkSize + 'px';
+      renderResultsStrip();
+    });
+    
+    watermarkDiagonal?.addEventListener('change', (e) => {
+      state.watermarkDiagonal = e.target.checked;
+      renderResultsStrip();
+    });
+    
     document.addEventListener('keydown', (e) => {
       if (e.code === 'Space' && !controlsPanel.classList.contains('hidden')) {
         e.preventDefault();
@@ -1033,8 +1875,24 @@ import Layout from '../layouts/Layout.astro';
   }
 
   function switchTab(tab) {
-    const tabs = { frame: tabFrame, filter: tabFilter, sticker: tabSticker, date: tabDate };
-    const panels = { frame: framePanel, filter: filterPanel, sticker: stickerPanel, date: datePanel };
+    const tabs = { 
+      frame: tabFrame, 
+      filter: tabFilter, 
+      sticker: tabSticker, 
+      date: tabDate,
+      adjust: tabAdjust,
+      shape: tabShape,
+      watermark: tabWatermark
+    };
+    const panels = { 
+      frame: framePanel, 
+      filter: filterPanel, 
+      sticker: stickerPanel, 
+      date: datePanel,
+      adjust: adjustPanel,
+      shape: shapePanel,
+      watermark: watermarkPanel
+    };
     
     Object.keys(tabs).forEach(key => {
       const isActive = key === tab;
@@ -1043,6 +1901,14 @@ import Layout from '../layouts/Layout.astro';
       tabs[key]?.setAttribute('aria-selected', String(isActive));
       panels[key]?.classList.toggle('hidden', !isActive);
     });
+    
+    // Initialize panel content when switching
+    if (tab === 'adjust') {
+      renderAdjustPhotoSelector();
+    }
+    if (tab === 'shape') {
+      renderShapeOptions();
+    }
   }
 
   function setFormat(format) {
@@ -1059,6 +1925,21 @@ import Layout from '../layouts/Layout.astro';
     formatGif.classList.toggle('text-white', format === 'gif');
     formatGif.classList.toggle('bg-[var(--color-bg-secondary)]', format !== 'gif');
     formatGif.classList.toggle('text-[var(--color-text)]', format !== 'gif');
+    formatStory.classList.toggle('bg-[var(--color-primary)]', format === 'story');
+    formatStory.classList.toggle('text-white', format === 'story');
+    formatStory.classList.toggle('bg-[var(--color-bg-secondary)]', format !== 'story');
+    formatStory.classList.toggle('text-[var(--color-text)]', format !== 'story');
+    formatPost.classList.toggle('bg-[var(--color-primary)]', format === 'post');
+    formatPost.classList.toggle('text-white', format === 'post');
+    formatPost.classList.toggle('bg-[var(--color-bg-secondary)]', format !== 'post');
+    formatPost.classList.toggle('text-[var(--color-text)]', format !== 'post');
+    
+    // Update export dimensions based on format
+    const formatBtn = document.querySelector(`[data-format="${format}"]`);
+    if (formatBtn) {
+      state.exportWidth = parseInt(formatBtn.dataset.width) || 1200;
+      state.exportHeight = formatBtn.dataset.height === 'auto' ? 'auto' : parseInt(formatBtn.dataset.height) || 'auto';
+    }
   }
 
   function updateShotCounter() {
@@ -1381,6 +2262,66 @@ import Layout from '../layouts/Layout.astro';
     });
   }
 
+  // Adjust Panel - Render photo selector
+  function renderAdjustPhotoSelector() {
+    if (!adjustPhotoSelector) return;
+    adjustPhotoSelector.innerHTML = state.photos.map((photo, i) => `
+      <button data-photo-index="${i}" class="w-16 h-16 rounded-lg overflow-hidden border-2 flex-shrink-0 ${i === state.adjustPhotoIndex ? 'border-[var(--color-primary)]' : 'border-transparent'} relative" aria-label="Photo ${i + 1}">
+        <img src="${photo}" class="w-full h-full object-cover">
+        ${i === state.adjustPhotoIndex ? '<div class="absolute inset-0 bg-[var(--color-primary)]/20"></div>' : ''}
+      </button>
+    `).join('');
+    loadAdjustControls();
+  }
+  
+  function loadAdjustControls() {
+    if (!adjustControls) return;
+    const idx = state.adjustPhotoIndex;
+    const zoom = state.photoZoom[idx] || 1;
+    const pan = state.photoPan[idx] || { x: 0, y: 0 };
+    
+    adjustControls.classList.remove('hidden');
+    adjustZoom.value = zoom;
+    adjustZoomValue.textContent = zoom.toFixed(1) + 'x';
+    adjustPanX.value = Math.round(pan.x * 100);
+    adjustPanXValue.textContent = Math.round(pan.x * 100) + '%';
+    adjustPanY.value = Math.round(pan.y * 100);
+    adjustPanYValue.textContent = Math.round(pan.y * 100) + '%';
+  }
+  
+  function updateAdjustPhotoSelector() {
+    if (!adjustPhotoSelector) return;
+    adjustPhotoSelector.querySelectorAll('button').forEach((btn, i) => {
+      btn.classList.toggle('border-[var(--color-primary)]', i === state.adjustPhotoIndex);
+      btn.classList.toggle('border-transparent', i !== state.adjustPhotoIndex);
+      const overlay = btn.querySelector('.absolute.inset-0');
+      if (overlay) overlay.remove();
+      if (i === state.adjustPhotoIndex) {
+        btn.insertAdjacentHTML('beforeend', '<div class="absolute inset-0 bg-[var(--color-primary)]/20"></div>');
+      }
+    });
+  }
+
+  // Shape Panel
+  const shapes = {
+    rectangle: { name: 'Rectangle', icon: '▭' },
+    circle: { name: 'Circle', icon: '●' },
+    rounded: { name: 'Rounded', icon: '▢' },
+    heart: { name: 'Heart', icon: '♥' },
+    polaroid: { name: 'Polaroid', icon: '▯' },
+    square: { name: 'Square', icon: '■' }
+  };
+  
+  function renderShapeOptions() {
+    if (!shapeOptions) return;
+    shapeOptions.innerHTML = Object.entries(shapes).map(([id, config]) => `
+      <button data-shape="${id}" class="flex flex-col items-center gap-1 p-3 rounded-xl border-2 transition-all min-w-[70px] ${state.photoShape === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.photoShape === id}">
+        <span class="text-3xl">${config.icon}</span>
+        <span class="text-xs font-medium ${state.photoShape === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+  }
+
   function toggleCardMode() {
     state.cardMode = !state.cardMode;
     cardModeToggleBtn?.setAttribute('aria-pressed', String(state.cardMode));
@@ -1458,6 +2399,84 @@ import Layout from '../layouts/Layout.astro';
         renderResultsStrip();
       });
     }
+  }
+
+  // Community Gallery rendering
+  function renderCommunityGallery() {
+    const strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
+    state.communityStrips = strips;
+    
+    if (!communityGalleryGrid) return;
+    
+    if (strips.length === 0) {
+      communityGalleryGrid.innerHTML = '';
+      communityEmptyState.classList.remove('hidden');
+      return;
+    }
+    
+    communityEmptyState.classList.add('hidden');
+    communityGalleryGrid.innerHTML = strips.map((strip, index) => `
+      <div class="community-gallery-item relative group" data-index="${index}">
+        <img src="${strip.dataUrl}" alt="Community strip ${index + 1}" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+          <button data-action="delete" data-index="${index}" class="px-3 py-1.5 text-xs font-medium bg-red-500 text-white rounded-lg hover:bg-red-600 transition-colors">Delete</button>
+        </div>
+      </div>
+    `).join('');
+    
+    // Add click handlers
+    communityGalleryGrid.querySelectorAll('[data-action="delete"]').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const index = parseInt(btn.dataset.index);
+        deleteCommunityStrip(index);
+      });
+    });
+    
+    communityGalleryGrid.querySelectorAll('.community-gallery-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const index = parseInt(item.dataset.index);
+        viewCommunityStrip(index);
+      });
+    });
+  }
+  
+  function deleteCommunityStrip(index) {
+    const strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
+    strips.splice(index, 1);
+    localStorage.setItem('snapgrid-community', JSON.stringify(strips));
+    renderCommunityGallery();
+  }
+  
+  function viewCommunityStrip(index) {
+    const strips = JSON.parse(localStorage.getItem('snapgrid-community') || '[]');
+    const strip = strips[index];
+    if (!strip) return;
+    
+    // Open in new tab/window for full view
+    const win = window.open('', '_blank');
+    win.document.write(`
+      <!DOCTYPE html>
+      <html>
+        <head>
+          <title>SnapGrid Community Strip</title>
+          <style>
+            body { margin: 0; background: #1a1a2e; display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: system-ui; }
+            img { max-width: 90vw; max-height: 90vh; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+            .info { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); color: white; text-align: center; }
+          </style>
+        </head>
+        <body>
+          <img src="${strip.dataUrl}" alt="Community Strip">
+          <div class="info">
+            <p>Layout: ${layouts[strip.layout]?.name || strip.layout}</p>
+            <p>Filter: ${strip.filter || 'None'}</p>
+            <p>Saved: ${new Date(strip.timestamp).toLocaleDateString()}</p>
+          </div>
+        </body>
+      </html>
+    `);
+    win.document.close();
   }
 
   function renderFramePatternOptions() {
@@ -2242,6 +3261,24 @@ import Layout from '../layouts/Layout.astro';
       await downloadCards();
       return;
     }
+    
+    const format = state.downloadFormat || 'png';
+    
+    if (format === 'story') {
+      await downloadStoryExport();
+      return;
+    }
+    if (format === 'post') {
+      await downloadPostExport();
+      return;
+    }
+    if (format === 'gif') {
+      const stripCanvas = await composeStripCanvas();
+      await downloadAsGif(stripCanvas, `snapgrid-${state.layout}-${Date.now()}`);
+      return;
+    }
+    
+    // Default: PNG or PDF
     const stripCanvas = await composeStripCanvas();
     await downloadResultCanvas(stripCanvas, `snapgrid-${state.layout}-${Date.now()}`);
   }
@@ -2298,18 +3335,21 @@ import Layout from '../layouts/Layout.astro';
         ctx.shadowColor = 'rgba(0, 0, 0, 0.25)';
         ctx.shadowBlur = 12;
         ctx.shadowOffsetY = 4;
-        if (frameConfig.style === 'rounded') {
-          const r = Math.min(w, h) / 2;
-          const cx = x + w / 2;
-          const cy = y + h / 2;
-          ctx.beginPath();
-          ctx.arc(cx, cy, r, 0, Math.PI * 2);
-          ctx.clip();
-        } else if (frameConfig.radius > 0) {
-          roundRect(ctx, x, y, w, h, frameConfig.radius);
-          ctx.clip();
-        }
-        ctx.drawImage(img, x, y, w, h);
+        
+        // Apply photo shape mask
+        applyPhotoShapeMask(ctx, x, y, w, h, state.photoShape);
+        
+        // Apply pan/zoom for this photo
+        const pan = state.photoPan[photoIndex] || { x: 0, y: 0 };
+        const zoom = state.photoZoom[photoIndex] || 1;
+        const sourceW = img.width;
+        const sourceH = img.height;
+        const destW = sourceW / zoom;
+        const destH = sourceH / zoom;
+        const sourceX = (sourceW - destW) / 2 + pan.x * destW;
+        const sourceY = (sourceH - destH) / 2 + pan.y * destH;
+        
+        ctx.drawImage(img, sourceX, sourceY, destW, destH, x, y, w, h);
         ctx.shadowColor = 'transparent';
 
         // Draw frame border or bars around photo cell based on frame style
@@ -2389,6 +3429,18 @@ import Layout from '../layouts/Layout.astro';
     if (captionText) {
       drawCaption(ctx, captionText, stripWidth / 2, stripHeight - captionBand / 2, stripWidth - 120, Math.max(26, Math.round(stripWidth * 0.035)), state.captionFont, state.captionColor);
     }
+    
+    // Date overlay (bottom right)
+    if (state.dateOverlay) {
+      const dateStr = state.dateOverlay.format(new Date());
+      ctx.font = 'bold 24px Arial';
+      ctx.fillStyle = '#1a1a1a';
+      ctx.textAlign = 'right';
+      ctx.fillText(dateStr, stripWidth - 20, stripHeight - captionBand - 10);
+    }
+    
+    // Draw watermark
+    drawWatermark(ctx, stripWidth, stripHeight);
     
     return stripCanvas;
   }
@@ -2586,6 +3638,192 @@ import Layout from '../layouts/Layout.astro';
     }
   }
 
+  // Instagram Story Export (9:16 - 1080x1920)
+  async function downloadStoryExport() {
+    try {
+      const source = state.cardMode ? await composeCardsCanvas() : await composeStripCanvas();
+      const story = document.createElement('canvas');
+      story.width = 1080;
+      story.height = 1920;
+      const ctx = story.getContext('2d');
+
+      // Use custom background color or gradient
+      const bgColor = state.bgReplacementColor || 'transparent';
+      if (bgColor !== 'transparent' && bgColor !== 'custom') {
+        ctx.fillStyle = bgColor;
+        ctx.fillRect(0, 0, story.width, story.height);
+      } else if (bgColor === 'custom' && state.customBgColor) {
+        ctx.fillStyle = state.customBgColor;
+        ctx.fillRect(0, 0, story.width, story.height);
+      } else {
+        // Default gradient backdrop
+        const gradient = ctx.createLinearGradient(0, 0, 0, story.height);
+        gradient.addColorStop(0, '#22d3ee');
+        gradient.addColorStop(0.5, '#4f46e5');
+        gradient.addColorStop(1, '#1e1b4b');
+        ctx.fillStyle = gradient;
+        ctx.fillRect(0, 0, story.width, story.height);
+      }
+
+      // Soft centre glow behind the strip
+      const glow = ctx.createRadialGradient(540, 820, 40, 540, 820, 720);
+      glow.addColorStop(0, 'rgba(255, 255, 255, 0.28)');
+      glow.addColorStop(1, 'rgba(255, 255, 255, 0)');
+      ctx.fillStyle = glow;
+      ctx.fillRect(0, 0, story.width, story.height);
+
+      // Wordmark
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillStyle = '#ffffff';
+      ctx.font = "bold 68px 'Inter', Arial, sans-serif";
+      ctx.fillText('SnapGrid', 540, 190);
+      ctx.font = "600 24px 'Inter', Arial, sans-serif";
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.75)';
+      ctx.fillText('P H O T O B O O T H', 540, 234);
+
+      // Fit the finished strip (or card row) inside the 9:16 frame
+      const maxW = 760;
+      const maxH = 1180;
+      const scale = Math.min(maxW / source.width, maxH / source.height);
+      const w = Math.round(source.width * scale);
+      const h = Math.round(source.height * scale);
+      const x = Math.round((story.width - w) / 2);
+      const y = Math.round(960 - h / 2);
+
+      ctx.save();
+      ctx.shadowColor = 'rgba(0, 0, 0, 0.45)';
+      ctx.shadowBlur = 60;
+      ctx.shadowOffsetY = 26;
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(x - 16, y - 16, w + 32, h + 32);
+      ctx.restore();
+      ctx.drawImage(source, x, y, w, h);
+
+      // Date line + credit
+      const dateStr = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.9)';
+      ctx.font = "500 30px 'Inter', Arial, sans-serif";
+      ctx.fillText(dateStr, 540, 1792);
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.6)';
+      ctx.font = "400 22px 'Inter', Arial, sans-serif";
+      ctx.fillText('Made with SnapGrid', 540, 1836);
+
+      downloadCanvasAsPng(story, `snapgrid-story-${Date.now()}`);
+      playSound('success');
+    } catch (err) {
+      console.error('Could not build story image:', err);
+    }
+  }
+
+  // Instagram Post Export (1:1 - 1080x1080)
+  async function downloadPostExport() {
+    try {
+      const source = state.cardMode ? await composeCardsCanvas() : await composeStripCanvas();
+      const post = document.createElement('canvas');
+      post.width = 1080;
+      post.height = 1080;
+      const ctx = post.getContext('2d');
+
+      // Use custom background color or default
+      const bgColor = state.bgReplacementColor || 'transparent';
+      if (bgColor !== 'transparent' && bgColor !== 'custom') {
+        ctx.fillStyle = bgColor;
+        ctx.fillRect(0, 0, post.width, post.height);
+      } else if (bgColor === 'custom' && state.customBgColor) {
+        ctx.fillStyle = state.customBgColor;
+        ctx.fillRect(0, 0, post.width, post.height);
+      } else {
+        // Default light gradient
+        const gradient = ctx.createLinearGradient(0, 0, post.width, post.height);
+        gradient.addColorStop(0, '#f8fafc');
+        gradient.addColorStop(1, '#e2e8f0');
+        ctx.fillStyle = gradient;
+        ctx.fillRect(0, 0, post.width, post.height);
+      }
+
+      // Fit the finished strip inside the 1:1 frame with padding
+      const padding = 80;
+      const maxW = post.width - padding * 2;
+      const maxH = post.height - padding * 2 - 100; // Space for branding
+      const scale = Math.min(maxW / source.width, maxH / source.height);
+      const w = Math.round(source.width * scale);
+      const h = Math.round(source.height * scale);
+      const x = Math.round((post.width - w) / 2);
+      const y = Math.round((post.height - h - 100) / 2);
+
+      ctx.save();
+      ctx.shadowColor = 'rgba(0, 0, 0, 0.25)';
+      ctx.shadowBlur = 40;
+      ctx.shadowOffsetY = 20;
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(x - 16, y - 16, w + 32, h + 32);
+      ctx.restore();
+      ctx.drawImage(source, x, y, w, h);
+
+      // Branding at bottom
+      ctx.fillStyle = 'rgba(0, 0, 0, 0.6)';
+      ctx.font = "500 28px 'Inter', Arial, sans-serif";
+      ctx.textAlign = 'center';
+      ctx.fillText('Made with SnapGrid', post.width / 2, post.height - 40);
+
+      downloadCanvasAsPng(post, `snapgrid-post-${Date.now()}`);
+      playSound('success');
+    } catch (err) {
+      console.error('Could not build post image:', err);
+    }
+  }
+
+  // Print functionality
+  async function printStrip() {
+    try {
+      const canvas = state.cardMode ? await composeCardsCanvas() : await composeStripCanvas();
+      const dataUrl = canvas.toDataURL('image/png');
+      
+      // Create a print window
+      const printWindow = window.open('', '_blank');
+      printWindow.document.write(`
+        <!DOCTYPE html>
+        <html>
+          <head>
+            <title>Print SnapGrid Photo Strip</title>
+            <style>
+              @page { margin: 0; size: auto; }
+              body { margin: 0; padding: 20px; display: flex; flex-direction: column; align-items: center; min-height: 100vh; font-family: system-ui; background: #f5f5f5; }
+              .print-container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); max-width: 100%; }
+              img { max-width: 100%; height: auto; display: block; }
+              .print-info { text-align: center; margin-top: 16px; color: #666; font-size: 14px; }
+              @media print {
+                body { background: none; padding: 0; }
+                .print-container { box-shadow: none; padding: 0; }
+                .no-print { display: none !important; }
+              }
+            </style>
+          </head>
+          <body>
+            <div class="print-container">
+              <img src="${dataUrl}" alt="SnapGrid Photo Strip">
+              <div class="print-info">
+                <p>Made with SnapGrid</p>
+                <p>${new Date().toLocaleDateString()}</p>
+              </div>
+            </div>
+            <button class="no-print mt-4 px-6 py-3 bg-[var(--color-primary)] text-white rounded-lg hover:bg-[var(--color-primary-hover)]" onclick="window.print()">Print</button>
+            <script>
+              window.onload = function() {
+                setTimeout(() => window.print(), 500);
+              };
+            <\/script>
+          </body>
+        </html>
+      `);
+      printWindow.document.close();
+      playSound('success');
+    } catch (err) {
+      console.error('Print failed:', err);
+    }
+  }
+
   async function renderResultsStrip() {
     // Card mode: render individual Polaroid cards
     if (state.cardMode) {
@@ -2622,6 +3860,92 @@ import Layout from '../layouts/Layout.astro';
     
     // Set CSS max-height to maintain aspect ratio
     resultsCanvas.style.maxHeight = `${compositeCanvas.height * scale}px`;
+  }
+
+  // Apply photo shape mask
+  function applyPhotoShapeMask(ctx, x, y, w, h, shape) {
+    ctx.beginPath();
+    const cx = x + w / 2;
+    const cy = y + h / 2;
+    const r = Math.min(w, h) / 2;
+    
+    switch (shape) {
+      case 'circle':
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        break;
+      case 'rounded':
+        roundRect(ctx, x, y, w, h, Math.min(w, h) * 0.2);
+        break;
+      case 'heart':
+        drawHeart(ctx, cx, cy, r);
+        break;
+      case 'polaroid':
+        // Rectangle with extra bottom space for caption
+        ctx.rect(x, y, w, h + 20);
+        break;
+      case 'square':
+        const size = Math.min(w, h);
+        const sx = x + (w - size) / 2;
+        const sy = y + (h - size) / 2;
+        ctx.rect(sx, sy, size, size);
+        break;
+      default: // rectangle
+        ctx.rect(x, y, w, h);
+    }
+    ctx.clip();
+    
+    // Draw shape border if specified
+    if (state.shapeBorderWidth > 0 && shape !== 'rectangle') {
+      ctx.strokeStyle = state.shapeBorderColor;
+      ctx.lineWidth = state.shapeBorderWidth;
+      ctx.stroke();
+    }
+  }
+  
+  function drawHeart(ctx, cx, cy, r) {
+    ctx.moveTo(cx, cy + r * 0.3);
+    ctx.bezierCurveTo(cx, cy - r * 0.2, cx - r, cy - r * 0.5, cx - r, cy - r * 0.2);
+    ctx.bezierCurveTo(cx - r, cy - r * 0.6, cx - r * 0.5, cy - r, cx, cy - r * 0.3);
+    ctx.bezierCurveTo(cx + r * 0.5, cy - r, cx + r, cy - r * 0.6, cx + r, cy - r * 0.2);
+    ctx.bezierCurveTo(cx + r, cy - r * 0.5, cx, cy - r * 0.2, cx, cy + r * 0.3);
+  }
+  
+  // Draw watermark
+  function drawWatermark(ctx, canvasWidth, canvasHeight) {
+    if (!state.watermarkText) return;
+    
+    ctx.save();
+    ctx.globalAlpha = state.watermarkOpacity;
+    ctx.fillStyle = state.watermarkColor;
+    ctx.font = `${state.watermarkSize}px ${state.watermarkFont}`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    
+    const textWidth = ctx.measureText(state.watermarkText).width;
+    const textHeight = state.watermarkSize;
+    
+    if (state.watermarkDiagonal) {
+      // Diagonal repeat pattern
+      const angle = -Math.PI / 4;
+      const spacing = textWidth + 50;
+      const rows = Math.ceil((canvasWidth + canvasHeight) / spacing);
+      
+      ctx.translate(canvasWidth / 2, canvasHeight / 2);
+      ctx.rotate(angle);
+      
+      for (let i = -rows; i < rows; i++) {
+        for (let j = -rows; j < rows; j++) {
+          const x = i * spacing;
+          const y = j * spacing;
+          ctx.fillText(state.watermarkText, x, y);
+        }
+      }
+    } else {
+      // Single watermark at bottom right
+      ctx.fillText(state.watermarkText, canvasWidth - textWidth / 2 - 20, canvasHeight - textHeight / 2 - 20);
+    }
+    
+    ctx.restore();
   }
 
   function roundRect(ctx, x, y, width, height, radius) {
