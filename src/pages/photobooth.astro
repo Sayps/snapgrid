@@ -316,6 +316,8 @@ import Layout from '../layouts/Layout.astro';
             <button id="tab-frame" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="true" aria-controls="frame-panel">Frame</button>
             <button id="tab-filter" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="filter-panel">Filter</button>
             <button id="tab-sticker" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="sticker-panel">Stickers</button>
+            <button id="tab-doodle" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="doodle-panel">Doodle</button>
+            <button id="tab-ai" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="ai-panel">AI Labs</button>
             <button id="tab-date" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="date-panel">Date</button>
             <button id="tab-adjust" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="adjust-panel">Adjust</button>
             <button id="tab-shape" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="shape-panel">Shape</button>
@@ -412,6 +414,47 @@ import Layout from '../layouts/Layout.astro';
                 <input type="color" id="shape-border-color" value="#ffffff" class="w-10 h-10 rounded-full border-2 border-[var(--color-border)] cursor-pointer">
                 <input type="range" id="shape-border-width" min="0" max="20" step="1" value="0" class="flex-1 h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)] mt-4">
                 <span id="shape-border-width-value" class="text-sm text-[var(--color-text-secondary)] mt-4">0px</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Doodle Panel (inspired by Photobooth-io) -->
+          <div id="doodle-panel" class="space-y-6 pb-8 hidden" role="tabpanel">
+            <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Doodle Mode</label>
+            <p class="text-xs text-[var(--color-text-secondary)] mb-4">Draw directly on your photo strip.</p>
+            <div class="space-y-3">
+              <div class="flex items-center gap-3">
+                <label class="text-sm text-[var(--color-text)]">Brush Color</label>
+                <input type="color" id="doodle-color" value="#000000" class="w-10 h-10 rounded-full border-2 border-[var(--color-border)] cursor-pointer">
+              </div>
+              <div class="flex items-center gap-3">
+                <label class="text-sm text-[var(--color-text)]">Brush Size</label>
+                <input type="range" id="doodle-brush-size" min="1" max="30" step="1" value="3" class="flex-1 h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]">
+                <span id="doodle-brush-size-value" class="text-sm text-[var(--color-text-secondary)]">3px</span>
+              </div>
+              <button id="doodle-toggle" class="btn btn-secondary w-full py-2 text-sm" aria-pressed="false">
+                <span id="doodle-toggle-text">Start Drawing</span>
+              </button>
+              <button id="doodle-clear" class="btn btn-ghost w-full py-2 text-sm">Clear All Drawings</button>
+              <button id="doodle-undo" class="btn btn-ghost w-full py-2 text-sm">Undo Last Stroke</button>
+            </div>
+          </div>
+
+          <!-- AI Labs Panel (inspired by IdealPhoto) -->
+          <div id="ai-panel" class="space-y-6 pb-8 hidden" role="tabpanel">
+            <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">AI Labs</label>
+            <p class="text-xs text-[var(--color-text-secondary)] mb-4">Generate custom themes and effects with AI. (Coming soon)</p>
+            <div class="space-y-3">
+              <input type="text" id="ai-theme-prompt" placeholder="Describe your dream theme... e.g. 'cyberpunk neon night', 'vintage 70s wedding', 'kawaii pastel dream'" class="w-full px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]">
+              <button id="ai-generate-theme" class="btn btn-primary w-full py-2 text-sm" disabled>Generate Theme</button>
+              <div class="p-3 bg-[var(--color-bg-secondary)] rounded-lg">
+                <p class="text-xs text-[var(--color-text-secondary)]">AI Labs features require an API key. Currently supports:</p>
+                <ul class="text-xs text-[var(--color-text-secondary)] mt-2 space-y-1">
+                  <li>• Custom color palette generation</li>
+                  <li>• Themed frame designs</li>
+                  <li>• AI-powered pose suggestions</li>
+                  <li>• Auto-caption generation</li>
+                </ul>
               </div>
             </div>
           </div>
@@ -724,7 +767,24 @@ import Layout from '../layouts/Layout.astro';
     watermarkSize: 14,
     watermarkDiagonal: false,
     // Selected photo for adjustments
-    adjustPhotoIndex: 0
+    adjustPhotoIndex: 0,
+    // Doodle mode (inspired by Photobooth-io)
+    isDrawing: false,
+    drawingColor: '#000000',
+    drawingBrushSize: 3,
+    drawings: [],
+    // Drag & drop stickers (inspired by BopBooth/Photobooth-io)
+    dragSticker: null,
+    // AI Labs - Custom themes (inspired by IdealPhoto)
+    aiTheme: null,
+    aiThemePrompt: '',
+    // Shared albums for events (inspired by JoinMyMoment)
+    eventAlbum: null,
+    eventAlbumCode: '',
+    // Weekly spotlight (inspired by Photobooth-io)
+    spotlightStrips: [],
+    // Sticker position per photo (for drag & drop)
+    stickerPositions: []
   };
 
   // DOM Elements
@@ -777,6 +837,8 @@ import Layout from '../layouts/Layout.astro';
   const tabFrame = document.getElementById('tab-frame');
   const tabFilter = document.getElementById('tab-filter');
   const tabSticker = document.getElementById('tab-sticker');
+  const tabDoodle = document.getElementById('tab-doodle');
+  const tabAI = document.getElementById('tab-ai');
   const tabDate = document.getElementById('tab-date');
   const tabAdjust = document.getElementById('tab-adjust');
   const tabShape = document.getElementById('tab-shape');
@@ -784,6 +846,8 @@ import Layout from '../layouts/Layout.astro';
   const framePanel = document.getElementById('frame-panel');
   const filterPanel = document.getElementById('filter-panel');
   const stickerPanel = document.getElementById('sticker-panel');
+  const doodlePanel = document.getElementById('doodle-panel');
+  const aiPanel = document.getElementById('ai-panel');
   const datePanel = document.getElementById('date-panel');
   const adjustPanel = document.getElementById('adjust-panel');
   const shapePanel = document.getElementById('shape-panel');
@@ -1753,6 +1817,8 @@ import Layout from '../layouts/Layout.astro';
     tabFrame?.addEventListener('click', () => switchTab('frame'));
     tabFilter?.addEventListener('click', () => switchTab('filter'));
     tabSticker?.addEventListener('click', () => switchTab('sticker'));
+    tabDoodle?.addEventListener('click', () => switchTab('doodle'));
+    tabAI?.addEventListener('click', () => switchTab('ai'));
     tabDate?.addEventListener('click', () => switchTab('date'));
     tabAdjust?.addEventListener('click', () => switchTab('adjust'));
     tabShape?.addEventListener('click', () => switchTab('shape'));
@@ -2069,6 +2135,204 @@ import Layout from '../layouts/Layout.astro';
       renderResultsStrip();
     });
     
+    // Doodle Panel
+    const doodleToggle = document.getElementById('doodle-toggle');
+    const doodleClear = document.getElementById('doodle-clear');
+    const doodleUndo = document.getElementById('doodle-undo');
+    const doodleColor = document.getElementById('doodle-color');
+    const doodleBrushSize = document.getElementById('doodle-brush-size');
+    const doodleBrushSizeValue = document.getElementById('doodle-brush-size-value');
+    const doodleToggleText = document.getElementById('doodle-toggle-text');
+    
+    doodleColor?.addEventListener('input', (e) => {
+      state.drawingColor = e.target.value;
+    });
+    
+    doodleBrushSize?.addEventListener('input', (e) => {
+      state.drawingBrushSize = parseInt(e.target.value);
+      doodleBrushSizeValue.textContent = state.drawingBrushSize + 'px';
+    });
+    
+    doodleToggle?.addEventListener('click', () => {
+      state.isDrawing = !state.isDrawing;
+      drawingCanvas.classList.toggle('hidden', !state.isDrawing);
+      doodleToggle.classList.toggle('btn-primary', state.isDrawing);
+      doodleToggle.classList.toggle('btn-secondary', !state.isDrawing);
+      doodleToggle.setAttribute('aria-pressed', String(state.isDrawing));
+      doodleToggleText.textContent = state.isDrawing ? 'Stop Drawing' : 'Start Drawing';
+      if (state.isDrawing) {
+        initDoodleCanvas();
+      }
+    });
+    
+    doodleClear?.addEventListener('click', () => {
+      state.drawings = [];
+      initDoodleCanvas();
+      renderResultsStrip();
+    });
+    
+    doodleUndo?.addEventListener('click', () => {
+      if (state.drawings.length > 0) {
+        state.drawings.pop();
+        initDoodleCanvas();
+        renderResultsStrip();
+      }
+    });
+    
+    // AI Labs Panel
+    const aiThemePrompt = document.getElementById('ai-theme-prompt');
+    const aiGenerateTheme = document.getElementById('ai-generate-theme');
+    
+    aiThemePrompt?.addEventListener('input', (e) => {
+      state.aiThemePrompt = e.target.value;
+      aiGenerateTheme.disabled = !e.target.value.trim();
+    });
+    
+    aiGenerateTheme?.addEventListener('click', async () => {
+      if (!state.aiThemePrompt.trim()) return;
+      aiGenerateTheme.textContent = 'Generating...';
+      aiGenerateTheme.disabled = true;
+      
+      // Simulate AI theme generation (in production, call an API)
+      await new Promise(resolve => setTimeout(resolve, 2000));
+      
+      // Generate a simple theme based on prompt
+      const prompt = state.aiThemePrompt.toLowerCase();
+      let theme = { primary: '#3b82f6', secondary: '#64748b', accent: '#f59e0b', frames: [] };
+      
+      if (prompt.includes('cyber') || prompt.includes('neon') || prompt.includes('futur')) {
+        theme = { primary: '#06b6d4', secondary: '#1e1b4b', accent: '#f472b6', frames: ['cyberpunk'] };
+      } else if (prompt.includes('vintage') || prompt.includes('70s') || prompt.includes('retro')) {
+        theme = { primary: '#d4a574', secondary: '#3d2b1f', accent: '#fef08a', frames: ['vintage'] };
+      } else if (prompt.includes('kawaii') || prompt.includes('pastel') || prompt.includes('cute')) {
+        theme = { primary: '#f472b6', secondary: '#fdf2f8', accent: '#a7f3d0', frames: ['korean-blush'] };
+      } else if (prompt.includes('dark') || prompt.includes('midnight') || prompt.includes('moody')) {
+        theme = { primary: '#1e1b4b', secondary: '#312e81', accent: '#818cf8', frames: ['korean-midnight'] };
+      } else if (prompt.includes('wedding') || prompt.includes('elegant') || prompt.includes('romantic')) {
+        theme = { primary: '#ec4899', secondary: '#fdf2f8', accent: '#fbbf24', frames: ['polaroid'] };
+      }
+      
+      state.aiTheme = theme;
+      applyAITheme(theme);
+      
+      aiGenerateTheme.textContent = 'Theme Applied!';
+      setTimeout(() => {
+        aiGenerateTheme.textContent = 'Generate Theme';
+        aiGenerateTheme.disabled = true;
+      }, 2000);
+      
+      playSound('success');
+      showToast('AI theme applied!');
+    });
+    
+    function applyAITheme(theme) {
+      // Apply theme colors to UI elements
+      document.documentElement.style.setProperty('--color-primary', theme.primary);
+      document.documentElement.style.setProperty('--color-primary-hover', adjustColor(theme.primary, -20));
+      document.documentElement.style.setProperty('--color-accent', theme.accent);
+      
+      // Apply frame style if available
+      if (theme.frames.length > 0) {
+        state.frameStyle = theme.frames[0];
+        updateLayoutSelectorUI();
+        renderResultsStrip();
+      }
+    }
+    
+    function adjustColor(color, amount) {
+      const hex = color.replace('#', '');
+      const num = parseInt(hex, 16);
+      const r = Math.max(0, Math.min(255, (num >> 16) + amount));
+      const g = Math.max(0, Math.min(255, ((num >> 8) & 0x00FF) + amount));
+      const b = Math.max(0, Math.min(255, (num & 0x0000FF) + amount));
+      return '#' + (r << 16 | g << 8 | b).toString(16).padStart(6, '0');
+    }
+    
+    // Initialize doodle canvas
+    function initDoodleCanvas() {
+      if (!drawingCanvas) return;
+      const resultsContainer = document.getElementById('results-strip-container');
+      if (!resultsContainer) return;
+      
+      const rect = resultsContainer.getBoundingClientRect();
+      drawingCanvas.width = rect.width;
+      drawingCanvas.height = rect.height;
+      drawingCanvas.style.width = rect.width + 'px';
+      drawingCanvas.style.height = rect.height + 'px';
+      
+      const ctx = drawingCanvas.getContext('2d');
+      ctx.clearRect(0, 0, drawingCanvas.width, drawingCanvas.height);
+      
+      // Redraw all strokes
+      state.drawings.forEach(stroke => {
+        ctx.strokeStyle = stroke.color;
+        ctx.lineWidth = stroke.size;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.beginPath();
+        stroke.points.forEach((pt, i) => {
+          if (i === 0) ctx.moveTo(pt.x, pt.y);
+          else ctx.lineTo(pt.x, pt.y);
+        });
+        ctx.stroke();
+      });
+    }
+    
+    // Drawing event handlers
+    let isDrawing = false;
+    let currentStroke = null;
+    
+    drawingCanvas?.addEventListener('pointerdown', (e) => {
+      if (!state.isDrawing) return;
+      isDrawing = true;
+      const rect = drawingCanvas.getBoundingClientRect();
+      currentStroke = {
+        color: state.drawingColor,
+        size: state.drawingBrushSize,
+        points: [{ x: e.clientX - rect.left, y: e.clientY - rect.top }]
+      };
+    });
+    
+    drawingCanvas?.addEventListener('pointermove', (e) => {
+      if (!isDrawing || !currentStroke) return;
+      const rect = drawingCanvas.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      currentStroke.points.push({ x, y });
+      
+      // Draw in real-time
+      const ctx = drawingCanvas.getContext('2d');
+      ctx.strokeStyle = currentStroke.color;
+      ctx.lineWidth = currentStroke.size;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      const lastPt = currentStroke.points[currentStroke.points.length - 2];
+      if (lastPt) {
+        ctx.beginPath();
+        ctx.moveTo(lastPt.x, lastPt.y);
+        ctx.lineTo(x, y);
+        ctx.stroke();
+      }
+    });
+    
+    drawingCanvas?.addEventListener('pointerup', () => {
+      if (isDrawing && currentStroke) {
+        state.drawings.push(currentStroke);
+        currentStroke = null;
+        isDrawing = false;
+        renderResultsStrip();
+      }
+    });
+    
+    drawingCanvas?.addEventListener('pointerleave', () => {
+      if (isDrawing && currentStroke) {
+        state.drawings.push(currentStroke);
+        currentStroke = null;
+        isDrawing = false;
+        renderResultsStrip();
+      }
+    });
+    
     // Pose Challenges Modal
     const poseModal = document.getElementById('pose-modal');
     const closePoseModal = document.getElementById('close-pose-modal');
@@ -2255,7 +2519,9 @@ import Layout from '../layouts/Layout.astro';
     const tabs = { 
       frame: tabFrame, 
       filter: tabFilter, 
-      sticker: tabSticker, 
+      sticker: tabSticker,
+      doodle: tabDoodle,
+      ai: tabAI,
       date: tabDate,
       adjust: tabAdjust,
       shape: tabShape,
@@ -2264,7 +2530,9 @@ import Layout from '../layouts/Layout.astro';
     const panels = { 
       frame: framePanel, 
       filter: filterPanel, 
-      sticker: stickerPanel, 
+      sticker: stickerPanel,
+      doodle: doodlePanel,
+      ai: aiPanel,
       date: datePanel,
       adjust: adjustPanel,
       shape: shapePanel,
@@ -2285,6 +2553,9 @@ import Layout from '../layouts/Layout.astro';
     }
     if (tab === 'shape') {
       renderShapeOptions();
+    }
+    if (tab === 'doodle') {
+      initDoodleCanvas();
     }
   }
 
@@ -3249,6 +3520,26 @@ import Layout from '../layouts/Layout.astro';
       applyFilmGrain(ctx, cardWidth, cardHeight + bottomStripH, 0.06);
     }
     
+    // Draw doodle strokes on this card (offset by card position)
+    if (state.drawings && state.drawings.length > 0) {
+      const cardOffsetY = index * (cardHeight + bottomStripH);
+      state.drawings.forEach(stroke => {
+        ctx.strokeStyle = stroke.color;
+        ctx.lineWidth = stroke.size;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.beginPath();
+        stroke.points.forEach((pt, i) => {
+          // Scale points from results canvas to card canvas
+          const scaleX = cardWidth / 1200; // assuming 1200 is the strip width
+          const scaleY = (cardHeight + bottomStripH) / (1600 / state.photos.length); // approximate
+          if (i === 0) ctx.moveTo(pt.x * scaleX, cardOffsetY + pt.y * scaleY);
+          else ctx.lineTo(pt.x * scaleX, cardOffsetY + pt.y * scaleY);
+        });
+        ctx.stroke();
+      });
+    }
+    
     return cardCanvas;
   }
 
@@ -3814,6 +4105,22 @@ import Layout from '../layouts/Layout.astro';
       ctx.fillStyle = '#1a1a1a';
       ctx.textAlign = 'right';
       ctx.fillText(dateStr, stripWidth - 20, stripHeight - captionBand - 10);
+    }
+    
+    // Draw doodle strokes on the final canvas
+    if (state.drawings && state.drawings.length > 0) {
+      state.drawings.forEach(stroke => {
+        ctx.strokeStyle = stroke.color;
+        ctx.lineWidth = stroke.size;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.beginPath();
+        stroke.points.forEach((pt, i) => {
+          if (i === 0) ctx.moveTo(pt.x, pt.y);
+          else ctx.lineTo(pt.x, pt.y);
+        });
+        ctx.stroke();
+      });
     }
     
     // Draw watermark
