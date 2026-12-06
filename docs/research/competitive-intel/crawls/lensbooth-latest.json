@@ -2,7 +2,7 @@
   "siteId": "lensbooth",
   "siteName": "LensBooth",
   "baseUrl": "https://lensbooth.app",
-  "crawledAt": "2026-12-06T15:39:54.954Z",
+  "crawledAt": "2026-12-06T15:55:44.431Z",
   "pages": {
     "/": {
       "url": "https://lensbooth.app/",
@@ -688,15 +688,6 @@
           "thumbnailUrl": ""
         },
         {
-          "name": "Y2k",
-          "description": "",
-          "photoCount": 1,
-          "isNew": false,
-          "isTrending": false,
-          "tags": [],
-          "thumbnailUrl": ""
-        },
-        {
           "name": "Frame",
           "description": "",
           "photoCount": 1,
@@ -1098,7 +1089,7 @@
           "image:alt": "LensBooth Studio: a letter, a voice cassette, a 3D scene and a retro radio"
         }
       },
-      "textLength": 2084
+      "textLength": 2072
     },
     "/studio/world": {
       "url": "https://lensbooth.app/studio/world",
@@ -1243,9 +1234,7 @@
         "fonts": [
           "'Satoshi', 'Inter', sans-serif",
           "'Satoshi', sans-serif",
-          "'Satoshi', system-ui, -apple-system, sans-serif",
-          "inherit !important",
-          "&quot"
+          "'Satoshi', system-ui, -apple-system, sans-serif"
         ],
         "borderRadius": "",
         "spacing": "",
@@ -1335,7 +1324,7 @@
           "image:alt": "LensBooth World: two friends as 3D avatars at Tokyo Tower with their shared photo strip"
         }
       },
-      "textLength": 1065
+      "textLength": 1027
     },
     "/studio/build-together": {
       "url": "https://lensbooth.app/studio/build-together",
@@ -4658,15 +4647,6 @@
     },
     {
       "name": "Vintage",
-      "description": "",
-      "photoCount": 1,
-      "isNew": false,
-      "isTrending": false,
-      "tags": [],
-      "thumbnailUrl": ""
-    },
-    {
-      "name": "Y2k",
       "description": "",
       "photoCount": 1,
       "isNew": false,

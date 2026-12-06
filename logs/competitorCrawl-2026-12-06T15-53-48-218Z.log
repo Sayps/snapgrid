@@ -1,0 +1,83 @@
+=== Competitor Crawl & Intelligence started at 2026-12-06T15:53:48.219Z ===
+[STDOUT] 🚀 Starting automated competitor crawl (Puppeteer)...
+[STDOUT] 📅 2026-12-06T15:53:49.085Z
+[STDOUT] 🎯 Targets: RollBooth, BopBooth, LensBooth, Photobooth-Online
+[STDOUT] 
+🔍 Crawling RollBooth...
+[STDOUT]   📄 Crawling RollBooth: /
+[STDOUT]   📄 Crawling RollBooth: /layout
+[STDOUT]   📄 Crawling RollBooth: /filter-cam
+[STDOUT]   📄 Crawling RollBooth: /polaroid-booth
+[STDOUT]   📄 Crawling RollBooth: /community-board
+[STDOUT]   📄 Crawling RollBooth: /blog
+[STDOUT]   📄 Crawling RollBooth: /photobooth-online
+[STDOUT]   📄 Crawling RollBooth: /gen-z-photobooth
+[STDOUT]   📄 Crawling RollBooth: /vintage-photobooth
+[STDOUT]   📄 Crawling RollBooth: /photostrip-maker
+[STDOUT]   📄 Crawling RollBooth: /build-frame
+[STDOUT]   📄 Crawling RollBooth: /about
+[STDOUT]   📄 Crawling RollBooth: /contact
+[STDOUT]   📄 Crawling RollBooth: /privacy
+[STDOUT]   📄 Crawling RollBooth: /terms
+[STDOUT]   ✅ No significant changes for RollBooth
+[STDOUT]   💾 Saved to C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\crawls\rollbooth-2026-12-06T15-54-53-080Z.json
+[STDOUT] 
+🔍 Crawling BopBooth...
+[STDOUT]   📄 Crawling BopBooth: /
+[STDOUT]   📄 Crawling BopBooth: /app.html
+[STDOUT]   📄 Crawling BopBooth: /customize.html
+[STDOUT]   📄 Crawling BopBooth: /korean-4-cut.html
+[STDOUT]   📄 Crawling BopBooth: /polaroid-maker.html
+[STDOUT]   📄 Crawling BopBooth: /photo-dump-grid.html
+[STDOUT]   📄 Crawling BopBooth: /aesthetic-photo-filters.html
+[STDOUT]   📄 Crawling BopBooth: /features.html
+[STDOUT]   📄 Crawling BopBooth: /blog
+[STDOUT]   📄 Crawling BopBooth: /about.html
+[STDOUT]   📄 Crawling BopBooth: /contact.html
+[STDOUT]   📄 Crawling BopBooth: /privacy.html
+[STDOUT]   📄 Crawling BopBooth: /terms.html
+[STDOUT]   ✅ No significant changes for BopBooth
+[STDOUT]   💾 Saved to C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\crawls\bopbooth-2026-12-06T15-55-41-414Z.json
+[STDOUT] 
+🔍 Crawling LensBooth...
+[STDOUT]   📄 Crawling LensBooth: /
+[STDOUT]   📄 Crawling LensBooth: /booth
+[STDOUT]   📄 Crawling LensBooth: /studio
+[STDOUT]   📄 Crawling LensBooth: /studio/world
+[STDOUT]   📄 Crawling LensBooth: /studio/build-together
+[STDOUT]   📄 Crawling LensBooth: /studio/cassette
+[STDOUT]   📄 Crawling LensBooth: /studio/letters
+[STDOUT]   📄 Crawling LensBooth: /studio/radio
+[STDOUT]   📄 Crawling LensBooth: /strips
+[STDOUT]   📄 Crawling LensBooth: /blog
+[STDOUT]   📄 Crawling LensBooth: /about
+[STDOUT]   📄 Crawling LensBooth: /contact
+[STDOUT]   📄 Crawling LensBooth: /privacy
+[STDOUT]   📄 Crawling LensBooth: /terms
+[STDOUT]   ✅ No significant changes for LensBooth
+[STDOUT]   💾 Saved to C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\crawls\lensbooth-2026-12-06T15-56-41-410Z.json
+[STDOUT] 
+🔍 Crawling Photobooth-Online...
+[STDOUT]   📄 Crawling Photobooth-Online: /
+[STDOUT]   📄 Crawling Photobooth-Online: /capture
+[STDOUT]   📄 Crawling Photobooth-Online: /templates
+[STDOUT]   📄 Crawling Photobooth-Online: /christmas-photo-booth
+[STDOUT]   📄 Crawling Photobooth-Online: /cute-photo-booth
+[STDOUT]   📄 Crawling Photobooth-Online: /life4cutsusa-online
+[STDOUT]   📄 Crawling Photobooth-Online: /graduation-photo-booth
+[STDOUT]   📄 Crawling Photobooth-Online: /instagram-story-photo-strips
+[STDOUT]   📄 Crawling Photobooth-Online: /wedding-photo-booth
+[STDOUT]   📄 Crawling Photobooth-Online: /long-distance-photo-booth
+[STDOUT]   📄 Crawling Photobooth-Online: /blog
+[STDOUT]   📄 Crawling Photobooth-Online: /about
+[STDOUT]   📄 Crawling Photobooth-Online: /contact
+[STDOUT]   📄 Crawling Photobooth-Online: /privacy
+[STDOUT]   📄 Crawling Photobooth-Online: /terms
+[STDOUT]   ✅ No significant changes for Photobooth-Online
+[STDOUT]   💾 Saved to C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\crawls\photoboothOnline-2026-12-06T15-57-38-333Z.json
+[STDOUT] 
+📋 Summary report: C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\crawl-summary-2026-12-06.md
+[STDOUT] 
+✅ Automated competitor crawl completed!
+
+=== Completed in 233817ms with exit code 0 ===

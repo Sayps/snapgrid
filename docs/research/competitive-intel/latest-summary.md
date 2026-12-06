@@ -1,6 +1,6 @@
 # Competitor Crawl Summary - 2026-12-06
 
-**Crawled at:** 2026-12-06T15:41:52.365Z
+**Crawled at:** 2026-12-06T15:57:41.355Z
 **Sites crawled:** 4
 
 ## Summary by Competitor
@@ -9,7 +9,7 @@
 |------------|---------------|-------------------|---------------|------------|--------|
 | RollBooth | 15 | 20 | 259 | 0 | 0 |
 | BopBooth | 13 | 19 | 242 | 0 | 0 |
-| LensBooth | 14 | 17 | 105 | 82 | 0 |
+| LensBooth | 14 | 17 | 104 | 82 | 0 |
 | Photobooth-Online | 15 | 17 | 274 | 1 | 0 |
 
 ## Detailed Findings
@@ -158,7 +158,7 @@
 - 📊 blogPostCount: 48
 - ✅ hasWhiteLabel
 
-**Layouts Found (105):**
+**Layouts Found (104):**
 - 4-cut
 - Polaroid
 - Instant
@@ -178,7 +178,6 @@
 - Halloween
 - Pink
 - Dream
-- Y2k
 - Square
 - Golden
 - Sepia

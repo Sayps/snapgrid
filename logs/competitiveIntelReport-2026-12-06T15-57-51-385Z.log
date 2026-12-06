@@ -1,0 +1,17 @@
+=== Competitive Intelligence Report started at 2026-12-06T15:57:51.385Z ===
+[STDOUT] 🔍 Generating competitive intelligence report...
+[STDOUT] ✅ Report written to C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\reports\competitive-intel-2026-12-06.md
+[STDOUT] ✅ JSON snapshot written to C:\Users\gabri\Documents\photobooth-astro\docs\research\competitive-intel\snapshots\competitive-intel-2026-12-06.json
+
+📊 Summary:
+   High-priority gaps: 0
+[STDOUT]    Medium-priority gaps: 0
+   Strategic threats: 10
+[STDOUT]    Recommendations: 8
+
+🎯 Top 3 Recommendations:
+[STDOUT]    1. Add Meme Booth (Pose Recreation) (medium priority, medium effort)
+[STDOUT]    2. Add Filter Booth (45+ Live Filters) (medium priority, high effort)
+   3. Add Gift Video Export (Polaroid Animation) (low priority, medium effort)
+
+=== Completed in 86ms with exit code 0 ===

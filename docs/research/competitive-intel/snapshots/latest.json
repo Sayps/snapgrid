@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:53:10.439Z",
+  "generatedAt": "2026-12-06T16:10:45.041Z",
   "snapgrid": {
     "multiplayer": true,
     "aiBackgroundRemoval": true,
@@ -9,6 +9,7 @@
     "communitySocialFeatures": true,
     "doodleMode": true,
     "poseChallenges": true,
+    "memeBooth": true,
     "dualCamera": true,
     "photoShapes": true,
     "watermark": true,
@@ -385,6 +386,7 @@
         "videoExport",
         "communityGallery",
         "poseChallenges",
+        "memeBooth",
         "dualCamera",
         "watermark",
         "instagramExports",
@@ -405,6 +407,7 @@
         "communitySocialFeatures",
         "doodleMode",
         "poseChallenges",
+        "memeBooth",
         "photoShapes",
         "pwa",
         "offlineSupport",
@@ -442,6 +445,7 @@
         "communitySocialFeatures",
         "doodleMode",
         "poseChallenges",
+        "memeBooth",
         "dualCamera",
         "photoShapes",
         "pwa",
@@ -478,6 +482,7 @@
         "communitySocialFeatures",
         "doodleMode",
         "poseChallenges",
+        "memeBooth",
         "dualCamera",
         "photoShapes",
         "pwa",
@@ -514,6 +519,7 @@
         "communitySocialFeatures",
         "doodleMode",
         "poseChallenges",
+        "memeBooth",
         "dualCamera",
         "photoShapes",
         "watermark",
@@ -660,22 +666,6 @@
     }
   ],
   "recommendations": [
-    {
-      "id": "rec-4",
-      "featureKey": "memeBooth",
-      "title": "Add Meme Booth (Pose Recreation)",
-      "priority": "medium",
-      "effort": "medium",
-      "impact": "high",
-      "description": "RollBooth's Meme Booth is viral: users recreate meme poses side-by-side. Perfect for Gen Z social sharing and TikTok content.",
-      "tasks": [
-        "Curate 50+ popular meme templates with pose guides",
-        "Build side-by-side comparison view (meme | user)",
-        "Add pose overlay transparency slider",
-        "Create \"Meme Booth\" tab in layout selector",
-        "Add meme category pages for SEO"
-      ]
-    },
     {
       "id": "rec-6",
       "title": "Add Filter Booth (45+ Live Filters)",

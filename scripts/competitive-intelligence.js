@@ -330,6 +330,7 @@ const SNAPGRID_FEATURES = {
   communitySocialFeatures: true,
   doodleMode: true,
   poseChallenges: true,
+  memeBooth: true,
   dualCamera: true,
   photoShapes: true,
   watermark: true,
