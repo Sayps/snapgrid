@@ -4534,6 +4534,476 @@ export const blogPosts = [
     ],
     related: ['best-online-photo-booths-2026', 'photo-booth-on-your-phone', 'how-to-take-better-photo-booth-pictures', 'snapgrid-vs-photobooth-io'],
   },
+  {
+    slug: 'charity-fundraiser-photo-booth',
+    title: 'Charity Fundraiser Photo Booth: Donation Strips and Awareness | SnapGrid',
+    description:
+      'Create photo booth content for charity events and fundraisers. Donation strips, awareness campaigns, and donor engagement with SnapGrid free photobooth.',
+    h1: 'Charity Fundraiser Photo Booth',
+    category: 'Event Planning',
+    readingTime: 8,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Charity Layout',
+    intro:
+      'Charity events need engaging activities that drive donations and awareness. SnapGrid photo booth creates shareable strips that amplify your cause and thank donors.',
+    keyTakeaways: [
+      'Donation incentive strips for fundraising',
+      'Awareness campaign content creation',
+      'Donor thank-you and recognition',
+      'Free tool for budget-conscious nonprofits',
+    ],
+    sections: [
+      {
+        heading: 'Why photo booths work for fundraisers',
+        paragraphs: [
+          'Photo activities increase dwell time at charity events. Longer stays mean more donation opportunities and deeper cause engagement with the mission.',
+          'Shareable strips extend reach beyond attendees. Each social share becomes free awareness advertising for your cause across networks.',
+          'Zero cost tool means 100% of photo booth budget goes to the mission. No rental fees, no hidden costs, no surprises.',
+          'Photo booths create natural conversation starters about the cause. "Why this pose?" leads to mission storytelling.',
+        ],
+      },
+      {
+        heading: 'Fundraising photo challenges',
+        paragraphs: [
+          'Donation tier poses: Different poses for different donation levels. Bronze, Silver, Gold, Platinum visual recognition that encourages higher giving.',
+          'Cause ribbon challenge: Participants form awareness ribbon shapes with arms or props. Powerful visual for social media campaigns and press.',
+          'Impact statement: Hold signs showing what $10, $50, $100 provides for beneficiaries. Educational and shareable donor education.',
+          'Team fundraising: Competing teams create strips. Winner gets recognition. Gamifies donation collection with friendly competition.',
+          'Matching gift moments: Capture donor reactions when corporate matches are announced. Authentic joy drives peer giving.',
+        ],
+        list: [
+          'Donation tier pose recognition',
+          'Awareness ribbon formations',
+          'Impact statement signs',
+          'Team fundraising competition',
+          'Matching gift reaction capture',
+        ],
+      },
+      {
+        heading: 'Best layouts for charity events',
+        paragraphs: [
+          'Photo Card: Four photos for donor, impact, team, and thank you. Complete story in one strip that tells the full narrative.',
+          '6-Cut Grid: Six photos capture event highlights, donor wall, activities, and group shots. Comprehensive event documentation.',
+          'Story Strip: 9:16 vertical for Instagram Stories and TikTok showing real-time fundraising progress and milestone celebrations.',
+          '9-Cut Photo Dump: Nine photos for large galas with multiple activities, auctions, speakers, and donor recognitions.',
+        ],
+      },
+      {
+        heading: 'Donor recognition and thank you strips',
+        paragraphs: [
+          'Create personalized thank-you strips for major donors. Include their name, donation amount, and specific impact statement.',
+          'Print strips on premium cardstock for physical recognition cards that donors display proudly in offices and homes.',
+          'Digital strips emailed instantly with tax receipt. Immediate gratitude reinforces giving behavior and encourages repeat donations.',
+          'Wall of heroes: Compile donor strips into a gallery for event display and annual report inclusion for institutional memory.',
+        ],
+      },
+      {
+        heading: 'Social media amplification strategy',
+        paragraphs: [
+          'Create a unique event hashtag. Encourage all participants to tag posts for aggregated campaign visibility.',
+          'Pre-schedule donor thank-you posts using strips. Automate gratitude while maintaining personal touch.',
+          'Partner with influencers attending the event. Their strips reach audiences beyond your existing donor base.',
+          'Post-event impact report: Compile strips with fundraising totals. Visual proof of community impact for next year\'s campaign.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can nonprofits use SnapGrid for free?',
+        a: 'Yes. SnapGrid is completely free with no limits. All content is yours to use for fundraising.',
+      },
+      {
+        q: 'How do I add our logo and cause colors?',
+        a: 'Use logo stickers and choose filters matching your brand colors. Caption bands for cause names.',
+      },
+      {
+        q: 'Can we collect donor info through the booth?',
+        a: 'No data collection built in. Use a separate signup sheet or QR code for donor registration.',
+      },
+    ],
+    related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-booth-on-your-phone'],
+  },
+  {
+    slug: 'photo-booth-for-hybrid-events',
+    title: 'Photo Booth for Hybrid Events: Virtual and In-Person Strips | SnapGrid',
+    description:
+      'Bridge virtual and in-person attendees with SnapGrid photo booth. Synchronized strips, remote participation, and unified memories for hybrid events.',
+    h1: 'Photo Booth for Hybrid Events',
+    category: 'Guides',
+    readingTime: 8,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Hybrid Layout',
+    intro:
+      'Hybrid events need activities that include both virtual and in-person guests. SnapGrid runs in any browser, making it perfect for synchronized photo experiences across locations.',
+    keyTakeaways: [
+      'Synchronized strips for virtual and in-person guests',
+      'Remote participation via shared link',
+      'Unified memories across all locations',
+      'No app install required for remote users',
+    ],
+    sections: [
+      {
+        heading: 'Setting up hybrid photo booth',
+        paragraphs: [
+          'Share the SnapGrid URL with virtual attendees before the event. No download, no account, works on any device with a camera.',
+          'Designate a hybrid coordinator at the venue to manage the in-person booth and coordinate with virtual participants.',
+          'Use video call screen share to show the virtual booth to in-person guests and vice versa for connection.',
+        ],
+        list: [
+          'Share URL with virtual guests pre-event',
+          'Hybrid coordinator at venue',
+          'Video call screen share for connection',
+        ],
+      },
+      {
+        heading: 'Synchronized photo challenges',
+        paragraphs: [
+          'Same prompt, different locations: "Show your coffee setup" or "Strike a power pose." Compare strips side by side for instant connection.',
+          'Virtual background swap: In-person guests use physical props, virtual guests use digital backgrounds. Creative mashup bridging both worlds.',
+          'Time zone toast: Coordinate a simultaneous toast photo across all locations. Capture the global moment in synchronized strips.',
+          'Collaborative strip: Each location takes 2 photos. Compile into one 6-cut or 9-cut grid showing unity across distances.',
+          'Emoji reaction recreation: Virtual guests send emoji reactions. In-person guests recreate them physically. Hilarious cross-location engagement.',
+          'Show and tell: Each location shows something meaningful from their space. Builds personal connection beyond the event agenda.',
+        ],
+      },
+      {
+        heading: 'Best layouts for hybrid events',
+        paragraphs: [
+          '6-Cut Grid: Three photos from venue, three from virtual. Perfect split representation of both experiences.',
+          '9-Cut Photo Dump: Multiple locations, multiple people. Comprehensive hybrid documentation for post-event sharing.',
+          'Square Collage: 1:1 format works for both desktop and mobile screens. Instagram-ready for post-event sharing.',
+          'Story Strip: 9:16 vertical for Instagram Stories showing both perspectives in sequence. Great for real-time updates.',
+        ],
+      },
+      {
+        heading: 'Technical tips for smooth hybrid experience',
+        paragraphs: [
+          'Test camera and microphone for virtual participants 30 minutes before event start to catch issues early.',
+          'Ensure stable internet for the hybrid coordinator managing the venue booth. Hotspot backup recommended.',
+          'Use wired connection for the venue device when possible. Reduces lag during synchronized activities and photo uploads.',
+          'Record the video call session for post-event compilation and memories. Captures reactions you might miss live.',
+          'Assign a virtual co-host to manage the online chat and troubleshoot guest issues while coordinator handles venue.',
+        ],
+      },
+      {
+        heading: 'Post-event hybrid memory sharing',
+        paragraphs: [
+          'Create a shared Google Photos or Dropbox folder for all strips. Virtual and in-person guests upload their downloads.',
+          'Compile a master 9-cut or 12-cut grid showing every participant. Distribute as the official event memory.',
+          'Create a highlight reel video: Sequence strips chronologically with event soundtrack. Share on company intranet or family group.',
+          'Send personalized thank-you strips: Add each guest\'s name and a specific memory from their session. Extra touch for hybrid inclusion.',
+        ],
+        list: [
+          'Shared cloud folder for all strips',
+          'Master collaborative grid compilation',
+          'Highlight reel video with soundtrack',
+          'Personalized thank-you strips',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Do virtual guests need to install anything?',
+        a: 'No. SnapGrid runs in the browser. Just send the link and they\'re ready.',
+      },
+      {
+        q: 'How do we combine virtual and in-person strips?',
+        a: 'Each participant downloads their strip. Coordinator compiles into a shared album or collaborative grid.',
+      },
+      {
+        q: 'What if virtual guests have camera issues?',
+        a: 'They can upload existing photos. The layout engine works with uploaded images too.',
+      },
+    ],
+    related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-booth-on-your-phone'],
+  },
+  {
+    slug: 'photo-booth-lighting-guide',
+    title: 'Photo Booth Lighting Guide: Pro Results with Phone and Ring Light | SnapGrid',
+    description:
+      'Master photo booth lighting with SnapGrid. Ring light setups, natural light tricks, and filter pairing for professional strips without studio equipment.',
+    h1: 'Photo Booth Lighting Guide',
+    category: 'Guides',
+    readingTime: 9,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Lighting Tips',
+    intro:
+      'Great lighting transforms phone photos into professional strips. SnapGrid filters enhance good lighting—learn setups that work for any event and budget.',
+    keyTakeaways: [
+      'Ring light positioning for flattering portraits',
+      'Natural light techniques for outdoor events',
+      'Filter and lighting pairing guide',
+      'Budget-friendly setup under $50',
+    ],
+    sections: [
+      {
+        heading: 'Ring light fundamentals',
+        paragraphs: [
+          'Position ring light directly around the camera lens for even, shadow-free illumination that eliminates harsh facial shadows.',
+          'Set height at eye level or slightly above for most flattering angle. Avoid below-chin lighting that creates unflattering shadows.',
+          'Use dimmable ring light (10-18 inch) for flexibility. Start at 50% power and adjust based on ambient light and skin tones.',
+          'Gold or warm gel attachment adds flattering warmth that pairs beautifully with Portra 400 and Golden Hour filters.',
+        ],
+        list: [
+          'Center camera in ring light',
+          'Eye level or slightly above',
+          'Dimmable 10-18 inch ring',
+          'Warm gel for flattering tones',
+        ],
+      },
+      {
+        heading: 'Natural light for outdoor and window setups',
+        paragraphs: [
+          'Face the window: Position subjects facing large windows for soft, directional light. Avoid backlighting from windows behind subjects.',
+          'Golden hour magic: Shoot 1 hour before sunset for warm, dimensional light that needs minimal filter enhancement.',
+          'Open shade: Use building shadows or tree cover for even, diffused light without harsh contrasts. Perfect for midday events.',
+          'Reflector bounce: White foam board or 5-in-1 reflector fills shadows on the non-window side of faces.',
+        ],
+      },
+      {
+        heading: 'Lighting and filter pairing guide',
+        paragraphs: [
+          'Ring light + Portra 400: Classic professional portrait look. Warm skin tones, gentle highlight roll-off.',
+          'Natural window + Golden Hour: Enhances existing warmth. Perfect for lifestyle and candid strips.',
+          'Open shade + Soft Skin: Evens tones in flat light. Reduces redness and evens texture in diffused conditions.',
+          'Mixed lighting + Vivid: Boosts color separation when light sources have different color temperatures.',
+          'Low light + Noir: Embraces shadows for dramatic, moody strips. Great for evening events.',
+        ],
+      },
+      {
+        heading: 'Budget setup under $50',
+        paragraphs: [
+          '10-inch ring light with stand: $20-30. Includes phone holder and USB power for any outlet or power bank.',
+          'White foam board reflector: $3 at craft store. Doubles as clean background and shadow fill.',
+          'Clip-on phone lens (wide/macro): $10-15. Expands creative options for detail shots and group fits.',
+          'Total: ~$35-48 for complete portable studio that fits in a backpack for events anywhere.',
+        ],
+      },
+      {
+        heading: 'Common lighting mistakes to avoid',
+        paragraphs: [
+          'Overhead ceiling lights: Create raccoon eyes and harsh shadows. Turn them off and use your ring light or window instead.',
+          'Mixed color temperatures: Fluorescent + daylight + tungsten = weird skin tones. Pick one light source and stick with it.',
+          'Backlighting from windows: Subjects become silhouettes. Face the window or use a reflector to bounce light back.',
+          'Too close ring light: Creates hotspots and blown highlights. Keep 2-3 feet distance and dim to 30-50% power.',
+          'Ignoring catchlights: Eyes without catchlights look flat. Position ring light to create visible reflections in eyes.',
+        ],
+        list: [
+          'No overhead ceiling lights',
+          'Single color temperature only',
+          'No window backlighting',
+          'Proper ring light distance',
+          'Check for eye catchlights',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What ring light size is best?',
+        a: '10-12 inch for portability. 14-18 inch for softer light on groups. Both work well.',
+      },
+      {
+        q: 'Can I use phone flash instead?',
+        a: 'Avoid phone flash. Creates harsh shadows, red eye, and uneven exposure. Ring light or natural light only.',
+      },
+      {
+        q: 'Which filter for fluorescent office lighting?',
+        a: 'Soft Skin or Portra 400 counteract green cast. Vivid can work if you want pop over accuracy.',
+      },
+    ],
+    related: ['how-to-take-better-photo-booth-pictures', 'photo-booth-pose-ideas', 'solo-shot-guide', 'photo-booth-on-your-phone'],
+  },
+  {
+    slug: 'photo-booth-props-diy',
+    title: 'DIY Photo Booth Props: Printable Templates and Creative Ideas | SnapGrid',
+    description:
+      'Create custom photo booth props for SnapGrid. Printable templates, themed ideas, and budget-friendly DIY guides for parties, weddings, and events.',
+    h1: 'DIY Photo Booth Props',
+    category: 'Guides',
+    readingTime: 7,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Make Props',
+    intro:
+      'Custom props elevate photo booth strips from generic to memorable. SnapGrid stickers add digital flair—physical props add tactile fun and personality.',
+    keyTakeaways: [
+      'Printable prop templates for instant creation',
+      'Themed prop collections for every occasion',
+      'Budget materials and assembly tips',
+      'Digital + physical prop combination',
+    ],
+    sections: [
+      {
+        heading: 'Essential prop categories',
+        paragraphs: [
+          'Speech bubbles: Classic "Cheers!", "Best Day Ever", "LOL", custom phrases. Print on cardstock, attach to dowels for instant personality.',
+          'Accessories: Mustaches, lips, glasses, hats, crowns, tiaras. Timeless props that work for any event theme and age group.',
+          'Signs and chalkboards: "Just Married", "Team Bride", "Birthday Girl", "Prom 2026", blank for custom messages and inside jokes.',
+          'Themed shapes: Hearts for weddings, stars for NYE, pumpkins for Halloween, diplomas for graduation, champagne bottles for celebrations.',
+          'Character props: Superhero masks, animal ears, pirate hats, princess crowns. Great for kids\' parties and themed events.',
+        ],
+        list: [
+          'Speech bubbles with custom text',
+          'Mustaches, lips, glasses, hats, crowns',
+          'Chalkboard signs for messages',
+          'Themed shapes for occasions',
+          'Character props for kids parties',
+        ],
+      },
+      {
+        heading: 'Printable templates and materials',
+        paragraphs: [
+          'Print on 8.5x11 cardstock (65-110 lb) for durability. Laminate for reuse across multiple events and easy cleaning.',
+          'Attach to 12-inch wooden dowels or bamboo skewers with hot glue or heavy-duty tape for secure hold.',
+          'For hands-free: Use headbands, clip-on mechanisms, or prop sticks with weighted bases for active guests.',
+          'Free templates available on Canva, Etsy, and Pinterest. Search "photo booth props printable free" for instant downloads.',
+          'Design custom templates in Canva using your event colors, logos, and inside jokes for personalized touch.',
+        ],
+      },
+      {
+        heading: 'Combining physical props with SnapGrid stickers',
+        paragraphs: [
+          'Physical props for in-strip fun and tactile engagement. Digital stickers for post-capture enhancement and branding.',
+          'Match physical prop colors to digital sticker palette for cohesive aesthetic across the entire strip.',
+          'Use physical props for texture and dimension. Digital stickers for effects impossible physically (sparkles, animations, text overlays).',
+          'Corporate events: Physical logo props + digital logo stickers = double brand reinforcement in every share.',
+          'Weddings: Physical "Bride/Groom" signs + digital floral stickers = cohesive romantic aesthetic.',
+        ],
+      },
+      {
+        heading: 'Prop storage and transport',
+        paragraphs: [
+          'Store flat in portfolio cases or document boxes. Dowels in PVC pipe tubes or mailing tubes for protection.',
+          'Label boxes by theme: Wedding, Birthday, Corporate, Holiday. Quick setup for recurring events and seasonal parties.',
+          'Travel kit: Collapsible backdrop, prop box, ring light, tripod. Fits in standard carry-on for destination events.',
+          'Inventory checklist: Photograph each prop set. Digital inventory prevents loss and simplifies packing.',
+        ],
+      },
+      {
+        heading: 'Themed prop collections by occasion',
+        paragraphs: [
+          'Wedding: "Just Married", rings, champagne, cake toppers, "She said yes", date signs, floral crowns, bow ties.',
+          'Birthday: Age numbers, "Birthday Queen/King", candles, balloons, gift boxes, party hats, confetti signs.',
+          'Corporate: Logo props, "Team [Name]", mission statement signs, value words, milestone numbers, award shapes.',
+          'Holiday: Santa hats, reindeer antlers, snowflakes, "Naughty/Nice", gift tags, menorah, kinara, countdown numbers.',
+          'Graduation: Caps, diplomas, "Class of [Year]", tassel props, "Future [Career]", school colors, mascot shapes.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What paper weight for props?',
+        a: '65-110 lb cardstock. Standard printer paper (20 lb) tears too easily. Laminate for reuse.',
+      },
+      {
+        q: 'Can I use SnapGrid stickers instead of physical props?',
+        a: 'Yes! Digital stickers work great alone. Combine both for maximum variety and zero cleanup.',
+      },
+      {
+        q: 'How many props per event?',
+        a: '15-20 pieces for 2-hour event. 5-8 speech bubbles, 5-8 accessories, 2-4 themed signs.',
+      },
+    ],
+    related: ['photo-booth-pose-ideas', 'how-to-take-better-photo-booth-pictures', 'solo-shot-guide', 'photo-booth-on-your-phone'],
+  },
+  {
+    slug: 'photo-booth-pricing-guide',
+    title: 'Photo Booth Pricing Guide: Free vs Rental vs DIY Costs Compared | SnapGrid',
+    description:
+      'Compare photo booth costs: traditional rental $500-1500, DIY setup $100-300, SnapGrid free. Complete pricing breakdown for events and businesses.',
+    h1: 'Photo Booth Pricing Guide',
+    category: 'Guides',
+    readingTime: 8,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Free Photobooth',
+    intro:
+      'Photo booth pricing varies wildly from free browser tools to $3000 premium rentals. SnapGrid offers professional features at $0. Here\'s the complete cost breakdown.',
+    keyTakeaways: [
+      'Traditional rental: $500-1500 per event',
+      'DIY hardware setup: $100-500 one-time',
+      'SnapGrid browser photobooth: $0 forever',
+      'Hidden costs to watch for in rentals',
+    ],
+    sections: [
+      {
+        heading: 'Traditional photo booth rental costs',
+        paragraphs: [
+          'Standard 3-hour rental: $500-800. Includes booth, attendant, props, and basic prints.',
+          'Premium packages: $1000-1500+. Adds custom backdrops, green screen, GIF booth, social media station.',
+          'Add-ons that increase cost: Extra hours ($150/hr), travel fees ($2-3/mile), custom strips ($100), digital gallery ($100).',
+          'Typical wedding rental: $800-1200 for 4 hours with prints and digital copies.',
+        ],
+      },
+      {
+        heading: 'DIY photo booth setup costs',
+        paragraphs: [
+          'Hardware one-time: Ring light ($30), tripod ($25), backdrop stand ($40), fabric ($20), props ($30), tablet/phone mount ($20). Total: ~$165.',
+          'Software: Free options like SnapGrid, or paid apps $10-50. SnapGrid provides more layouts and filters than most paid apps.',
+          'Consumables per event: Paper ($15), ink ($25), prop replacements ($10). ~$50/event ongoing.',
+          'Break-even: DIY pays for itself after 2-3 events vs rental costs.',
+        ],
+      },
+      {
+        heading: 'SnapGrid browser photobooth: $0',
+        paragraphs: [
+          'No hardware required beyond any smartphone, tablet, or laptop with camera.',
+          '22 layouts, 45 filters, stickers, captions, PNG + PDF export—all free.',
+          'No watermarks, no signup, no limits, no data collection. Privacy-first by design.',
+          'Works offline after first load. No internet required for photo capture.',
+        ],
+      },
+      {
+        heading: 'Hidden rental costs to watch for',
+        paragraphs: [
+          'Overtime charges: Most contracts charge $150-200 per extra hour. Events often run late beyond scheduled end.',
+          'Travel surcharges: $2-5 per mile outside service radius. Can add $100-300 for rural or distant venues.',
+          'Digital delivery fees: Some charge $50-100 for online gallery or USB drive. SnapGrid includes instant digital free.',
+          'Setup/teardown time: Often not included in rental hours. You pay for booth idle time during transitions.',
+          'Insurance and permits: Some venues require vendor insurance. Adds $100-200 to vendor quote passed to you.',
+          'Power and WiFi: Outdoor venues may need generator rental ($100-200) or dedicated circuit. Venue WiFi often extra.',
+        ],
+      },
+      {
+        heading: 'Total cost of ownership comparison',
+        paragraphs: [
+          'Wedding (4 hours): Rental $800-1200 vs DIY $215 (hardware + consumables) vs SnapGrid $0 + your device.',
+          'Corporate event (3 hours): Rental $600-900 vs DIY $165 + $50 consumables vs SnapGrid $0.',
+          'Birthday party (2 hours): Rental $400-600 vs DIY $165 + $50 consumables vs SnapGrid $0.',
+          'Annual nonprofit gala: Rental $1000+ vs DIY $165 one-time + $50/event vs SnapGrid $0 forever.',
+          '5-year small business marketing: Rental N/A vs DIY $165 + $50x20 events = $1165 vs SnapGrid $0 + content ownership.',
+        ],
+      },
+      {
+        heading: 'When rental might still make sense',
+        paragraphs: [
+          'Zero staffing: Full-service rental includes attendant. DIY and SnapGrid need someone to manage the station.',
+          'Complex green screen: Professional rental has lighting and backdrop systems. DIY requires setup expertise.',
+          'High-volume printing: Rental includes on-site printer. DIY/SnapGrid need separate print solution for instant physical strips.',
+          'Insurance requirements: Some corporate venues mandate vendor insurance. Rental company carries it.',
+          'If budget allows and you want zero involvement: Rental is the only fully hands-off option.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is SnapGrid really completely free?',
+        a: 'Yes. No hidden fees, no premium tier, no trial period. All features free forever.',
+      },
+      {
+        q: 'Can SnapGrid replace a $1000 rental?',
+        a: 'For most events, yes. You provide the device and backdrop. SnapGrid provides the engine, layouts, filters, and export.',
+      },
+      {
+        q: 'What about print quality?',
+        a: 'PDF export at real paper sizes (2x6, 4x6, 3.5x4.5). Take to any print shop for professional quality strips.',
+      },
+    ],
+    related: ['best-online-photo-booths-2026', 'photo-booth-on-your-phone', 'how-to-take-better-photo-booth-pictures', 'solo-shot-guide'],
+  },
 ];
 
 export const blogCategories = Array.from(new Set(blogPosts.map((p) => p.category)));
