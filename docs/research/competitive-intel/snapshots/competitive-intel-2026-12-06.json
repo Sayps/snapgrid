@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-06T15:42:00.950Z",
+  "generatedAt": "2026-12-06T15:53:10.439Z",
   "snapgrid": {
     "multiplayer": true,
     "aiBackgroundRemoval": true,
     "gifBoomerang": true,
     "videoExport": true,
     "communityGallery": true,
+    "communitySocialFeatures": true,
     "doodleMode": true,
     "poseChallenges": true,
     "dualCamera": true,
@@ -17,6 +18,7 @@
     "offlineSupport": true,
     "multiLanguage": true,
     "accessibility": true,
+    "accessibilityAudit": true,
     "faceFilters": true,
     "customStickers": true,
     "stickersDragDrop": true,
@@ -25,6 +27,7 @@
     "whiteLabel": false,
     "analyticsDashboard": false,
     "seasonalTemplates": true,
+    "customFrameBuilder": true,
     "templateCount": 105,
     "layoutCount": 27,
     "filterCount": 43,
@@ -364,12 +367,14 @@
       ],
       "winning": [
         "aiBackgroundRemoval",
+        "communitySocialFeatures",
         "doodleMode",
         "photoShapes",
         "pwa",
         "offlineSupport",
         "multiLanguage",
         "accessibility",
+        "accessibilityAudit",
         "faceFilters",
         "customStickers",
         "stickersDragDrop"
@@ -387,7 +392,8 @@
         "apiAccess",
         "whiteLabel",
         "analyticsDashboard",
-        "seasonalTemplates"
+        "seasonalTemplates",
+        "customFrameBuilder"
       ]
     },
     "bopbooth": {
@@ -396,6 +402,7 @@
       "winning": [
         "multiplayer",
         "videoExport",
+        "communitySocialFeatures",
         "doodleMode",
         "poseChallenges",
         "photoShapes",
@@ -403,8 +410,10 @@
         "offlineSupport",
         "multiLanguage",
         "accessibility",
+        "accessibilityAudit",
         "faceFilters",
-        "customStickers"
+        "customStickers",
+        "customFrameBuilder"
       ],
       "parity": [
         "aiBackgroundRemoval",
@@ -430,6 +439,7 @@
       "winning": [
         "aiBackgroundRemoval",
         "gifBoomerang",
+        "communitySocialFeatures",
         "doodleMode",
         "poseChallenges",
         "dualCamera",
@@ -438,10 +448,12 @@
         "offlineSupport",
         "multiLanguage",
         "accessibility",
+        "accessibilityAudit",
         "faceFilters",
         "customStickers",
         "stickersDragDrop",
-        "apiAccess"
+        "apiAccess",
+        "customFrameBuilder"
       ],
       "parity": [
         "multiplayer",
@@ -463,6 +475,7 @@
         "aiBackgroundRemoval",
         "videoExport",
         "communityGallery",
+        "communitySocialFeatures",
         "doodleMode",
         "poseChallenges",
         "dualCamera",
@@ -470,10 +483,12 @@
         "pwa",
         "offlineSupport",
         "accessibility",
+        "accessibilityAudit",
         "faceFilters",
         "customStickers",
         "stickersDragDrop",
-        "apiAccess"
+        "apiAccess",
+        "customFrameBuilder"
       ],
       "parity": [
         "multiplayer",
@@ -496,6 +511,7 @@
         "aiBackgroundRemoval",
         "gifBoomerang",
         "videoExport",
+        "communitySocialFeatures",
         "doodleMode",
         "poseChallenges",
         "dualCamera",
@@ -507,10 +523,12 @@
         "offlineSupport",
         "multiLanguage",
         "accessibility",
+        "accessibilityAudit",
         "customStickers",
         "stickersDragDrop",
         "apiAccess",
-        "seasonalTemplates"
+        "seasonalTemplates",
+        "customFrameBuilder"
       ],
       "parity": [
         "communityGallery",
@@ -643,41 +661,6 @@
   ],
   "recommendations": [
     {
-      "id": "rec-2",
-      "featureKey": "communitySocialFeatures",
-      "title": "Enhance Community Gallery with Social Features",
-      "priority": "high",
-      "effort": "medium",
-      "impact": "high",
-      "description": "RollBooth has Community Board with featured strips. Add likes, comments, remix, user profiles, weekly features to drive retention and UGC.",
-      "tasks": [
-        "Add like/comment system (localStorage + optional backend)",
-        "Implement \"Remix this strip\" - opens booth with same template",
-        "Add user profile pages with their strips",
-        "Create weekly featured algorithm (engagement-based)",
-        "Add Instagram/TikTok hashtag tracking for submissions",
-        "Add \"Share to Community\" button in export flow"
-      ]
-    },
-    {
-      "id": "rec-3",
-      "featureKey": "accessibilityAudit",
-      "title": "Accessibility Audit & WCAG 2.1 AA Compliance",
-      "priority": "high",
-      "effort": "medium",
-      "impact": "high",
-      "description": "SnapGrid claims accessibility but needs full audit. Zero competitors have this - major competitive advantage for enterprise/education markets.",
-      "tasks": [
-        "Run axe-core audit on all pages",
-        "Fix color contrast issues",
-        "Add keyboard navigation for all features",
-        "Implement screen reader announcements for dynamic content",
-        "Add reduced motion preferences",
-        "Test with NVDA/VoiceOver",
-        "Publish accessibility statement"
-      ]
-    },
-    {
       "id": "rec-4",
       "featureKey": "memeBooth",
       "title": "Add Meme Booth (Pose Recreation)",
@@ -691,22 +674,6 @@
         "Add pose overlay transparency slider",
         "Create \"Meme Booth\" tab in layout selector",
         "Add meme category pages for SEO"
-      ]
-    },
-    {
-      "id": "rec-5",
-      "featureKey": "customFrameBuilder",
-      "title": "Implement Custom Frame Builder (Community Frames)",
-      "priority": "medium",
-      "effort": "medium",
-      "impact": "medium",
-      "description": "RollBooth's \"Build Your Own Frame\" creates community content flywheel. Users design, share, and use each other's frames.",
-      "tasks": [
-        "Build frame editor (borders, patterns, corners, text areas)",
-        "Add frame gallery with community submissions",
-        "Implement frame rating/reporting system",
-        "Add \"Use this frame\" one-click apply",
-        "Create frame builder landing page for SEO"
       ]
     },
     {

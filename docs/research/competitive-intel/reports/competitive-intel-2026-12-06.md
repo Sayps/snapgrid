@@ -17,23 +17,26 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - layouts (+1 more): layouts (+1 more)
 - filters (+2 more): filters (+2 more)
 
-**Winning vs RollBooth (10):**
+**Winning vs RollBooth (12):**
 - aiBackgroundRemoval: AI-powered background removal/replacement (MediaPipe Selfie Segmentation)
+- communitySocialFeatures: communitySocialFeatures
 - doodleMode: Drawing/annotation on photo strips
 - photoShapes: Shape masks (circle, heart, polaroid, rounded)
 - pwa: Progressive Web App with offline support
 - offlineSupport: Full offline functionality via Service Worker
 - multiLanguage: UI translated to 12 languages with hreflang SEO (EN, ES, FR, DE, PT, IT, JA, KO, ZH, HI, AR, RU)
 - accessibility: WCAG 2.1 AA compliance
+- accessibilityAudit: accessibilityAudit
 - faceFilters: AR-style face filters (ears, glasses, makeup)
 - customStickers: User upload custom sticker images
 - stickersDragDrop: Drag, rotate, resize stickers on canvas
 
 ### BopBooth
 
-**Winning vs BopBooth (11):**
+**Winning vs BopBooth (14):**
 - multiplayer: Real-time synchronized photo booths for remote friends/couples
 - videoExport: Export photo strips as MP4/WebM video for social media
+- communitySocialFeatures: communitySocialFeatures
 - doodleMode: Drawing/annotation on photo strips
 - poseChallenges: Guided pose suggestions with visual previews
 - photoShapes: Shape masks (circle, heart, polaroid, rounded)
@@ -41,17 +44,20 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - offlineSupport: Full offline functionality via Service Worker
 - multiLanguage: UI translated to 12 languages with hreflang SEO (EN, ES, FR, DE, PT, IT, JA, KO, ZH, HI, AR, RU)
 - accessibility: WCAG 2.1 AA compliance
+- accessibilityAudit: accessibilityAudit
 - faceFilters: AR-style face filters (ears, glasses, makeup)
 - customStickers: User upload custom sticker images
+- customFrameBuilder: Build your own photo frames
 
 ### LensBooth
 
 **Missing vs LensBooth (1):**
 - layouts (+3 more): layouts (+3 more)
 
-**Winning vs LensBooth (14):**
+**Winning vs LensBooth (17):**
 - aiBackgroundRemoval: AI-powered background removal/replacement (MediaPipe Selfie Segmentation)
 - gifBoomerang: Animated GIF boomerang export
+- communitySocialFeatures: communitySocialFeatures
 - doodleMode: Drawing/annotation on photo strips
 - poseChallenges: Guided pose suggestions with visual previews
 - dualCamera: Simultaneous front+back camera capture (BeReal style)
@@ -60,17 +66,20 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - offlineSupport: Full offline functionality via Service Worker
 - multiLanguage: UI translated to 12 languages with hreflang SEO (EN, ES, FR, DE, PT, IT, JA, KO, ZH, HI, AR, RU)
 - accessibility: WCAG 2.1 AA compliance
+- accessibilityAudit: accessibilityAudit
 - faceFilters: AR-style face filters (ears, glasses, makeup)
 - customStickers: User upload custom sticker images
 - stickersDragDrop: Drag, rotate, resize stickers on canvas
 - apiAccess: Developer API for integrations
+- customFrameBuilder: Build your own photo frames
 
 ### Photobooth-Online
 
-**Winning vs Photobooth-Online (14):**
+**Winning vs Photobooth-Online (17):**
 - aiBackgroundRemoval: AI-powered background removal/replacement (MediaPipe Selfie Segmentation)
 - videoExport: Export photo strips as MP4/WebM video for social media
 - communityGallery: User-generated content wall with social features
+- communitySocialFeatures: communitySocialFeatures
 - doodleMode: Drawing/annotation on photo strips
 - poseChallenges: Guided pose suggestions with visual previews
 - dualCamera: Simultaneous front+back camera capture (BeReal style)
@@ -78,18 +87,21 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - pwa: Progressive Web App with offline support
 - offlineSupport: Full offline functionality via Service Worker
 - accessibility: WCAG 2.1 AA compliance
+- accessibilityAudit: accessibilityAudit
 - faceFilters: AR-style face filters (ears, glasses, makeup)
 - customStickers: User upload custom sticker images
 - stickersDragDrop: Drag, rotate, resize stickers on canvas
 - apiAccess: Developer API for integrations
+- customFrameBuilder: Build your own photo frames
 
 ### IdealPhoto
 
-**Winning vs IdealPhoto (19):**
+**Winning vs IdealPhoto (22):**
 - multiplayer: Real-time synchronized photo booths for remote friends/couples
 - aiBackgroundRemoval: AI-powered background removal/replacement (MediaPipe Selfie Segmentation)
 - gifBoomerang: Animated GIF boomerang export
 - videoExport: Export photo strips as MP4/WebM video for social media
+- communitySocialFeatures: communitySocialFeatures
 - doodleMode: Drawing/annotation on photo strips
 - poseChallenges: Guided pose suggestions with visual previews
 - dualCamera: Simultaneous front+back camera capture (BeReal style)
@@ -101,10 +113,12 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - offlineSupport: Full offline functionality via Service Worker
 - multiLanguage: UI translated to 12 languages with hreflang SEO (EN, ES, FR, DE, PT, IT, JA, KO, ZH, HI, AR, RU)
 - accessibility: WCAG 2.1 AA compliance
+- accessibilityAudit: accessibilityAudit
 - customStickers: User upload custom sticker images
 - stickersDragDrop: Drag, rotate, resize stickers on canvas
 - apiAccess: Developer API for integrations
 - seasonalTemplates: Holiday/event-specific frame packs (Christmas, Halloween, Wedding, etc.)
+- customFrameBuilder: Build your own photo frames
 
 ## Top Opportunities (Features Competitors Have)
 
@@ -184,29 +198,6 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 
 ## Recommendations (Prioritized Roadmap)
 
-### rec-2: Enhance Community Gallery with Social Features
-- **Priority:** high | **Effort:** medium | **Impact:** high
-- RollBooth has Community Board with featured strips. Add likes, comments, remix, user profiles, weekly features to drive retention and UGC.
-- **Tasks:**
-  - [ ] Add like/comment system (localStorage + optional backend)
-  - [ ] Implement "Remix this strip" - opens booth with same template
-  - [ ] Add user profile pages with their strips
-  - [ ] Create weekly featured algorithm (engagement-based)
-  - [ ] Add Instagram/TikTok hashtag tracking for submissions
-  - [ ] Add "Share to Community" button in export flow
-
-### rec-3: Accessibility Audit & WCAG 2.1 AA Compliance
-- **Priority:** high | **Effort:** medium | **Impact:** high
-- SnapGrid claims accessibility but needs full audit. Zero competitors have this - major competitive advantage for enterprise/education markets.
-- **Tasks:**
-  - [ ] Run axe-core audit on all pages
-  - [ ] Fix color contrast issues
-  - [ ] Add keyboard navigation for all features
-  - [ ] Implement screen reader announcements for dynamic content
-  - [ ] Add reduced motion preferences
-  - [ ] Test with NVDA/VoiceOver
-  - [ ] Publish accessibility statement
-
 ### rec-4: Add Meme Booth (Pose Recreation)
 - **Priority:** medium | **Effort:** medium | **Impact:** high
 - RollBooth's Meme Booth is viral: users recreate meme poses side-by-side. Perfect for Gen Z social sharing and TikTok content.
@@ -216,16 +207,6 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
   - [ ] Add pose overlay transparency slider
   - [ ] Create "Meme Booth" tab in layout selector
   - [ ] Add meme category pages for SEO
-
-### rec-5: Implement Custom Frame Builder (Community Frames)
-- **Priority:** medium | **Effort:** medium | **Impact:** medium
-- RollBooth's "Build Your Own Frame" creates community content flywheel. Users design, share, and use each other's frames.
-- **Tasks:**
-  - [ ] Build frame editor (borders, patterns, corners, text areas)
-  - [ ] Add frame gallery with community submissions
-  - [ ] Implement frame rating/reporting system
-  - [ ] Add "Use this frame" one-click apply
-  - [ ] Create frame builder landing page for SEO
 
 ### rec-6: Add Filter Booth (45+ Live Filters)
 - **Priority:** medium | **Effort:** high | **Impact:** high
@@ -302,6 +283,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 | gifBoomerang | ✅ | Animated GIF boomerang export |
 | videoExport | ✅ | Export photo strips as MP4/WebM video for social media |
 | communityGallery | ✅ | User-generated content wall with social features |
+| communitySocialFeatures | ✅ | communitySocialFeatures |
 | doodleMode | ✅ | Drawing/annotation on photo strips |
 | poseChallenges | ✅ | Guided pose suggestions with visual previews |
 | dualCamera | ✅ | Simultaneous front+back camera capture (BeReal style) |
@@ -313,6 +295,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 | offlineSupport | ✅ | Full offline functionality via Service Worker |
 | multiLanguage | ✅ | UI translated to 12 languages with hreflang SEO (EN, ES, FR, DE, PT, IT, JA, KO, ZH, HI, AR, RU) |
 | accessibility | ✅ | WCAG 2.1 AA compliance |
+| accessibilityAudit | ✅ | accessibilityAudit |
 | faceFilters | ✅ | AR-style face filters (ears, glasses, makeup) |
 | customStickers | ✅ | User upload custom sticker images |
 | stickersDragDrop | ✅ | Drag, rotate, resize stickers on canvas |
@@ -321,6 +304,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 | whiteLabel | ❌ | White-label solution for businesses |
 | analyticsDashboard | ❌ | User analytics and insights dashboard |
 | seasonalTemplates | ✅ | Holiday/event-specific frame packs (Christmas, Halloween, Wedding, etc.) |
+| customFrameBuilder | ✅ | Build your own photo frames |
 | templateCount | 105 | Count |
 | layoutCount | 27 | Count |
 | filterCount | 43 | Count |
