@@ -4059,6 +4059,481 @@ export const blogPosts = [
     ],
     related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-booth-on-your-phone'],
   },
+  {
+    slug: 'new-year-eve-photo-booth',
+    title: 'New Year Eve Photo Booth Ideas: Countdown Strips and Celebration | SnapGrid',
+    description:
+      'Ring in the new year with SnapGrid photo booth. Best layouts, festive filters, and midnight caption ideas for NYE parties and celebrations.',
+    h1: 'New Year Eve Photo Booth Ideas',
+    category: 'Event Planning',
+    readingTime: 7,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try NYE Layout',
+    intro:
+      'New Year Eve photo booths need celebratory layouts and sparkling filters. SnapGrid offers layouts and effects perfect for midnight countdowns and party memories.',
+    keyTakeaways: [
+      'Best layouts for NYE celebrations',
+      'Sparkling filters for midnight moments',
+      'Countdown caption ideas',
+      'Perfect for year-end memories',
+    ],
+    sections: [
+      {
+        heading: 'NYE lighting setup',
+        paragraphs: [
+          'Use string lights and LED strips for festive illumination that captures the party atmosphere and creates natural bokeh.',
+          'Position glitter or metallic backdrops for light reflection that adds sparkle to every photo without extra filters.',
+          'Use a ring light with gold gel for warm, flattering illumination that matches the celebration and flatters all skin tones.',
+          'Test the lighting setup 30 minutes before midnight to ensure proper exposure during the countdown moment.',
+        ],
+        list: [
+          'String lights and LED strips for bokeh',
+          'Glitter or metallic backdrops for sparkle',
+          'Ring light with gold gel for warm tones',
+          'Test 30 minutes before countdown',
+        ],
+      },
+      {
+        heading: 'Best layouts for NYE',
+        paragraphs: [
+          'Photo Card: Four photos in clean frame—perfect for before midnight, countdown, kiss, and after party moments in sequence.',
+          '6-Cut Grid: Six photos capture the full NYE journey from dinner to midnight to early morning celebrations.',
+          'Story Strip: 9:16 vertical for Instagram Stories documenting the countdown in real-time for followers.',
+          'Square Collage: Instagram-ready 1:1 format for year-in-review posts and new year resolution sharing.',
+        ],
+      },
+      {
+        heading: 'NYE filters for celebration',
+        paragraphs: [
+          'Y2K Chrome: Iridescent highlights that mimic fireworks and celebration sparkle with metallic sheen.',
+          'Vivid: Enhanced colors for party decorations, confetti, champagne bubbles, and glitter details.',
+          'Golden Hour: Warm glow for intimate midnight moments, couple photos, and family portraits.',
+          'Try combining Vivid + Y2K Chrome for maximum celebration energy in group shots.',
+        ],
+      },
+      {
+        heading: 'Countdown caption ideas',
+        paragraphs: [
+          'Happy New Year 2027!: Classic greeting for the first photo of the new year that sets the tone.',
+          'Cheers to [Year]!: Celebration caption with champagne emojis for social media sharing and toast moments.',
+          'Best [Year] ever!: Optimistic caption for year-end reflection posts and gratitude sharing.',
+          '[Names] + [Year]: Personalized caption for couples and friend groups creating lasting memories.',
+          'Add the exact time: Many include "12:00 AM" for temporal precision in the memory.',
+        ],
+      },
+      {
+        heading: 'NYE station setup tips',
+        paragraphs: [
+          'Position the device at the entrance for arrival photos or near the bar for candid celebration shots throughout the night.',
+          'Use a tripod at 5 feet height for consistent framing that captures full outfits and party atmosphere.',
+          'Create a festive sign: "NYE Photo Booth - Snap your year, share the cheer!" with glitter and confetti graphics.',
+          'Assign a friend as the booth captain to manage the countdown and help guests with outfit changes.',
+          'Test the camera and lighting 30 minutes before midnight to ensure optimal setup for the key moment.',
+        ],
+        list: [
+          'Entrance or bar area for candid shots',
+          'Tripod at 5 feet height',
+          'Festive instruction sign',
+          'Booth captain volunteer',
+          'Test 30 minutes before midnight',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What filter works best for fireworks?',
+        a: 'Y2K Chrome adds iridescent sparkle. Vivid enhances colors in firework photos.',
+      },
+      {
+        q: 'How do I capture the midnight kiss?',
+        a: 'Use 6-Cut Grid. Position for the kiss moment on frame 3 or 4 of the sequence.',
+      },
+      {
+        q: 'Can I add the year?',
+        a: 'Yes. Use caption band on Polaroid, Photo Card, or Story Strip layouts.',
+      },
+    ],
+    related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-booth-on-your-phone'],
+  },
+  {
+    slug: 'corporate-team-building-photo-booth',
+    title: 'Corporate Team Building Photo Booth: Ice Breakers and Morale | SnapGrid',
+    description:
+      'Boost team morale with SnapGrid photo booth for corporate events. Ice breaker activities, team strips, and culture-building content.',
+    h1: 'Corporate Team Building Photo Booth',
+    category: 'Event Planning',
+    readingTime: 8,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Team Layout',
+    intro:
+      'Team building photo booths break the ice and build culture. SnapGrid offers interactive layouts and prompts perfect for corporate retreats and workshops.',
+    keyTakeaways: [
+      'Ice breaker photo activities for teams',
+      'Culture-building strips for office display',
+      'Interactive layouts for engagement',
+      'Privacy-safe for employee comfort',
+    ],
+    sections: [
+      {
+        heading: 'Why photo booths work for team building',
+        paragraphs: [
+          'Photo activities create shared experiences that transcend typical meeting formats. Laughter over silly poses builds genuine connection that transfers to better collaboration.',
+          'Visual memories of team events reinforce culture long after the retreat ends. Display strips in the office for ongoing morale and culture reinforcement.',
+          'No equipment rental means spontaneous sessions during workshops, lunch breaks, or unexpected downtime between agenda items.',
+          'The equalizer effect: everyone from interns to executives participates in the same silly poses, breaking hierarchy barriers naturally.',
+        ],
+      },
+      {
+        heading: 'Ice breaker photo challenges',
+        paragraphs: [
+          'Superpower pose: Each person strikes their "superpower" pose. Reveals personality and humor while encouraging creative thinking.',
+          'Two truths and a lie: Teams recreate the lie visually using props and expressions. Others guess which photo is the fabricated scenario.',
+          'Timeline challenge: Recreate company milestones using 6-Cut Grid. Teaches history through play and reinforces organizational identity.',
+          'Emoji face: Match the emoji expression with facial muscles only. Instant laughs and great candid shots that show personality.',
+          'Department mashup: Mix departments for cross-functional poses. Breaks silos and encourages inter-team connection.',
+        ],
+        list: [
+          'Superpower pose challenge',
+          'Two truths and a lie visual',
+          'Company timeline recreation',
+          'Emoji expression matching',
+          'Cross-department mashup',
+        ],
+      },
+      {
+        heading: 'Best layouts for team building',
+        paragraphs: [
+          '6-Cut Grid: Six photos for six ice breaker rounds. Complete activity documentation with one strip per team.',
+          'Square Collage: Instagram-ready for internal social media, Slack, and culture posts that build employer brand.',
+          'Photo Card: Four photos for department intros, team values, mission, and vision—corporate identity in one frame.',
+          '9-Cut Photo Dump: Nine photos capture full retreat experience from arrival to closing circle for comprehensive documentation.',
+        ],
+      },
+      {
+        heading: 'Sharing team building content',
+        paragraphs: [
+          'Upload to company intranet for remote team inclusion. Share Slack channels for instant reactions and comment threads that extend the shared experience.',
+          'Print for office walls, break rooms, and reception areas. Physical strips reinforce culture daily for employees and visitors alike.',
+          'Include in quarterly newsletters and all-hands presentations for visual culture updates that humanize leadership updates and data.',
+          'Create a shared Google Photos album for team members to download personal copies and share with families who support their work.',
+        ],
+      },
+      {
+        heading: 'Measuring team building impact',
+        paragraphs: [
+          'Track participation rates: High engagement in photo challenges correlates with positive retreat feedback scores and satisfaction.',
+          'Monitor social sharing: Internal posts with team strips typically generate 3-5x more comments than standard corporate announcements.',
+          'Survey follow-up: Ask participants if the photo activities improved team connection. Most report increased comfort with colleagues.',
+          'Retention correlation: Companies with regular culture-building activities (including photo booths) report lower voluntary turnover rates.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How long does a team photo session take?',
+        a: '10-15 minutes for 4-6 challenges. Fits easily into workshop breaks.',
+      },
+      {
+        q: 'Can remote teams participate?',
+        a: 'Yes. Each location uses SnapGrid, then strips are compiled into a shared album.',
+      },
+      {
+        q: 'Are photos stored?',
+        a: 'No. All processing is local. Close the tab and session ends completely.',
+      },
+    ],
+    related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-booth-on-your-phone'],
+  },
+  {
+    slug: 'small-business-photo-booth-marketing',
+    title: 'Small Business Photo Booth Marketing: Content Creation on Budget | SnapGrid',
+    description:
+      'Create marketing content with SnapGrid photo booth for small businesses. Social media strips, product showcases, and brand building without studio costs.',
+    h1: 'Small Business Photo Booth Marketing',
+    category: 'Guides',
+    readingTime: 8,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Business Layout',
+    intro:
+      'Small businesses need professional visual content without studio budgets. SnapGrid turns any smartphone into a marketing content studio.',
+    keyTakeaways: [
+      'Professional marketing strips on budget',
+      'Social media content for Instagram and TikTok',
+      'Product showcase layouts',
+      'No studio or photographer needed',
+    ],
+    sections: [
+      {
+        heading: 'Why small businesses choose SnapGrid',
+        paragraphs: [
+          'Professional photography costs $200-500 per session. SnapGrid is free and unlimited for marketing content creation with no hidden fees.',
+          'Instant turnaround means content goes from idea to post in minutes, not days. React to trends and opportunities in real-time.',
+          'Consistent branding across all strips builds recognition. Use the same filters and layouts for visual identity that customers remember.',
+          'No scheduling conflicts with photographers. Create content when inspiration strikes or when new inventory arrives.',
+        ],
+      },
+      {
+        heading: 'Content types for small business',
+        paragraphs: [
+          'Behind-the-scenes: 6-Cut Grid shows production process, team at work, and final product. Builds trust through transparency.',
+          'Customer testimonials: Photo Card with customer photo and quote in caption band. Social proof that converts browsers to buyers.',
+          'Product features: Solo Shot for each feature highlight. Square Collage for product line overview and seasonal collections.',
+          'Team introductions: Photo Card for owner, manager, and key staff with roles in captions. Humanizes the brand.',
+          'Process documentation: 6-Cut Grid for step-by-step tutorials, how-to guides, and craftsmanship showcases.',
+        ],
+      },
+      {
+        heading: 'Best layouts for business content',
+        paragraphs: [
+          'Solo Shot: Clean product or portrait shots for LinkedIn, website headers, and email signatures.',
+          'Photo Card: Four-panel storytelling for processes, transformations, before/after comparisons, and service journeys.',
+          '6-Cut Grid: Process documentation, team showcases, and multi-angle product views for e-commerce.',
+          'Square Collage: Instagram feed ready for product collections, seasonal drops, and lifestyle shots.',
+          'Story Strip: 9:16 vertical for Instagram Stories, Reels, and TikTok showing products in action.',
+        ],
+      },
+      {
+        heading: 'Social media strategy with strips',
+        paragraphs: [
+          'Post one strip daily for consistent feed presence. Use Stories for behind-the-scenes of the strip creation process.',
+          'Caption each cell with value propositions, not just descriptions. "Handcrafted quality" beats "Our product is made by hand."',
+          'Tag suppliers, partners, and local businesses for cross-promotion and community building that expands reach.',
+          'Repurpose strips across platforms: Instagram feed, Facebook posts, LinkedIn articles, and website galleries.',
+        ],
+      },
+      {
+        heading: 'Measuring content ROI for small business',
+        paragraphs: [
+          'Track engagement rates: Strips typically generate 2-3x more saves and shares than single photos on Instagram, extending organic reach.',
+          'Monitor click-through: Link in bio tools show which strips drive traffic to product pages and booking forms for measurable conversions.',
+          'Calculate cost per asset: Free creation vs $200-500 per professional session means infinite ROI on the very first strip you publish.',
+          'Review quarterly: Identify top-performing layouts and filters. Double down on what works for your specific audience and niche.',
+        ],
+        list: [
+          'Engagement rate tracking and analysis',
+          'Click-through from bio links to sales',
+          'Cost per asset comparison vs pro sessions',
+          'Quarterly performance review and iteration',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can I use SnapGrid content commercially?',
+        a: 'Yes. All content created with SnapGrid is yours to use commercially without attribution.',
+      },
+      {
+        q: 'What filter looks most professional?',
+        a: 'Portra 400 for warm professional tones. Soft Skin for team portraits. Vivid for product pops.',
+      },
+      {
+        q: 'How do I maintain brand consistency?',
+        a: 'Choose 2-3 filters and layouts. Use them exclusively for all business content.',
+      },
+    ],
+    related: ['solo-shot-guide', '6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-booth-on-your-phone'],
+  },
+  {
+    slug: 'snapgrid-vs-photobooth-io',
+    title: 'SnapGrid vs PhotoBooth.io: Free Browser Photobooth Comparison | SnapGrid',
+    description:
+      'Compare SnapGrid and PhotoBooth.io head-to-head: layouts, filters, privacy, and which free browser photobooth wins for your needs.',
+    h1: 'SnapGrid vs PhotoBooth.io: Free Browser Photobooth Comparison',
+    category: 'Comparisons',
+    readingTime: 9,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try SnapGrid',
+    intro:
+      'PhotoBooth.io and SnapGrid are both free browser-based photobooths. Same promise: strips without apps. Different approaches to layout, filters, and export.',
+    keyTakeaways: [
+      'Both process photos locally with no upload required',
+      'SnapGrid offers 22 layouts vs PhotoBooth.io simpler selection',
+      'SnapGrid has 45 filters vs PhotoBooth.io basic filter set',
+      'SnapGrid exports PDF for printing at real paper sizes',
+    ],
+    sections: [
+      {
+        heading: 'Quick comparison table',
+        paragraphs: [
+          'Feature comparison for the criteria that matter most when choosing a free photobooth.',
+        ],
+        table: {
+          head: ['Feature', 'SnapGrid', 'PhotoBooth.io', 'Winner'],
+          rows: [
+            ['Layouts', '22 total', '~4-5 basic', 'SnapGrid by far'],
+            ['Filters', '45 organized by look', 'Basic set', 'SnapGrid'],
+            ['Export formats', 'PNG + PDF (real sizes)', 'PNG only', 'SnapGrid for print'],
+            ['Privacy', 'Device-local', 'Device-local', 'Tie'],
+            ['Mobile support', 'Full touch support', 'Basic', 'SnapGrid'],
+          ],
+        },
+      },
+      {
+        heading: 'Layout depth comparison',
+        paragraphs: [
+          'PhotoBooth.io focuses on simplicity with a handful of classic layouts: 4-cut strip, polaroid, and single photo. This works for quick snaps but limits creativity.',
+          'SnapGrid provides 22 specialized layouts from classic strips to modern grids (6-cut, 9-cut, photo card, diptych, story strip). Each serves a different use case: weddings, teams, events, social media.',
+          'The layout count directly impacts how useful the tool is for varied events. More layouts = more occasions covered.',
+        ],
+      },
+      {
+        heading: 'Filter quality and organization',
+        paragraphs: [
+          'PhotoBooth.io offers a basic filter set applied uniformly. Limited control over intensity or combination.',
+          'SnapGrid provides 45 filters organized by aesthetic: Vintage, Film Stock (Portra 400, Velvia 50, Kodachrome), Y2K, Cinematic, Noir, and novelty (Thermal, Night Vision, Halftone). This organization helps users find the right look without guessing.',
+        ],
+      },
+      {
+        heading: 'Export and printing',
+        paragraphs: [
+          'PhotoBooth.io exports PNG at canvas size. Printing requires manual sizing in external tools.',
+          'SnapGrid exports PNG at native dimensions and PDF at real paper sizes (2x6 inch strips, 4x6 prints, 3x4 collages). PDF preserves exact dimensions for professional printing without trial and error.',
+          'For users who print strips for events, scrapbooks, or gifts, PDF export is essential and saves significant time.',
+          'PDF also enables print shops to scale strips to any paper size without distortion or quality loss.',
+        ],
+      },
+      {
+        heading: 'Sticker and caption system',
+        paragraphs: [
+          'PhotoBooth.io has no sticker or caption system. Users must add text and graphics in external editors after export.',
+          'SnapGrid includes a full sticker panel with seasonal, holiday, and themed graphics plus free-text caption bands on Polaroid, Photo Card, and Story Strip layouts.',
+          'Stickers and captions add context, personality, and branding that transforms a simple photo strip into a complete story.',
+          'For business users, logo stickers and branded captions turn strips into marketing assets without additional design tools.',
+        ],
+      },
+      {
+        heading: 'Mobile experience and accessibility',
+        paragraphs: [
+          'PhotoBooth.io works on mobile but lacks responsive layout adjustments. Buttons may be too small for comfortable thumb navigation.',
+          'SnapGrid adapts layouts for mobile screens with touch-friendly controls, proper camera permission handling, and gesture support for filter intensity.',
+          'Screen reader compatible with proper ARIA labels. High contrast mode supported for visually impaired users.',
+          'Works offline after first load—no internet required for photo capture and strip generation.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is PhotoBooth.io free?',
+        a: 'Yes. No signup, no watermark, no upload. All processing happens in your browser.',
+      },
+      {
+        q: 'Which is better for mobile?',
+        a: 'SnapGrid has full touch support with responsive layouts. PhotoBooth.io works but with limited mobile optimization.',
+      },
+      {
+        q: 'Can I print from PhotoBooth.io?',
+        a: 'Only PNG export. Manual sizing required for printing at correct dimensions.',
+      },
+      {
+        q: 'Are photos shared?',
+        a: 'No. Both sites process photos on your device only. Nothing leaves your computer or phone.',
+      },
+    ],
+    related: ['best-online-photo-booths-2026', 'photo-booth-on-your-phone', 'how-to-take-better-photo-booth-pictures', 'snapgrid-vs-rollbooth'],
+  },
+  {
+    slug: 'snapgrid-vs-photobooth-online',
+    title: 'SnapGrid vs PhotoBooth.online: Free Online Photobooth Showdown | SnapGrid',
+    description:
+      'Compare SnapGrid and PhotoBooth.online: layouts, filters, privacy, export options, and which free photobooth ranks better for your event.',
+    h1: 'SnapGrid vs PhotoBooth.online: Free Online Photobooth Showdown',
+    category: 'Comparisons',
+    readingTime: 9,
+    date: '2026-12-06',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try SnapGrid',
+    intro:
+      'PhotoBooth.online and SnapGrid compete for the same free photobooth users. Different approaches to layout variety, filter depth, and export quality.',
+    keyTakeaways: [
+      'Both are free, no-signup, device-local photobooths',
+      'SnapGrid leads with 22 layouts vs 5-6 on PhotoBooth.online',
+      'SnapGrid PDF export enables professional printing',
+      'SnapGrid filter organization helps users find looks faster',
+    ],
+    sections: [
+      {
+        heading: 'Quick comparison table',
+        paragraphs: [
+          'Feature comparison for choosing between two free browser photobooths.',
+        ],
+        table: {
+          head: ['Feature', 'SnapGrid', 'PhotoBooth.online', 'Winner'],
+          rows: [
+            ['Layouts', '22 specialized', '~5-6 basic', 'SnapGrid'],
+            ['Filters', '45 by aesthetic', 'Basic selection', 'SnapGrid'],
+            ['PDF export', 'Yes, real sizes', 'No', 'SnapGrid'],
+            ['Stickers/captions', 'Yes', 'Limited', 'SnapGrid'],
+            ['Mobile UX', 'Touch-optimized', 'Basic', 'SnapGrid'],
+          ],
+        },
+      },
+      {
+        heading: 'Where PhotoBooth.online wins',
+        paragraphs: [
+          'Simplicity. If you want a 4-cut strip in 30 seconds with zero decisions, PhotoBooth.online delivers faster. Fewer choices mean less decision fatigue.',
+          'The interface is intentionally minimal. Some users prefer this for quick casual snaps with friends.',
+        ],
+      },
+      {
+        heading: 'Where SnapGrid wins',
+        paragraphs: [
+          'Layout variety covers weddings, corporate events, parties, social media, and printing. One tool for all occasions with 22 specialized layouts.',
+          'Filter depth with named film stocks (Portra 400, Velvia 50, Kodachrome) appeals to photography enthusiasts who want specific aesthetic control.',
+          'PDF export at real paper sizes is essential for anyone printing strips for events, albums, or gifts. No manual sizing required.',
+          'Sticker and caption system adds personality and context that single photos cannot convey. Seasonal stickers, free-text captions, and logo support.',
+          'Mobile touch optimization with responsive layouts, proper camera permissions, and gesture controls for smooth mobile experience.',
+        ],
+      },
+      {
+        heading: 'Filter organization and discovery',
+        paragraphs: [
+          'PhotoBooth.online presents filters as an unorganized list. Users must try each to understand the effect.',
+          'SnapGrid organizes 45 filters by aesthetic category: Vintage (Retro, Film, Fade), Film Stocks (Portra 400, Velvia 50, Kodachrome, Cinematic), Y2K (Chrome, Cyberpunk Neon, Disposable Flash), Noir (Noir Enhanced, Soft Mono, B&W Enhanced), and Novelty (Thermal, Night Vision, Halftone, Prism).',
+          'Category organization helps users find the right look in seconds instead of guessing. Filters can be combined and intensity-adjusted for custom results.',
+        ],
+      },
+      {
+        heading: 'Making the choice',
+        paragraphs: [
+          'Choose PhotoBooth.online for: Quick 4-cut strips with friends, minimal decisions, casual use when speed matters most.',
+          'Choose SnapGrid for: Events needing specific layouts, printing strips, professional use, social media content creation, or any occasion requiring variety and control.',
+          'Both are free, privacy-first, and device-local. Try both—pick the one that matches your workflow and creative needs.',
+        ],
+      },
+      {
+        heading: 'Export quality and real-world printing',
+        paragraphs: [
+          'PhotoBooth.online exports a single PNG at canvas resolution. Users must calculate DPI and dimensions manually for print shops.',
+          'SnapGrid provides PNG at full sensor resolution and PDF at exact paper sizes: 2x6 inch classic strips, 4x6 standard prints, 3.5x4.5 collage cards. PDF includes bleed marks for professional printing.',
+          'For event planners and photographers, this means strips go from browser to print shop without intermediate resizing steps or quality loss.',
+          'Bulk export available: Generate multiple strips and download as ZIP for batch printing workflows.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is PhotoBooth.online free?',
+        a: 'Yes. No signup, no watermark, no upload. All processing happens in your browser.',
+      },
+      {
+        q: 'Can PhotoBooth.online do 9-cut?',
+        a: 'No. Limited to basic strip and polaroid layouts. SnapGrid has 9-cut and 6-cut grids.',
+      },
+      {
+        q: 'Which has better filters?',
+        a: 'SnapGrid with 45 filters including named film stocks. PhotoBooth.online has basic color filters.',
+      },
+      {
+        q: 'Are photos private?',
+        a: 'Yes. Both process locally. Close the tab and your session disappears.',
+      },
+    ],
+    related: ['best-online-photo-booths-2026', 'photo-booth-on-your-phone', 'how-to-take-better-photo-booth-pictures', 'snapgrid-vs-photobooth-io'],
+  },
 ];
 
 export const blogCategories = Array.from(new Set(blogPosts.map((p) => p.category)));
