@@ -3784,6 +3784,97 @@ export const blogPosts = [
     ],
     related: ['6-cut-grid-photobooth', 'photo-booth-pose-ideas', 'photo-booth-on-your-phone', 'solo-shot-guide'],
   },
+  {
+    slug: 'christmas-photo-booth-ideas',
+    title: 'Christmas Photo Booth Ideas: Holiday Strips with Festive Filters | SnapGrid',
+    description:
+      'Create Christmas photo booth strips with SnapGrid. Holiday filters, festive stickers, and seasonal layouts for Christmas parties and family gatherings.',
+    h1: 'Christmas Photo Booth Ideas',
+    category: 'Event Planning',
+    readingTime: 6,
+    date: '2026-12-05',
+    ctaHref: '/photobooth',
+    ctaLabel: 'Try Christmas Layout',
+    intro:
+      'Christmas photo booths need warm, festive layouts and holiday filters. SnapGrid offers holiday-themed stickers and filters perfect for family gatherings.',
+    keyTakeaways: [
+      'Christmas filters for festive glow',
+      'Holiday stickers: trees, gifts, snowflakes',
+      'Best layouts for family groups',
+      'Perfect for sharing holiday memories',
+    ],
+    sections: [
+      {
+        heading: 'Holiday lighting setup',
+        paragraphs: [
+          'Warm white Christmas lights create soft, flattering illumination. Position lights behind or beside the device.',
+          'Avoid direct flash on shiny ornaments. They reflect light unevenly and create hotspots.',
+          'String lights in the background add bokeh that enhances the holiday atmosphere.',
+        ],
+      },
+      {
+        heading: 'Best layouts for Christmas',
+        paragraphs: [
+          'Photo Card: Four photos in clean frame—perfect for family groupings and parents with multiple children. The bordered look feels like a holiday card.',
+          '6-Cut Grid: Six photos capture Santa visits, cookie decorating, gift opening moments, and family reactions in sequence.',
+          'Polaroid: Single photo with caption band for family signatures and holiday greetings on physical cards.',
+          'Diptych: Two photos side by side for before-and-after Christmas morning setups and decorations.',
+        ],
+      },
+      {
+        heading: 'Christmas filters and stickers',
+        paragraphs: [
+          'Warm filters like Golden Hour or Vintage enhance holiday lighting naturally with skin tone warmth.',
+          'Snowflake stickers fall gently across the frame for winter magic and seasonal charm.',
+          'Gift box and ribbon stickers add playful holiday touches that reflect traditional Christmas decor.',
+          'Christmas tree and star stickers frame the final photo beautifully and complete the holiday aesthetic.',
+          'Try the Y2K Chrome filter for iridescent highlights on ornaments and festive sparkle effects.',
+        ],
+      },
+      {
+        heading: 'Caption ideas for Christmas strips',
+        paragraphs: [
+          'Merry Christmas 2026: Classic holiday greeting for family archives that lasts the entire year.',
+          '[Family Name] Holiday 2026: Personalize for family photo collections and yearly tradition documentation.',
+          'Best Christmas Ever!: Fun caption for social media sharing and instant memory capture.',
+          'Add the date: Many families include "Dec 25, 2026" for yearly tradition tracking and timeline building.',
+          'Use emojis: 🎄🎅✨ add visual celebration that matches the holiday theme.',
+        ],
+      },
+      {
+        heading: 'Christmas party station setup',
+        paragraphs: [
+          'Set up near the Christmas tree for natural bokeh from tree lights. Position the device facing the tree for best effect and warm background glow that enhances skin tones.',
+          'Use warm white LED strips behind the backdrop for even, flattering illumination on faces without harsh shadows or overexposure that washes out details.',
+          'Create a simple sign: "Christmas Photo Booth - Check your camera, take 4 photos, enjoy!" in holiday fonts to guide guests through the process.',
+          'Place a small table nearby with extra batteries and a timer for uninterrupted operation throughout the party duration.',
+          'Have a volunteer manage the station and help guests with the countdown process when needed for smooth operation.',
+          'Test the setup before guests arrive to ensure proper lighting and device functionality for optimal results.',
+        ],
+        list: [
+          'Near Christmas tree for bokeh',
+          'Warm white LED strips',
+          'Holiday font instruction sign',
+          'Backup batteries and timer',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What filter makes Christmas lights pop?',
+        a: 'Golden Hour filter adds warmth. Y2K Chrome creates iridescent highlights on ornaments.',
+      },
+      {
+        q: 'How do I avoid glare on shiny gifts?',
+        a: 'Use natural or ambient lighting. Position subjects 3-4 feet from gifts.',
+      },
+      {
+        q: 'Can I add our family name?',
+        a: 'Yes. Use caption band on Polaroid, Photo Card, or Story Strip layouts.',
+      },
+    ],
+    related: ['photo-booth-on-your-phone', 'how-to-take-better-photo-booth-pictures', 'solo-shot-guide', 'photo-booth-pose-ideas'],
+  },
 ];
 
 export const blogCategories = Array.from(new Set(blogPosts.map((p) => p.category)));
