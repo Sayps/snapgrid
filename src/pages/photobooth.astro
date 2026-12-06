@@ -120,6 +120,15 @@ import Layout from '../layouts/Layout.astro';
             <path d="M16 7l4 5-4 5"></path>
           </svg>
         </button>
+        <!-- Dual Camera toggle button (BeReal style) -->
+        <button id="dual-cam-toggle-btn" class="absolute top-3 left-12 z-30 btn-icon" aria-label="Toggle dual camera (BeReal style)" aria-pressed="false" title="Dual Cam">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="8" height="8" rx="1"></rect>
+            <rect x="14" y="2" width="8" height="8" rx="1"></rect>
+            <rect x="2" y="14" width="8" height="8" rx="1"></rect>
+            <rect x="14" y="14" width="8" height="8" rx="1"></rect>
+          </svg>
+        </button>
         <!-- Sound toggle button (Tucked inside camera box top-right) -->
         <button id="sound-toggle-btn" class="absolute top-3 right-3 z-30 btn-icon" aria-label="Toggle sound" aria-pressed="false">
           <svg id="sound-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -128,6 +137,8 @@ import Layout from '../layouts/Layout.astro';
           </svg>
         </button>
         <video id="camera-display" class="w-full h-full object-cover" playsinline muted></video>
+        <!-- Dual camera: back camera feed (hidden by default) -->
+        <video id="camera-display-back" class="absolute inset-0 w-full h-full object-cover hidden" playsinline muted></video>
         
         <!-- Camera overlay for effects -->
         <canvas id="camera-overlay" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
@@ -868,6 +879,8 @@ import Layout from '../layouts/Layout.astro';
   const uploadBtn = document.getElementById('upload-btn');
   const uploadInput = document.getElementById('upload-input');
   const mirrorToggleBtn = document.getElementById('mirror-toggle-btn');
+  const dualCamToggleBtn = document.getElementById('dual-cam-toggle-btn');
+  const cameraDisplayBack = document.getElementById('camera-display-back');
   const countdownSelector = document.getElementById('countdown-selector');
   const captureControls = document.getElementById('capture-controls');
   const retakeRow = document.getElementById('retake-row');
@@ -1357,6 +1370,162 @@ import Layout from '../layouts/Layout.astro';
     }
   }
 
+  // Dual Camera (BeReal style) - front + back camera simultaneously
+  let backCameraStream = null;
+  
+  async function setupDualCamera() {
+    if (!state.duoMode) {
+      // Clean up back camera if it exists
+      if (backCameraStream) {
+        backCameraStream.getTracks().forEach(track => track.stop());
+        backCameraStream = null;
+      }
+      cameraDisplayBack.classList.add('hidden');
+      cameraDisplayBack.srcObject = null;
+      dualCamToggleBtn.classList.remove('bg-[var(--color-primary)]', 'text-white');
+      dualCamToggleBtn.setAttribute('aria-pressed', 'false');
+      return;
+    }
+    
+    try {
+      // Request back camera
+      backCameraStream = await navigator.mediaDevices.getUserMedia({
+        video: { facingMode: 'environment', width: { ideal: 1280 }, height: { ideal: 960 } },
+        audio: false
+      });
+      
+      cameraDisplayBack.srcObject = backCameraStream;
+      await cameraDisplayBack.play();
+      cameraDisplayBack.classList.remove('hidden');
+      
+      // Show both cameras side by side (stack vertically for mobile)
+      cameraContainer.style.display = 'flex';
+      cameraContainer.style.flexDirection = 'column';
+      video.style.flex = '1';
+      cameraDisplayBack.style.flex = '1';
+      
+      dualCamToggleBtn.classList.add('bg-[var(--color-primary)]', 'text-white');
+      dualCamToggleBtn.setAttribute('aria-pressed', 'true');
+      
+      // Adjust layout for dual camera
+      cameraContainer.classList.add('dual-cam-active');
+      
+    } catch (err) {
+      console.error('Back camera access denied:', err);
+      state.duoMode = false;
+      showToast('Back camera not available. Using front camera only.');
+      setupDualCamera();
+    }
+  }
+  
+  async function captureDualPhoto() {
+    if (!video || !video.videoWidth) return;
+    
+    playSound('shutter');
+    
+    // Flash effect on both cameras
+    const flash1 = document.createElement('div');
+    flash1.className = 'absolute inset-0 bg-white z-30 pointer-events-none';
+    flash1.style.animation = 'flash 0.1s ease-out';
+    cameraContainer.appendChild(flash1);
+    setTimeout(() => flash1.remove(), 100);
+    
+    if (state.duoMode && cameraDisplayBack && cameraDisplayBack.videoWidth) {
+      const flash2 = document.createElement('div');
+      flash2.className = 'absolute inset-0 bg-white z-30 pointer-events-none';
+      flash2.style.animation = 'flash 0.1s ease-out';
+      cameraDisplayBack.parentElement?.appendChild(flash2);
+      setTimeout(() => flash2.remove(), 100);
+    }
+    
+    // Capture front camera
+    const frontCanvas = document.createElement('canvas');
+    frontCanvas.width = video.videoWidth;
+    frontCanvas.height = video.videoHeight;
+    const frontCtx = frontCanvas.getContext('2d');
+    
+    if (state.mirror) {
+      frontCtx.translate(frontCanvas.width, 0);
+      frontCtx.scale(-1, 1);
+    }
+    frontCtx.drawImage(video, 0, 0);
+    frontCtx.setTransform(1, 0, 0, 1, 0, 0);
+    
+    // Apply filter if set
+    if (state.filter !== 'none' && filters[state.filter]) {
+      const filterCanvas = document.createElement('canvas');
+      filterCanvas.width = frontCanvas.width;
+      filterCanvas.height = frontCanvas.height;
+      const filterCtx = filterCanvas.getContext('2d');
+      filterCtx.filter = filters[state.filter].css;
+      filterCtx.drawImage(frontCanvas, 0, 0);
+      frontCtx.drawImage(filterCanvas, 0, 0);
+    }
+    
+    const frontDataUrl = frontCanvas.toDataURL('image/png');
+    
+    // Capture back camera if in dual mode
+    let backDataUrl = null;
+    if (state.duoMode && cameraDisplayBack && cameraDisplayBack.videoWidth) {
+      const backCanvas = document.createElement('canvas');
+      backCanvas.width = cameraDisplayBack.videoWidth;
+      backCanvas.height = cameraDisplayBack.videoHeight;
+      const backCtx = backCanvas.getContext('2d');
+      
+      // Back camera is not mirrored
+      backCtx.drawImage(cameraDisplayBack, 0, 0);
+      
+      // Apply same filter
+      if (state.filter !== 'none' && filters[state.filter]) {
+        const filterCanvas = document.createElement('canvas');
+        filterCanvas.width = backCanvas.width;
+        filterCanvas.height = backCanvas.height;
+        const filterCtx = filterCanvas.getContext('2d');
+        filterCtx.filter = filters[state.filter].css;
+        filterCtx.drawImage(backCanvas, 0, 0);
+        backCtx.drawImage(filterCanvas, 0, 0);
+      }
+      
+      backDataUrl = backCanvas.toDataURL('image/png');
+    }
+    
+    // Add photos to state (front first, then back)
+    state.photos.push(frontDataUrl);
+    state.photoPan.push({ x: 0, y: 0 });
+    state.photoZoom.push(1);
+    
+    if (backDataUrl) {
+      state.photos.push(backDataUrl);
+      state.photoPan.push({ x: 0, y: 0 });
+      state.photoZoom.push(1);
+    }
+    
+    state.currentShot = state.photos.length;
+    updateShotCounter();
+    
+    // Show preview
+    await showPhotoPreview(frontDataUrl);
+    
+    if (backDataUrl) {
+      await showPhotoPreview(backDataUrl);
+    }
+    
+    if (state.photos.length >= state.totalShots) {
+      await showResults();
+    }
+  }
+  
+  function showToast(message) {
+    const toast = document.createElement('div');
+    toast.className = 'fixed bottom-6 left-1/2 -translate-x-1/2 bg-[var(--color-text)] text-[var(--color-bg)] px-6 py-3 rounded-xl shadow-xl z-50 animate-slide-up';
+    toast.textContent = message;
+    document.body.appendChild(toast);
+    setTimeout(() => {
+      toast.classList.add('animate-fade-out');
+      setTimeout(() => toast.remove(), 300);
+    }, 2000);
+  }
+  
   function loadSounds() {
     const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
     
@@ -1635,7 +1804,13 @@ import Layout from '../layouts/Layout.astro';
   }
 
   function setupEventListeners() {
-    captureBtn?.addEventListener('click', capturePhoto);
+    captureBtn?.addEventListener('click', () => {
+      if (state.duoMode) {
+        captureDualPhoto();
+      } else {
+        capturePhoto();
+      }
+    });
     retakeBtn?.addEventListener('click', retakePhoto);
     keepBtn?.addEventListener('click', keepPhoto);
     downloadBtn?.addEventListener('click', downloadStrip);
@@ -1649,6 +1824,12 @@ import Layout from '../layouts/Layout.astro';
     mirrorToggleBtn?.addEventListener('click', () => {
       state.mirror = !state.mirror;
       applyMirror();
+    });
+
+    // Dual Camera (BeReal style) toggle
+    dualCamToggleBtn?.addEventListener('click', async () => {
+      state.duoMode = !state.duoMode;
+      await setupDualCamera();
     });
 
     // Countdown length selector
@@ -2501,7 +2682,11 @@ import Layout from '../layouts/Layout.astro';
     document.addEventListener('keydown', (e) => {
       if (e.code === 'Space' && !controlsPanel.classList.contains('hidden')) {
         e.preventDefault();
-        capturePhoto();
+        if (state.duoMode) {
+          captureDualPhoto();
+        } else {
+          capturePhoto();
+        }
       }
     });
     
@@ -4166,6 +4351,19 @@ import Layout from '../layouts/Layout.astro';
     state.filter = 'none';
     state.frameColor = 'classic';
     state.cameraEffect = 'none';
+    // Reset dual camera state
+    state.duoMode = false;
+    if (backCameraStream) {
+      backCameraStream.getTracks().forEach(track => track.stop());
+      backCameraStream = null;
+    }
+    cameraDisplayBack.classList.add('hidden');
+    cameraDisplayBack.srcObject = null;
+    cameraContainer.style.display = '';
+    cameraContainer.style.flexDirection = '';
+    cameraContainer.classList.remove('dual-cam-active');
+    dualCamToggleBtn.classList.remove('bg-[var(--color-primary)]', 'text-white');
+    dualCamToggleBtn.setAttribute('aria-pressed', 'false');
     // Reset card mode state
     state.cardMode = false;
     state.cardSize = 'classic';
