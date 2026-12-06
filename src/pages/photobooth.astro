@@ -2714,6 +2714,7 @@ import Layout from '../layouts/Layout.astro';
         state.photoPan = [];
         state.photoZoom = [];
         state.drawings = [];
+        state.stickerPositions = [];
         cameraContainer.classList.remove('hidden');
         setCameraControlsVisible(true);
         playOverlay.classList.add('hidden');
@@ -3540,6 +3541,20 @@ import Layout from '../layouts/Layout.astro';
       });
     }
     
+    // Draw stickers on this card
+    if (state.stickerPositions && state.stickerPositions[index]) {
+      state.stickerPositions[index].forEach(sticker => {
+        ctx.save();
+        ctx.translate(photoX + (sticker.x / 100) * photoW, photoY + (sticker.y / 100) * photoH);
+        ctx.rotate((sticker.rotation || 0) * Math.PI / 180);
+        ctx.font = `${sticker.size || 60}px Arial`;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(sticker.emoji, 0, 0);
+        ctx.restore();
+      });
+    }
+    
     return cardCanvas;
   }
 
@@ -3603,6 +3618,7 @@ import Layout from '../layouts/Layout.astro';
     await renderResultsStrip();
     renderRetakeButtons();
     resultsPanel.classList.remove('hidden');
+    setupStickerInteraction();
   }
 
   // ---- Uploaded photos (read locally, never uploaded to a server) ----
@@ -3852,8 +3868,8 @@ import Layout from '../layouts/Layout.astro';
   }
 
   function addStickerToPhoto(photoIndex, sticker) {
-    if (!state.drawings[photoIndex]) state.drawings[photoIndex] = [];
-    state.drawings[photoIndex].push({
+    if (!state.stickerPositions[photoIndex]) state.stickerPositions[photoIndex] = [];
+    state.stickerPositions[photoIndex].push({
       ...sticker,
       x: 50,
       y: 50,
@@ -3868,10 +3884,284 @@ import Layout from '../layouts/Layout.astro';
     // This would re-render the photo with stickers applied
   }
 
+  // Drag & Drop Sticker System (inspired by Photobooth-io and BopBooth)
+  let dragSticker = null;
+  let dragStickerElement = null;
+  let dragOffsetX = 0;
+  let dragOffsetY = 0;
+  let isDraggingSticker = false;
+  let selectedStickerIndex = -1;
+  let selectedStickerPhotoIndex = -1;
+  const resultsStripContainer = document.getElementById('results-strip-container');
+  const resultsStripCanvas = document.getElementById('results-strip-canvas');
+  
+  // Initialize sticker positions array
+  function initStickerPositions() {
+    if (!state.stickerPositions || state.stickerPositions.length !== state.photos.length) {
+      state.stickerPositions = state.photos.map(() => []);
+    }
+  }
+  
+  function openStickerModal() {
+    initStickerPositions();
+    const stickerPhotoSelector = document.getElementById('sticker-photo-selector');
+    const stickerGrid = document.getElementById('sticker-grid');
+    const stickerModal = document.getElementById('sticker-modal');
+    
+    // Build photo selector
+    stickerPhotoSelector.innerHTML = state.photos.map((_, i) => `
+      <button data-photo-index="${i}" class="w-16 h-16 rounded-lg border-2 border-[var(--color-border)] overflow-hidden flex-shrink-0 ${i === 0 ? 'border-[var(--color-primary)]' : ''}" aria-label="Photo ${i + 1}">
+        <img src="${state.photos[i]}" alt="Photo ${i + 1}" class="w-full h-full object-cover">
+      </button>
+    `).join('');
+    
+    let selectedPhotoIndex = 0;
+    stickerPhotoSelector.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        selectedPhotoIndex = parseInt(btn.dataset.photoIndex);
+        stickerPhotoSelector.querySelectorAll('button').forEach(b => b.classList.toggle('border-[var(--color-primary)]', b === btn));
+      });
+    });
+    
+    stickerGrid.innerHTML = stickers.map(s => `
+      <button data-sticker="${s.id}" class="w-14 h-14 rounded-xl border-2 border-[var(--color-border)] hover:border-[var(--color-primary)] transition-colors flex items-center justify-center text-3xl cursor-grab active:cursor-grabbing" aria-label="${s.name}" draggable="true">
+        ${s.emoji}
+      </button>
+    `).join('');
+    
+    // Add drag start handlers
+    stickerGrid.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('dragstart', (e) => {
+        const stickerId = btn.dataset.sticker;
+        const stickerData = stickers.find(s => s.id === stickerId);
+        if (stickerData) {
+          dragSticker = { ...stickerData, photoIndex: selectedPhotoIndex };
+          e.dataTransfer.setData('text/plain', stickerId);
+          e.dataTransfer.effectAllowed = 'copy';
+          btn.classList.add('opacity-50');
+        }
+      });
+      btn.addEventListener('dragend', (e) => {
+        btn.classList.remove('opacity-50');
+      });
+      btn.addEventListener('click', () => {
+        const stickerId = btn.dataset.sticker;
+        const stickerData = stickers.find(s => s.id === stickerId);
+        if (stickerData) {
+          addStickerToPhoto(selectedPhotoIndex, stickerData);
+          stickerModal.classList.add('hidden');
+        }
+      });
+    });
+    
+    stickerModal.classList.remove('hidden');
+  }
+  
+  function addStickerToPhoto(photoIndex, sticker) {
+    if (!state.stickerPositions[photoIndex]) state.stickerPositions[photoIndex] = [];
+    const newSticker = {
+      ...sticker,
+      x: 50, // percentage
+      y: 50,
+      size: 60,
+      rotation: 0
+    };
+    state.stickerPositions[photoIndex].push(newSticker);
+    renderResultsStrip();
+  }
+  
+  // Set up drop zone on results canvas
+  if (resultsStripContainer) {
+    resultsStripContainer.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      e.dataTransfer.dropEffect = 'copy';
+      resultsStripContainer.classList.add('bg-[var(--color-primary)]/5');
+    });
+    
+    resultsStripContainer.addEventListener('dragleave', (e) => {
+      if (!resultsStripContainer.contains(e.relatedTarget)) {
+        resultsStripContainer.classList.remove('bg-[var(--color-primary)]/5');
+      }
+    });
+    
+    resultsStripContainer.addEventListener('drop', (e) => {
+      e.preventDefault();
+      resultsStripContainer.classList.remove('bg-[var(--color-primary)]/5');
+      
+      const stickerId = e.dataTransfer.getData('text/plain');
+      if (stickerId && dragSticker) {
+        const stickerData = stickers.find(s => s.id === stickerId);
+        if (stickerData) {
+          // Calculate position relative to the photo cell
+          const rect = resultsStripContainer.getBoundingClientRect();
+          const layoutConfig = layouts[state.layout];
+          const stripWidth = 1200;
+          const stripHeight = layoutConfig.aspect === '1/1' ? 1200 : layoutConfig.aspect === '16/9' ? 675 : 1600;
+          const scaleX = rect.width / stripWidth;
+          const scaleY = rect.height / stripHeight;
+          
+          const dropX = (e.clientX - rect.left) / scaleX;
+          const dropY = (e.clientY - rect.top) / scaleY;
+          
+          // Find which photo cell this corresponds to
+          const grid = layoutConfig.grid;
+          const cellWidth = stripWidth / Math.max(...grid);
+          const cellHeight = (stripHeight - (state.caption ? Math.max(80, Math.round(stripHeight * 0.075)) : 0)) / grid.length;
+          
+          let photoIndex = 0;
+          for (let row = 0; row < grid.length; row++) {
+            const cols = grid[row];
+            for (let col = 0; col < cols; col++) {
+              if (photoIndex >= state.photos.length) break;
+              const x = col * cellWidth;
+              const y = row * cellHeight;
+              if (dropX >= x && dropX <= x + cellWidth && dropY >= y && dropY <= y + cellHeight) {
+                // Add sticker at relative position within this cell
+                const relX = ((dropX - x) / cellWidth) * 100;
+                const relY = ((dropY - y) / cellHeight) * 100;
+                addStickerToPhotoAtPosition(photoIndex, stickerData, relX, relY);
+                return;
+              }
+              photoIndex++;
+            }
+          }
+        }
+      }
+      dragSticker = null;
+    });
+  }
+  
+  function addStickerToPhotoAtPosition(photoIndex, sticker, x, y) {
+    if (!state.stickerPositions[photoIndex]) state.stickerPositions[photoIndex] = [];
+    const newSticker = {
+      ...sticker,
+      x: Math.max(0, Math.min(100, x)),
+      y: Math.max(0, Math.min(100, y)),
+      size: 60,
+      rotation: 0
+    };
+    state.stickerPositions[photoIndex].push(newSticker);
+    renderResultsStrip();
+  }
+  
+  // Sticker manipulation on results canvas
+  function setupStickerInteraction() {
+    if (!resultsStripCanvas) return;
+    
+    resultsStripCanvas.addEventListener('mousedown', (e) => {
+      if (state.cardMode) return; // Only for strip mode
+      const rect = resultsStripCanvas.getBoundingClientRect();
+      const layoutConfig = layouts[state.layout];
+      const stripWidth = 1200;
+      const stripHeight = layoutConfig.aspect === '1/1' ? 1200 : layoutConfig.aspect === '16/9' ? 675 : 1600;
+      const scaleX = rect.width / stripWidth;
+      const scaleY = rect.height / stripHeight;
+      
+      const clickX = (e.clientX - rect.left) / scaleX;
+      const clickY = (e.clientY - rect.top) / scaleY;
+      
+      // Check if clicking on a sticker
+      const grid = layoutConfig.grid;
+      const cellWidth = stripWidth / Math.max(...grid);
+      const captionBand = state.caption ? Math.max(80, Math.round(stripHeight * 0.075)) : 0;
+      const cellHeight = (stripHeight - captionBand) / grid.length;
+      
+      let photoIndex = 0;
+      for (let row = 0; row < grid.length; row++) {
+        const cols = grid[row];
+        for (let col = 0; col < cols; col++) {
+          if (photoIndex >= state.photos.length) break;
+          const cellX = col * cellWidth;
+          const cellY = row * cellHeight;
+          
+          if (state.stickerPositions[photoIndex]) {
+            state.stickerPositions[photoIndex].forEach((sticker, stickerIdx) => {
+              const stickerX = cellX + (sticker.x / 100) * cellWidth;
+              const stickerY = cellY + (sticker.y / 100) * cellHeight;
+              const stickerSize = sticker.size;
+              
+              const dist = Math.sqrt((clickX - stickerX) ** 2 + (clickY - stickerY) ** 2);
+              if (dist < stickerSize) {
+                selectedStickerIndex = stickerIdx;
+                selectedStickerPhotoIndex = photoIndex;
+                isDraggingSticker = true;
+                dragOffsetX = clickX - stickerX;
+                dragOffsetY = clickY - stickerY;
+                resultsStripCanvas.style.cursor = 'grabbing';
+                return;
+              }
+            });
+          }
+          photoIndex++;
+        }
+      }
+    });
+    
+    resultsStripCanvas.addEventListener('mousemove', (e) => {
+      if (!isDraggingSticker || selectedStickerIndex < 0) return;
+      
+      const rect = resultsStripCanvas.getBoundingClientRect();
+      const layoutConfig = layouts[state.layout];
+      const stripWidth = 1200;
+      const stripHeight = layoutConfig.aspect === '1/1' ? 1200 : layoutConfig.aspect === '16/9' ? 675 : 1600;
+      const scaleX = rect.width / stripWidth;
+      const scaleY = rect.height / stripHeight;
+      
+      const clickX = (e.clientX - rect.left) / scaleX;
+      const clickY = (e.clientY - rect.top) / scaleY;
+      
+      const grid = layoutConfig.grid;
+      const cellWidth = stripWidth / Math.max(...grid);
+      const captionBand = state.caption ? Math.max(80, Math.round(stripHeight * 0.075)) : 0;
+      const cellHeight = (stripHeight - captionBand) / grid.length;
+      
+      let photoIndex = 0;
+      for (let row = 0; row < grid.length; row++) {
+        const cols = grid[row];
+        for (let col = 0; col < cols; col++) {
+          if (photoIndex >= state.photos.length) break;
+          const cellX = col * cellWidth;
+          const cellY = row * cellHeight;
+          
+          if (photoIndex === selectedStickerPhotoIndex) {
+            const newX = ((clickX - cellX - dragOffsetX) / cellWidth) * 100;
+            const newY = ((clickY - cellY - dragOffsetY) / cellHeight) * 100;
+            
+            if (state.stickerPositions[photoIndex] && state.stickerPositions[photoIndex][selectedStickerIndex]) {
+              state.stickerPositions[photoIndex][selectedStickerIndex].x = Math.max(0, Math.min(100, newX));
+              state.stickerPositions[photoIndex][selectedStickerIndex].y = Math.max(0, Math.min(100, newY));
+              renderResultsStrip();
+            }
+          }
+          photoIndex++;
+        }
+      }
+    });
+    
+    resultsStripCanvas.addEventListener('mouseup', () => {
+      if (isDraggingSticker) {
+        isDraggingSticker = false;
+        selectedStickerIndex = -1;
+        selectedStickerPhotoIndex = -1;
+        resultsStripCanvas.style.cursor = 'default';
+      }
+    });
+    
+    resultsStripCanvas.addEventListener('mouseleave', () => {
+      if (isDraggingSticker) {
+        isDraggingSticker = false;
+        selectedStickerIndex = -1;
+        selectedStickerPhotoIndex = -1;
+        resultsStripCanvas.style.cursor = 'default';
+      }
+    });
+  }
+  
   function resetPhotobooth() {
     state.photos = [];
     state.currentShot = 0;
     state.drawings = [];
+    state.stickerPositions = [];
     state.dateOverlay = null;
     state.filter = 'none';
     state.frameColor = 'classic';
@@ -4055,12 +4345,13 @@ import Layout from '../layouts/Layout.astro';
         }
         ctx.restore();
         
-        if (state.drawings[photoIndex]) {
-          state.drawings[photoIndex].forEach(sticker => {
+        // Draw stickers (from drag & drop system)
+        if (state.stickerPositions && state.stickerPositions[photoIndex]) {
+          state.stickerPositions[photoIndex].forEach(sticker => {
             ctx.save();
             ctx.translate(x + (sticker.x / 100) * w, y + (sticker.y / 100) * h);
-            ctx.rotate(sticker.rotation * Math.PI / 180);
-            ctx.font = `${sticker.size}px Arial`;
+            ctx.rotate((sticker.rotation || 0) * Math.PI / 180);
+            ctx.font = `${sticker.size || 60}px Arial`;
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
             ctx.fillText(sticker.emoji, 0, 0);
