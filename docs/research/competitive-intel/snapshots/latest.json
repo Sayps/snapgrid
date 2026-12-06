@@ -1,0 +1,714 @@
+{
+  "generatedAt": "2026-12-06T04:42:00.127Z",
+  "snapgrid": {
+    "multiplayer": false,
+    "aiBackgroundRemoval": true,
+    "gifBoomerang": true,
+    "videoExport": false,
+    "communityGallery": true,
+    "doodleMode": true,
+    "poseChallenges": true,
+    "dualCamera": true,
+    "photoShapes": true,
+    "watermark": true,
+    "instagramExports": true,
+    "printFeature": true,
+    "pwa": true,
+    "offlineSupport": true,
+    "multiLanguage": false,
+    "accessibility": true,
+    "faceFilters": true,
+    "customStickers": true,
+    "stickersDragDrop": true,
+    "subscription": false,
+    "apiAccess": true,
+    "whiteLabel": false,
+    "analyticsDashboard": false,
+    "layoutCount": 22,
+    "filterCount": 43,
+    "stickerCount": 70,
+    "blogPostCount": 54
+  },
+  "competitors": {
+    "rollbooth": {
+      "name": "RollBooth",
+      "baseUrl": "https://rollbooth.com",
+      "paths": [
+        "/",
+        "/layout",
+        "/filter-cam",
+        "/polaroid-booth",
+        "/layout?tab=strips",
+        "/layout?tab=memes",
+        "/layout?tab=frames",
+        "/community-board",
+        "/blog",
+        "/photobooth-online",
+        "/gen-z-photobooth",
+        "/vintage-photobooth",
+        "/photostrip-maker",
+        "/grid-maker",
+        "/build-frame",
+        "/flames-ticket",
+        "/about"
+      ],
+      "features": {
+        "multiplayer": true,
+        "aiBackgroundRemoval": false,
+        "gifBoomerang": true,
+        "videoExport": true,
+        "communityGallery": true,
+        "doodleMode": false,
+        "poseChallenges": true,
+        "dualCamera": true,
+        "photoShapes": false,
+        "watermark": true,
+        "instagramExports": true,
+        "printFeature": true,
+        "pwa": false,
+        "offlineSupport": false,
+        "multiLanguage": false,
+        "accessibility": false,
+        "faceFilters": false,
+        "customStickers": false,
+        "stickersDragDrop": false,
+        "subscription": true,
+        "apiAccess": true,
+        "whiteLabel": false,
+        "analyticsDashboard": false
+      },
+      "layoutCount": 28,
+      "filterCount": 45,
+      "stickerCount": 70,
+      "blogPostCount": 50
+    },
+    "bopbooth": {
+      "name": "BopBooth",
+      "baseUrl": "https://bopbooth.com",
+      "paths": [
+        "/",
+        "/app.html",
+        "/customize.html",
+        "/korean-4-cut.html",
+        "/polaroid-maker.html",
+        "/photo-dump-grid.html",
+        "/aesthetic-photo-filters.html",
+        "/features.html",
+        "/about.html",
+        "/contact.html",
+        "/privacy.html",
+        "/terms.html",
+        "/blog"
+      ],
+      "features": {
+        "multiplayer": false,
+        "aiBackgroundRemoval": true,
+        "gifBoomerang": true,
+        "videoExport": false,
+        "communityGallery": true,
+        "doodleMode": false,
+        "poseChallenges": false,
+        "dualCamera": true,
+        "photoShapes": false,
+        "watermark": true,
+        "instagramExports": true,
+        "printFeature": true,
+        "pwa": false,
+        "offlineSupport": false,
+        "multiLanguage": false,
+        "accessibility": false,
+        "faceFilters": false,
+        "customStickers": false,
+        "stickersDragDrop": true,
+        "subscription": false,
+        "apiAccess": true,
+        "whiteLabel": false,
+        "analyticsDashboard": false
+      },
+      "layoutCount": 17,
+      "filterCount": 27,
+      "stickerCount": 70,
+      "blogPostCount": 25
+    },
+    "lensbooth": {
+      "name": "LensBooth",
+      "baseUrl": "https://lensbooth.app",
+      "paths": [
+        "/",
+        "/booth",
+        "/studio",
+        "/studio/world",
+        "/studio/build-together",
+        "/studio/cassette",
+        "/studio/letters",
+        "/studio/radio",
+        "/strips",
+        "/blog",
+        "/blog/photo-strip-sizes-and-dimensions",
+        "/blog/why-we-built-shared-booth",
+        "/blog/photo-booth-pose-ideas",
+        "/blog/virtual-date-ideas",
+        "/blog/how-to-host-a-virtual-photo-booth-party",
+        "/blog/how-to-create-photo-strips-online",
+        "/blog/what-is-a-virtual-photo-booth",
+        "/blog/photo-booth-filters-explained",
+        "/blog/10-creative-photo-strip-ideas",
+        "/blog/how-to-print-photo-strips-at-home",
+        "/about",
+        "/contact",
+        "/privacy",
+        "/terms"
+      ],
+      "features": {
+        "multiplayer": true,
+        "aiBackgroundRemoval": false,
+        "gifBoomerang": false,
+        "videoExport": true,
+        "communityGallery": true,
+        "doodleMode": false,
+        "poseChallenges": false,
+        "dualCamera": false,
+        "photoShapes": false,
+        "watermark": true,
+        "instagramExports": true,
+        "printFeature": true,
+        "pwa": false,
+        "offlineSupport": false,
+        "multiLanguage": false,
+        "accessibility": false,
+        "faceFilters": false,
+        "customStickers": false,
+        "stickersDragDrop": false,
+        "subscription": false,
+        "apiAccess": false,
+        "whiteLabel": false,
+        "analyticsDashboard": false
+      },
+      "layoutCount": 12,
+      "filterCount": 10,
+      "stickerCount": 20,
+      "blogPostCount": 30
+    },
+    "photoboothOnline": {
+      "name": "Photobooth-Online",
+      "baseUrl": "https://www.photobooth-online.com",
+      "paths": [
+        "/",
+        "/capture",
+        "/templates",
+        "/christmas-photo-booth",
+        "/cute-photo-booth",
+        "/life4cutsusa-online",
+        "/graduation-photo-booth",
+        "/barbie-photo-booth",
+        "/instagram-story-photo-strips",
+        "/birthday-photo-booth",
+        "/film-strip-maker",
+        "/black-and-white-photo-booth",
+        "/wedding-photo-booth",
+        "/y2k-photo-booth",
+        "/polaroid-maker",
+        "/photo-booth-iphone",
+        "/halloween-photo-booth",
+        "/long-distance-photo-booth",
+        "/blog",
+        "/about",
+        "/contact",
+        "/privacy",
+        "/terms",
+        "/picapica-alternative"
+      ],
+      "features": {
+        "multiplayer": true,
+        "aiBackgroundRemoval": false,
+        "gifBoomerang": false,
+        "videoExport": false,
+        "communityGallery": false,
+        "doodleMode": false,
+        "poseChallenges": false,
+        "dualCamera": false,
+        "photoShapes": false,
+        "watermark": true,
+        "instagramExports": true,
+        "printFeature": true,
+        "pwa": false,
+        "offlineSupport": false,
+        "multiLanguage": true,
+        "accessibility": false,
+        "faceFilters": false,
+        "customStickers": false,
+        "stickersDragDrop": false,
+        "subscription": false,
+        "apiAccess": false,
+        "whiteLabel": false,
+        "analyticsDashboard": false
+      },
+      "layoutCount": 15,
+      "filterCount": 20,
+      "stickerCount": 50,
+      "blogPostCount": 40,
+      "languages": [
+        "en",
+        "zh",
+        "zh-TW",
+        "jp",
+        "ko",
+        "th",
+        "vi",
+        "id",
+        "ms",
+        "fil",
+        "hi-IN",
+        "fr",
+        "de"
+      ]
+    },
+    "idealphoto": {
+      "name": "IdealPhoto",
+      "baseUrl": "https://idealphoto.net",
+      "paths": [
+        "/",
+        "/online-photobooth",
+        "/blog",
+        "/blog/best-online-photobooth-2026"
+      ],
+      "features": {
+        "multiplayer": false,
+        "aiBackgroundRemoval": false,
+        "gifBoomerang": false,
+        "videoExport": false,
+        "communityGallery": true,
+        "doodleMode": false,
+        "poseChallenges": false,
+        "dualCamera": false,
+        "photoShapes": false,
+        "watermark": false,
+        "instagramExports": false,
+        "printFeature": false,
+        "pwa": false,
+        "offlineSupport": false,
+        "multiLanguage": false,
+        "accessibility": false,
+        "faceFilters": true,
+        "customStickers": false,
+        "stickersDragDrop": false,
+        "subscription": false,
+        "apiAccess": false,
+        "whiteLabel": false,
+        "analyticsDashboard": false
+      },
+      "layoutCount": 8,
+      "filterCount": 15,
+      "stickerCount": 30,
+      "blogPostCount": 20
+    }
+  },
+  "gaps": {
+    "rollbooth": {
+      "name": "RollBooth",
+      "missing": [
+        "multiplayer",
+        "videoExport",
+        "subscription",
+        "layouts (+6 more)",
+        "filters (+2 more)"
+      ],
+      "winning": [
+        "aiBackgroundRemoval",
+        "doodleMode",
+        "photoShapes",
+        "pwa",
+        "offlineSupport",
+        "accessibility",
+        "faceFilters",
+        "customStickers",
+        "stickersDragDrop"
+      ],
+      "parity": [
+        "gifBoomerang",
+        "communityGallery",
+        "poseChallenges",
+        "dualCamera",
+        "watermark",
+        "instagramExports",
+        "printFeature",
+        "multiLanguage",
+        "apiAccess",
+        "whiteLabel",
+        "analyticsDashboard"
+      ]
+    },
+    "bopbooth": {
+      "name": "BopBooth",
+      "missing": [],
+      "winning": [
+        "doodleMode",
+        "poseChallenges",
+        "photoShapes",
+        "pwa",
+        "offlineSupport",
+        "accessibility",
+        "faceFilters",
+        "customStickers"
+      ],
+      "parity": [
+        "multiplayer",
+        "aiBackgroundRemoval",
+        "gifBoomerang",
+        "videoExport",
+        "communityGallery",
+        "dualCamera",
+        "watermark",
+        "instagramExports",
+        "printFeature",
+        "multiLanguage",
+        "stickersDragDrop",
+        "subscription",
+        "apiAccess",
+        "whiteLabel",
+        "analyticsDashboard"
+      ]
+    },
+    "lensbooth": {
+      "name": "LensBooth",
+      "missing": [
+        "multiplayer",
+        "videoExport"
+      ],
+      "winning": [
+        "aiBackgroundRemoval",
+        "gifBoomerang",
+        "doodleMode",
+        "poseChallenges",
+        "dualCamera",
+        "photoShapes",
+        "pwa",
+        "offlineSupport",
+        "accessibility",
+        "faceFilters",
+        "customStickers",
+        "stickersDragDrop",
+        "apiAccess"
+      ],
+      "parity": [
+        "communityGallery",
+        "watermark",
+        "instagramExports",
+        "printFeature",
+        "multiLanguage",
+        "subscription",
+        "whiteLabel",
+        "analyticsDashboard"
+      ]
+    },
+    "photoboothOnline": {
+      "name": "Photobooth-Online",
+      "missing": [
+        "multiplayer",
+        "multiLanguage"
+      ],
+      "winning": [
+        "aiBackgroundRemoval",
+        "gifBoomerang",
+        "communityGallery",
+        "doodleMode",
+        "poseChallenges",
+        "dualCamera",
+        "photoShapes",
+        "pwa",
+        "offlineSupport",
+        "accessibility",
+        "faceFilters",
+        "customStickers",
+        "stickersDragDrop",
+        "apiAccess"
+      ],
+      "parity": [
+        "videoExport",
+        "watermark",
+        "instagramExports",
+        "printFeature",
+        "subscription",
+        "whiteLabel",
+        "analyticsDashboard"
+      ]
+    },
+    "idealphoto": {
+      "name": "IdealPhoto",
+      "missing": [],
+      "winning": [
+        "aiBackgroundRemoval",
+        "gifBoomerang",
+        "doodleMode",
+        "poseChallenges",
+        "dualCamera",
+        "photoShapes",
+        "watermark",
+        "instagramExports",
+        "printFeature",
+        "pwa",
+        "offlineSupport",
+        "accessibility",
+        "customStickers",
+        "stickersDragDrop",
+        "apiAccess"
+      ],
+      "parity": [
+        "multiplayer",
+        "videoExport",
+        "communityGallery",
+        "multiLanguage",
+        "faceFilters",
+        "subscription",
+        "whiteLabel",
+        "analyticsDashboard"
+      ]
+    }
+  },
+  "opportunities": [
+    {
+      "feature": "multiplayer",
+      "competitorCount": 3,
+      "priority": "high",
+      "description": "Real-time synchronized photo booths for remote friends/couples"
+    },
+    {
+      "feature": "videoExport",
+      "competitorCount": 2,
+      "priority": "medium",
+      "description": "Export photo strips as MP4/WebM video for social media"
+    },
+    {
+      "feature": "subscription",
+      "competitorCount": 1,
+      "priority": "low",
+      "description": "Premium tier with advanced features"
+    },
+    {
+      "feature": "layouts (+6 more)",
+      "competitorCount": 1,
+      "priority": "low",
+      "description": "layouts (+6 more)"
+    },
+    {
+      "feature": "filters (+2 more)",
+      "competitorCount": 1,
+      "priority": "low",
+      "description": "filters (+2 more)"
+    },
+    {
+      "feature": "multiLanguage",
+      "competitorCount": 1,
+      "priority": "low",
+      "description": "UI translated to 10+ languages with hreflang SEO"
+    }
+  ],
+  "threats": [
+    {
+      "feature": "multiplayer/remote booth",
+      "competitors": [
+        "rollbooth",
+        "lensbooth",
+        "photoboothOnline"
+      ],
+      "impact": "high",
+      "description": "Real-time synchronized multi-user photo booths are a major differentiator for long-distance use cases",
+      "effort": "high"
+    },
+    {
+      "feature": "video export",
+      "competitors": [
+        "rollbooth",
+        "lensbooth"
+      ],
+      "impact": "medium",
+      "description": "Video export for social media (Reels/TikTok) is increasingly expected",
+      "effort": "medium"
+    },
+    {
+      "feature": "multi-language support",
+      "competitors": [
+        "photoboothOnline"
+      ],
+      "impact": "medium",
+      "description": "12+ languages significantly expands addressable market",
+      "effort": "medium"
+    },
+    {
+      "feature": "3D virtual world / avatars",
+      "competitors": [
+        "lensbooth"
+      ],
+      "impact": "low",
+      "description": "LensBooth World is a unique moat - 3D cities with photobooth kiosks",
+      "effort": "very high"
+    },
+    {
+      "feature": "build together / collaborative 3D",
+      "competitors": [
+        "lensbooth"
+      ],
+      "impact": "low",
+      "description": "Real-time collaborative 3D scene building with voice chat",
+      "effort": "very high"
+    },
+    {
+      "feature": "voice messages (cassette/letters)",
+      "competitors": [
+        "lensbooth"
+      ],
+      "impact": "low",
+      "description": "Audio-based keepsakes (cassette tapes, voice letters)",
+      "effort": "medium"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-1",
+      "title": "Add Multiplayer/Remote Booth Support",
+      "priority": "high",
+      "effort": "high",
+      "impact": "high",
+      "description": "Implement WebRTC-based synchronized photo capture for 2-4 users. This is the #1 feature gap vs RollBooth and LensBooth.",
+      "tasks": [
+        "Set up WebRTC signaling server",
+        "Implement room creation/join flow",
+        "Synchronize countdown across clients",
+        "Compose multi-user strip on each client",
+        "Add QR code invite sharing"
+      ]
+    },
+    {
+      "id": "rec-2",
+      "title": "Add Video Export (MP4/WebM)",
+      "priority": "high",
+      "effort": "medium",
+      "impact": "high",
+      "description": "Export photo strips as animated videos for Reels/TikTok. Use MediaRecorder API or WASM ffmpeg.",
+      "tasks": [
+        "Design video timeline (strip -> animation)",
+        "Add music/background audio options",
+        "Implement WebM/MP4 export",
+        "Add Instagram Reels 9:16 preset",
+        "Add TikTok 9:16 preset"
+      ]
+    },
+    {
+      "id": "rec-3",
+      "title": "Implement Multi-Language Support (i18n)",
+      "priority": "medium",
+      "effort": "medium",
+      "impact": "medium",
+      "description": "Add 10+ languages starting with Korean, Japanese, Spanish, French, Portuguese. Photobooth-Online has 12 languages.",
+      "tasks": [
+        "Set up i18n framework (astro-i18next or custom)",
+        "Extract all UI strings",
+        "Translate to priority languages",
+        "Add language switcher with flag icons",
+        "Implement hreflang SEO tags",
+        "Add RTL support for Arabic/Hebrew"
+      ]
+    },
+    {
+      "id": "rec-4",
+      "title": "Add Seasonal/Event Templates",
+      "priority": "medium",
+      "effort": "low",
+      "impact": "medium",
+      "description": "RollBooth and BopBooth have strong seasonal templates (Christmas, Halloween, Birthday, Wedding, Graduation).",
+      "tasks": [
+        "Design 12+ seasonal frame packs",
+        "Add template selector in UI",
+        "Create seasonal landing pages for SEO",
+        "Add auto-suggest based on date"
+      ]
+    },
+    {
+      "id": "rec-5",
+      "title": "Enhance Community Gallery with Social Features",
+      "priority": "medium",
+      "effort": "low",
+      "impact": "medium",
+      "description": "Add comments, likes, remix button, user profiles, and weekly featured strips like RollBooth.",
+      "tasks": [
+        "Add like/comment system (localStorage + optional backend)",
+        "Implement \"Remix this strip\" feature",
+        "Add user profile pages",
+        "Create weekly featured algorithm",
+        "Add Instagram/TikTok tag tracking"
+      ]
+    },
+    {
+      "id": "rec-6",
+      "title": "Add Pose Challenge / Guide System",
+      "priority": "high",
+      "effort": "low",
+      "impact": "high",
+      "description": "SnapGrid already has pose challenges - enhance with visual guides, pose categories, and difficulty ratings.",
+      "tasks": [
+        "Add pose preview images",
+        "Categorize poses (solo, couple, group, funny, aesthetic)",
+        "Add \"pose of the day\" rotation",
+        "Create pose guide blog posts for SEO"
+      ]
+    },
+    {
+      "id": "rec-7",
+      "title": "Add Print Optimization Features",
+      "priority": "medium",
+      "effort": "low",
+      "impact": "medium",
+      "description": "Enhance print feature with bleed margins, crop marks, print preview, and paper size templates.",
+      "tasks": [
+        "Add 2x6, 3.5x4.5, 4x6, 5x7 print presets",
+        "Show bleed/safe area overlay",
+        "Add crop marks option",
+        "Generate print-ready PDF at 300 DPI"
+      ]
+    },
+    {
+      "id": "rec-8",
+      "title": "Implement AI Theme Generation",
+      "priority": "medium",
+      "effort": "medium",
+      "impact": "high",
+      "description": "Use generative AI to create custom frames/filters from text prompts. Unique differentiator.",
+      "tasks": [
+        "Integrate Stable Diffusion or similar via API",
+        "Build prompt interface in Frame tab",
+        "Add style presets (vintage, anime, cyberpunk, etc.)",
+        "Cache generated assets locally"
+      ]
+    },
+    {
+      "id": "rec-9",
+      "title": "Add Analytics Dashboard for Users",
+      "priority": "low",
+      "effort": "medium",
+      "impact": "low",
+      "description": "Personal analytics: strips created, filters used, most popular layouts, export formats.",
+      "tasks": [
+        "Design privacy-first local analytics",
+        "Add dashboard page",
+        "Show fun stats and achievements",
+        "Add export data option"
+      ]
+    },
+    {
+      "id": "rec-10",
+      "title": "Accessibility Audit & WCAG 2.1 AA Compliance",
+      "priority": "high",
+      "effort": "medium",
+      "impact": "high",
+      "description": "SnapGrid claims accessibility but needs full audit. RollBooth and others lack this - competitive advantage.",
+      "tasks": [
+        "Run axe-core audit on all pages",
+        "Fix color contrast issues",
+        "Add keyboard navigation for all features",
+        "Implement screen reader announcements",
+        "Add reduced motion preferences",
+        "Test with NVDA/VoiceOver"
+      ]
+    }
+  ]
+}
