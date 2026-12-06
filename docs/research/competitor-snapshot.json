@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-06T04:27:29.297Z",
+  "takenAt": "2026-12-06T04:34:19.079Z",
   "sites": {
     "SnapGrid": {
       "name": "SnapGrid",
@@ -27,7 +27,9 @@
         "face-filters": true,
         "white-label": true,
         "offline-support": true,
-        "dual-camera": true
+        "dual-camera": true,
+        "pwa": true,
+        "offline_support": true
       },
       "pages": {
         "/": {
@@ -525,7 +527,9 @@
         "privacy-first": true,
         "templates-themes": true,
         "api-access": true,
-        "subscription": true
+        "subscription": true,
+        "pwa": true,
+        "offline_support": true
       },
       "newContent": [],
       "designPatterns": [
@@ -534,7 +538,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#f68583"
+            "#235056"
           ],
           "fonts": []
         },
@@ -543,7 +547,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#acdfd9"
+            "#324147"
           ],
           "fonts": []
         },
@@ -552,7 +556,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#95e6e0"
+            "#077472"
           ],
           "fonts": []
         },
@@ -561,7 +565,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#b0c3c5"
+            "#dcafa9"
           ],
           "fonts": []
         },
@@ -570,7 +574,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#f28187"
+            "#bbc8ce"
           ],
           "fonts": []
         },
@@ -579,7 +583,7 @@
           "colors": [
             "#0e0e0f",
             "#1a1612",
-            "#b1c2c4"
+            "#b6c5c3"
           ],
           "fonts": []
         }
@@ -885,7 +889,8 @@
         "multiplayer-remote": true,
         "templates-themes": true,
         "subscription": true,
-        "offline-support": true
+        "offline-support": true,
+        "offline_support": true
       },
       "newContent": [
         {
@@ -1449,7 +1454,9 @@
         "pose-challenges": true,
         "templates-themes": true,
         "api-access": true,
-        "community-gallery": true
+        "community-gallery": true,
+        "pwa": true,
+        "offline_support": true
       },
       "newContent": [],
       "designPatterns": [

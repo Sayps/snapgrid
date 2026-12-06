@@ -293,6 +293,19 @@ async function probeSite(site) {
     }
   }
   
+  // Check for PWA manifest
+  const manifestRes = await get(new URL('/manifest.webmanifest', site.origin).href);
+  if (manifestRes.ok) {
+    results.features.pwa = true;
+    results.features.offline_support = true;
+  }
+  
+  // Check for service worker
+  const swRes = await get(new URL('/sw.js', site.origin).href);
+  if (swRes.ok) {
+    results.features.offline_support = true;
+  }
+  
   return results;
 }
 
@@ -330,6 +343,19 @@ async function probeUs() {
       pages[blogUrl] = { url: `https://sayps.github.io${blogUrl}`, wordCount: stripTags(blogHtml).split(/\s+/).filter(Boolean).length, features: blogFeatures };
       for (const [key, val] of Object.entries(blogFeatures)) if (val) allFeatures[key] = true;
     }
+  }
+  
+  // Check for PWA manifest
+  const manifestPath = path.join(dist, 'manifest.webmanifest');
+  if (fs.existsSync(manifestPath)) {
+    allFeatures.pwa = true;
+    allFeatures.offline_support = true;
+  }
+  
+  // Check for service worker
+  const swPath = path.join(dist, 'sw.js');
+  if (fs.existsSync(swPath)) {
+    allFeatures.offline_support = true;
   }
   
   return {
