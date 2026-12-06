@@ -90,6 +90,28 @@ import Layout from '../layouts/Layout.astro';
     <!-- Camera Access Section -->
     <div id="camera-section" class="flex-1 flex flex-col items-center justify-start pt-8 pb-8 px-4 relative">
 
+      <!-- Template Selector Bar (Seasonal/Event Templates) -->
+      <div id="template-selector-bar" class="w-full max-w-[min(26rem,39vh)] mx-auto mb-4">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-semibold uppercase tracking-wider text-[var(--color-text-secondary)]">Templates</span>
+          <button id="template-toggle-btn" class="btn-icon" aria-label="Toggle template selector" aria-expanded="false" title="Templates">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+          </button>
+        </div>
+        <!-- Category Tabs -->
+        <div id="template-category-tabs" class="flex gap-1 overflow-x-auto pb-2 scrollbar-hide mb-2" role="tablist" aria-label="Template categories">
+          <!-- Category tabs injected by JS -->
+        </div>
+        <div id="template-selector" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide hidden">
+          <!-- Template options injected by JS -->
+        </div>
+        <!-- Swipe hint for horizontal scrolling -->
+        <div id="template-swipe-hint" class="mt-2 flex items-center justify-center gap-1 text-xs font-medium text-[var(--color-text-secondary)] opacity-100 transition-opacity duration-300 hidden">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="animate-pulse"><line x1="5" y1="12" x2="19" y2="12"/><line x1="12" y1="5" x2="12" y2="19"/></svg>
+          <span class="animate-pulse">Swipe sideways for more templates</span>
+        </div>
+      </div>
+
       <!-- Layout Selector Bar -->
       <div id="layout-selector-bar" class="w-full max-w-[min(26rem,39vh)] mx-auto mb-6">
         <div class="flex items-center justify-between mb-2">
@@ -949,6 +971,7 @@ import Layout from '../layouts/Layout.astro';
     totalShots: 4,
     currentShot: 0,
     layout: 'classic',
+    template: null, // Seasonal/event template
     frameStyle: 'classic',
     frameColor: 'white',
     filter: 'none',
@@ -3052,6 +3075,11 @@ import Layout from '../layouts/Layout.astro';
   const resetBtn = document.getElementById('reset-btn');
   const layoutSelector = document.getElementById('layout-selector');
   const layoutToggleBtn = document.getElementById('layout-toggle-btn');
+  const templateSelectorBar = document.getElementById('template-selector-bar');
+  const templateSelector = document.getElementById('template-selector');
+  const templateCategoryTabs = document.getElementById('template-category-tabs');
+  const templateToggleBtn = document.getElementById('template-toggle-btn');
+  const templateSwipeHint = document.getElementById('template-swipe-hint');
   const cardModeToggleBtn = document.getElementById('card-mode-toggle-btn');
   const cardSizeOptions = document.getElementById('card-size-options');
   const cardSizeContainer = document.getElementById('card-size-container');
@@ -3198,6 +3226,159 @@ import Layout from '../layouts/Layout.astro';
     'photo-card-instax': { name: 'Idol Card', shots: 1, aspect: '1/1', grid: [1] },
     'solo-shot': { name: 'Solo Shot', shots: 1, aspect: '1/1', grid: [1] },
     'gif-boomerang': { name: 'GIF Boomerang', shots: 6, aspect: '1/1', grid: [3, 3], animated: true }
+  };
+
+  // Seasonal/Event Template Configurations (100+ templates across 14 categories)
+  // Each template combines: layout, frame, frameColor, framePattern, filter, cameraStyle, suggestedStickers
+  const templateCategories = [
+    { id: 'christmas', name: 'Christmas', icon: '🎄', color: '#dc2626', count: 10 },
+    { id: 'halloween', name: 'Halloween', icon: '🎃', color: '#ea580c', count: 17 },
+    { id: 'wedding', name: 'Wedding', icon: '💒', color: '#ec4899', count: 8 },
+    { id: 'birthday', name: 'Birthday', icon: '🎂', color: '#f97316', count: 8 },
+    { id: 'korean4cut', name: 'Korean 4-Cut', icon: '🇰🇷', color: '#ec4899', count: 9 },
+    { id: 'y2k', name: 'Y2K', icon: '✨', color: '#a855f7', count: 7 },
+    { id: 'instagram', name: 'Instagram Story', icon: '📱', color: '#8b5cf6', count: 6 },
+    { id: 'polaroid', name: 'Polaroid', icon: '📸', color: '#fbbf24', count: 6 },
+    { id: 'vintage', name: 'Vintage', icon: '🎞️', color: '#8b4513', count: 6 },
+    { id: 'film', name: 'Film', icon: '🎬', color: '#78716c', count: 6 },
+    { id: 'cute', name: 'Cute', icon: '🌸', color: '#f472b6', count: 6 },
+    { id: 'pink', name: 'Pink', icon: '💗', color: '#f9a8d4', count: 5 },
+    { id: 'bw', name: 'Black & White', icon: '⚫', color: '#374151', count: 5 },
+    { id: 'graduation', name: 'Graduation', icon: '🎓', color: '#1d4ed8', count: 5 }
+  ];
+
+  const templates = {
+    // CHRISTMAS (10 templates)
+    'christmas-classic': { id: 'christmas-classic', category: 'christmas', name: 'Classic Christmas', layout: 'classic', frame: 'polaroid', frameColor: 'red', framePattern: 'christmas', filter: 'vintage', cameraStyle: 'vintage', stickers: ['christmas-tree', 'snowflake', 'gift', 'star', 'candy-cane'], description: 'Traditional red Polaroid frames with snowflake pattern' },
+    'christmas-cozy': { id: 'christmas-cozy', category: 'christmas', name: 'Cozy Christmas', layout: 'booth', frame: 'vintage', frameColor: 'cream', framePattern: 'christmas', filter: 'warm', cameraStyle: 'vintage', stickers: ['fire', 'hot-chocolate', 'socks', 'snowflake', 'heart'], description: 'Warm cream frames with cozy holiday vibes' },
+    'christmas-elegant': { id: 'christmas-elegant', category: 'christmas', name: 'Elegant Christmas', layout: 'framed', frame: 'ornate', frameColor: 'gold', framePattern: 'christmas', filter: 'golden', cameraStyle: 'default', stickers: ['star', 'sparkles', 'crown', 'gift', 'dove'], description: 'Gold ornate frames for elegant holiday photos' },
+    'christmas-fun': { id: 'christmas-fun', category: 'christmas', name: 'Fun Christmas', layout: 'square', frame: 'rounded', frameColor: 'red', framePattern: 'christmas', filter: 'vivid', cameraStyle: 'korean-blush', stickers: ['santa', 'rudolph', 'elf', 'gift', 'candy'], description: 'Playful rounded frames with Christmas characters' },
+    'christmas-minimal': { id: 'christmas-minimal', category: 'christmas', name: 'Minimal Christmas', layout: 'duo', frame: 'minimal', frameColor: 'white', framePattern: 'christmas', filter: 'cool', cameraStyle: 'korean-clean', stickers: ['snowflake', 'star', 'tree', 'gift', 'bell'], description: 'Clean minimal white frames with subtle Christmas accents' },
+    'christmas-vintage': { id: 'christmas-vintage', category: 'christmas', name: 'Vintage Christmas', layout: 'vintage', frame: 'vintage', frameColor: 'cream', framePattern: 'christmas', filter: 'portra-400', cameraStyle: 'vintage', stickers: ['vintage-santa', 'candle', 'wreath', 'star', 'snowflake'], description: 'Retro film look with vintage Christmas charm' },
+    'christmas-polaroid': { id: 'christmas-polaroid', category: 'christmas', name: 'Polaroid Christmas', layout: 'polaroid', frame: 'polaroid', frameColor: 'white', framePattern: 'christmas', filter: 'polaroid-faded', cameraStyle: 'polaroid', stickers: ['snowman', 'tree', 'gift', 'star', 'candy-cane'], description: 'Classic Polaroid frames with Christmas pattern' },
+    'christmas-cinematic': { id: 'christmas-cinematic', category: 'christmas', name: 'Cinematic Christmas', layout: 'cinematic', frame: 'cinematic', frameColor: 'black', framePattern: 'christmas', filter: 'cinematic-film', cameraStyle: 'default', stickers: ['tree', 'lights', 'snow', 'star', 'gift'], description: 'Widescreen cinematic bars with holiday lights' },
+    'christmas-strip': { id: 'christmas-strip', category: 'christmas', name: 'Christmas Strip', layout: 'story-strip', frame: 'film', frameColor: 'red', framePattern: 'christmas', filter: 'vivid', cameraStyle: 'vintage', stickers: ['santa', 'reindeer', 'snowflake', 'gift', 'bell'], description: 'Vertical story strip for Instagram Stories' },
+    'christmas-squad': { id: 'christmas-squad', category: 'christmas', name: 'Squad Christmas', layout: '2x2-grid', frame: 'modern', frameColor: 'green', framePattern: 'christmas', filter: 'warm', cameraStyle: 'korean-blush', stickers: ['friends', 'tree', 'gift', 'star', 'party'], description: 'Modern grid perfect for friend group photos' },
+
+    // HALLOWEEN (17 templates)
+    'halloween-classic': { id: 'halloween-classic', category: 'halloween', name: 'Classic Halloween', layout: 'classic', frame: 'ornate', frameColor: 'orange', framePattern: 'none', filter: 'vintage', cameraStyle: 'vintage', stickers: ['pumpkin', 'ghost', 'bat', 'witch', 'candy'], description: 'Traditional orange ornate frames' },
+    'halloween-spooky': { id: 'halloween-spooky', category: 'halloween', name: 'Spooky Night', layout: 'booth', frame: 'vintage', frameColor: 'black', framePattern: 'none', filter: 'noir', cameraStyle: 'vintage', stickers: ['ghost', 'bat', 'spider', 'skull', 'moon'], description: 'Dark noir frames for spooky vibes' },
+    'halloween-cute': { id: 'halloween-cute', category: 'halloween', name: 'Cute Halloween', layout: 'square', frame: 'rounded', frameColor: 'purple', framePattern: 'hearts', filter: 'pastel', cameraStyle: 'korean-blush', stickers: ['ghost', 'pumpkin', 'candy', 'bat', 'witch-hat'], description: 'Adorable pastel purple frames' },
+    'halloween-vintage': { id: 'halloween-vintage', category: 'halloween', name: 'Vintage Horror', layout: 'vintage', frame: 'vintage', frameColor: 'cream', framePattern: 'none', filter: 'kodachrome', cameraStyle: 'vintage', stickers: ['vampire', 'witch', 'cauldron', 'bat', 'moon'], description: 'Retro horror movie aesthetic' },
+    'halloween-neon': { id: 'halloween-neon', category: 'halloween', name: 'Neon Halloween', layout: '6-cut', frame: 'modern', frameColor: 'purple', framePattern: 'none', filter: 'cyberpunk', cameraStyle: 'cyberpunk', stickers: ['skull', 'pumpkin', 'ghost', 'bat', 'lightning'], description: 'Electric neon cyberpunk Halloween' },
+    'halloween-polaroid': { id: 'halloween-polaroid', category: 'halloween', name: 'Polaroid Pumpkin', layout: 'polaroid', frame: 'polaroid', frameColor: 'orange', framePattern: 'none', filter: 'warm', cameraStyle: 'polaroid', stickers: ['pumpkin', 'candy', 'ghost', 'bat', 'witch'], description: 'Pumpkin orange Polaroid frames' },
+    'halloween-film': { id: 'halloween-film', category: 'halloween', name: 'Film Horror', layout: 'cinematic', frame: 'film', frameColor: 'black', framePattern: 'none', filter: 'cinematic-film', cameraStyle: 'default', stickers: ['ghost', 'house', 'bat', 'moon', 'fog'], description: 'Cinematic film strip with sprockets' },
+    'halloween-korean': { id: 'halloween-korean', category: 'halloween', name: 'K-Cute Halloween', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'pink', framePattern: 'hearts', filter: 'dreamy', cameraStyle: 'korean-blush', stickers: ['ghost', 'pumpkin', 'candy', 'bat', 'heart'], description: 'Korean purikura style cute Halloween' },
+    'halloween-story': { id: 'halloween-story', category: 'halloween', name: 'Story Halloween', layout: 'story-strip', frame: 'instagram', frameColor: 'purple', framePattern: 'none', filter: 'vaporwave', cameraStyle: 'default', stickers: ['pumpkin', 'ghost', 'bat', 'witch', 'candy'], description: 'Vertical story format for social media' },
+    'halloween-glam': { id: 'halloween-glam', category: 'halloween', name: 'Glam Halloween', layout: 'framed', frame: 'ornate', frameColor: 'gold', framePattern: 'none', filter: 'golden', cameraStyle: 'default', stickers: ['crown', 'pumpkin', 'sparkles', 'bat', 'moon'], description: 'Gold ornate frames for glamorous Halloween' },
+    'halloween-minimal': { id: 'halloween-minimal', category: 'halloween', name: 'Minimal Spooky', layout: 'duo', frame: 'minimal', frameColor: 'white', framePattern: 'none', filter: 'bw', cameraStyle: 'korean-clean', stickers: ['bat', 'ghost', 'pumpkin', 'moon', 'star'], description: 'Clean black & white minimal' },
+    'halloween-party': { id: 'halloween-party', category: 'halloween', name: 'Party Halloween', layout: '2x2-grid', frame: 'rounded', frameColor: 'orange', framePattern: 'dots', filter: 'vivid', cameraStyle: 'korean-butter', stickers: ['pumpkin', 'ghost', 'bat', 'witch', 'candy'], description: 'Party grid with polka dots' },
+    'halloween-witch': { id: 'halloween-witch', category: 'halloween', name: 'Witchy Vibes', layout: '3-cut', frame: 'vintage', frameColor: 'purple', framePattern: 'none', filter: 'twilight', cameraStyle: 'vintage', stickers: ['witch', 'cauldron', 'cat', 'moon', 'stars'], description: 'Witch-themed vintage strip' },
+    'halloween-skeleton': { id: 'halloween-skeleton', category: 'halloween', name: 'Skeleton Crew', layout: 'square-collage', frame: 'film', frameColor: 'black', framePattern: 'none', filter: 'cctv', cameraStyle: 'default', stickers: ['skull', 'bone', 'ghost', 'pumpkin', 'cobweb'], description: 'CCTV security cam aesthetic' },
+    'halloween-candy': { id: 'halloween-candy', category: 'halloween', name: 'Candy Corn', layout: '1-large-3-small', frame: 'rounded', frameColor: 'orange', framePattern: 'none', filter: 'warm', cameraStyle: 'korean-blush', stickers: ['candy', 'pumpkin', 'ghost', 'bat', 'corn'], description: 'Candy corn color theme' },
+    'halloween-mystery': { id: 'halloween-mystery', category: 'halloween', name: 'Mystery Night', layout: 'double-polaroid', frame: 'polaroid', frameColor: 'cream', framePattern: 'none', filter: 'fade', cameraStyle: 'polaroid', stickers: ['ghost', 'house', 'moon', 'bat', 'key'], description: 'Mysterious faded Polaroid' },
+    'halloween-kids': { id: 'halloween-kids', category: 'halloween', name: 'Kids Halloween', layout: '9-cut', frame: 'rounded', frameColor: 'orange', framePattern: 'christmas', filter: 'bright', cameraStyle: 'korean-butter', stickers: ['pumpkin', 'ghost', 'candy', 'witch', 'bat'], description: 'Bright fun 9-cut for kids parties' },
+
+    // WEDDING (8 templates)
+    'wedding-classic': { id: 'wedding-classic', category: 'wedding', name: 'Classic Wedding', layout: 'classic', frame: 'ornate', frameColor: 'gold', framePattern: 'floral', filter: 'soft-matte', cameraStyle: 'default', stickers: ['ring', 'heart', 'dove', 'flowers', 'champagne'], description: 'Elegant gold ornate with floral pattern' },
+    'wedding-romantic': { id: 'wedding-romantic', category: 'wedding', name: 'Romantic Wedding', layout: 'polaroid', frame: 'polaroid', frameColor: 'white', framePattern: 'floral', filter: 'pastel', cameraStyle: 'polaroid', stickers: ['heart', 'rose', 'dove', 'ring', 'love'], description: 'Soft romantic Polaroid frames' },
+    'wedding-modern': { id: 'wedding-modern', category: 'wedding', name: 'Modern Wedding', layout: 'framed', frame: 'modern', frameColor: 'white', framePattern: 'floral', filter: 'bright', cameraStyle: 'korean-clean', stickers: ['ring', 'heart', 'glass', 'cake', 'flowers'], description: 'Clean modern white frames' },
+    'wedding-vintage': { id: 'wedding-vintage', category: 'wedding', name: 'Vintage Wedding', layout: 'vintage', frame: 'vintage', frameColor: 'cream', framePattern: 'floral', filter: 'portra-400', cameraStyle: 'vintage', stickers: ['lace', 'pearls', 'rose', 'heart', 'dove'], description: 'Timeless vintage film look' },
+    'wedding-boho': { id: 'wedding-boho', category: 'wedding', name: 'Boho Wedding', layout: 'square', frame: 'rounded', frameColor: 'blush', framePattern: 'floral', filter: 'dreamy', cameraStyle: 'korean-blush', stickers: ['flower', 'feather', 'heart', 'ring', 'sun'], description: 'Bohemian blush pink frames' },
+    'wedding-black-tie': { id: 'wedding-black-tie', category: 'wedding', name: 'Black Tie', layout: 'cinematic', frame: 'cinematic', frameColor: 'black', framePattern: 'none', filter: 'noir-enhanced', cameraStyle: 'default', stickers: ['bowtie', 'glass', 'heart', 'ring', 'star'], description: 'Sophisticated cinematic black tie' },
+    'wedding-garden': { id: 'wedding-garden', category: 'wedding', name: 'Garden Wedding', layout: '2x2-grid', frame: 'rounded', frameColor: 'green', framePattern: 'floral', filter: 'warm', cameraStyle: 'vintage', stickers: ['flower', 'leaf', 'heart', 'bird', 'sun'], description: 'Fresh garden green frames' },
+    'wedding-destination': { id: 'wedding-destination', category: 'wedding', name: 'Destination Wedding', layout: 'story-strip', frame: 'instagram', frameColor: 'sky', framePattern: 'floral', filter: 'sun-kissed', cameraStyle: 'default', stickers: ['plane', 'palm', 'heart', 'ring', 'glass'], description: 'Destination wedding story strip' },
+
+    // BIRTHDAY (8 templates)
+    'birthday-classic': { id: 'birthday-classic', category: 'birthday', name: 'Classic Birthday', layout: 'classic', frame: 'ornate', frameColor: 'gold', framePattern: 'dots', filter: 'vivid', cameraStyle: 'default', stickers: ['cake', 'balloon', 'gift', 'confetti', 'crown'], description: 'Celebratory gold frames with confetti' },
+    'birthday-fun': { id: 'birthday-fun', category: 'birthday', name: 'Fun Birthday', layout: 'square', frame: 'rounded', frameColor: 'pink', framePattern: 'dots', filter: 'pastel', cameraStyle: 'korean-blush', stickers: ['cake', 'balloon', 'gift', 'party', 'crown'], description: 'Playful pink rounded frames' },
+    'birthday-kids': { id: 'birthday-kids', category: 'birthday', name: 'Kids Birthday', layout: 'booth', frame: 'rounded', frameColor: 'blue', framePattern: 'dots', filter: 'bright', cameraStyle: 'korean-sky', stickers: ['cake', 'balloon', 'gift', 'candy', 'party'], description: 'Bright blue for kids parties' },
+    'birthday-milestone': { id: 'birthday-milestone', category: 'birthday', name: 'Milestone Birthday', layout: 'framed', frame: 'ornate', frameColor: 'silver', framePattern: 'dots', filter: 'golden', cameraStyle: 'default', stickers: ['cake', 'number', 'crown', 'star', 'gift'], description: 'Elegant silver for milestone years' },
+    'birthday-surprise': { id: 'birthday-surprise', category: 'birthday', name: 'Surprise Party', layout: 'story-strip', frame: 'instagram', frameColor: 'purple', framePattern: 'dots', filter: 'vaporwave', cameraStyle: 'default', stickers: ['gift', 'cake', 'balloon', 'confetti', 'surprise'], description: 'Surprise party story format' },
+    'birthday-adult': { id: 'birthday-adult', category: 'birthday', name: 'Adult Birthday', layout: 'cinematic', frame: 'cinematic', frameColor: 'black', framePattern: 'none', filter: 'dramatic', cameraStyle: 'default', stickers: ['wine', 'cake', 'glass', 'star', 'fire'], description: 'Sophisticated cinematic for adults' },
+    'birthday-photo-dump': { id: 'birthday-photo-dump', category: 'birthday', name: 'Birthday Photo Dump', layout: '9-cut', frame: 'film', frameColor: 'cream', framePattern: 'none', filter: 'disposable', cameraStyle: 'vintage', stickers: ['cake', 'balloon', 'gift', 'friends', 'candle'], description: 'Disposable camera photo dump style' },
+    'birthday-pet': { id: 'birthday-pet', category: 'birthday', name: 'Pet Birthday', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'orange', framePattern: 'hearts', filter: 'warm', cameraStyle: 'korean-blush', stickers: ['cake', 'bone', 'paw', 'heart', 'gift'], description: 'Adorable pet birthday purikura' },
+
+    // KOREAN 4-CUT (9 templates)
+    'korean-classic': { id: 'korean-classic', category: 'korean4cut', name: 'Classic 4-Cut', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'white', framePattern: 'none', filter: 'soft-skin', cameraStyle: 'korean-clean', stickers: ['heart', 'star', 'sparkles', 'peace', 'kiss'], description: 'Clean white Korean purikura style' },
+    'korean-blush': { id: 'korean-blush', category: 'korean4cut', name: 'Blush Hearts', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'blush', framePattern: 'hearts', filter: 'rose', cameraStyle: 'korean-blush', stickers: ['heart', 'flower', 'sparkles', 'ribbon', 'kiss'], description: 'Soft pink with heart pattern' },
+    'korean-sky': { id: 'korean-sky', category: 'korean4cut', name: 'Sky Sparkle', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'sky', framePattern: 'dots', filter: 'dreamy', cameraStyle: 'korean-sky', stickers: ['star', 'cloud', 'sparkles', 'moon', 'wing'], description: 'Dreamy sky blue with sparkles' },
+    'korean-midnight': { id: 'korean-midnight', category: 'korean4cut', name: 'Midnight Stars', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'black', framePattern: 'dots', filter: 'cool-tone', cameraStyle: 'korean-midnight', stickers: ['star', 'moon', 'sparkles', 'wing', 'gem'], description: 'Dark midnight with star pattern' },
+    'korean-butter': { id: 'korean-butter', category: 'korean4cut', name: 'Butter Doodles', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'cream', framePattern: 'everyday', filter: 'warm', cameraStyle: 'korean-butter', stickers: ['butter', 'toast', 'heart', 'star', 'smile'], description: 'Cute butter doodle theme' },
+    'korean-aesthetic': { id: 'korean-aesthetic', category: 'korean4cut', name: 'Aesthetic Beige', layout: 'puri-4-cut', frame: 'minimal', frameColor: 'cream', framePattern: 'gingham', filter: 'soft-matte', cameraStyle: 'korean-clean', stickers: ['flower', 'leaf', 'book', 'coffee', 'heart'], description: 'Minimal beige aesthetic' },
+    'korean-couple': { id: 'korean-couple', category: 'korean4cut', name: 'Couple 4-Cut', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'pink', framePattern: 'hearts', filter: 'rose', cameraStyle: 'korean-blush', stickers: ['couple', 'heart', 'ring', 'kiss', 'love'], description: 'Romantic couple purikura' },
+    'korean-friends': { id: 'korean-friends', category: 'korean4cut', name: 'Friends 4-Cut', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'yellow', framePattern: 'dots', filter: 'vivid', cameraStyle: 'korean-butter', stickers: ['peace', 'heart', 'star', 'sparkles', 'laugh'], description: 'Fun yellow for friend groups' },
+    'korean-idol': { id: 'korean-idol', category: 'korean4cut', name: 'Idol Card', layout: 'photo-card-instax', frame: 'instagram', frameColor: 'white', framePattern: 'none', filter: 'bright', cameraStyle: 'korean-clean', stickers: ['star', 'mic', 'heart', 'crown', 'sparkles'], description: 'K-pop idol photo card style' },
+
+    // Y2K (7 templates)
+    'y2k-classic': { id: 'y2k-classic', category: 'y2k', name: 'Y2K Classic', layout: 'square', frame: 'rounded', frameColor: 'silver', framePattern: 'none', filter: 'y2k', cameraStyle: 'default', stickers: ['star', 'butterfly', 'heart', 'phone', 'sparkles'], description: 'Classic Y2K silver chrome' },
+    'y2k-pink': { id: 'y2k-pink', category: 'y2k', name: 'Y2K Pink', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'pink', framePattern: 'hearts', filter: 'y2k-chrome', cameraStyle: 'korean-blush', stickers: ['butterfly', 'heart', 'flower', 'star', 'lipstick'], description: 'Hot pink Y2K aesthetic' },
+    'y2k-cyber': { id: 'y2k-cyber', category: 'y2k', name: 'Cyber Y2K', layout: '6-cut', frame: 'modern', frameColor: 'cyan', framePattern: 'none', filter: 'cyberpunk', cameraStyle: 'cyberpunk', stickers: ['robot', 'alien', 'phone', 'wifi', 'battery'], description: 'Futuristic cyber aesthetic' },
+    'y2k-vhs': { id: 'y2k-vhs', category: 'y2k', name: 'VHS Glitch', layout: 'cinematic', frame: 'film', frameColor: 'black', framePattern: 'none', filter: 'vhs', cameraStyle: 'default', stickers: ['tv', 'vhs', 'glitch', 'static', 'play'], description: 'Retro VHS tape aesthetic' },
+    'y2k-web': { id: 'y2k-web', category: 'y2k', name: 'Old Web', layout: '9-cut', frame: 'rounded', frameColor: 'blue', framePattern: 'none', filter: 'vaporwave', cameraStyle: 'default', stickers: ['browser', 'cursor', 'email', 'chat', 'pixel'], description: 'Early 2000s web aesthetic' },
+    'y2k-bratz': { id: 'y2k-bratz', category: 'y2k', name: 'Bratz Doll', layout: 'photo-card-instax', frame: 'instagram', frameColor: 'pink', framePattern: 'hearts', filter: 'vivid', cameraStyle: 'korean-blush', stickers: ['lips', 'star', 'heart', 'crown', 'butterfly'], description: 'Bratz doll magazine style' },
+    'y2k-myspace': { id: 'y2k-myspace', category: 'y2k', name: 'MySpace Profile', layout: '1-large-3-small', frame: 'ornate', frameColor: 'black', framePattern: 'none', filter: 'y2k', cameraStyle: 'default', stickers: ['music', 'heart', 'comment', 'friend', 'glitter'], description: 'MySpace profile layout' },
+
+    // INSTAGRAM STORY (6 templates)
+    'ig-story-classic': { id: 'ig-story-classic', category: 'instagram', name: 'Classic Story', layout: 'story-strip', frame: 'instagram', frameColor: 'white', framePattern: 'none', filter: 'bright', cameraStyle: 'default', stickers: ['heart', 'sparkles', 'star', 'music', 'location'], description: 'Clean white Instagram story' },
+    'ig-story-aesthetic': { id: 'ig-story-aesthetic', category: 'instagram', name: 'Aesthetic Story', layout: 'story-strip', frame: 'minimal', frameColor: 'cream', framePattern: 'gingham', filter: 'pastel', cameraStyle: 'korean-clean', stickers: ['flower', 'coffee', 'book', 'sun', 'leaf'], description: 'Minimal aesthetic story' },
+    'ig-story-bold': { id: 'ig-story-bold', category: 'instagram', name: 'Bold Story', layout: 'story-strip', frame: 'modern', frameColor: 'black', framePattern: 'none', filter: 'vivid', cameraStyle: 'default', stickers: ['fire', 'star', 'heart', 'crown', 'lightning'], description: 'Bold black frames' },
+    'ig-story-polaroid': { id: 'ig-story-polaroid', category: 'instagram', name: 'Polaroid Story', layout: 'story-strip', frame: 'polaroid', frameColor: 'white', framePattern: 'none', filter: 'polaroid-faded', cameraStyle: 'polaroid', stickers: ['camera', 'heart', 'sparkles', 'star', 'location'], description: 'Polaroid-style story' },
+    'ig-story-gradient': { id: 'ig-story-gradient', category: 'instagram', name: 'Gradient Story', layout: 'story-strip', frame: 'instagram', frameColor: 'purple', framePattern: 'none', filter: 'vaporwave', cameraStyle: 'default', stickers: ['sparkles', 'star', 'heart', 'music', 'mood'], description: 'Vaporwave gradient story' },
+    'ig-story-photo-dump': { id: 'ig-story-photo-dump', category: 'instagram', name: 'Photo Dump Story', layout: 'story-strip', frame: 'film', frameColor: 'cream', framePattern: 'none', filter: 'disposable', cameraStyle: 'vintage', stickers: ['camera', 'film', 'heart', 'star', 'date'], description: 'Disposable camera photo dump' },
+
+    // POLAROID (6 templates)
+    'polaroid-classic': { id: 'polaroid-classic', category: 'polaroid', name: 'Classic Polaroid', layout: 'polaroid', frame: 'polaroid', frameColor: 'white', framePattern: 'none', filter: 'polaroid-faded', cameraStyle: 'polaroid', stickers: ['camera', 'heart', 'star', 'date', 'location'], description: 'Authentic Polaroid look' },
+    'polaroid-color': { id: 'polaroid-color', category: 'polaroid', name: 'Color Polaroid', layout: 'polaroid', frame: 'polaroid', frameColor: 'white', framePattern: 'none', filter: 'portra-400', cameraStyle: 'polaroid', stickers: ['camera', 'flower', 'sun', 'heart', 'sparkles'], description: 'Vibrant color Polaroid' },
+    'polaroid-bw': { id: 'polaroid-bw', category: 'polaroid', name: 'B&W Polaroid', layout: 'polaroid', frame: 'polaroid', frameColor: 'white', framePattern: 'none', filter: 'bw', cameraStyle: 'polaroid', stickers: ['camera', 'heart', 'star', 'moon', 'cloud'], description: 'Classic B&W Polaroid' },
+    'polaroid-vintage': { id: 'polaroid-vintage', category: 'polaroid', name: 'Vintage Polaroid', layout: 'polaroid', frame: 'polaroid', frameColor: 'cream', framePattern: 'none', filter: 'expired', cameraStyle: 'polaroid', stickers: ['camera', 'heart', 'flower', 'date', 'memory'], description: 'Expired film Polaroid' },
+    'polaroid-duo': { id: 'polaroid-duo', category: 'polaroid', name: 'Double Polaroid', layout: 'double-polaroid', frame: 'polaroid', frameColor: 'white', framePattern: 'none', filter: 'portra-400', cameraStyle: 'polaroid', stickers: ['camera', 'heart', 'star', 'friend', 'date'], description: 'Two Polaroids side by side' },
+    'polaroid-squad': { id: 'polaroid-squad', category: 'polaroid', name: 'Polaroid Squad', layout: '2x2-grid', frame: 'polaroid', frameColor: 'white', framePattern: 'none', filter: 'polaroid-faded', cameraStyle: 'polaroid', stickers: ['camera', 'friends', 'heart', 'star', 'party'], description: 'Four Polaroids for groups' },
+
+    // VINTAGE (6 templates)
+    'vintage-70s': { id: 'vintage-70s', category: 'vintage', name: '70s Vintage', layout: 'vintage', frame: 'vintage', frameColor: 'cream', framePattern: 'none', filter: 'portra-400', cameraStyle: 'vintage', stickers: ['flower', 'peace', 'sun', 'heart', 'star'], description: '70s film aesthetic' },
+    'vintage-80s': { id: 'vintage-80s', category: 'vintage', name: '80s Vintage', layout: 'square', frame: 'rounded', frameColor: 'pink', framePattern: 'none', filter: 'vhs', cameraStyle: 'vintage', stickers: ['tv', 'cassette', 'neon', 'heart', 'star'], description: '80s neon VHS vibe' },
+    'vintage-90s': { id: 'vintage-90s', category: 'vintage', name: '90s Vintage', layout: 'booth', frame: 'film', frameColor: 'black', framePattern: 'none', filter: 'kodachrome', cameraStyle: 'vintage', stickers: ['camera', 'film', 'heart', 'star', 'peace'], description: '90s disposable camera' },
+    'vintage-film': { id: 'vintage-film', category: 'vintage', name: 'Film Strip', layout: 'cinematic', frame: 'film', frameColor: 'black', framePattern: 'none', filter: 'cinematic-film', cameraStyle: 'default', stickers: ['film', 'camera', 'clapboard', 'star', 'director'], description: 'Cinematic film strip' },
+    'vintage-instant': { id: 'vintage-instant', category: 'vintage', name: 'Instant Camera', layout: 'solo-polaroid', frame: 'polaroid', frameColor: 'white', framePattern: 'none', filter: 'lomo', cameraStyle: 'polaroid', stickers: ['camera', 'flash', 'heart', 'star', 'print'], description: 'Instant camera single shot' },
+    'vintage-noir': { id: 'vintage-noir', category: 'vintage', name: 'Noir Vintage', layout: 'classic', frame: 'ornate', frameColor: 'black', framePattern: 'none', filter: 'noir-enhanced', cameraStyle: 'default', stickers: ['hat', 'smoke', 'glass', 'shadow', 'mystery'], description: 'Film noir aesthetic' },
+
+    // FILM (6 templates)
+    'film-portra': { id: 'film-portra', category: 'film', name: 'Portra 400', layout: 'classic', frame: 'film', frameColor: 'white', framePattern: 'none', filter: 'portra-400', cameraStyle: 'vintage', stickers: ['film', 'camera', 'sun', 'heart', 'grain'], description: 'Kodak Portra 400 look' },
+    'film-velvia': { id: 'film-velvia', category: 'film', name: 'Velvia 50', layout: 'square', frame: 'film', frameColor: 'white', framePattern: 'none', filter: 'velvia-50', cameraStyle: 'vintage', stickers: ['film', 'nature', 'sun', 'flower', 'landscape'], description: 'Fuji Velvia 50 saturation' },
+    'film-kodachrome': { id: 'film-kodachrome', category: 'film', name: 'Kodachrome', layout: 'vintage', frame: 'film', frameColor: 'white', framePattern: 'none', filter: 'kodachrome', cameraStyle: 'vintage', stickers: ['film', 'camera', 'slide', 'projector', 'memory'], description: 'Legendary Kodachrome' },
+    'film-lomo': { id: 'film-lomo', category: 'film', name: 'Lomography', layout: 'booth', frame: 'film', frameColor: 'black', framePattern: 'none', filter: 'lomo', cameraStyle: 'vintage', stickers: ['lomo', 'camera', 'tunnel', 'vignette', 'heart'], description: 'Lomographic tunnel vision' },
+    'film-cinestill': { id: 'film-cinestill', category: 'film', name: 'Cinestill 800T', layout: 'cinematic', frame: 'film', frameColor: 'black', framePattern: 'none', filter: 'cinematic-film', cameraStyle: 'default', stickers: ['film', 'night', 'neon', 'cinema', 'halation'], description: 'Cinestill tungsten film' },
+    'film-expired': { id: 'film-expired', category: 'film', name: 'Expired Film', layout: 'story-strip', frame: 'film', frameColor: 'cream', framePattern: 'none', filter: 'expired', cameraStyle: 'vintage', stickers: ['film', 'time', 'memory', 'fade', 'grain'], description: 'Beautiful expired film' },
+
+    // CUTE (6 templates)
+    'cute-pastel': { id: 'cute-pastel', category: 'cute', name: 'Pastel Dreams', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'blush', framePattern: 'hearts', filter: 'pastel-dream', cameraStyle: 'korean-blush', stickers: ['heart', 'flower', 'star', 'cloud', 'rainbow'], description: 'Soft pastel aesthetic' },
+    'cute-sanrio': { id: 'cute-sanrio', category: 'cute', name: 'Sanrio Style', layout: 'square', frame: 'rounded', frameColor: 'pink', framePattern: 'hearts', filter: 'dreamy', cameraStyle: 'korean-blush', stickers: ['hello-kitty', 'heart', 'star', 'flower', 'ribbon'], description: 'Cute Sanrio-inspired' },
+    'cute-animal': { id: 'cute-animal', category: 'cute', name: 'Animal Friends', layout: 'booth', frame: 'rounded', frameColor: 'cream', framePattern: 'dots', filter: 'warm', cameraStyle: 'korean-butter', stickers: ['cat', 'dog', 'bunny', 'bear', 'paw'], description: 'Adorable animal theme' },
+    'cute-food': { id: 'cute-food', category: 'cute', name: 'Cute Food', layout: '2x2-grid', frame: 'rounded', frameColor: 'yellow', framePattern: 'dots', filter: 'bright', cameraStyle: 'korean-butter', stickers: ['icecream', 'donut', 'cake', 'cookie', 'candy'], description: 'Sweet food theme' },
+    'cute-space': { id: 'cute-space', category: 'cute', name: 'Space Cute', layout: 'story-strip', frame: 'rounded', frameColor: 'sky', framePattern: 'dots', filter: 'cool-tone', cameraStyle: 'korean-sky', stickers: ['rocket', 'star', 'planet', 'alien', 'astronaut'], description: 'Cute space theme' },
+    'cute-magic': { id: 'cute-magic', category: 'cute', name: 'Magic Sparkle', layout: 'polaroid', frame: 'polaroid', frameColor: 'white', framePattern: 'hearts', filter: 'rose', cameraStyle: 'polaroid', stickers: ['wand', 'star', 'sparkles', 'heart', 'magic'], description: 'Magical sparkle theme' },
+
+    // PINK (5 templates)
+    'pink-barbie': { id: 'pink-barbie', category: 'pink', name: 'Barbie Pink', layout: 'square', frame: 'rounded', frameColor: 'pink', framePattern: 'hearts', filter: 'vivid', cameraStyle: 'korean-blush', stickers: ['heart', 'star', 'crown', 'sparkles', 'lipstick'], description: 'Hot pink Barbie aesthetic' },
+    'pink-soft': { id: 'pink-soft', category: 'pink', name: 'Soft Pink', layout: 'puri-4-cut', frame: 'rounded', frameColor: 'blush', framePattern: 'hearts', filter: 'rose', cameraStyle: 'korean-blush', stickers: ['heart', 'flower', 'ribbon', 'star', 'kiss'], description: 'Soft blush pink' },
+    'pink-y2k': { id: 'pink-y2k', category: 'pink', name: 'Y2K Pink', layout: '6-cut', frame: 'modern', frameColor: 'pink', framePattern: 'none', filter: 'y2k-chrome', cameraStyle: 'korean-blush', stickers: ['butterfly', 'heart', 'star', 'phone', 'sparkles'], description: 'Y2K pink chrome' },
+    'pink-valentine': { id: 'pink-valentine', category: 'pink', name: 'Valentine Pink', layout: 'double-polaroid', frame: 'polaroid', frameColor: 'pink', framePattern: 'hearts', filter: 'warm-glow', cameraStyle: 'polaroid', stickers: ['heart', 'rose', 'kiss', 'love', 'ring'], description: 'Romantic Valentine' },
+    'pink-aesthetic': { id: 'pink-aesthetic', category: 'pink', name: 'Pink Aesthetic', layout: 'story-strip', frame: 'instagram', frameColor: 'pink', framePattern: 'gingham', filter: 'pastel-vibrant', cameraStyle: 'korean-blush', stickers: ['heart', 'flower', 'coffee', 'book', 'sun'], description: 'Pink minimal aesthetic' },
+
+    // BLACK & WHITE (5 templates)
+    'bw-classic': { id: 'bw-classic', category: 'bw', name: 'Classic B&W', layout: 'classic', frame: 'classic', frameColor: 'white', framePattern: 'none', filter: 'bw', cameraStyle: 'default', stickers: ['heart', 'star', 'sparkles', 'music', 'date'], description: 'Timeless black & white' },
+    'bw-noir': { id: 'bw-noir', category: 'bw', name: 'Noir', layout: 'cinematic', frame: 'cinematic', frameColor: 'black', framePattern: 'none', filter: 'noir-enhanced', cameraStyle: 'default', stickers: ['shadow', 'light', 'smoke', 'hat', 'mystery'], description: 'Film noir dramatic' },
+    'bw-film': { id: 'bw-film', category: 'bw', name: 'B&W Film', layout: 'vintage', frame: 'film', frameColor: 'white', framePattern: 'none', filter: 'bw-enhanced', cameraStyle: 'vintage', stickers: ['film', 'camera', 'grain', 'texture', 'contrast'], description: 'Authentic B&W film' },
+    'bw-minimal': { id: 'bw-minimal', category: 'bw', name: 'Minimal B&W', layout: 'duo', frame: 'minimal', frameColor: 'white', framePattern: 'none', filter: 'soft-mono', cameraStyle: 'korean-clean', stickers: ['line', 'shape', 'space', 'light', 'shadow'], description: 'Minimalist monochrome' },
+    'bw-high-contrast': { id: 'bw-high-contrast', category: 'bw', name: 'High Contrast', layout: 'square', frame: 'modern', frameColor: 'black', framePattern: 'none', filter: 'drama', cameraStyle: 'default', stickers: ['bold', 'contrast', 'light', 'dark', 'edge'], description: 'High contrast dramatic' },
+
+    // GRADUATION (5 templates)
+    'grad-classic': { id: 'grad-classic', category: 'graduation', name: 'Classic Grad', layout: 'classic', frame: 'ornate', frameColor: 'gold', framePattern: 'none', filter: 'golden', cameraStyle: 'default', stickers: ['cap', 'diploma', 'star', 'year', 'tassel'], description: 'Classic gold graduation' },
+    'grad-fun': { id: 'grad-fun', category: 'graduation', name: 'Fun Grad', layout: 'square', frame: 'rounded', frameColor: 'blue', framePattern: 'dots', filter: 'bright', cameraStyle: 'korean-sky', stickers: ['cap', 'glasses', 'diploma', 'star', 'confetti'], description: 'Playful blue graduation' },
+    'grad-vintage': { id: 'grad-vintage', category: 'graduation', name: 'Vintage Grad', layout: 'vintage', frame: 'vintage', frameColor: 'cream', framePattern: 'none', filter: 'portra-400', cameraStyle: 'vintage', stickers: ['cap', 'diploma', 'flower', 'year', 'memory'], description: 'Vintage film graduation' },
+    'grad-polaroid': { id: 'grad-polaroid', category: 'graduation', name: 'Polaroid Grad', layout: 'polaroid', frame: 'polaroid', frameColor: 'white', framePattern: 'none', filter: 'polaroid-faded', cameraStyle: 'polaroid', stickers: ['cap', 'diploma', 'tassel', 'year', 'smile'], description: 'Polaroid graduation memory' },
+    'grad-story': { id: 'grad-story', category: 'graduation', name: 'Grad Story', layout: 'story-strip', frame: 'instagram', frameColor: 'gold', framePattern: 'none', filter: 'sun-kissed', cameraStyle: 'default', stickers: ['cap', 'diploma', 'star', 'year', 'future'], description: 'Instagram story graduation' }
   };
 
   // Frame configurations
@@ -3571,6 +3752,9 @@ import Layout from '../layouts/Layout.astro';
     renderFilmLookOptions();
     renderFramePatternOptions();
     renderCaptionColorOptions();
+    // Initialize template selector
+    renderTemplateCategoryTabs();
+    renderTemplateOptions();
     setCountdownSeconds(state.countdownSeconds);
     applyMirror();
     updateShotCounter();
@@ -4230,6 +4414,18 @@ import Layout from '../layouts/Layout.astro';
       const expanded = layoutToggleBtn.getAttribute('aria-expanded') === 'true';
       layoutToggleBtn.setAttribute('aria-expanded', String(!expanded));
       layoutSelector.classList.toggle('hidden');
+    });
+    
+    templateToggleBtn?.addEventListener('click', () => {
+      const expanded = templateToggleBtn.getAttribute('aria-expanded') === 'true';
+      templateToggleBtn.setAttribute('aria-expanded', String(!expanded));
+      templateSelector.classList.toggle('hidden');
+      templateCategoryTabs.classList.toggle('hidden');
+      templateSwipeHint.classList.toggle('hidden');
+      if (!expanded) {
+        renderTemplateCategoryTabs();
+        renderTemplateOptions();
+      }
     });
     
     tabFrame?.addEventListener('click', () => switchTab('frame'));
@@ -5836,6 +6032,12 @@ import Layout from '../layouts/Layout.astro';
       totalShotsEl.textContent = state.totalShots;
       updateLayoutSelectorUI();
     }
+    
+    // Handle template parameter from URL
+    const templateParam = urlParams.get('template');
+    if (templateParam && templates[templateParam]) {
+      applyTemplate(templateParam);
+    }
   }
 
   function switchTab(tab) {
@@ -6054,6 +6256,279 @@ import Layout from '../layouts/Layout.astro';
       btn.setAttribute('aria-pressed', String(isActive));
       btn.querySelector('span').classList.toggle('text-[var(--color-primary)]', isActive);
       btn.querySelector('span').classList.toggle('text-[var(--color-text-secondary)]', !isActive);
+    });
+  }
+
+  // Template Selector Functions
+  let currentTemplateCategory = 'christmas';
+
+  function renderTemplateCategoryTabs() {
+    templateCategoryTabs.innerHTML = templateCategories.map(cat => `
+      <button data-category="${cat.id}" class="flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-medium transition-all whitespace-nowrap ${currentTemplateCategory === cat.id ? `bg-[${cat.color}] text-white` : 'bg-[var(--color-bg-secondary)] text-[var(--color-text-secondary)] hover:bg-[var(--color-bg-tertiary)]'}" role="tab" aria-selected="${currentTemplateCategory === cat.id}" style="${currentTemplateCategory === cat.id ? `background-color: ${cat.color};` : ''}">
+        <span>${cat.icon}</span>
+        <span>${cat.name}</span>
+        <span class="text-[10px] opacity-70">${cat.count}</span>
+      </button>
+    `).join('');
+
+    templateCategoryTabs.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentTemplateCategory = btn.dataset.category;
+        renderTemplateCategoryTabs();
+        renderTemplateOptions();
+      });
+    });
+  }
+
+  function renderTemplateOptions() {
+    const categoryTemplates = Object.entries(templates).filter(([_, t]) => t.category === currentTemplateCategory);
+    
+    templateSelector.innerHTML = categoryTemplates.map(([id, config]) => `
+      <button data-template="${id}" class="flex flex-col items-center gap-1.5 p-3 rounded-xl border-2 transition-all min-w-[85px] ${state.template === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.template === id}" title="${config.description}">
+        <div class="w-16 h-16 rounded-lg bg-[var(--color-bg-secondary)] flex items-center justify-center relative overflow-hidden border border-[var(--color-border)]">
+          ${getTemplatePreview(config)}
+        </div>
+        <span class="text-xs font-medium text-center leading-tight ${state.template === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+        <span class="text-[10px] text-[var(--color-text-secondary)]">${layouts[config.layout]?.shots || 4} shots</span>
+      </button>
+    `).join('');
+
+    templateSelector.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        hideTemplateSwipeHint();
+        applyTemplate(btn.dataset.template);
+        updateTemplateSelectorUI();
+      });
+    });
+  }
+
+  function getTemplatePreview(config) {
+    const layout = layouts[config.layout];
+    if (!layout) return '';
+    
+    const grid = layout.grid || [4];
+    const totalCells = grid.reduce((a, b) => a + b, 0);
+    const cols = grid.length > 1 ? grid[0] : Math.ceil(Math.sqrt(totalCells));
+    const rows = grid.length > 1 ? grid.length : Math.ceil(totalCells / cols);
+    
+    const frameConfig = frames[config.frame] || frames.classic;
+    const frameColor = frameColors[config.frameColor] || '#ffffff';
+    
+    let html = '';
+    // Draw frame preview
+    html += `<div class="absolute inset-0" style="border: ${Math.max(1, frameConfig.border / 3)}px solid ${frameColor}; border-radius: ${Math.max(1, frameConfig.radius / 3)}px;"></div>`;
+    
+    // Draw photo placeholders
+    const cellSize = 14;
+    const gap = 2;
+    const startX = (64 - (cols * cellSize + (cols - 1) * gap)) / 2;
+    const startY = (64 - (rows * cellSize + (rows - 1) * gap)) / 2;
+    
+    let cellIndex = 0;
+    for (let r = 0; r < rows; r++) {
+      const colsInRow = grid[r] || cols;
+      for (let c = 0; c < colsInRow; c++) {
+        if (cellIndex < totalCells) {
+          const x = startX + c * (cellSize + gap);
+          const y = startY + r * (cellSize + gap);
+          html += `<div class="absolute" style="left: ${x}px; top: ${y}px; width: ${cellSize}px; height: ${cellSize}px; background: linear-gradient(135deg, ${adjustColor(frameColor, -30)}, ${adjustColor(frameColor, 30)}); border-radius: 2px; opacity: 0.6;"></div>`;
+          cellIndex++;
+        }
+      }
+    }
+    
+    return html;
+  }
+
+  function adjustColor(color, amount) {
+    const hex = color.replace('#', '');
+    const r = Math.max(0, Math.min(255, parseInt(hex.substr(0, 2), 16) + amount));
+    const g = Math.max(0, Math.min(255, parseInt(hex.substr(2, 2), 16) + amount));
+    const b = Math.max(0, Math.min(255, parseInt(hex.substr(4, 2), 16) + amount));
+    return `#${r.toString(16).padStart(2, '0')}${g.toString(16).padStart(2, '0')}${b.toString(16).padStart(2, '0')}`;
+  }
+
+  function updateTemplateSelectorUI() {
+    templateSelector.querySelectorAll('button').forEach(btn => {
+      const isActive = btn.dataset.template === state.template;
+      btn.classList.toggle('border-[var(--color-primary)]', isActive);
+      btn.classList.toggle('bg-[var(--color-primary-light)]', isActive);
+      btn.classList.toggle('border-[var(--color-border)]', !isActive);
+      btn.setAttribute('aria-pressed', String(isActive));
+      const nameSpan = btn.querySelector('span');
+      if (nameSpan) {
+        nameSpan.classList.toggle('text-[var(--color-primary)]', isActive);
+        nameSpan.classList.toggle('text-[var(--color-text-secondary)]', !isActive);
+      }
+    });
+    
+    templateCategoryTabs.querySelectorAll('button').forEach(btn => {
+      const isActive = btn.dataset.category === currentTemplateCategory;
+      const cat = templateCategories.find(c => c.id === currentTemplateCategory);
+      if (isActive && cat) {
+        btn.style.backgroundColor = cat.color;
+        btn.classList.add('text-white');
+        btn.classList.remove('text-[var(--color-text-secondary)]', 'bg-[var(--color-bg-secondary)]');
+      } else {
+        btn.style.backgroundColor = '';
+        btn.classList.remove('text-white');
+        btn.classList.add('text-[var(--color-text-secondary)]', 'bg-[var(--color-bg-secondary)]');
+      }
+      btn.setAttribute('aria-selected', String(isActive));
+    });
+  }
+
+  function hideTemplateSwipeHint() {
+    templateSwipeHint.classList.add('hidden');
+    sessionStorage.setItem('templateSwipeHintHidden', 'true');
+  }
+
+  function applyTemplate(templateId) {
+    const template = templates[templateId];
+    if (!template) return;
+    
+    state.template = templateId;
+    state.layout = template.layout;
+    state.frameStyle = template.frame;
+    state.frameColor = template.frameColor;
+    state.framePattern = template.framePattern;
+    state.filter = template.filter;
+    state.cameraStyle = template.cameraStyle;
+    
+    state.totalShots = layouts[template.layout].shots;
+    state.currentShot = 0;
+    state.photos = [];
+    state.photoPan = [];
+    state.photoZoom = [];
+    state.drawings = [];
+    state.stickerPositions = [];
+    
+    totalShotsEl.textContent = state.totalShots;
+    updateShotCounter();
+    
+    updateLayoutSelectorUI();
+    renderFrameOptions();
+    renderFrameColorOptions();
+    renderFramePatternOptions();
+    renderFilterOptions();
+    renderCameraStyleOptions();
+    
+    // Show template-specific sticker suggestions
+    if (template.stickers && template.stickers.length > 0) {
+      showTemplateStickers(template.stickers);
+    }
+    
+    controlsPanel.classList.add('hidden');
+    resultsPanel.classList.add('hidden');
+    resultsEditControls.classList.add('hidden');
+    editPhotosBtn.classList.remove('hidden');
+    resetFromResultsBtn.classList.remove('hidden');
+    photoPreviewOverlay.classList.add('hidden');
+    uploadQueue = [];
+    pendingUploadUrl = null;
+    retakeIndex = null;
+    lastCaptureIndex = null;
+    cameraContainer.classList.remove('hidden');
+    setCameraControlsVisible(true);
+    playOverlay.classList.add('hidden');
+    
+    // Auto-hide template selector after selection
+    templateSelector.classList.add('hidden');
+    templateSwipeHint.classList.add('hidden');
+    templateToggleBtn.setAttribute('aria-expanded', 'false');
+    
+    // Update URL with template parameter for sharing
+    const url = new URL(window.location.href);
+    url.searchParams.set('template', templateId);
+    window.history.replaceState({}, '', url);
+  }
+
+  function showTemplateStickers(stickerIds) {
+    // Pre-select these stickers in the sticker panel
+    stickerIds.forEach((id, index) => {
+      const sticker = stickers.find(s => s.id === id);
+      if (sticker && index < 5) { // Limit to 5 suggested stickers
+        if (!state.stickerPositions[index]) {
+          state.stickerPositions[index] = {
+            stickerId: sticker.id,
+            x: 50 + (index * 15) % 30,
+            y: 50 + Math.floor(index / 2) * 20,
+            scale: 1,
+            rotation: 0,
+            photoIndex: 0
+          };
+        }
+      }
+    });
+    renderStickerOptions();
+  }
+
+  function renderFramePatternOptions() {
+    framePatternOptions.innerHTML = Object.entries(framePatterns).map(([id, config]) => `
+      <button data-pattern="${id}" class="flex flex-col items-center gap-1 p-2.5 rounded-xl border-2 transition-all min-w-[65px] ${state.framePattern === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.framePattern === id}" title="${config.name}">
+        <div class="w-10 h-10 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] relative flex items-center justify-center">
+          ${config.draw ? '<canvas class="w-full h-full" width="40" height="40"></canvas>' : '<span class="text-xs text-[var(--color-text-secondary)]">None</span>'}
+        </div>
+        <span class="text-xs font-medium text-center leading-none ${state.framePattern === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+    
+    framePatternOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.framePattern = btn.dataset.pattern;
+        renderFramePatternOptions();
+        renderResultsStrip();
+        
+        // Draw pattern preview on canvas
+        const canvas = btn.querySelector('canvas');
+        if (canvas && framePatterns[state.framePattern].draw) {
+          const ctx = canvas.getContext('2d');
+          framePatterns[state.framePattern].draw(ctx, 40, 40, frameColors[state.frameColor] || '#ffffff');
+        }
+      });
+    });
+    
+    // Draw initial pattern previews
+    framePatternOptions.querySelectorAll('canvas').forEach((canvas, index) => {
+      const patternId = Object.keys(framePatterns)[index];
+      if (framePatterns[patternId].draw) {
+        const ctx = canvas.getContext('2d');
+        framePatterns[patternId].draw(ctx, 40, 40, '#ffffff');
+      }
+    });
+  }
+
+  function renderFilterOptions() {
+    filterOptions.innerHTML = Object.entries(filters).map(([id, config]) => `
+      <button data-filter="${id}" class="flex flex-col items-center gap-1 p-2 rounded-lg border-2 transition-all min-w-[55px] ${state.filter === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.filter === id}">
+        <div class="w-14 h-14 rounded-lg bg-gradient-to-br from-[var(--color-primary-light)] to-[var(--color-secondary-light)]" style="filter: ${config.css}"></div>
+        <span class="text-xs font-medium text-center leading-none ${state.filter === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+    
+    filterOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.filter = btn.dataset.filter;
+        renderFilterOptions();
+        renderResultsStrip();
+      });
+    });
+  }
+
+  function renderCameraStyleOptions() {
+    cameraStyleOptions.innerHTML = Object.entries(cameraStyles).map(([id, config]) => `
+      <button data-style="${id}" class="flex flex-col items-center gap-1 p-2.5 rounded-xl border-2 transition-all min-w-[72px] ${state.cameraStyle === id ? 'border-[var(--color-primary)] bg-[var(--color-primary-light)]' : 'border-[var(--color-border)] hover:border-[var(--color-text-secondary)]'}" aria-pressed="${state.cameraStyle === id}" title="${config.name}">
+        <div class="w-10 h-10 flex items-center justify-center text-lg mb-1">${config.icon}</div>
+        <span class="text-xs font-medium text-center leading-none ${state.cameraStyle === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+      </button>
+    `).join('');
+    
+    cameraStyleOptions.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.cameraStyle = btn.dataset.style;
+        renderCameraStyleOptions();
+        updateCameraBorder();
+      });
     });
   }
 
