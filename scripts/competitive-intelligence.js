@@ -332,6 +332,7 @@ const SNAPGRID_FEATURES = {
   poseChallenges: true,
   memeBooth: true,
   filterBooth: true,
+  aiLabs: true,
   dualCamera: true,
   photoShapes: true,
   watermark: true,
@@ -645,6 +646,7 @@ function generateFeatureGapReport() {
     },
     {
       id: 'rec-10',
+      featureKey: 'aiLabs',
       title: 'Add AI Labs - Custom Theme Generation',
       priority: 'high',
       effort: 'medium',

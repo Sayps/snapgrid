@@ -17,10 +17,11 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - layouts (+1 more): layouts (+1 more)
 - filters (+2 more): filters (+2 more)
 
-**Winning vs RollBooth (12):**
+**Winning vs RollBooth (13):**
 - aiBackgroundRemoval: AI-powered background removal/replacement (MediaPipe Selfie Segmentation)
 - communitySocialFeatures: communitySocialFeatures
 - doodleMode: Drawing/annotation on photo strips
+- aiLabs: aiLabs
 - photoShapes: Shape masks (circle, heart, polaroid, rounded)
 - pwa: Progressive Web App with offline support
 - offlineSupport: Full offline functionality via Service Worker
@@ -33,7 +34,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 
 ### BopBooth
 
-**Winning vs BopBooth (16):**
+**Winning vs BopBooth (17):**
 - multiplayer: Real-time synchronized photo booths for remote friends/couples
 - videoExport: Export photo strips as MP4/WebM video for social media
 - communitySocialFeatures: communitySocialFeatures
@@ -41,6 +42,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - poseChallenges: Guided pose suggestions with visual previews
 - memeBooth: Meme recreation booth - copy poses side-by-side
 - filterBooth: Live filter camera with 45+ real-time filters
+- aiLabs: aiLabs
 - photoShapes: Shape masks (circle, heart, polaroid, rounded)
 - pwa: Progressive Web App with offline support
 - offlineSupport: Full offline functionality via Service Worker
@@ -56,7 +58,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 **Missing vs LensBooth (1):**
 - layouts (+3 more): layouts (+3 more)
 
-**Winning vs LensBooth (19):**
+**Winning vs LensBooth (20):**
 - aiBackgroundRemoval: AI-powered background removal/replacement (MediaPipe Selfie Segmentation)
 - gifBoomerang: Animated GIF boomerang export
 - communitySocialFeatures: communitySocialFeatures
@@ -64,6 +66,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - poseChallenges: Guided pose suggestions with visual previews
 - memeBooth: Meme recreation booth - copy poses side-by-side
 - filterBooth: Live filter camera with 45+ real-time filters
+- aiLabs: aiLabs
 - dualCamera: Simultaneous front+back camera capture (BeReal style)
 - photoShapes: Shape masks (circle, heart, polaroid, rounded)
 - pwa: Progressive Web App with offline support
@@ -79,7 +82,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 
 ### Photobooth-Online
 
-**Winning vs Photobooth-Online (19):**
+**Winning vs Photobooth-Online (20):**
 - aiBackgroundRemoval: AI-powered background removal/replacement (MediaPipe Selfie Segmentation)
 - videoExport: Export photo strips as MP4/WebM video for social media
 - communityGallery: User-generated content wall with social features
@@ -88,6 +91,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - poseChallenges: Guided pose suggestions with visual previews
 - memeBooth: Meme recreation booth - copy poses side-by-side
 - filterBooth: Live filter camera with 45+ real-time filters
+- aiLabs: aiLabs
 - dualCamera: Simultaneous front+back camera capture (BeReal style)
 - photoShapes: Shape masks (circle, heart, polaroid, rounded)
 - pwa: Progressive Web App with offline support
@@ -102,7 +106,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 
 ### IdealPhoto
 
-**Winning vs IdealPhoto (24):**
+**Winning vs IdealPhoto (25):**
 - multiplayer: Real-time synchronized photo booths for remote friends/couples
 - aiBackgroundRemoval: AI-powered background removal/replacement (MediaPipe Selfie Segmentation)
 - gifBoomerang: Animated GIF boomerang export
@@ -112,6 +116,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 - poseChallenges: Guided pose suggestions with visual previews
 - memeBooth: Meme recreation booth - copy poses side-by-side
 - filterBooth: Live filter camera with 45+ real-time filters
+- aiLabs: aiLabs
 - dualCamera: Simultaneous front+back camera capture (BeReal style)
 - photoShapes: Shape masks (circle, heart, polaroid, rounded)
 - watermark: Custom watermark/branding on exports
@@ -234,16 +239,6 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
   - [ ] Add "Retake Photos" button in share modal
   - [ ] Add copy image to clipboard
 
-### rec-10: Add AI Labs - Custom Theme Generation
-- **Priority:** high | **Effort:** medium | **Impact:** high
-- Generative AI for custom frames/filters from text prompts. Unique differentiator - no competitor has this yet.
-- **Tasks:**
-  - [ ] Integrate Stable Diffusion or similar via API (Replicate/Fal)
-  - [ ] Build prompt interface in Frame/AI tab
-  - [ ] Add style presets (vintage, anime, cyberpunk, etc.)
-  - [ ] Cache generated assets locally
-  - [ ] Add "AI Labs" branding and landing page
-
 ### rec-11: Add Pose Challenges Enhancement with LDR Poses
 - **Priority:** medium | **Effort:** low | **Impact:** medium
 - LensBooth has excellent LDR pose guides (heart, high-five, lean in, mirror, pass, match props). Add to our pose challenges.
@@ -276,6 +271,7 @@ SnapGrid currently has **27 layouts**, **43 filters**, **255 stickers**, and **5
 | poseChallenges | ✅ | Guided pose suggestions with visual previews |
 | memeBooth | ✅ | Meme recreation booth - copy poses side-by-side |
 | filterBooth | ✅ | Live filter camera with 45+ real-time filters |
+| aiLabs | ✅ | aiLabs |
 | dualCamera | ✅ | Simultaneous front+back camera capture (BeReal style) |
 | photoShapes | ✅ | Shape masks (circle, heart, polaroid, rounded) |
 | watermark | ✅ | Custom watermark/branding on exports |

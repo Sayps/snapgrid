@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:06:58.008Z",
+  "generatedAt": "2026-12-07T00:25:31.529Z",
   "snapgrid": {
     "multiplayer": true,
     "aiBackgroundRemoval": true,
@@ -11,6 +11,7 @@
     "poseChallenges": true,
     "memeBooth": true,
     "filterBooth": true,
+    "aiLabs": true,
     "dualCamera": true,
     "photoShapes": true,
     "watermark": true,
@@ -371,6 +372,7 @@
         "aiBackgroundRemoval",
         "communitySocialFeatures",
         "doodleMode",
+        "aiLabs",
         "photoShapes",
         "pwa",
         "offlineSupport",
@@ -411,6 +413,7 @@
         "poseChallenges",
         "memeBooth",
         "filterBooth",
+        "aiLabs",
         "photoShapes",
         "pwa",
         "offlineSupport",
@@ -450,6 +453,7 @@
         "poseChallenges",
         "memeBooth",
         "filterBooth",
+        "aiLabs",
         "dualCamera",
         "photoShapes",
         "pwa",
@@ -488,6 +492,7 @@
         "poseChallenges",
         "memeBooth",
         "filterBooth",
+        "aiLabs",
         "dualCamera",
         "photoShapes",
         "pwa",
@@ -526,6 +531,7 @@
         "poseChallenges",
         "memeBooth",
         "filterBooth",
+        "aiLabs",
         "dualCamera",
         "photoShapes",
         "watermark",
@@ -713,21 +719,6 @@
         "Add missing social targets (TikTok, Facebook)",
         "Add \"Retake Photos\" button in share modal",
         "Add copy image to clipboard"
-      ]
-    },
-    {
-      "id": "rec-10",
-      "title": "Add AI Labs - Custom Theme Generation",
-      "priority": "high",
-      "effort": "medium",
-      "impact": "high",
-      "description": "Generative AI for custom frames/filters from text prompts. Unique differentiator - no competitor has this yet.",
-      "tasks": [
-        "Integrate Stable Diffusion or similar via API (Replicate/Fal)",
-        "Build prompt interface in Frame/AI tab",
-        "Add style presets (vintage, anime, cyberpunk, etc.)",
-        "Cache generated assets locally",
-        "Add \"AI Labs\" branding and landing page"
       ]
     },
     {
