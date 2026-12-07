@@ -402,6 +402,7 @@ import Layout from '../layouts/Layout.astro';
           <div class="flex gap-1 mb-6 bg-gray-100 rounded-xl p-1 overflow-x-auto scrollbar-hide" role="tablist">
             <button id="tab-frame" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="true" aria-controls="frame-panel">Frame</button>
             <button id="tab-frame-builder" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="frame-builder-panel">🛠️ Frame Builder</button>
+            <button id="tab-filter-booth" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="filter-booth-panel">🎬 Filter Booth</button>
             <button id="tab-filter" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="filter-panel">Filter</button>
             <button id="tab-sticker" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="sticker-panel">Stickers</button>
             <button id="tab-doodle" class="flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center text-[var(--color-text-secondary)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap" role="tab" aria-selected="false" aria-controls="doodle-panel">Doodle</button>
@@ -542,6 +543,54 @@ import Layout from '../layouts/Layout.astro';
               </div>
               <div id="fb-community-grid" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
                 <!-- Community frames injected by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Filter Booth Panel (Live Filter Preview on Camera) -->
+          <div id="filter-booth-panel" class="space-y-6 pb-8 hidden" role="tabpanel">
+            <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)] mb-4">
+              <h4 class="font-semibold text-[var(--color-text)] mb-2">🎬 Filter Booth</h4>
+              <p class="text-sm text-[var(--color-text-secondary)] mb-4">Preview 63+ live filters on your camera feed before capturing!</p>
+              <div class="flex items-center gap-4 mb-4">
+                <label class="flex items-center gap-2 cursor-pointer">
+                  <input type="checkbox" id="filter-booth-live" class="w-4 h-4 text-[var(--color-primary)] border-[var(--color-border)] rounded focus:ring-[var(--color-primary)]" checked>
+                  <span class="text-sm text-[var(--color-text)]">Live Preview</span>
+                </label>
+                <label class="flex items-center gap-2 cursor-pointer ml-auto">
+                  <input type="checkbox" id="filter-booth-split" class="w-4 h-4 text-[var(--color-primary)] border-[var(--color-border)] rounded focus:ring-[var(--color-primary)]">
+                  <span class="text-sm text-[var(--color-text)]">Split View</span>
+                </label>
+              </div>
+              <div class="mb-4">
+                <label class="block text-sm text-[var(--color-text-secondary)] mb-2">Filter Strength: <span id="filter-booth-strength-value">100%</span></label>
+                <input type="range" id="filter-booth-strength" min="0" max="100" value="100" class="w-full h-2 bg-[var(--color-border)] rounded-lg appearance-none accent-[var(--color-primary)]" aria-label="Filter strength">
+              </div>
+            </div>
+
+            <!-- Filter Categories -->
+            <div class="mb-4">
+              <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Categories</label>
+              <div id="filter-booth-categories" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+                <!-- Categories injected by JS -->
+              </div>
+            </div>
+
+            <!-- Filter Options -->
+            <div>
+              <label class="block text-sm font-semibold text-[var(--color-text)] mb-3">Filters</label>
+              <div id="filter-booth-options" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+                <!-- Filter options injected by JS -->
+              </div>
+            </div>
+
+            <!-- Live Camera Preview with Filter -->
+            <div class="relative bg-[var(--color-bg-secondary)] rounded-xl border border-[var(--color-border)] overflow-hidden">
+              <div id="filter-booth-preview-container" class="relative aspect-[3/4] flex items-center justify-center">
+                <!-- Split view canvas will be injected here -->
+              </div>
+              <div id="filter-booth-current-filter" class="absolute bottom-3 left-3 right-3 bg-black/70 text-white text-xs px-3 py-1.5 rounded-lg text-center hidden">
+                Current: <span id="filter-booth-current-name">None</span>
               </div>
             </div>
           </div>
@@ -3423,6 +3472,7 @@ import Layout from '../layouts/Layout.astro';
   const formatGif = document.getElementById('format-gif');
   const tabFrame = document.getElementById('tab-frame');
   const tabFrameBuilder = document.getElementById('tab-frame-builder');
+  const tabFilterBooth = document.getElementById('tab-filter-booth');
   const tabFilter = document.getElementById('tab-filter');
   const tabSticker = document.getElementById('tab-sticker');
   const tabDoodle = document.getElementById('tab-doodle');
@@ -3433,6 +3483,7 @@ import Layout from '../layouts/Layout.astro';
   const tabWatermark = document.getElementById('tab-watermark');
   const framePanel = document.getElementById('frame-panel');
   const frameBuilderPanel = document.getElementById('frame-builder-panel');
+  const filterBoothPanel = document.getElementById('filter-booth-panel');
   const filterPanel = document.getElementById('filter-panel');
   const stickerPanel = document.getElementById('sticker-panel');
   const doodlePanel = document.getElementById('doodle-panel');
@@ -4834,6 +4885,7 @@ import Layout from '../layouts/Layout.astro';
     
     tabFrame?.addEventListener('click', () => switchTab('frame'));
     tabFrameBuilder?.addEventListener('click', () => switchTab('frame-builder'));
+    tabFilterBooth?.addEventListener('click', () => switchTab('filter-booth'));
     tabFilter?.addEventListener('click', () => switchTab('filter'));
     tabSticker?.addEventListener('click', () => switchTab('sticker'));
     tabDoodle?.addEventListener('click', () => switchTab('doodle'));
@@ -6152,6 +6204,254 @@ import Layout from '../layouts/Layout.astro';
       renderResultsStrip();
     }
     
+    // Filter Booth - Live camera filter preview
+    let filterBoothState = {
+      livePreview: true,
+      splitView: false,
+      strength: 1.0,
+      currentFilter: 'none',
+      filterCategory: 'all'
+    };
+    
+    // Filter categories for the Filter Booth
+    const filterCategories = [
+      { id: 'all', name: 'All Filters' },
+      { id: 'film', name: 'Film' },
+      { id: 'retro', name: 'Retro' },
+      { id: 'y2k', name: 'Y2K' },
+      { id: 'artistic', name: 'Artistic' },
+      { id: 'seasonal', name: 'Seasonal' }
+    ];
+    
+    // Film filters (Portra, Kodachrome, etc.)
+    const filmFilters = ['portra-400', 'velvia-50', 'kodachrome', 'lomo', 'film', 'soft-matte', 'cinematic-film'];
+    // Retro filters (Vintage, Noir, Warm, etc.)
+    const retroFilters = ['vintage', 'bw', 'cool', 'warm', 'dramatic', 'fade', 'noir', 'glow', 'golden', 'sunset'];
+    // Y2K filters
+    const y2kFilters = ['y2k', 'vhs', 'cyberpunk', 'glitch', 'chrome', 'prism', 'rainbow'];
+    // Artistic filters
+    const artisticFilters = ['dramatic', 'vaporwave', 'sunrise', 'sunset', 'dreamy', 'rose', 'pastel-dream', 'punch'];
+    // Holiday/Seasonal filters
+    const seasonalFilters = ['halftone', 'grain-teal', 'grain-pink', 'thermal', 'nightvision', 'blue-hour', 'honey', 'autumn'];
+    
+    function initFilterBooth() {
+      renderFilterBoothCategories();
+      renderFilterBoothOptions();
+      setupFilterBoothEventListeners();
+      
+      // Update state from localStorage if available
+      const saved = localStorage.getItem('filter-booth-settings');
+      if (saved) {
+        try {
+          filterBoothState = { ...filterBoothState, ...JSON.parse(saved) };
+        } catch (e) { /* ignore */ }
+      }
+      
+      // Restore UI to saved state
+      const liveToggle = document.getElementById('filter-booth-live');
+      const splitToggle = document.getElementById('filter-booth-split');
+      const strengthSlider = document.getElementById('filter-booth-strength');
+      if (liveToggle) liveToggle.checked = filterBoothState.livePreview;
+      if (splitToggle) splitToggle.checked = filterBoothState.splitView;
+      if (strengthSlider) {
+        strengthSlider.value = filterBoothState.strength;
+        document.getElementById('filter-booth-strength-value').textContent = Math.round(filterBoothState.strength * 100) + '%';
+      }
+    }
+    
+    function renderFilterBoothCategories() {
+      const container = document.getElementById('filter-booth-categories');
+      if (!container) return;
+      
+      container.innerHTML = filterCategories.map(cat => `
+        <button data-category="${cat.id}" 
+          class="px-3 py-1.5 text-xs rounded-lg border transition-all whitespace-nowrap 
+            ${filterBoothState.filterCategory === cat.id 
+              ? 'border-[var(--color-primary)] bg-[var(--color-primary)]/10 text-[var(--color-primary)] font-medium' 
+              : 'border-[var(--color-border)] text-[var(--color-text-secondary)] hover:border-[var(--color-primary)]'}"
+          aria-pressed="${filterBoothState.filterCategory === cat.id}"
+          aria-label="Filter category: ${cat.name}">
+          ${cat.name}
+        </button>
+      `).join('');
+      
+      container.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBoothState.filterCategory = btn.dataset.category;
+          renderFilterBoothOptions();
+          renderFilterBoothPreview();
+          saveFilterBoothSettings();
+        });
+      });
+    }
+    
+    function renderFilterBoothOptions() {
+      const container = document.getElementById('filter-booth-options');
+      if (!container) return;
+      
+      let filtersToShow = Object.keys(filters);
+      
+      // Filter by category
+      switch (filterBoothState.filterCategory) {
+        case 'film':
+          filtersToShow = filmFilters;
+          break;
+        case 'retro':
+          filtersToShow = retroFilters;
+          break;
+        case 'y2k':
+          filtersToShow = y2kFilters;
+          break;
+        case 'artistic':
+          filtersToShow = artisticFilters;
+          break;
+        case 'seasonal':
+          filtersToShow = seasonalFilters;
+          break;
+        default:
+          filtersToShow = Object.keys(filters);
+      }
+      
+      container.innerHTML = filtersToShow.map(id => {
+        const config = filters[id];
+        return `
+          <button data-filter="${id}" 
+            class="flex flex-col items-center gap-1 p-2 rounded-lg border-2 transition-all min-w-[60px] 
+              ${filterBoothState.currentFilter === id 
+                ? 'border-[var(--color-primary)] bg-[var(--color-primary)]/20' 
+                : 'border-[var(--color-border)] hover:border-[var(--color-primary)]'}" 
+            aria-pressed="${filterBoothState.currentFilter === id}"
+            aria-label="${config.name}">
+            <div class="w-12 h-12 rounded bg-gradient-to-br from-[var(--color-primary-light)] to-[var(--color-secondary-light)]" style="filter: ${config.css}"></div>
+            <span class="text-xs font-medium text-center leading-none truncate w-full ${filterBoothState.currentFilter === id ? 'text-[var(--color-primary)]' : 'text-[var(--color-text-secondary)]'}">${config.name}</span>
+          </button>
+        `;
+      }).join('');
+      
+      container.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBoothState.currentFilter = btn.dataset.filter;
+          renderFilterBoothOptions();
+          renderFilterBoothPreview();
+          saveFilterBoothSettings();
+          document.getElementById('filter-booth-current-name').textContent = filters[filterBoothState.currentFilter]?.name || 'None';
+        });
+      });
+    }
+    
+    function renderFilterBoothPreview() {
+      const container = document.getElementById('filter-booth-preview-container');
+      if (!container) return;
+      
+      const liveEnabled = filterBoothState.livePreview;
+      const splitView = filterBoothState.splitView;
+      
+      if (liveEnabled && cameraDisplay && cameraDisplay.srcObject) {
+        if (splitView) {
+          // Create split view with filter on right side
+          container.innerHTML = `
+            <div class="relative w-full h-full">
+              <video id="fb-original" class="absolute inset-0 w-full h-full object-cover"></video>
+              <video id="fb-filtered" class="absolute inset-0 w-full h-full object-cover"></video>
+            </div>
+          `;
+          
+          const originalVideo = document.getElementById('fb-original');
+          const filteredVideo = document.getElementById('fb-filtered');
+          
+          if (originalVideo && filteredVideo) {
+            // Clone the stream to original video
+            const stream = cameraDisplay.srcObject;
+            originalVideo.srcObject = stream;
+            originalVideo.play().catch(() => {});
+            
+            // Apply filter to filtered video using canvas
+            applyFilterToVideo(filteredVideo, cameraDisplay, filterBoothState.strength);
+          }
+        } else {
+          // Full filtered preview
+          container.innerHTML = `
+            <video id="fb-filtered" class="w-full h-full object-cover"></video>
+          `;
+          
+          const filteredVideo = document.getElementById('fb-filtered');
+          if (filteredVideo) {
+            applyFilterToVideo(filteredVideo, cameraDisplay, filterBoothState.strength);
+          }
+        }
+        
+        container.querySelector('#filter-booth-current-filter')?.classList.remove('hidden');
+      } else {
+        container.innerHTML = `
+          <div class="flex flex-col items-center justify-center text-center p-4 text-[var(--color-text-secondary)]">
+            <div class="text-3xl mb-2">📹</div>
+            <p id="filter-booth-current-filter" class="hidden">Current: None</p>
+            <p class="text-sm">Camera feed not available<br>Start shooting first</p>
+          </div>
+        `;
+        container.querySelector('#filter-booth-current-filter')?.classList.add('hidden');
+      }
+    }
+    
+    function applyFilterToVideo(targetVideo, sourceVideo, strength) {
+      // Clone the source stream
+      const stream = sourceVideo.srcObject;
+      if (!stream) return;
+      
+      targetVideo.srcObject = stream;
+      targetVideo.play().catch(() => {});
+      
+      // Apply CSS filter inline
+      const filterCss = filters[filterBoothState.currentFilter]?.css || 'none';
+      targetVideo.style.filter = `brightness(${strength}) ${filterCss}`;
+    }
+    
+    function saveFilterBoothSettings() {
+      try {
+        localStorage.setItem('filter-booth-settings', JSON.stringify({
+          livePreview: filterBoothState.livePreview,
+          splitView: filterBoothState.splitView,
+          strength: filterBoothState.strength,
+          currentFilter: filterBoothState.currentFilter,
+          filterCategory: filterBoothState.filterCategory
+        }));
+      } catch (e) { /* ignore */ }
+    }
+    
+    function setupFilterBoothEventListeners() {
+      // Live preview toggle
+      document.getElementById('filter-booth-live')?.addEventListener('change', (e) => {
+        filterBoothState.livePreview = e.target.checked;
+        renderFilterBoothPreview();
+        saveFilterBoothSettings();
+      });
+      
+      // Split view toggle
+      document.getElementById('filter-booth-split')?.addEventListener('change', (e) => {
+        filterBoothState.splitView = e.target.checked;
+        renderFilterBoothPreview();
+        saveFilterBoothSettings();
+      });
+      
+      // Filter strength slider
+      document.getElementById('filter-booth-strength')?.addEventListener('input', (e) => {
+        filterBoothState.strength = parseInt(e.target.value) / 100;
+        document.getElementById('filter-booth-strength-value').textContent = e.target.value + '%';
+        renderFilterBoothPreview();
+        saveFilterBoothSettings();
+      });
+      
+      // Watch for camera changes
+      if (cameraDisplay) {
+        const observer = new MutationObserver(() => {
+          if (filterBoothState.livePreview) {
+            renderFilterBoothPreview();
+          }
+        });
+        observer.observe(cameraDisplay, { attributes: true, childList: true, subtree: true });
+      }
+    }
+    
     // Drawing event handlers
     let isDrawing = false;
     let currentStroke = null;
@@ -7267,6 +7567,7 @@ import Layout from '../layouts/Layout.astro';
     const tabs = { 
       frame: tabFrame, 
       'frame-builder': tabFrameBuilder,
+      'filter-booth': tabFilterBooth,
       filter: tabFilter, 
       sticker: tabSticker,
       doodle: tabDoodle,
@@ -7279,6 +7580,7 @@ import Layout from '../layouts/Layout.astro';
     const panels = { 
       frame: framePanel, 
       'frame-builder': frameBuilderPanel,
+      'filter-booth': filterBoothPanel,
       filter: filterPanel, 
       sticker: stickerPanel,
       doodle: doodlePanel,
@@ -7309,6 +7611,9 @@ import Layout from '../layouts/Layout.astro';
     }
     if (tab === 'frame-builder') {
       initFrameBuilder();
+    }
+    if (tab === 'filter-booth') {
+      initFilterBooth();
     }
   }
 
