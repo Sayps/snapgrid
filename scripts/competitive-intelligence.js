@@ -331,6 +331,7 @@ const SNAPGRID_FEATURES = {
   doodleMode: true,
   poseChallenges: true,
   memeBooth: true,
+  filterBooth: true,
   dualCamera: true,
   photoShapes: true,
   watermark: true,
@@ -585,6 +586,7 @@ function generateFeatureGapReport() {
     },
     {
       id: 'rec-6',
+      featureKey: 'filterBooth',
       title: 'Add Filter Booth (45+ Live Filters)',
       priority: 'medium',
       effort: 'high',

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:19:03.740Z",
+  "generatedAt": "2026-12-07T00:06:58.008Z",
   "snapgrid": {
     "multiplayer": true,
     "aiBackgroundRemoval": true,
@@ -10,6 +10,7 @@
     "doodleMode": true,
     "poseChallenges": true,
     "memeBooth": true,
+    "filterBooth": true,
     "dualCamera": true,
     "photoShapes": true,
     "watermark": true,
@@ -387,6 +388,7 @@
         "communityGallery",
         "poseChallenges",
         "memeBooth",
+        "filterBooth",
         "dualCamera",
         "watermark",
         "instagramExports",
@@ -408,6 +410,7 @@
         "doodleMode",
         "poseChallenges",
         "memeBooth",
+        "filterBooth",
         "photoShapes",
         "pwa",
         "offlineSupport",
@@ -446,6 +449,7 @@
         "doodleMode",
         "poseChallenges",
         "memeBooth",
+        "filterBooth",
         "dualCamera",
         "photoShapes",
         "pwa",
@@ -483,6 +487,7 @@
         "doodleMode",
         "poseChallenges",
         "memeBooth",
+        "filterBooth",
         "dualCamera",
         "photoShapes",
         "pwa",
@@ -520,6 +525,7 @@
         "doodleMode",
         "poseChallenges",
         "memeBooth",
+        "filterBooth",
         "dualCamera",
         "photoShapes",
         "watermark",
@@ -666,21 +672,6 @@
     }
   ],
   "recommendations": [
-    {
-      "id": "rec-6",
-      "title": "Add Filter Booth (45+ Live Filters)",
-      "priority": "medium",
-      "effort": "high",
-      "impact": "high",
-      "description": "RollBooth's Filter Booth shows 45 live filters on camera feed before capture (film stocks, Y2K, VHS, CCD, halftone, etc.). Major engagement driver.",
-      "tasks": [
-        "Implement real-time filter preview on camera feed",
-        "Port 45+ filters (CSS + WebGL shaders)",
-        "Add filter strength slider",
-        "Create \"Filter Booth\" mode in layout selector",
-        "Add filter categories (Film, Retro, Y2K, Artistic, etc.)"
-      ]
-    },
     {
       "id": "rec-7",
       "title": "Add Gift Video Export (Polaroid Animation)",

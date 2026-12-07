@@ -1,0 +1,762 @@
+{
+  "generatedAt": "2026-12-07T00:06:58.008Z",
+  "snapgrid": {
+    "multiplayer": true,
+    "aiBackgroundRemoval": true,
+    "gifBoomerang": true,
+    "videoExport": true,
+    "communityGallery": true,
+    "communitySocialFeatures": true,
+    "doodleMode": true,
+    "poseChallenges": true,
+    "memeBooth": true,
+    "filterBooth": true,
+    "dualCamera": true,
+    "photoShapes": true,
+    "watermark": true,
+    "instagramExports": true,
+    "printFeature": true,
+    "pwa": true,
+    "offlineSupport": true,
+    "multiLanguage": true,
+    "accessibility": true,
+    "accessibilityAudit": true,
+    "faceFilters": true,
+    "customStickers": true,
+    "stickersDragDrop": true,
+    "subscription": false,
+    "apiAccess": true,
+    "whiteLabel": false,
+    "analyticsDashboard": false,
+    "seasonalTemplates": true,
+    "customFrameBuilder": true,
+    "templateCount": 105,
+    "layoutCount": 27,
+    "filterCount": 43,
+    "stickerCount": 255,
+    "blogPostCount": 58
+  },
+  "competitors": {
+    "rollbooth": {
+      "name": "RollBooth",
+      "baseUrl": "https://rollbooth.com",
+      "paths": [
+        "/",
+        "/layout",
+        "/filter-cam",
+        "/polaroid-booth",
+        "/layout?tab=strips",
+        "/layout?tab=memes",
+        "/layout?tab=frames",
+        "/community-board",
+        "/blog",
+        "/photobooth-online",
+        "/gen-z-photobooth",
+        "/vintage-photobooth",
+        "/photostrip-maker",
+        "/grid-maker",
+        "/build-frame",
+        "/flames-ticket",
+        "/about"
+      ],
+      "features": {
+        "multiplayer": true,
+        "aiBackgroundRemoval": false,
+        "gifBoomerang": true,
+        "videoExport": true,
+        "communityGallery": true,
+        "doodleMode": false,
+        "poseChallenges": true,
+        "dualCamera": true,
+        "photoShapes": false,
+        "watermark": true,
+        "instagramExports": true,
+        "printFeature": true,
+        "pwa": false,
+        "offlineSupport": false,
+        "multiLanguage": false,
+        "accessibility": false,
+        "faceFilters": false,
+        "customStickers": false,
+        "stickersDragDrop": false,
+        "subscription": true,
+        "apiAccess": true,
+        "whiteLabel": false,
+        "analyticsDashboard": false,
+        "seasonalTemplates": true,
+        "memeBooth": true,
+        "framesBooth": true,
+        "filterBooth": true,
+        "instantBooth": true,
+        "customFrameBuilder": true,
+        "giftVideo": true
+      },
+      "layoutCount": 28,
+      "filterCount": 45,
+      "stickerCount": 70,
+      "blogPostCount": 50
+    },
+    "bopbooth": {
+      "name": "BopBooth",
+      "baseUrl": "https://bopbooth.com",
+      "paths": [
+        "/",
+        "/app.html",
+        "/customize.html",
+        "/korean-4-cut.html",
+        "/polaroid-maker.html",
+        "/photo-dump-grid.html",
+        "/aesthetic-photo-filters.html",
+        "/features.html",
+        "/about.html",
+        "/contact.html",
+        "/privacy.html",
+        "/terms.html",
+        "/blog"
+      ],
+      "features": {
+        "multiplayer": false,
+        "aiBackgroundRemoval": true,
+        "gifBoomerang": true,
+        "videoExport": false,
+        "communityGallery": true,
+        "doodleMode": false,
+        "poseChallenges": false,
+        "dualCamera": true,
+        "photoShapes": false,
+        "watermark": true,
+        "instagramExports": true,
+        "printFeature": true,
+        "pwa": false,
+        "offlineSupport": false,
+        "multiLanguage": false,
+        "accessibility": false,
+        "faceFilters": false,
+        "customStickers": false,
+        "stickersDragDrop": true,
+        "subscription": false,
+        "apiAccess": true,
+        "whiteLabel": false,
+        "analyticsDashboard": false,
+        "seasonalTemplates": true,
+        "aspectRatioSelect": true,
+        "flashControl": true,
+        "dateStamp": true,
+        "shareModal": true,
+        "retakePhotos": true
+      },
+      "layoutCount": 21,
+      "filterCount": 26,
+      "stickerCount": 70,
+      "blogPostCount": 25
+    },
+    "lensbooth": {
+      "name": "LensBooth",
+      "baseUrl": "https://lensbooth.app",
+      "paths": [
+        "/",
+        "/booth",
+        "/studio",
+        "/studio/world",
+        "/studio/build-together",
+        "/studio/cassette",
+        "/studio/letters",
+        "/studio/radio",
+        "/strips",
+        "/blog",
+        "/blog/photo-strip-sizes-and-dimensions",
+        "/blog/why-we-built-shared-booth",
+        "/blog/photo-booth-pose-ideas",
+        "/blog/virtual-date-ideas",
+        "/blog/how-to-host-a-virtual-photo-booth-party",
+        "/blog/how-to-create-photo-strips-online",
+        "/blog/what-is-a-virtual-photo-booth",
+        "/blog/photo-booth-filters-explained",
+        "/blog/10-creative-photo-strip-ideas",
+        "/blog/how-to-print-photo-strips-at-home",
+        "/about",
+        "/contact",
+        "/privacy",
+        "/terms"
+      ],
+      "features": {
+        "multiplayer": true,
+        "aiBackgroundRemoval": false,
+        "gifBoomerang": false,
+        "videoExport": true,
+        "communityGallery": true,
+        "doodleMode": false,
+        "poseChallenges": false,
+        "dualCamera": false,
+        "photoShapes": false,
+        "watermark": true,
+        "instagramExports": true,
+        "printFeature": true,
+        "pwa": false,
+        "offlineSupport": false,
+        "multiLanguage": false,
+        "accessibility": false,
+        "faceFilters": false,
+        "customStickers": false,
+        "stickersDragDrop": false,
+        "subscription": false,
+        "apiAccess": false,
+        "whiteLabel": false,
+        "analyticsDashboard": false,
+        "seasonalTemplates": true,
+        "threeDWorld": true,
+        "buildTogether": true,
+        "cassetteVoice": true,
+        "lettersVoice": true,
+        "radioVoice": true,
+        "avatarCreation": true,
+        "poseIdeasLDR": true,
+        "soloDuoSquadBooths": true,
+        "sixLetterCodes": true,
+        "webRTC": true
+      },
+      "layoutCount": 30,
+      "filterCount": 10,
+      "stickerCount": 20,
+      "blogPostCount": 30
+    },
+    "photoboothOnline": {
+      "name": "Photobooth-Online",
+      "baseUrl": "https://www.photobooth-online.com",
+      "paths": [
+        "/",
+        "/capture",
+        "/templates",
+        "/christmas-photo-booth",
+        "/cute-photo-booth",
+        "/life4cutsusa-online",
+        "/graduation-photo-booth",
+        "/barbie-photo-booth",
+        "/instagram-story-photo-strips",
+        "/birthday-photo-booth",
+        "/film-strip-maker",
+        "/black-and-white-photo-booth",
+        "/wedding-photo-booth",
+        "/y2k-photo-booth",
+        "/polaroid-maker",
+        "/photo-booth-iphone",
+        "/halloween-photo-booth",
+        "/long-distance-photo-booth",
+        "/blog",
+        "/about",
+        "/contact",
+        "/privacy",
+        "/terms",
+        "/picapica-alternative"
+      ],
+      "features": {
+        "multiplayer": true,
+        "aiBackgroundRemoval": false,
+        "gifBoomerang": true,
+        "videoExport": false,
+        "communityGallery": false,
+        "doodleMode": false,
+        "poseChallenges": false,
+        "dualCamera": false,
+        "photoShapes": false,
+        "watermark": true,
+        "instagramExports": true,
+        "printFeature": true,
+        "pwa": false,
+        "offlineSupport": false,
+        "multiLanguage": true,
+        "accessibility": false,
+        "faceFilters": false,
+        "customStickers": false,
+        "stickersDragDrop": false,
+        "subscription": false,
+        "apiAccess": false,
+        "whiteLabel": false,
+        "analyticsDashboard": false,
+        "seasonalTemplates": true,
+        "gifMode": true,
+        "instantTimer": true,
+        "threeSecondTimer": true,
+        "uploadPhotos": true,
+        "shootTogether": true,
+        "sixLetterCodes": true,
+        "webRTC": true,
+        "templateCategories": 14,
+        "templateCount": 136,
+        "languages": [
+          "en",
+          "zh",
+          "zh-TW",
+          "jp",
+          "ko",
+          "th",
+          "vi",
+          "id",
+          "ms",
+          "fil",
+          "hi-IN",
+          "fr",
+          "de"
+        ]
+      },
+      "layoutCount": 15,
+      "filterCount": 20,
+      "stickerCount": 50,
+      "blogPostCount": 40,
+      "languages": [
+        "en",
+        "zh",
+        "zh-TW",
+        "jp",
+        "ko",
+        "th",
+        "vi",
+        "id",
+        "ms",
+        "fil",
+        "hi-IN",
+        "fr",
+        "de"
+      ]
+    },
+    "idealphoto": {
+      "name": "IdealPhoto",
+      "baseUrl": "https://idealphoto.net",
+      "paths": [
+        "/",
+        "/online-photobooth",
+        "/blog",
+        "/blog/best-online-photobooth-2026"
+      ],
+      "features": {
+        "multiplayer": false,
+        "aiBackgroundRemoval": false,
+        "gifBoomerang": false,
+        "videoExport": false,
+        "communityGallery": true,
+        "doodleMode": false,
+        "poseChallenges": false,
+        "dualCamera": false,
+        "photoShapes": false,
+        "watermark": false,
+        "instagramExports": false,
+        "printFeature": false,
+        "pwa": false,
+        "offlineSupport": false,
+        "multiLanguage": false,
+        "accessibility": false,
+        "faceFilters": true,
+        "customStickers": false,
+        "stickersDragDrop": false,
+        "subscription": false,
+        "apiAccess": false,
+        "whiteLabel": false,
+        "analyticsDashboard": false
+      },
+      "layoutCount": 8,
+      "filterCount": 15,
+      "stickerCount": 30,
+      "blogPostCount": 20
+    }
+  },
+  "gaps": {
+    "rollbooth": {
+      "name": "RollBooth",
+      "missing": [
+        "subscription",
+        "layouts (+1 more)",
+        "filters (+2 more)"
+      ],
+      "winning": [
+        "aiBackgroundRemoval",
+        "communitySocialFeatures",
+        "doodleMode",
+        "photoShapes",
+        "pwa",
+        "offlineSupport",
+        "multiLanguage",
+        "accessibility",
+        "accessibilityAudit",
+        "faceFilters",
+        "customStickers",
+        "stickersDragDrop"
+      ],
+      "parity": [
+        "multiplayer",
+        "gifBoomerang",
+        "videoExport",
+        "communityGallery",
+        "poseChallenges",
+        "memeBooth",
+        "filterBooth",
+        "dualCamera",
+        "watermark",
+        "instagramExports",
+        "printFeature",
+        "apiAccess",
+        "whiteLabel",
+        "analyticsDashboard",
+        "seasonalTemplates",
+        "customFrameBuilder"
+      ]
+    },
+    "bopbooth": {
+      "name": "BopBooth",
+      "missing": [],
+      "winning": [
+        "multiplayer",
+        "videoExport",
+        "communitySocialFeatures",
+        "doodleMode",
+        "poseChallenges",
+        "memeBooth",
+        "filterBooth",
+        "photoShapes",
+        "pwa",
+        "offlineSupport",
+        "multiLanguage",
+        "accessibility",
+        "accessibilityAudit",
+        "faceFilters",
+        "customStickers",
+        "customFrameBuilder"
+      ],
+      "parity": [
+        "aiBackgroundRemoval",
+        "gifBoomerang",
+        "communityGallery",
+        "dualCamera",
+        "watermark",
+        "instagramExports",
+        "printFeature",
+        "stickersDragDrop",
+        "subscription",
+        "apiAccess",
+        "whiteLabel",
+        "analyticsDashboard",
+        "seasonalTemplates"
+      ]
+    },
+    "lensbooth": {
+      "name": "LensBooth",
+      "missing": [
+        "layouts (+3 more)"
+      ],
+      "winning": [
+        "aiBackgroundRemoval",
+        "gifBoomerang",
+        "communitySocialFeatures",
+        "doodleMode",
+        "poseChallenges",
+        "memeBooth",
+        "filterBooth",
+        "dualCamera",
+        "photoShapes",
+        "pwa",
+        "offlineSupport",
+        "multiLanguage",
+        "accessibility",
+        "accessibilityAudit",
+        "faceFilters",
+        "customStickers",
+        "stickersDragDrop",
+        "apiAccess",
+        "customFrameBuilder"
+      ],
+      "parity": [
+        "multiplayer",
+        "videoExport",
+        "communityGallery",
+        "watermark",
+        "instagramExports",
+        "printFeature",
+        "subscription",
+        "whiteLabel",
+        "analyticsDashboard",
+        "seasonalTemplates"
+      ]
+    },
+    "photoboothOnline": {
+      "name": "Photobooth-Online",
+      "missing": [],
+      "winning": [
+        "aiBackgroundRemoval",
+        "videoExport",
+        "communityGallery",
+        "communitySocialFeatures",
+        "doodleMode",
+        "poseChallenges",
+        "memeBooth",
+        "filterBooth",
+        "dualCamera",
+        "photoShapes",
+        "pwa",
+        "offlineSupport",
+        "accessibility",
+        "accessibilityAudit",
+        "faceFilters",
+        "customStickers",
+        "stickersDragDrop",
+        "apiAccess",
+        "customFrameBuilder"
+      ],
+      "parity": [
+        "multiplayer",
+        "gifBoomerang",
+        "watermark",
+        "instagramExports",
+        "printFeature",
+        "multiLanguage",
+        "subscription",
+        "whiteLabel",
+        "analyticsDashboard",
+        "seasonalTemplates"
+      ]
+    },
+    "idealphoto": {
+      "name": "IdealPhoto",
+      "missing": [],
+      "winning": [
+        "multiplayer",
+        "aiBackgroundRemoval",
+        "gifBoomerang",
+        "videoExport",
+        "communitySocialFeatures",
+        "doodleMode",
+        "poseChallenges",
+        "memeBooth",
+        "filterBooth",
+        "dualCamera",
+        "photoShapes",
+        "watermark",
+        "instagramExports",
+        "printFeature",
+        "pwa",
+        "offlineSupport",
+        "multiLanguage",
+        "accessibility",
+        "accessibilityAudit",
+        "customStickers",
+        "stickersDragDrop",
+        "apiAccess",
+        "seasonalTemplates",
+        "customFrameBuilder"
+      ],
+      "parity": [
+        "communityGallery",
+        "faceFilters",
+        "subscription",
+        "whiteLabel",
+        "analyticsDashboard"
+      ]
+    }
+  },
+  "opportunities": [
+    {
+      "feature": "subscription",
+      "competitorCount": 1,
+      "priority": "low",
+      "description": "Premium tier with advanced features"
+    },
+    {
+      "feature": "layouts (+1 more)",
+      "competitorCount": 1,
+      "priority": "low",
+      "description": "layouts (+1 more)"
+    },
+    {
+      "feature": "filters (+2 more)",
+      "competitorCount": 1,
+      "priority": "low",
+      "description": "filters (+2 more)"
+    },
+    {
+      "feature": "layouts (+3 more)",
+      "competitorCount": 1,
+      "priority": "low",
+      "description": "layouts (+3 more)"
+    }
+  ],
+  "threats": [
+    {
+      "feature": "3D virtual world / avatars (LensBooth World)",
+      "competitors": [
+        "lensbooth"
+      ],
+      "impact": "high",
+      "description": "LensBooth World - 3D cities (Tokyo, NYC, Bengaluru) with customizable avatars and photobooth kiosks. Unique moat combining gaming + photobooth.",
+      "effort": "very high"
+    },
+    {
+      "feature": "Build Together / Collaborative 3D",
+      "competitors": [
+        "lensbooth"
+      ],
+      "impact": "medium",
+      "description": "Real-time collaborative 3D scene building with voice chat - friends build rooms together then take photos in them",
+      "effort": "very high"
+    },
+    {
+      "feature": "Voice messages (cassette/letters/radio)",
+      "competitors": [
+        "lensbooth"
+      ],
+      "impact": "medium",
+      "description": "Audio-based keepsakes: cassette tapes, voice letters with envelope animation, radio recordings. Emotional differentiator for LDR couples.",
+      "effort": "medium"
+    },
+    {
+      "feature": "Meme Booth (pose recreation)",
+      "competitors": [
+        "rollbooth"
+      ],
+      "impact": "medium",
+      "description": "Meme Booth - users copy viral meme poses side-by-side with the reference. Viral social feature for Gen Z.",
+      "effort": "medium"
+    },
+    {
+      "feature": "Custom Frame Builder (community frames)",
+      "competitors": [
+        "rollbooth"
+      ],
+      "impact": "medium",
+      "description": "Users can design and share custom frames. Community-driven content flywheel.",
+      "effort": "medium"
+    },
+    {
+      "feature": "Filter Booth (45 live filters)",
+      "competitors": [
+        "rollbooth"
+      ],
+      "impact": "medium",
+      "description": "Dedicated live filter camera with 45 real-time filters (film stocks, Y2K, VHS, CCD, etc.) shown on camera feed before capture.",
+      "effort": "high"
+    },
+    {
+      "feature": "Seasonal/Event Templates (136 templates, 14 categories)",
+      "competitors": [
+        "photoboothOnline",
+        "rollbooth",
+        "bopbooth"
+      ],
+      "impact": "high",
+      "description": "Photobooth-Online has 136 templates across 14 categories (Christmas 10, Halloween 17, Wedding 8, Birthday 8, Korean 4-Cut 9, etc.). Massive template library.",
+      "effort": "medium"
+    },
+    {
+      "feature": "Gift Video from Polaroids",
+      "competitors": [
+        "rollbooth"
+      ],
+      "impact": "low",
+      "description": "Animated gift video: envelope opens, Polaroids slide out and develop, note unfolds. Unique sharing format.",
+      "effort": "medium"
+    },
+    {
+      "feature": "Camera Controls (aspect ratio, flash, date stamp)",
+      "competitors": [
+        "bopbooth"
+      ],
+      "impact": "low",
+      "description": "Pro camera controls: aspect ratio (1:1, 4:3, 9:16, Full), flash on/off, digicam date stamp burn-in.",
+      "effort": "low"
+    },
+    {
+      "feature": "Advanced Share Modal",
+      "competitors": [
+        "bopbooth"
+      ],
+      "impact": "low",
+      "description": "Comprehensive share: native share, copy image, copy link, download PNG, Instagram Story/Post, TikTok, Facebook, retake photos.",
+      "effort": "low"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-7",
+      "title": "Add Gift Video Export (Polaroid Animation)",
+      "priority": "low",
+      "effort": "medium",
+      "impact": "medium",
+      "description": "RollBooth's gift video: envelope opens, Polaroids develop with shake animation, note unfolds. Unique emotional sharing format for gifts.",
+      "tasks": [
+        "Design gift video timeline (envelope -> develop -> note)",
+        "Add wrapping paper/theme selection",
+        "Implement canvas animation with GSAP",
+        "Export as MP4/WebM for sharing",
+        "Add \"Make it a Gift\" button in Polaroid mode"
+      ]
+    },
+    {
+      "id": "rec-8",
+      "title": "Add Pro Camera Controls (Aspect Ratio, Flash, Date Stamp)",
+      "priority": "low",
+      "effort": "low",
+      "impact": "low",
+      "description": "BopBooth has camera aspect ratio (1:1, 4:3, 9:16, Full), flash control, digicam date stamp burn-in. Nice-to-have for power users.",
+      "tasks": [
+        "Add aspect ratio selector in camera toolbar",
+        "Add flash on/off/auto toggle",
+        "Add date stamp overlay option (burn-in)",
+        "Persist settings in localStorage"
+      ]
+    },
+    {
+      "id": "rec-9",
+      "title": "Enhance Share Modal to Match BopBooth",
+      "priority": "low",
+      "effort": "low",
+      "impact": "low",
+      "description": "BopBooth has comprehensive share: native, copy image/link, download PNG, IG Story/Post, TikTok, Facebook, retake. Ensure parity.",
+      "tasks": [
+        "Audit current share modal vs BopBooth",
+        "Add missing social targets (TikTok, Facebook)",
+        "Add \"Retake Photos\" button in share modal",
+        "Add copy image to clipboard"
+      ]
+    },
+    {
+      "id": "rec-10",
+      "title": "Add AI Labs - Custom Theme Generation",
+      "priority": "high",
+      "effort": "medium",
+      "impact": "high",
+      "description": "Generative AI for custom frames/filters from text prompts. Unique differentiator - no competitor has this yet.",
+      "tasks": [
+        "Integrate Stable Diffusion or similar via API (Replicate/Fal)",
+        "Build prompt interface in Frame/AI tab",
+        "Add style presets (vintage, anime, cyberpunk, etc.)",
+        "Cache generated assets locally",
+        "Add \"AI Labs\" branding and landing page"
+      ]
+    },
+    {
+      "id": "rec-11",
+      "title": "Add Pose Challenges Enhancement with LDR Poses",
+      "priority": "medium",
+      "effort": "low",
+      "impact": "medium",
+      "description": "LensBooth has excellent LDR pose guides (heart, high-five, lean in, mirror, pass, match props). Add to our pose challenges.",
+      "tasks": [
+        "Add LDR-specific pose category",
+        "Create pose preview images for each",
+        "Add \"Long Distance\" filter in pose selector",
+        "Write blog post: \"Long Distance Photo Booth Pose Ideas\""
+      ]
+    },
+    {
+      "id": "rec-12",
+      "title": "Add Analytics Dashboard for Users",
+      "priority": "low",
+      "effort": "medium",
+      "impact": "low",
+      "description": "Personal analytics: strips created, filters used, most popular layouts, export formats. Privacy-first local analytics.",
+      "tasks": [
+        "Design privacy-first local analytics schema",
+        "Add dashboard page in user menu",
+        "Show fun stats and achievements",
+        "Add export data option (GDPR)"
+      ]
+    }
+  ]
+}
