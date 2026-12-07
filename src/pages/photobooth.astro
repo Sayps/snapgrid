@@ -6452,6 +6452,1214 @@ import Layout from '../layouts/Layout.astro';
       }
     }
     
+    // ===== AI LABS - Custom Theme Generation =====
+    let aiLabsState = {
+      generatedThemes: [],
+      currentTheme: null,
+      isGenerating: false,
+      generationMode: 'theme', // 'theme', 'poses', 'captions', 'frames'
+      history: []
+    };
+    
+    // AI Theme Generation - maps prompts to visual themes
+    const themeKeywords = {
+      // Color themes
+      cyberpunk: { colors: ['#ff006e', '#06b6d4', '#8b5cf6', '#22d3ee'], vibe: 'neon', style: 'glitch' },
+      neon: { colors: ['#ff006e', '#06b6d4', '#8b5cf6', '#22d3ee'], vibe: 'neon', style: 'glitch' },
+      vaporwave: { colors: ['#ff6b9d', '#a855f7', '#06b6d4', '#fde047'], vibe: 'retro', style: 'grid' },
+      synthwave: { colors: ['#ff006e', '#8b5cf6', '#06b6d4', '#fbbf24'], vibe: 'retro', style: 'sunset' },
+      '80s': { colors: ['#ff006e', '#06b6d4', '#fde047', '#8b5cf6'], vibe: 'retro', style: 'grid' },
+      '90s': { colors: ['#ec4899', '#8b5cf6', '#06b6d4', '#fbbf24'], vibe: 'retro', style: 'doodle' },
+      y2k: { colors: ['#ec4899', '#06b6d4', '#fde047', '#a855f7'], vibe: 'glossy', style: 'chrome' },
+      vintage: { colors: ['#d4a574', '#8b6914', '#a67c52', '#5c4033'], vibe: 'warm', style: 'film' },
+      '70s': { colors: ['#d4a574', '#c47b27', '#8b6914', '#5c4033'], vibe: 'warm', style: 'film' },
+      '80s wedding': { colors: ['#d4a574', '#c47b27', '#8b6914', '#ec4899'], vibe: 'warm', style: 'lace' },
+      '90s wedding': { colors: ['#fbcfe8', '#fde047', '#a855f7', '#ffffff'], vibe: 'soft', style: 'lace' },
+      rustic: { colors: ['#8b6914', '#a67c52', '#d4a574', '#5c4033'], vibe: 'natural', style: 'wood' },
+      boho: { colors: ['#c47b27', '#d4a574', '#ec4899', '#a855f7'], vibe: 'natural', style: 'floral' },
+      minimal: { colors: ['#ffffff', '#f5f5f5', '#e5e5e5', '#1a1a1a'], vibe: 'clean', style: 'thin' },
+      'clean aesthetic': { colors: ['#ffffff', '#f5f5f5', '#e5e5e5', '#1a1a1a'], vibe: 'clean', style: 'thin' },
+      kawaii: { colors: ['#fbcfe8', '#fde047', '#a855f7', '#06b6d4'], vibe: 'cute', style: 'rounded' },
+      pastel: { colors: ['#fbcfe8', '#fde047', '#a855f7', '#06b6d4', '#bbf7d0'], vibe: 'soft', style: 'rounded' },
+      'pastel dream': { colors: ['#fbcfe8', '#fde047', '#a855f7', '#06b6d4', '#bbf7d0'], vibe: 'soft', style: 'rounded' },
+      gothic: { colors: ['#1a1a1a', '#7f1d1d', '#450a0a', '#ffffff'], vibe: 'dark', style: 'ornate' },
+      dark: { colors: ['#1a1a1a', '#374151', '#4b5563', '#ffffff'], vibe: 'dark', style: 'thin' },
+      elegant: { colors: ['#f5f5f5', '#e5e5e5', '#d4a574', '#1a1a1a'], vibe: 'luxury', style: 'gold' },
+      luxury: { colors: ['#f5f5f5', '#d4a574', '#1a1a1a', '#ffffff'], vibe: 'luxury', style: 'gold' },
+      romantic: { colors: ['#fbcfe8', '#fde047', '#ec4899', '#ffffff'], vibe: 'soft', style: 'lace' },
+      wedding: { colors: ['#ffffff', '#fbcfe8', '#fde047', '#d4a574'], vibe: 'soft', style: 'lace' },
+      birthday: { colors: ['#fde047', '#ec4899', '#06b6d4', '#a855f7'], vibe: 'fun', style: 'confetti' },
+      party: { colors: ['#fde047', '#ec4899', '#06b6d4', '#a855f7', '#fbbf24'], vibe: 'fun', style: 'confetti' },
+      halloween: { colors: ['#ea580c', '#000000', '#7f1d1d', '#fbbf24'], vibe: 'spooky', style: 'web' },
+      christmas: { colors: ['#dc2626', '#166534', '#fbbf24', '#ffffff'], vibe: 'festive', style: 'snow' },
+      valentine: { colors: ['#ec4899', '#fbcfe8', '#fde047', '#ffffff'], vibe: 'romantic', style: 'hearts' },
+      'new year': { colors: ['#fbbf24', '#1a1a1a', '#ffffff', '#dc2626'], vibe: 'festive', style: 'sparkle' },
+      summer: { colors: ['#06b6d4', '#fbbf24', '#ec4899', '#fde047'], vibe: 'bright', style: 'sun' },
+      beach: { colors: ['#06b6d4', '#fde047', '#fbcfe8', '#ffffff'], vibe: 'bright', style: 'waves' },
+      tropical: { colors: ['#06b6d4', '#22c55e', '#fbbf24', '#ec4899'], vibe: 'bright', style: 'leaves' },
+      autumn: { colors: ['#ea580c', '#dc2626', '#fbbf24', '#a67c52'], vibe: 'warm', style: 'leaves' },
+      winter: { colors: ['#ffffff', '#dbeafe', '#3b82f6', '#fbbf24'], vibe: 'cool', style: 'snow' },
+      spring: { colors: ['#4ade80', '#fbcfe8', '#fde047', '#a855f7'], vibe: 'fresh', style: 'flowers' },
+      pride: { colors: ['#ef4444', '#f97316', '#fde047', '#22c55e', '#3b82f6', '#a855f7'], vibe: 'rainbow', style: 'gradient' },
+      rainbow: { colors: ['#ef4444', '#f97316', '#fde047', '#22c55e', '#3b82f6', '#a855f7'], vibe: 'rainbow', style: 'gradient' },
+      galaxy: { colors: ['#1a1a1a', '#7c3aed', '#ec4899', '#06b6d4', '#ffffff'], vibe: 'cosmic', style: 'stars' },
+      space: { colors: ['#1a1a1a', '#7c3aed', '#ec4899', '#06b6d4', '#ffffff'], vibe: 'cosmic', style: 'stars' },
+      ocean: { colors: ['#06b6d4', '#0ea5e9', '#3b82f6', '#ffffff'], vibe: 'calm', style: 'waves' },
+      forest: { colors: ['#166534', '#22c55e', '#84cc16', '#fde047'], vibe: 'natural', style: 'leaves' },
+      floral: { colors: ['#fbcfe8', '#ec4899', '#fde047', '#4ade80'], vibe: 'soft', style: 'flowers' },
+      sunset: { colors: ['#ea580c', '#f97316', '#fde047', '#ec4899'], vibe: 'warm', style: 'gradient' },
+      sunrise: { colors: ['#fde047', '#f97316', '#ec4899', '#a855f7'], vibe: 'soft', style: 'gradient' },
+      gold: { colors: ['#fbbf24', '#fde047', '#d4a574', '#1a1a1a'], vibe: 'luxury', style: 'gold' },
+      silver: { colors: ['#e5e5e5', '#9ca3af', '#6b7280', '#1a1a1a'], vibe: 'luxury', style: 'metallic' },
+      rose: { colors: ['#ec4899', '#fbcfe8', '#fde047', '#ffffff'], vibe: 'romantic', style: 'gold' },
+      gold: { colors: ['#fbbf24', '#fde047', '#d4a574', '#1a1a1a'], vibe: 'luxury', style: 'gold' },
+    };
+    
+    // Pose suggestions by theme/category
+    const poseSuggestions = {
+      cyberpunk: [
+        { name: 'Neon Lean', description: 'Lean against imaginary neon sign, cool pose', emoji: '🤘' },
+        { name: 'Cyber Runner', description: 'Action pose like running through neon streets', emoji: '🏃' },
+        { name: 'Hologram Touch', description: 'Reach out to touch floating hologram', emoji: '✋' },
+        { name: 'Night City Stare', description: 'Look over shoulder dramatically', emoji: '👀' },
+      ],
+      vaporwave: [
+        { name: 'Statue Pose', description: 'Stand like a Greek statue, hand on hip', emoji: '🏛️' },
+        { name: 'Palm Tree Lean', description: 'Lean back with arms behind head', emoji: '🌴' },
+        { name: 'Sunset Gaze', description: 'Look into distance wistfully', emoji: '🌅' },
+        { name: 'Grid Walk', description: 'Walk on invisible grid lines', emoji: '🕺' },
+      ],
+      vintage: [
+        { name: 'Film Star', description: 'Classic Hollywood glamour pose', emoji: '✨' },
+        { name: 'Candid Laugh', description: 'Natural mid-laugh moment', emoji: '😄' },
+        { name: 'Profile Silhouette', description: 'Turn sideways for dramatic profile', emoji: '👤' },
+        { name: 'Over Shoulder', description: 'Look back over shoulder softly', emoji: '👀' },
+      ],
+      kawaii: [
+        { name: 'Peace Sign', description: 'Classic peace sign with big smile', emoji: '✌️' },
+        { name: 'Heart Hands', description: 'Make heart shape with hands', emoji: '💖' },
+        { name: 'Cheek Pinch', description: 'Pinch cheeks cutely', emoji: '😊' },
+        { name: 'Bunny Ears', description: 'Two fingers behind head like ears', emoji: '🐰' },
+      ],
+      wedding: [
+        { name: 'Ring Show', description: 'Show off ring finger elegantly', emoji: '💍' },
+        { name: 'Veil Adjust', description: 'Pretend to adjust veil/headpiece', emoji: '👰' },
+        { name: 'Bouquet Hold', description: 'Hold imaginary bouquet at waist', emoji: '💐' },
+        { name: 'Twirl', description: 'Spin with dress flowing', emoji: '💃' },
+      ],
+      birthday: [
+        { name: 'Candle Blow', description: 'Pretend to blow out candles', emoji: '🎂' },
+        { name: 'Gift Excitement', description: 'Hold hands to cheeks in surprise', emoji: '🎁' },
+        { name: 'Party Popper', description: 'Pop imaginary confetti popper', emoji: '🎉' },
+        { name: 'Number Pose', description: 'Show age with fingers', emoji: '🔢' },
+      ],
+      summer: [
+        { name: 'Sunglasses Cool', description: 'Put on imaginary sunglasses', emoji: '😎' },
+        { name: 'Beach Wave', description: 'Wave with drink in hand', emoji: '🌊' },
+        { name: 'Sun Stretch', description: 'Arms up stretching in sun', emoji: '☀️' },
+        { name: 'Pool Jump', description: 'Mid-air jump pose', emoji: '🏊' },
+      ],
+      christmas: [
+        { name: 'Tree Pose', description: 'Stand like a Christmas tree', emoji: '🎄' },
+        { name: 'Gift Hold', description: 'Hold present to chest', emoji: '🎁' },
+        { name: 'Santa Hat', description: 'Adjust imaginary Santa hat', emoji: '🎅' },
+        { name: 'Snow Angel', description: 'Lie down making snow angel', emoji: '❄️' },
+      ],
+      halloween: [
+        { name: 'Vampire Cape', description: 'Drape imaginary cape over shoulders', emoji: '🧛' },
+        { name: 'Witch Brew', description: 'Stir imaginary cauldron', emoji: '🧙' },
+        { name: 'Ghost Float', description: 'Arms out floating like ghost', emoji: '👻' },
+        { name: 'Pumpkin Hug', description: 'Hug imaginary giant pumpkin', emoji: '🎃' },
+      ],
+      default: [
+        { name: 'Classic Smile', description: 'Natural relaxed smile', emoji: '😊' },
+        { name: 'Candid Laugh', description: 'Genuine mid-laugh', emoji: '😄' },
+        { name: 'Thoughtful', description: 'Hand on chin, looking away', emoji: '🤔' },
+        { name: 'Confident', description: 'Hands on hips, strong stance', emoji: '💪' },
+        { name: 'Playful Wink', description: 'Wink with finger guns', emoji: '😉' },
+        { name: 'Peace Sign', description: 'Classic peace sign', emoji: '✌️' },
+      ],
+    };
+    
+    // Caption templates by theme
+    const captionTemplates = {
+      cyberpunk: [
+        'Living in a neon dream 🌆',
+        'High tech, low life ⚡',
+        'Night City state of mind 🌃',
+        'Chrome never looked this good ✨',
+      ],
+      vaporwave: [
+        'A E S T H E T I C ✨',
+        'Lost in the 80s that never were 🌅',
+        'Macintosh Plus vibes 🎵',
+        'Simulating nostalgia 💾',
+      ],
+      vintage: [
+        'Timeless moments captured 📸',
+        'Like a memory from another era 🎞️',
+        'Film never dies 🎬',
+        'Vintage soul, modern heart ❤️',
+      ],
+      kawaii: [
+        'So cute I can\'t handle it 💖',
+        'Kawaii vibes only ✨',
+        'Pastel dreams come true 🌸',
+        'Level up your cuteness 🎮',
+      ],
+      wedding: [
+        'Forever starts today 💍',
+        'Love is in the details 💕',
+        'Happily ever after begins now 👰🤵',
+        'A moment to remember forever 📸',
+      ],
+      birthday: [
+        'Another trip around the sun 🎂',
+        'Level up! 🎮✨',
+        'Birthday behavior activated 🎉',
+        'Making memories, one year at a time 🎁',
+      ],
+      summer: [
+        'Hot girl summer / Hot boy summer ☀️',
+        'Vitamin Sea 🌊',
+        'Sun-kissed & blessed 🌞',
+        'Good vibes only 😎',
+      ],
+      christmas: [
+        'All I want for Christmas is... 🎄',
+        'Tis the season to sparkle ✨',
+        'Deck the halls with photo strips 🎅',
+        'Merry & bright 🎁',
+      ],
+      halloween: [
+        'Creepin\' it real 🎃',
+        'Witch better have my candy 🍬',
+        'Bone to be wild 💀',
+        'Fang-tastic night 🧛',
+      ],
+      pride: [
+        'Love is love 🌈',
+        'Proud & loud 🏳️‍🌈',
+        'Born this way ✨',
+        'Rainbow everything 🌈',
+      ],
+      default: [
+        'Making memories 📸',
+        'Good vibes only ✨',
+        'Living my best life 🌟',
+        'Capture the moment 📷',
+        'Smile, sparkle, shine ✨',
+      ],
+    };
+    
+    function initAILabs() {
+      // Only initialize once
+      if (document.getElementById('ai-labs-initialized')) return;
+      
+      renderAILabsUI();
+      setupAILabsEventListeners();
+      loadAILabsHistory();
+      
+      // Mark as initialized
+      const marker = document.createElement('div');
+      marker.id = 'ai-labs-initialized';
+      marker.style.display = 'none';
+      document.getElementById('ai-panel').appendChild(marker);
+    }
+    
+    function renderAILabsUI() {
+      const panel = document.getElementById('ai-panel');
+      if (!panel) return;
+      
+      // Load saved themes from localStorage
+      const savedThemes = JSON.parse(localStorage.getItem('ai-generated-themes') || '[]');
+      aiLabsState.generatedThemes = savedThemes;
+      
+      panel.innerHTML = `
+        <div class="space-y-6">
+          <!-- Mode Selector -->
+          <div class="flex gap-2 mb-4" role="tablist" aria-label="AI Labs Mode">
+            <button data-mode="theme" class="ai-mode-tab flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center transition-all border-2 bg-[var(--color-primary)] text-white border-[var(--color-primary)]" role="tab" aria-selected="true" aria-controls="theme-mode">✨ Theme Generator</button>
+            <button data-mode="poses" class="ai-mode-tab flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center transition-all border-2 text-[var(--color-text-secondary)] border-[var(--color-border)]" role="tab" aria-selected="false" aria-controls="poses-mode">🎭 Pose Ideas</button>
+            <button data-mode="captions" class="ai-mode-tab flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center transition-all border-2 text-[var(--color-text-secondary)] border-[var(--color-border)]" role="tab" aria-selected="false" aria-controls="captions-mode">💬 Captions</button>
+            <button data-mode="frames" class="ai-mode-tab flex-1 py-2 px-3 rounded-lg text-xs font-medium text-center transition-all border-2 text-[var(--color-text-secondary)] border-[var(--color-border)]" role="tab" aria-selected="false" aria-controls="frames-mode">🖼️ Frame Designer</button>
+          </div>
+          
+          <!-- Theme Generator Mode -->
+          <div id="theme-mode" class="ai-mode-panel space-y-4" role="tabpanel">
+            <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)]">
+              <h4 class="font-semibold text-[var(--color-text)] mb-2">✨ Generate Custom Theme</h4>
+              <p class="text-xs text-[var(--color-text-secondary)] mb-4">Describe your dream photo booth theme and AI will create a complete visual package</p>
+              <div class="space-y-3">
+                <input type="text" id="ai-theme-prompt" placeholder="e.g., 'cyberpunk neon night', 'vintage 70s wedding', 'kawaii pastel dream', 'galaxy space wedding'" class="w-full px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]">
+                <div class="flex gap-2">
+                  <button id="ai-generate-theme" class="btn btn-primary flex-1 py-2 text-sm" aria-label="Generate theme from prompt">
+                    <span class="flex items-center justify-center gap-2">
+                      <svg id="ai-gen-spinner" class="w-4 h-4 animate-spin hidden" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                      <span id="ai-gen-text">Generate Theme</span>
+                    </span>
+                  </button>
+                  <button id="ai-random-theme" class="btn btn-secondary px-4 py-2 text-sm" aria-label="Generate random theme">🎲 Random</button>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Generated Theme Preview -->
+            <div id="ai-theme-preview" class="hidden">
+              <h4 class="font-semibold text-[var(--color-text)] mb-3">Generated Theme Preview</h4>
+              <div id="ai-theme-cards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+              <div class="flex gap-2 mt-4">
+                <button id="ai-apply-theme" class="btn btn-primary flex-1 py-2 text-sm" aria-label="Apply theme to current session">Apply to Session</button>
+                <button id="ai-save-theme" class="btn btn-secondary flex-1 py-2 text-sm" aria-label="Save theme to library">Save Theme</button>
+              </div>
+            </div>
+            
+            <!-- Saved Themes Library -->
+            <div id="ai-theme-library" class="${savedThemes.length > 0 ? '' : 'hidden'}">
+              <div class="flex items-center justify-between mb-3">
+                <h4 class="font-semibold text-[var(--color-text)]">Your Theme Library</h4>
+                <button id="ai-clear-library" class="text-xs text-[var(--color-text-secondary)] hover:text-[var(--color-primary)]">Clear All</button>
+              </div>
+              <div id="ai-library-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+            </div>
+          </div>
+          
+          <!-- Pose Ideas Mode -->
+          <div id="poses-mode" class="ai-mode-panel hidden space-y-4" role="tabpanel">
+            <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)]">
+              <h4 class="font-semibold text-[var(--color-text)] mb-2">🎭 AI Pose Suggestions</h4>
+              <p class="text-xs text-[var(--color-text-secondary)] mb-4">Get themed pose challenges for your photo session</p>
+              <div class="flex gap-2">
+                <select id="pose-theme-select" class="flex-1 px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]">
+                  <option value="auto">🤖 Auto-detect from current theme</option>
+                  <option value="cyberpunk">🌆 Cyberpunk</option>
+                  <option value="vaporwave">🌅 Vaporwave</option>
+                  <option value="vintage">📸 Vintage/Film</option>
+                  <option value="kawaii">💖 Kawaii/Cute</option>
+                  <option value="wedding">💍 Wedding</option>
+                  <option value="birthday">🎂 Birthday</option>
+                  <option value="summer">☀️ Summer/Beach</option>
+                  <option value="christmas">🎄 Christmas</option>
+                  <option value="halloween">🎃 Halloween</option>
+                  <option value="pride">🌈 Pride</option>
+                  <option value="default">✨ General Fun</option>
+                </select>
+                <button id="ai-generate-poses" class="btn btn-primary px-4 py-2 text-sm" aria-label="Generate pose suggestions">Get Poses</button>
+              </div>
+            </div>
+            
+            <div id="ai-poses-preview" class="hidden">
+              <h4 class="font-semibold text-[var(--color-text)] mb-3">Suggested Poses</h4>
+              <div id="ai-poses-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+              <div class="flex gap-2 mt-4">
+                <button id="ai-start-pose-challenge" class="btn btn-primary flex-1 py-2 text-sm" aria-label="Start pose challenge mode">Start Challenge</button>
+                <button id="ai-copy-poses" class="btn btn-secondary px-4 py-2 text-sm" aria-label="Copy poses to clipboard">Copy List</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Captions Mode -->
+          <div id="captions-mode" class="ai-mode-panel hidden space-y-4" role="tabpanel">
+            <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)]">
+              <h4 class="font-semibold text-[var(--color-text)] mb-2">💬 Auto Caption Generator</h4>
+              <p class="text-xs text-[var(--color-text-secondary)] mb-4">Generate engaging captions for social media sharing</p>
+              <div class="space-y-3">
+                <select id="caption-theme-select" class="w-full px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]">
+                  <option value="auto">🤖 Auto-detect from current theme</option>
+                  <option value="cyberpunk">🌆 Cyberpunk</option>
+                  <option value="vaporwave">🌅 Vaporwave</option>
+                  <option value="vintage">📸 Vintage/Film</option>
+                  <option value="kawaii">💖 Kawaii/Cute</option>
+                  <option value="wedding">💍 Wedding</option>
+                  <option value="birthday">🎂 Birthday</option>
+                  <option value="summer">☀️ Summer/Beach</option>
+                  <option value="christmas">🎄 Christmas</option>
+                  <option value="halloween">🎃 Halloween</option>
+                  <option value="pride">🌈 Pride</option>
+                  <option value="default">✨ General</option>
+                </select>
+                <div class="flex gap-2">
+                  <input type="text" id="caption-custom-context" placeholder="Optional: Add context (e.g., 'with best friends', 'graduation day')" class="flex-1 px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]">
+                  <button id="ai-generate-captions" class="btn btn-primary px-4 py-2 text-sm" aria-label="Generate captions">Generate</button>
+                </div>
+              </div>
+            </div>
+            
+            <div id="ai-captions-preview" class="hidden">
+              <h4 class="font-semibold text-[var(--color-text)] mb-3">Generated Captions</h4>
+              <div id="ai-captions-list" class="space-y-2"></div>
+              <div class="flex gap-2 mt-4">
+                <button id="ai-copy-all-captions" class="btn btn-primary flex-1 py-2 text-sm" aria-label="Copy all captions">Copy All</button>
+                <button id="ai-regenerate-captions" class="btn btn-secondary px-4 py-2 text-sm" aria-label="Generate new captions">Regenerate</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Frame Designer Mode -->
+          <div id="frames-mode" class="ai-mode-panel hidden space-y-4" role="tabpanel">
+            <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)]">
+              <h4 class="font-semibold text-[var(--color-text)] mb-2">🖼️ AI Frame Designer</h4>
+              <p class="text-xs text-[var(--color-text-secondary)] mb-4">Generate custom frame designs that match your theme</p>
+              <div class="space-y-3">
+                <input type="text" id="ai-frame-prompt" placeholder="e.g., 'neon cyberpunk border with glitch effects', 'vintage lace wedding frame', 'kawaii pastel rounded frame with hearts'" class="w-full px-3 py-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-bg-secondary)] text-[var(--color-text)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]">
+                <div class="flex gap-2">
+                  <button id="ai-generate-frame" class="btn btn-primary flex-1 py-2 text-sm" aria-label="Generate frame design">Design Frame</button>
+                  <button id="ai-open-frame-builder" class="btn btn-secondary px-4 py-2 text-sm" aria-label="Open manual frame builder">Manual Builder</button>
+                </div>
+              </div>
+            </div>
+            
+            <div id="ai-frame-preview" class="hidden">
+              <h4 class="font-semibold text-[var(--color-text)] mb-3">Generated Frame Options</h4>
+              <div id="ai-frames-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+              <div class="flex gap-2 mt-4">
+                <button id="ai-apply-frame" class="btn btn-primary flex-1 py-2 text-sm" aria-label="Apply frame to session">Apply Frame</button>
+                <button id="ai-send-to-builder" class="btn btn-secondary flex-1 py-2 text-sm" aria-label="Send to frame builder for editing">Edit in Builder</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+      
+      renderThemeLibrary();
+    }
+    
+    function setupAILabsEventListeners() {
+      // Mode tabs
+      document.querySelectorAll('.ai-mode-tab').forEach(btn => {
+        btn.addEventListener('click', () => switchAIMode(btn.dataset.mode));
+      });
+      
+      // Theme generation
+      document.getElementById('ai-generate-theme')?.addEventListener('click', generateTheme);
+      document.getElementById('ai-random-theme')?.addEventListener('click', generateRandomTheme);
+      document.getElementById('ai-theme-prompt')?.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') generateTheme();
+      });
+      document.getElementById('ai-apply-theme')?.addEventListener('click', applyGeneratedTheme);
+      document.getElementById('ai-save-theme')?.addEventListener('click', saveGeneratedTheme);
+      document.getElementById('ai-clear-library')?.addEventListener('click', clearThemeLibrary);
+      
+      // Pose generation
+      document.getElementById('ai-generate-poses')?.addEventListener('click', generatePoses);
+      document.getElementById('ai-start-pose-challenge')?.addEventListener('click', startPoseChallenge);
+      document.getElementById('ai-copy-poses')?.addEventListener('click', copyPoses);
+      
+      // Caption generation
+      document.getElementById('ai-generate-captions')?.addEventListener('click', generateCaptions);
+      document.getElementById('ai-copy-all-captions')?.addEventListener('click', copyAllCaptions);
+      document.getElementById('ai-regenerate-captions')?.addEventListener('click', generateCaptions);
+      
+      // Frame generation
+      document.getElementById('ai-generate-frame')?.addEventListener('click', generateFrame);
+      document.getElementById('ai-open-frame-builder')?.addEventListener('click', () => switchTab('frame-builder'));
+      document.getElementById('ai-apply-frame')?.addEventListener('click', applyGeneratedFrame);
+      document.getElementById('ai-send-to-builder')?.addEventListener('click', sendFrameToBuilder);
+    }
+    
+    function switchAIMode(mode) {
+      aiLabsState.generationMode = mode;
+      
+      document.querySelectorAll('.ai-mode-tab').forEach(btn => {
+        const isActive = btn.dataset.mode === mode;
+        btn.classList.toggle('bg-[var(--color-primary)]', isActive);
+        btn.classList.toggle('text-white', isActive);
+        btn.classList.toggle('border-[var(--color-primary)]', isActive);
+        btn.classList.toggle('text-[var(--color-text-secondary)]', !isActive);
+        btn.classList.toggle('border-[var(--color-border)]', !isActive);
+        btn.setAttribute('aria-selected', String(isActive));
+      });
+      
+      document.querySelectorAll('.ai-mode-panel').forEach(panel => {
+        panel.classList.toggle('hidden', panel.id !== `${mode}-mode`);
+      });
+    }
+    
+    // Theme Generation Functions
+    function generateTheme() {
+      const prompt = document.getElementById('ai-theme-prompt')?.value?.trim();
+      if (!prompt) {
+        announceToScreenReader('Please enter a theme description');
+        return;
+      }
+      
+      setAIGenerating(true);
+      
+      // Simulate AI generation with algorithmic theme creation
+      setTimeout(() => {
+        const theme = createThemeFromPrompt(prompt);
+        aiLabsState.currentTheme = theme;
+        renderThemePreview(theme);
+        setAIGenerating(false);
+        announceToScreenReader(`Theme generated: ${theme.name}`);
+      }, 800);
+    }
+    
+    function generateRandomTheme() {
+      const randomThemes = [
+        'cyberpunk neon night', 'vintage 70s wedding', 'kawaii pastel dream',
+        'galaxy space wedding', 'vaporwave sunset', 'gothic victorian',
+        'minimal clean aesthetic', 'tropical beach party', 'autumn forest',
+        'pride rainbow celebration', 'gold luxury art deco', 'ocean mermaid'
+      ];
+      const randomPrompt = randomThemes[Math.floor(Math.random() * randomThemes.length)];
+      document.getElementById('ai-theme-prompt').value = randomPrompt;
+      generateTheme();
+    }
+    
+    function createThemeFromPrompt(prompt) {
+      const lowerPrompt = prompt.toLowerCase();
+      let matchedTheme = null;
+      let matchedKeywords = [];
+      
+      // Find matching keywords
+      for (const [keyword, config] of Object.entries(themeKeywords)) {
+        if (lowerPrompt.includes(keyword)) {
+          matchedKeywords.push({ keyword, config });
+        }
+      }
+      
+      // If no matches, create a generic theme from the prompt
+      if (matchedKeywords.length === 0) {
+        // Extract color words
+        const colorWords = ['red', 'blue', 'green', 'yellow', 'purple', 'pink', 'orange', 'black', 'white', 'gold', 'silver', 'rose', 'cyan', 'teal', 'magenta', 'lime', 'indigo', 'violet', 'brown', 'beige', 'cream', 'coral', 'salmon', 'mint', 'lavender', 'peach'];
+        const foundColors = colorWords.filter(c => lowerPrompt.includes(c));
+        
+        matchedTheme = {
+          name: prompt.charAt(0).toUpperCase() + prompt.slice(1),
+          prompt: prompt,
+          colors: foundColors.length > 0 ? foundColors.map(c => getColorHex(c)) : ['#3b82f6', '#ec4899', '#22c55e', '#fbbf24'],
+          vibe: 'custom',
+          style: 'modern',
+          frames: ['rounded', 'polaroid', 'classic'],
+          filters: ['vivid', 'warm', 'cool'],
+          poses: 'default',
+          captions: 'default',
+          timestamp: Date.now()
+        };
+      } else {
+        // Merge multiple matched themes
+        const primary = matchedKeywords[0];
+        const allColors = [...new Set(matchedKeywords.flatMap(k => k.config.colors))];
+        const allVibes = [...new Set(matchedKeywords.map(k => k.config.vibe))];
+        const allStyles = [...new Set(matchedKeywords.map(k => k.config.style))];
+        
+        matchedTheme = {
+          name: prompt.charAt(0).toUpperCase() + prompt.slice(1),
+          prompt: prompt,
+          colors: allColors.slice(0, 5),
+          vibe: allVibes.join('-'),
+          style: allStyles.join('-'),
+          frames: getFramesForStyle(allStyles[0]),
+          filters: getFiltersForVibe(allVibes[0]),
+          poses: primary.keyword,
+          captions: primary.keyword,
+          timestamp: Date.now()
+        };
+      }
+      
+      return matchedTheme;
+    }
+    
+    function getColorHex(colorName) {
+      const colorMap = {
+        red: '#ef4444', blue: '#3b82f6', green: '#22c55e', yellow: '#fde047',
+        purple: '#a855f7', pink: '#ec4899', orange: '#f97316', black: '#1a1a1a',
+        white: '#ffffff', gold: '#fbbf24', silver: '#9ca3af', rose: '#f43f5e',
+        cyan: '#06b6d4', teal: '#14b8a6', magenta: '#d946ef', lime: '#84cc16',
+        indigo: '#6366f1', violet: '#8b5cf6', brown: '#a67c52', beige: '#f5f5dc',
+        cream: '#fffdd0', coral: '#ff7f50', salmon: '#fa8072', mint: '#98ff98',
+        lavender: '#e6e6fa', peach: '#ffdab9'
+      };
+      return colorMap[colorName] || '#3b82f6';
+    }
+    
+    function getFramesForStyle(style) {
+      const frameMap = {
+        glitch: ['glass', 'cyberpunk', 'polaroid'],
+        neon: ['glass', 'cyberpunk', 'polaroid'],
+        grid: ['classic', 'polaroid', 'minimal'],
+        sunset: ['polaroid', 'classic', 'rounded'],
+        film: ['polaroid', 'vintage', 'classic'],
+        glossy: ['glass', 'polaroid', 'rounded'],
+        warm: ['polaroid', 'vintage', 'classic'],
+        doodle: ['rounded', 'polaroid', 'doodle'],
+        chrome: ['glass', 'cyberpunk', 'polaroid'],
+        natural: ['vintage', 'classic', 'rounded'],
+        floral: ['polaroid', 'rounded', 'vintage'],
+        clean: ['minimal', 'classic', 'rounded'],
+        thin: ['minimal', 'classic', 'thin'],
+        cute: ['rounded', 'polaroid', 'heart'],
+        soft: ['rounded', 'polaroid', 'classic'],
+        ornate: ['ornate', 'vintage', 'classic'],
+        dark: ['minimal', 'classic', 'glass'],
+        luxury: ['gold', 'classic', 'polaroid'],
+        gold: ['gold', 'classic', 'polaroid'],
+        lace: ['polaroid', 'rounded', 'vintage'],
+        confetti: ['rounded', 'polaroid', 'classic'],
+        web: ['ornate', 'vintage', 'classic'],
+        snow: ['polaroid', 'rounded', 'classic'],
+        hearts: ['heart', 'rounded', 'polaroid'],
+        sparkle: ['glass', 'polaroid', 'gold'],
+        sun: ['rounded', 'polaroid', 'classic'],
+        waves: ['rounded', 'glass', 'polaroid'],
+        leaves: ['vintage', 'rounded', 'classic'],
+        flowers: ['rounded', 'polaroid', 'vintage'],
+        gradient: ['glass', 'polaroid', 'rounded'],
+        stars: ['glass', 'cyberpunk', 'polaroid'],
+      };
+      return frameMap[style] || ['classic', 'polaroid', 'rounded'];
+    }
+    
+    function getFiltersForVibe(vibe) {
+      const filterMap = {
+        neon: ['cyberpunk', 'vivid', 'cool'],
+        retro: ['vintage', 'retro', 'warm'],
+        sunset: ['warm', 'vivid', 'golden'],
+        film: ['vintage', 'film', 'grain'],
+        glossy: ['vivid', 'cool', 'chrome'],
+        warm: ['warm', 'vintage', 'golden'],
+        natural: ['warm', 'vivid', 'none'],
+        clean: ['none', 'cool', 'vivid'],
+        cute: ['warm', 'vivid', 'pastel'],
+        soft: ['fade', 'warm', 'dreamy'],
+        dark: ['noir', 'dramatic', 'cool'],
+        luxury: ['vivid', 'warm', 'golden'],
+        romantic: ['warm', 'dreamy', 'rose'],
+        fun: ['vivid', 'warm', 'y2k'],
+        spooky: ['noir', 'dramatic', 'thermal'],
+        festive: ['vivid', 'warm', 'golden'],
+        bright: ['vivid', 'warm', 'cool'],
+        cosmic: ['cyberpunk', 'vivid', 'cool'],
+        calm: ['cool', 'dreamy', 'blue-hour'],
+        fresh: ['vivid', 'warm', 'green'],
+        rainbow: ['vivid', 'cyberpunk', 'rainbow'],
+      };
+      return filterMap[vibe] || ['none', 'vivid', 'warm'];
+    }
+    
+    function renderThemePreview(theme) {
+      const preview = document.getElementById('ai-theme-preview');
+      const cards = document.getElementById('ai-theme-cards');
+      if (!preview || !cards) return;
+      
+      preview.classList.remove('hidden');
+      
+      cards.innerHTML = `
+        <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)]">
+          <h5 class="font-semibold text-[var(--color-text)] mb-2">${theme.name}</h5>
+          <p class="text-xs text-[var(--color-text-secondary)] mb-3">"${theme.prompt}"</p>
+          <div class="flex gap-1 mb-3" aria-label="Color palette">
+            ${theme.colors.map(c => `<div class="w-6 h-6 rounded" style="background: ${c}" title="${c}"></div>`).join('')}
+          </div>
+          <div class="space-y-1 text-xs text-[var(--color-text-secondary)]">
+            <p><strong>Vibe:</strong> ${theme.vibe}</p>
+            <p><strong>Style:</strong> ${theme.style}</p>
+            <p><strong>Frames:</strong> ${theme.frames.join(', ')}</p>
+            <p><strong>Filters:</strong> ${theme.filters.join(', ')}</p>
+          </div>
+        </div>
+        
+        <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)]">
+          <h5 class="font-semibold text-[var(--color-text)] mb-2">Color Palette</h5>
+          <div class="grid grid-cols-5 gap-2">
+            ${theme.colors.map(c => `
+              <div class="aspect-square rounded-lg border border-[var(--color-border)]" style="background: ${c}" title="${c}">
+                <div class="w-full h-full flex items-end justify-center p-1">
+                  <span class="text-xs bg-black/50 text-white px-1 rounded">${c}</span>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+        
+        <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)]">
+          <h5 class="font-semibold text-[var(--color-text)] mb-2">Frame Preview</h5>
+          <div class="flex gap-2 overflow-x-auto pb-2">
+            ${theme.frames.map(f => `
+              <div class="flex flex-col items-center gap-1 min-w-[60px]">
+                <div class="w-20 h-28 rounded border-4 border-[var(--color-primary)]/20 bg-[var(--color-bg-secondary)] flex items-center justify-center" style="border-style: ${getFrameBorderStyle(f)}">
+                  <span class="text-2xl">${getFrameIcon(f)}</span>
+                </div>
+                <span class="text-xs text-center">${f}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+    
+    function getFrameBorderStyle(frame) {
+      const styles = {
+        classic: 'solid',
+        polaroid: 'solid',
+        rounded: 'solid',
+        minimal: 'solid',
+        thin: 'solid',
+        glass: 'solid',
+        cyberpunk: 'dashed',
+        vintage: 'double',
+        ornate: 'double',
+        gold: 'double',
+        heart: 'solid',
+        doodle: 'dashed',
+      };
+      return styles[frame] || 'solid';
+    }
+    
+    function getFrameIcon(frame) {
+      const icons = {
+        classic: '🖼️',
+        polaroid: '📸',
+        rounded: '🔘',
+        minimal: '⬜',
+        thin: '⬜',
+        glass: '🧊',
+        cyberpunk: '⚡',
+        vintage: '📼',
+        ornate: '🏛️',
+        gold: '🥇',
+        heart: '❤️',
+        doodle: '✏️',
+      };
+      return icons[frame] || '🖼️';
+    }
+    
+    function applyGeneratedTheme() {
+      if (!aiLabsState.currentTheme) return;
+      
+      const theme = aiLabsState.currentTheme;
+      
+      // Apply colors to frame builder if available
+      if (typeof fbState !== 'undefined') {
+        fbState.borderColor = theme.colors[0];
+        fbState.textColor = theme.colors[1] || theme.colors[0];
+        // Trigger frame builder update
+        if (typeof renderFBPreview === 'function') renderFBPreview();
+      }
+      
+      // Apply filter
+      if (theme.filters.length > 0 && filters[theme.filters[0]]) {
+        state.filter = theme.filters[0];
+        if (typeof renderFilterOptions === 'function') renderFilterOptions();
+        if (typeof renderResultsStrip === 'function') renderResultsStrip();
+      }
+      
+      // Apply frame style
+      if (theme.frames.length > 0) {
+        state.frame = theme.frames[0];
+        state.frameStyle = theme.frames[0];
+        if (typeof renderFrameOptions === 'function') renderFrameOptions();
+        if (typeof renderResultsStrip === 'function') renderResultsStrip();
+      }
+      
+      // Store theme colors for use in other places
+      localStorage.setItem('ai-current-theme', JSON.stringify(theme));
+      
+      announceToScreenReader(`Theme "${theme.name}" applied to session`);
+      
+      // Switch to frame builder to show the applied theme
+      switchTab('frame-builder');
+    }
+    
+    function saveGeneratedTheme() {
+      if (!aiLabsState.currentTheme) return;
+      
+      const theme = { ...aiLabsState.currentTheme, id: Date.now().toString() };
+      aiLabsState.generatedThemes.unshift(theme);
+      
+      // Keep only last 20 themes
+      if (aiLabsState.generatedThemes.length > 20) {
+        aiLabsState.generatedThemes = aiLabsState.generatedThemes.slice(0, 20);
+      }
+      
+      localStorage.setItem('ai-generated-themes', JSON.stringify(aiLabsState.generatedThemes));
+      renderThemeLibrary();
+      announceToScreenReader(`Theme "${theme.name}" saved to library`);
+    }
+    
+    function renderThemeLibrary() {
+      const library = document.getElementById('ai-theme-library');
+      const grid = document.getElementById('ai-library-grid');
+      if (!library || !grid) return;
+      
+      if (aiLabsState.generatedThemes.length === 0) {
+        library.classList.add('hidden');
+        return;
+      }
+      
+      library.classList.remove('hidden');
+      
+      grid.innerHTML = aiLabsState.generatedThemes.map(theme => `
+        <div class="bg-[var(--color-bg-secondary)] rounded-xl p-3 border border-[var(--color-border)] group">
+          <div class="flex gap-1 mb-2">
+            ${theme.colors.slice(0, 4).map(c => `<div class="w-5 h-5 rounded" style="background: ${c}"></div>`).join('')}
+          </div>
+          <h5 class="font-medium text-[var(--color-text)] text-sm truncate">${theme.name}</h5>
+          <p class="text-xs text-[var(--color-text-secondary)] truncate">"${theme.prompt}"</p>
+          <div class="flex gap-1 mt-2">
+            <button data-theme-id="${theme.id}" class="ai-load-theme-btn flex-1 py-1.5 text-xs rounded bg-[var(--color-primary)] text-white hover:bg-[var(--color-primary)]/90">Load</button>
+            <button data-theme-id="${theme.id}" class="ai-delete-theme-btn px-2 text-xs rounded bg-[var(--color-border)] text-[var(--color-text-secondary)] hover:bg-red-500/20 hover:text-red-400">🗑️</button>
+          </div>
+        </div>
+      `).join('');
+      
+      // Add event listeners
+      document.querySelectorAll('.ai-load-theme-btn').forEach(btn => {
+        btn.addEventListener('click', () => loadThemeFromLibrary(btn.dataset.themeId));
+      });
+      document.querySelectorAll('.ai-delete-theme-btn').forEach(btn => {
+        btn.addEventListener('click', () => deleteThemeFromLibrary(btn.dataset.themeId));
+      });
+    }
+    
+    function loadThemeFromLibrary(themeId) {
+      const theme = aiLabsState.generatedThemes.find(t => t.id === themeId);
+      if (!theme) return;
+      
+      aiLabsState.currentTheme = theme;
+      renderThemePreview(theme);
+      announceToScreenReader(`Loaded theme: ${theme.name}`);
+    }
+    
+    function deleteThemeFromLibrary(themeId) {
+      aiLabsState.generatedThemes = aiLabsState.generatedThemes.filter(t => t.id !== themeId);
+      localStorage.setItem('ai-generated-themes', JSON.stringify(aiLabsState.generatedThemes));
+      renderThemeLibrary();
+      announceToScreenReader('Theme deleted');
+    }
+    
+    function clearThemeLibrary() {
+      if (confirm('Clear all saved themes?')) {
+        aiLabsState.generatedThemes = [];
+        localStorage.removeItem('ai-generated-themes');
+        renderThemeLibrary();
+        announceToScreenReader('Theme library cleared');
+      }
+    }
+    
+    function loadAILabsHistory() {
+      const history = JSON.parse(localStorage.getItem('ai-labs-history') || '[]');
+      aiLabsState.history = history;
+    }
+    
+    function saveToHistory(item) {
+      aiLabsState.history.unshift({ ...item, timestamp: Date.now() });
+      if (aiLabsState.history.length > 50) {
+        aiLabsState.history = aiLabsState.history.slice(0, 50);
+      }
+      localStorage.setItem('ai-labs-history', JSON.stringify(aiLabsState.history));
+    }
+    
+    function setAIGenerating(generating) {
+      aiLabsState.isGenerating = generating;
+      const btn = document.getElementById('ai-generate-theme');
+      const spinner = document.getElementById('ai-gen-spinner');
+      const text = document.getElementById('ai-gen-text');
+      
+      if (btn) {
+        btn.disabled = generating;
+        btn.classList.toggle('opacity-50', generating);
+      }
+      if (spinner) spinner.classList.toggle('hidden', !generating);
+      if (text) text.textContent = generating ? 'Generating...' : 'Generate Theme';
+    }
+    
+    // Pose Generation Functions
+    function generatePoses() {
+      const themeSelect = document.getElementById('pose-theme-select');
+      let theme = themeSelect?.value || 'auto';
+      
+      if (theme === 'auto') {
+        // Try to detect from current AI theme or session
+        if (aiLabsState.currentTheme) {
+          theme = aiLabsState.currentTheme.poses;
+        } else if (state.template && templates[state.template]) {
+          theme = state.template;
+        } else {
+          theme = 'default';
+        }
+      }
+      
+      const poses = poseSuggestions[theme] || poseSuggestions.default;
+      renderPosesPreview(poses, theme);
+      saveToHistory({ type: 'poses', theme, poses });
+    }
+    
+    function renderPosesPreview(poses, theme) {
+      const preview = document.getElementById('ai-poses-preview');
+      const grid = document.getElementById('ai-poses-grid');
+      if (!preview || !grid) return;
+      
+      preview.classList.remove('hidden');
+      
+      grid.innerHTML = poses.map((pose, index) => `
+        <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)] pose-card" data-pose-index="${index}">
+          <div class="flex items-start gap-3">
+            <span class="text-3xl mt-1">${pose.emoji}</span>
+            <div class="flex-1">
+              <h5 class="font-semibold text-[var(--color-text)]">${pose.name}</h5>
+              <p class="text-sm text-[var(--color-text-secondary)] mt-1">${pose.description}</p>
+            </div>
+            <button class="ai-pose-select-btn p-2 rounded-lg bg-[var(--color-primary)]/10 text-[var(--color-primary)] hover:bg-[var(--color-primary)]/20" aria-label="Select this pose">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      `).join('');
+      
+      // Add click handlers for pose cards
+      document.querySelectorAll('.pose-card').forEach(card => {
+        card.addEventListener('click', () => {
+          document.querySelectorAll('.pose-card').forEach(c => c.classList.remove('ring-2', 'ring-[var(--color-primary)]'));
+          card.classList.add('ring-2', 'ring-[var(--color-primary)]');
+        });
+      });
+    }
+    
+    function startPoseChallenge() {
+      const selectedCard = document.querySelector('.pose-card.ring-2');
+      if (selectedCard) {
+        const index = parseInt(selectedCard.dataset.poseIndex);
+        const themeSelect = document.getElementById('pose-theme-select');
+        const theme = themeSelect?.value || 'default';
+        const poses = poseSuggestions[theme] || poseSuggestions.default;
+        const pose = poses[index];
+        
+        // Set up meme booth with this pose
+        state.memePose = pose.name.toLowerCase().replace(/\s+/g, '-');
+        if (typeof initMemeBooth === 'function') {
+          initMemeBooth();
+        }
+        switchTab('ai'); // or switch to a pose challenge tab
+        announceToScreenReader(`Starting pose challenge: ${pose.name}`);
+      } else {
+        announceToScreenReader('Please select a pose first');
+      }
+    }
+    
+    function copyPoses() {
+      const themeSelect = document.getElementById('pose-theme-select');
+      const theme = themeSelect?.value || 'default';
+      const poses = poseSuggestions[theme] || poseSuggestions.default;
+      
+      const text = poses.map((p, i) => `${i + 1}. ${p.emoji} ${p.name} - ${p.description}`).join('\n');
+      navigator.clipboard.writeText(text).then(() => {
+        announceToScreenReader('Poses copied to clipboard');
+      });
+    }
+    
+    // Caption Generation Functions
+    function generateCaptions() {
+      const themeSelect = document.getElementById('caption-theme-select');
+      const context = document.getElementById('caption-custom-context')?.value?.trim() || '';
+      let theme = themeSelect?.value || 'auto';
+      
+      if (theme === 'auto') {
+        if (aiLabsState.currentTheme) {
+          theme = aiLabsState.currentTheme.captions;
+        } else if (state.template && templates[state.template]) {
+          theme = state.template;
+        } else {
+          theme = 'default';
+        }
+      }
+      
+      const templates = captionTemplates[theme] || captionTemplates.default;
+      const captions = templates.map(t => context ? `${t} ${context}` : t);
+      
+      renderCaptionsPreview(captions, theme);
+      saveToHistory({ type: 'captions', theme, captions, context });
+    }
+    
+    function renderCaptionsPreview(captions, theme) {
+      const preview = document.getElementById('ai-captions-preview');
+      const list = document.getElementById('ai-captions-list');
+      if (!preview || !list) return;
+      
+      preview.classList.remove('hidden');
+      
+      list.innerHTML = captions.map((caption, index) => `
+        <div class="bg-[var(--color-bg-secondary)] rounded-lg p-3 border border-[var(--color-border)] flex items-center gap-3">
+          <span class="text-sm font-mono text-[var(--color-text-secondary)]">${index + 1}.</span>
+          <span class="flex-1 text-[var(--color-text)]">${caption}</span>
+          <button class="ai-copy-caption p-2 rounded-lg bg-[var(--color-primary)]/10 text-[var(--color-primary)] hover:bg-[var(--color-primary)]/20" data-caption="${caption.replace(/"/g, '&quot;')}" aria-label="Copy this caption">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          </button>
+        </div>
+      `).join('');
+      
+      // Add copy handlers
+      document.querySelectorAll('.ai-copy-caption').forEach(btn => {
+        btn.addEventListener('click', () => {
+          navigator.clipboard.writeText(btn.dataset.caption).then(() => {
+            btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+            setTimeout(() => {
+              btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>';
+            }, 1000);
+          });
+        });
+      });
+    }
+    
+    function copyAllCaptions() {
+      const captions = document.querySelectorAll('#ai-captions-list [data-caption]');
+      const text = Array.from(captions).map((el, i) => `${i + 1}. ${el.dataset.caption}`).join('\n\n');
+      navigator.clipboard.writeText(text).then(() => {
+        announceToScreenReader('All captions copied to clipboard');
+      });
+    }
+    
+    // Frame Generation Functions
+    function generateFrame() {
+      const prompt = document.getElementById('ai-frame-prompt')?.value?.trim();
+      if (!prompt) {
+        announceToScreenReader('Please describe the frame you want');
+        return;
+      }
+      
+      setAIGenerating(true);
+      const frameBtn = document.getElementById('ai-generate-frame');
+      if (frameBtn) {
+        frameBtn.disabled = true;
+        frameBtn.textContent = 'Designing...';
+      }
+      
+      setTimeout(() => {
+        const frames = createFramesFromPrompt(prompt);
+        renderFramesPreview(frames);
+        setAIGenerating(false);
+        if (frameBtn) {
+          frameBtn.disabled = false;
+          frameBtn.textContent = 'Design Frame';
+        }
+        announceToScreenReader(`${frames.length} frame designs generated`);
+      }, 1000);
+    }
+    
+    function createFramesFromPrompt(prompt) {
+      const lowerPrompt = prompt.toLowerCase();
+      const frames = [];
+      
+      // Detect style keywords
+      const styles = [];
+      if (lowerPrompt.includes('neon') || lowerPrompt.includes('cyber') || lowerPrompt.includes('glitch')) styles.push('cyberpunk');
+      if (lowerPrompt.includes('vintage') || lowerPrompt.includes('film') || lowerPrompt.includes('retro')) styles.push('vintage');
+      if (lowerPrompt.includes('lace') || lowerPrompt.includes('wedding') || lowerPrompt.includes('elegant')) styles.push('lace');
+      if (lowerPrompt.includes('kawaii') || lowerPrompt.includes('cute') || lowerPrompt.includes('rounded')) styles.push('kawaii');
+      if (lowerPrompt.includes('minimal') || lowerPrompt.includes('clean') || lowerPrompt.includes('thin')) styles.push('minimal');
+      if (lowerPrompt.includes('gold') || lowerPrompt.includes('luxury') || lowerPrompt.includes('ornate')) styles.push('gold');
+      if (lowerPrompt.includes('heart') || lowerPrompt.includes('love') || lowerPrompt.includes('romantic')) styles.push('heart');
+      if (lowerPrompt.includes('doodle') || lowerPrompt.includes('sketch') || lowerPrompt.includes('hand drawn')) styles.push('doodle');
+      if (lowerPrompt.includes('glitter') || lowerPrompt.includes('sparkle') || lowerPrompt.includes('shimmer')) styles.push('sparkle');
+      if (lowerPrompt.includes('wood') || lowerPrompt.includes('rustic') || lowerPrompt.includes('natural')) styles.push('wood');
+      
+      if (styles.length === 0) styles.push('modern');
+      
+      // Generate 3 frame variations
+      const variations = [
+        { name: 'Primary', borderWidth: 8, borderRadius: 12 },
+        { name: 'Thin', borderWidth: 3, borderRadius: 8 },
+        { name: 'Bold', borderWidth: 16, borderRadius: 20 },
+      ];
+      
+      variations.forEach((v, i) => {
+        const style = styles[i % styles.length];
+        frames.push({
+          id: `ai-frame-${Date.now()}-${i}`,
+          name: `${style.charAt(0).toUpperCase() + style.slice(1)} ${v.name}`,
+          style: style,
+          borderWidth: v.borderWidth,
+          borderRadius: v.borderRadius,
+          borderColor: getStyleColor(style),
+          pattern: getStylePattern(style),
+          patternOpacity: 0.15,
+          topText: '',
+          bottomText: '',
+          textColor: getStyleColor(style),
+          textFont: getStyleFont(style),
+          prompt: prompt,
+        });
+      });
+      
+      return frames;
+    }
+    
+    function getStyleColor(style) {
+      const colors = {
+        cyberpunk: '#ff006e',
+        vintage: '#d4a574',
+        lace: '#ec4899',
+        kawaii: '#f472b6',
+        minimal: '#1a1a1a',
+        gold: '#fbbf24',
+        heart: '#ef4444',
+        doodle: '#3b82f6',
+        sparkle: '#fde047',
+        wood: '#8b6914',
+        modern: '#3b82f6',
+      };
+      return colors[style] || '#3b82f6';
+    }
+    
+    function getStylePattern(style) {
+      const patterns = {
+        cyberpunk: 'circuit',
+        vintage: 'grain',
+        lace: 'lace',
+        kawaii: 'dots',
+        minimal: 'none',
+        gold: 'geometry',
+        heart: 'hearts',
+        doodle: 'doodle',
+        sparkle: 'confetti',
+        wood: 'wood',
+        modern: 'none',
+      };
+      return patterns[style] || 'none';
+    }
+    
+    function getStyleFont(style) {
+      const fonts = {
+        cyberpunk: 'Orbitron',
+        vintage: 'Playfair Display',
+        lace: 'Great Vibes',
+        kawaii: 'Patrick Hand',
+        minimal: 'Inter',
+        gold: 'Cinzel',
+        heart: 'Patrick Hand',
+        doodle: 'Caveat',
+        sparkle: 'Pacifico',
+        wood: 'Merriweather',
+        modern: 'Inter',
+      };
+      return fonts[style] || 'Inter';
+    }
+    
+    function renderFramesPreview(frames) {
+      const preview = document.getElementById('ai-frame-preview');
+      const grid = document.getElementById('ai-frames-grid');
+      if (!preview || !grid) return;
+      
+      preview.classList.remove('hidden');
+      aiLabsState.generatedFrames = frames;
+      
+      grid.innerHTML = frames.map((frame, index) => `
+        <div class="bg-[var(--color-bg-secondary)] rounded-xl p-4 border border-[var(--color-border)] frame-option ${index === 0 ? 'ring-2 ring-[var(--color-primary)]' : ''}" data-frame-index="${index}">
+          <div class="aspect-[4/5] rounded-lg border-4 mb-3 flex items-center justify-center" style="border-color: ${frame.borderColor}; border-width: ${frame.borderWidth}px; border-radius: ${frame.borderRadius}px; border-style: ${frame.style === 'doodle' ? 'dashed' : frame.style === 'vintage' ? 'double' : 'solid'}; background: ${frame.pattern !== 'none' ? `repeating-conic-gradient(from 0deg, ${frame.borderColor}22 0%, ${frame.borderColor}22 10%, transparent 10%, transparent 20%)` : 'transparent'}">
+            ${frame.topText ? `<div class="absolute top-2 left-2 right-2 text-center text-xs" style="color: ${frame.textColor}; font-family: ${frame.textFont}">${frame.topText}</div>` : ''}
+            <div class="text-4xl">${getFrameStyleIcon(frame.style)}</div>
+            ${frame.bottomText ? `<div class="absolute bottom-2 left-2 right-2 text-center text-xs" style="color: ${frame.textColor}; font-family: ${frame.textFont}">${frame.bottomText}</div>` : ''}
+          </div>
+          <h5 class="font-semibold text-[var(--color-text)] text-sm">${frame.name}</h5>
+          <p class="text-xs text-[var(--color-text-secondary)]">${frame.borderWidth}px border, ${frame.borderRadius}px radius, ${frame.pattern} pattern</p>
+          <button class="ai-select-frame mt-2 w-full py-1.5 text-xs rounded ${index === 0 ? 'bg-[var(--color-primary)] text-white' : 'bg-[var(--color-border)] text-[var(--color-text)]'}" data-frame-index="${index}">
+            ${index === 0 ? 'Selected' : 'Select'}
+          </button>
+        </div>
+      `).join('');
+      
+      // Add select handlers
+      document.querySelectorAll('.ai-select-frame').forEach(btn => {
+        btn.addEventListener('click', () => selectGeneratedFrame(parseInt(btn.dataset.frameIndex)));
+      });
+      
+      // Add click handlers for frame cards
+      document.querySelectorAll('.frame-option').forEach(card => {
+        card.addEventListener('click', (e) => {
+          if (e.target.tagName !== 'BUTTON') {
+            const index = parseInt(card.dataset.frameIndex);
+            selectGeneratedFrame(index);
+          }
+        });
+      });
+    }
+    
+    function getFrameStyleIcon(style) {
+      const icons = {
+        cyberpunk: '⚡',
+        vintage: '📼',
+        lace: '👗',
+        kawaii: '💖',
+        minimal: '⬜',
+        gold: '🥇',
+        heart: '❤️',
+        doodle: '✏️',
+        sparkle: '✨',
+        wood: '🪵',
+        modern: '🖼️',
+      };
+      return icons[style] || '🖼️';
+    }
+    
+    function selectGeneratedFrame(index) {
+      if (!aiLabsState.generatedFrames) return;
+      
+      aiLabsState.selectedFrameIndex = index;
+      
+      document.querySelectorAll('.frame-option').forEach((card, i) => {
+        card.classList.toggle('ring-2', i === index);
+        card.classList.toggle('ring-[var(--color-primary)]', i === index);
+        const btn = card.querySelector('.ai-select-frame');
+        if (btn) {
+          btn.textContent = i === index ? 'Selected' : 'Select';
+          btn.classList.toggle('bg-[var(--color-primary)]', i === index);
+          btn.classList.toggle('text-white', i === index);
+          btn.classList.toggle('bg-[var(--color-border)]', i !== index);
+          btn.classList.toggle('text-[var(--color-text)]', i !== index);
+        }
+      });
+    }
+    
+    function applyGeneratedFrame() {
+      if (!aiLabsState.generatedFrames || aiLabsState.selectedFrameIndex === undefined) return;
+      
+      const frame = aiLabsState.generatedFrames[aiLabsState.selectedFrameIndex];
+      
+      // Apply to frame builder state
+      if (typeof fbState !== 'undefined') {
+        fbState.borderWidth = frame.borderWidth;
+        fbState.borderRadius = frame.borderRadius;
+        fbState.borderColor = frame.borderColor;
+        fbState.pattern = frame.pattern;
+        fbState.patternOpacity = frame.patternOpacity;
+        fbState.textColor = frame.textColor;
+        fbState.textFont = frame.textFont;
+        
+        if (typeof updateFBUI === 'function') updateFBUI();
+        if (typeof renderFBPreview === 'function') renderFBPreview();
+      }
+      
+      // Also apply to main frame selection
+      state.frameStyle = frame.style;
+      state.frameColor = frame.borderColor;
+      state.framePattern = frame.pattern;
+      if (typeof renderFrameOptions === 'function') renderFrameOptions();
+      if (typeof renderFramePatternOptions === 'function') renderFramePatternOptions();
+      if (typeof renderResultsStrip === 'function') renderResultsStrip();
+      
+      announceToScreenReader(`Frame "${frame.name}" applied to session`);
+      
+      // Switch to frame builder to show applied frame
+      switchTab('frame-builder');
+    }
+    
+    function sendFrameToBuilder() {
+      applyGeneratedFrame();
+      // Frame builder tab will be opened by applyGeneratedFrame
+    }
+    
+    // Expose for debugging
+    window.aiLabs = {
+      state: aiLabsState,
+      generateTheme,
+      generatePoses,
+      generateCaptions,
+      generateFrame,
+      themeKeywords,
+      poseSuggestions,
+      captionTemplates,
+    };
     // Drawing event handlers
     let isDrawing = false;
     let currentStroke = null;
@@ -7614,6 +8822,9 @@ import Layout from '../layouts/Layout.astro';
     }
     if (tab === 'filter-booth') {
       initFilterBooth();
+    }
+    if (tab === 'ai') {
+      initAILabs();
     }
   }
 
